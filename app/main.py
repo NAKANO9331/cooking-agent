@@ -32,6 +32,18 @@ class AuthRequest(BaseModel):
 class RecommendRequest(BaseModel):
     text: str
     top_n: int = 3
+    use_fridge: bool = True      # 推荐时叠加冰箱库存
+    save_to_fridge: bool = True  # 推荐后把本次食材存回冰箱
+
+
+class FridgeItemRequest(BaseModel):
+    name: str
+    amount: str = "1"
+    unit: str = "g"
+
+
+class FridgeRemoveRequest(BaseModel):
+    name: str
 
 
 def require_user(authorization: str | None = Header(default=None)) -> dict:
@@ -65,13 +77,51 @@ def api_me(user: dict = Depends(require_user)):
 
 @app.post("/api/recommend")
 def api_recommend(req: RecommendRequest, authorization: str | None = Header(default=None)):
-    require_user(authorization)
+    user = require_user(authorization)
     try:
-        return recommend(req.text, top_n=req.top_n)
+        return recommend(req.text, top_n=req.top_n, user_id=user["id"],
+                         use_fridge=req.use_fridge, save_to_fridge=req.save_to_fridge)
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
     except Exception as e:  # noqa: BLE001
         raise HTTPException(status_code=503, detail=f"AI 服务异常: {e}")
+
+
+@app.get("/api/fridge")
+def api_fridge_get(authorization: str | None = Header(default=None)):
+    """我的冰箱库存"""
+    user = require_user(authorization)
+    from app.fridge import get_fridge
+    return {"items": get_fridge(user["id"])}
+
+
+@app.post("/api/fridge/items")
+def api_fridge_add(req: FridgeItemRequest, authorization: str | None = Header(default=None)):
+    """添加/更新食材"""
+    user = require_user(authorization)
+    from app.fridge import add_item
+    try:
+        items = add_item(user["id"], req.name, req.amount, req.unit)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+    return {"items": items}
+
+
+@app.delete("/api/fridge/items")
+def api_fridge_remove(req: FridgeRemoveRequest, authorization: str | None = Header(default=None)):
+    """删除食材"""
+    user = require_user(authorization)
+    from app.fridge import remove_item
+    return {"items": remove_item(user["id"], req.name)}
+
+
+@app.delete("/api/fridge")
+def api_fridge_clear(authorization: str | None = Header(default=None)):
+    """清空冰箱"""
+    user = require_user(authorization)
+    from app.fridge import clear
+    clear(user["id"])
+    return {"items": []}
 
 
 @app.get("/api/recipes")

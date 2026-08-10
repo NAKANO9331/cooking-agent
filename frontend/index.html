@@ -61,6 +61,16 @@
   <!-- 推荐 -->
   <div class="card hidden" id="mainCard">
     <div class="userbar">👤 <span id="curUser"></span> <button class="btn ghost" style="padding:4px 12px;font-size:12px;" onclick="logout()">退出</button></div>
+    <!-- 冰箱库存 -->
+    <div id="fridgeBox" style="margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <b style="font-size:14px;">🧊 我的冰箱</b>
+        <button class="btn ghost" style="padding:3px 10px;font-size:11px;" onclick="clearFridge()">清空</button>
+      </div>
+      <div id="fridgeItems" style="display:flex;flex-wrap:wrap;gap:6px;">
+        <span style="font-size:12px;color:#9ca3af;">加载中…</span>
+      </div>
+    </div>
     <textarea id="fridgeText" placeholder="例：我冰箱里只有：2个西红柿、3个鸡蛋、半块豆腐、一点猪肉末。调料有盐、生抽、油、蒜。只有平底锅和电饭煲，想在20分钟内搞定晚餐，不要太辣。"></textarea>
     <button class="btn" id="recBtn" onclick="recommend()">🍳 推荐菜谱</button>
     <div class="err" id="recErr"></div>
@@ -102,6 +112,37 @@ function enterApp(username) {
   document.getElementById('authCard').classList.add('hidden');
   document.getElementById('mainCard').classList.remove('hidden');
   document.getElementById('curUser').textContent = username || '已登录';
+  loadFridge();
+}
+
+// 冰箱库存
+async function loadFridge() {
+  const box = document.getElementById('fridgeItems');
+  try {
+    const r = await api('/api/fridge', null, 'GET');
+    const items = r.items || [];
+    if (!items.length) { box.innerHTML = '<span style="font-size:12px;color:#9ca3af;">空 —— 推荐后食材会自动记进来</span>'; return; }
+    box.innerHTML = items.map(it =>
+      `<span style="font-size:12px;background:#ecfdf5;color:#0c4a3e;padding:4px 10px;border-radius:10px;">
+        ${esc(it.name)} ${esc(it.amount)}${esc(it.unit)}
+        <a href="#" onclick="removeFridgeItem('${esc(it.name)}');return false;" style="margin-left:4px;color:#9ca3af;">✕</a>
+      </span>`).join('');
+  } catch (e) { box.innerHTML = '<span style="font-size:12px;color:#dc2626;">冰箱加载失败</span>'; }
+}
+
+async function removeFridgeItem(name) {
+  try {
+    await api('/api/fridge/items', { name }, 'DELETE');
+    loadFridge();
+  } catch (e) { alert('删除失败：' + e.message); }
+}
+
+async function clearFridge() {
+  if (!confirm('确定清空冰箱？')) return;
+  try {
+    await api('/api/fridge', null, 'DELETE');
+    loadFridge();
+  } catch (e) { alert('清空失败：' + e.message); }
 }
 
 function logout() {
@@ -122,6 +163,7 @@ async function recommend() {
   try {
     const r = await api('/api/recommend', { text, top_n: 3 });
     render(r);
+    loadFridge();  // 推荐后刷新冰箱（新食材已自动入库）
   } catch (e) {
     box.innerHTML = ''; err.textContent = e.message;
   } finally { btn.disabled = false; }
