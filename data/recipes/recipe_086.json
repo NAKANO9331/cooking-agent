@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 1851,
+  "calories_kcal": 1722,
   "appliances_needed": [
     "平底锅",
     "案板"
@@ -85,9 +85,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 24.3,
-    "carbs_g": 89.1,
-    "fat_g": 17.3
+    "protein_g": 20.4,
+    "carbs_g": 88.2,
+    "fat_g": 14.7
   },
   "substitutions": [],
   "tags": [

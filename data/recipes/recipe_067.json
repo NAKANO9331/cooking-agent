@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 70,
   "difficulty": "中等",
-  "calories_kcal": 1074,
+  "calories_kcal": 956,
   "appliances_needed": [
     "汤锅",
     "燃气灶"
@@ -96,9 +96,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 36.8,
-    "carbs_g": 34.9,
-    "fat_g": 8.1
+    "protein_g": 36.2,
+    "carbs_g": 27.0,
+    "fat_g": 7.4
   },
   "substitutions": [],
   "tags": [
@@ -106,5 +106,5 @@
     "下饭"
   ],
   "source": "人工整理",
-  "verified": false
+  "verified": true
 }

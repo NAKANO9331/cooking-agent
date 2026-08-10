@@ -6,7 +6,7 @@
   "prep_time_minutes": 8,
   "cook_time_minutes": 8,
   "difficulty": "简单",
-  "calories_kcal": 686,
+  "calories_kcal": 557,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -90,9 +90,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 26.9,
-    "carbs_g": 8.7,
-    "fat_g": 22.1
+    "protein_g": 21.0,
+    "carbs_g": 7.5,
+    "fat_g": 18.2
   },
   "substitutions": [],
   "tags": [

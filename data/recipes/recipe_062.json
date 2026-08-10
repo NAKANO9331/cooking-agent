@@ -6,7 +6,7 @@
   "prep_time_minutes": 8,
   "cook_time_minutes": 8,
   "difficulty": "简单",
-  "calories_kcal": 289,
+  "calories_kcal": 310,
   "appliances_needed": [
     "蒸锅",
     "燃气灶"
@@ -78,9 +78,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 1.6,
-    "carbs_g": 23.4,
-    "fat_g": 5.1
+    "protein_g": 3.0,
+    "carbs_g": 25.4,
+    "fat_g": 5.2
   },
   "substitutions": [],
   "tags": [
@@ -88,5 +88,5 @@
     "快手菜"
   ],
   "source": "人工整理",
-  "verified": false
+  "verified": true
 }

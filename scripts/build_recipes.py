@@ -18,6 +18,12 @@ from app.nutrition import estimate
 
 FUZZY_WORDS = ["少许", "适量", "若干", "一点", "少量", "若干量", "酌情", "约"]
 
+# 已人工抽查通过的菜（抽查后加入，build 时标 verified=True）
+VERIFIED_TITLES = {
+    "番茄炒鸡蛋", "青椒肉丝", "肉末茄子", "土豆炖牛肉", "蒜蓉粉丝蒸娃娃菜",
+    "酸辣土豆丝", "宫保鸡丁", "地三鲜", "清蒸鲈鱼", "麻婆豆腐", "手撕包菜",
+}
+
 
 def validate(recipe: dict) -> list[str]:
     """校验一道菜定义，返回错误列表（空=通过）"""
@@ -101,7 +107,7 @@ def to_recipe_json(recipe: dict, idx: int) -> dict:
         "substitutions": recipe.get("substitutions", []),
         "tags": recipe.get("tags", []),
         "source": recipe.get("source", "人工整理"),
-        "verified": False,
+        "verified": recipe.get("verified", recipe["title"] in VERIFIED_TITLES),
     }
 
 

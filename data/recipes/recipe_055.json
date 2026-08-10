@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 212,
+  "calories_kcal": 736,
   "appliances_needed": [
     "蒸锅",
     "燃气灶"
@@ -73,9 +73,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 2.1,
+    "protein_g": 48.5,
     "carbs_g": 7.0,
-    "fat_g": 7.8
+    "fat_g": 16.3
   },
   "substitutions": [],
   "tags": [
@@ -83,5 +83,5 @@
     "低脂"
   ],
   "source": "人工整理",
-  "verified": false
+  "verified": true
 }
