@@ -1,0 +1,93 @@
+{
+  "id": "recipe_149",
+  "title": "皮蛋擂辣椒",
+  "description": "湘味十足，皮蛋辣椒擂出香味",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 346,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "擂钵"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "皮蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "尖椒",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煎辣椒",
+      "instruction": "热锅无油，尖椒中火煎至两面虎皮。",
+      "timer_seconds": 300,
+      "tip": "煎出虎皮香"
+    },
+    {
+      "step_number": 2,
+      "title": "擂制",
+      "instruction": "擂钵中放皮蛋、虎皮辣椒、蒜末，擂碎。",
+      "timer_seconds": 180,
+      "tip": "擂出香味"
+    },
+    {
+      "step_number": 3,
+      "title": "调味",
+      "instruction": "加生抽醋香油盐拌匀。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.7,
+    "carbs_g": 12.4,
+    "fat_g": 9.3
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "湘菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

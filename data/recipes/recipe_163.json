@@ -1,0 +1,102 @@
+{
+  "id": "recipe_163",
+  "title": "黄豆焖猪蹄",
+  "description": "猪蹄软糯黄豆酥香，胶原蛋白大餐",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 70,
+  "difficulty": "中等",
+  "calories_kcal": 1876,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "猪蹄",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄豆",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "老抽",
+      "amount": "5",
+      "unit": "ml"
+    },
+    {
+      "name": "冰糖",
+      "amount": "15",
+      "unit": "g"
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "颗"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "黄豆提前泡2小时；猪蹄焯水5分钟。",
+      "timer_seconds": 7200,
+      "tip": "黄豆泡发易烂"
+    },
+    {
+      "step_number": 2,
+      "title": "炒糖色",
+      "instruction": "冰糖炒至枣红，下猪蹄翻炒上色。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "焖煮",
+      "instruction": "加调料黄豆和热水没过，小火焖60分钟收汁。",
+      "timer_seconds": 3600,
+      "tip": "高压锅25分钟"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 48.9,
+    "carbs_g": 18.0,
+    "fat_g": 38.7
+  },
+  "substitutions": [],
+  "tags": [
+    "硬菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

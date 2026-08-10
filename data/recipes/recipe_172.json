@@ -1,0 +1,88 @@
+{
+  "id": "recipe_172",
+  "title": "韭菜鸡蛋饼",
+  "description": "外脆里软，早餐快手饼",
+  "cuisine": "主食",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 857,
+  "appliances_needed": [
+    "平底锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "韭菜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "1",
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调糊",
+      "instruction": "面粉加鸡蛋和适量水调成糊，加盐白胡椒粉和韭菜碎拌匀。",
+      "timer_seconds": 300,
+      "tip": "糊能挂勺即可"
+    },
+    {
+      "step_number": 2,
+      "title": "煎饼",
+      "instruction": "平底锅刷油，倒入面糊摊平，中小火煎至两面金黄。",
+      "timer_seconds": 480,
+      "tip": "一面定型再翻"
+    },
+    {
+      "step_number": 3,
+      "title": "出锅",
+      "instruction": "切块装盘。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.3,
+    "carbs_g": 59.3,
+    "fat_g": 13.2
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "早餐"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

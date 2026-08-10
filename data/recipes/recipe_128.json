@@ -1,0 +1,93 @@
+{
+  "id": "recipe_128",
+  "title": "干煸豆角",
+  "description": "干香微辣，越嚼越香",
+  "cuisine": "川菜",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 12,
+  "difficulty": "中等",
+  "calories_kcal": 381,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豆角",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "8",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "2",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "25",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "豆角撕筋掰段洗净沥干。",
+      "timer_seconds": 180,
+      "tip": "沥干防溅油"
+    },
+    {
+      "step_number": 2,
+      "title": "干煸",
+      "instruction": "热锅下油，豆角中火煸炒至表皮起皱盛出。",
+      "timer_seconds": 480,
+      "tip": "煸到起虎皮"
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "补油下蒜片干辣椒花椒炒香，倒回豆角加生抽盐炒匀出锅。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.0,
+    "carbs_g": 15.3,
+    "fat_g": 13.4
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

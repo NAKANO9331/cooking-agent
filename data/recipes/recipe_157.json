@@ -1,0 +1,125 @@
+{
+  "id": "recipe_157",
+  "title": "麻辣香锅",
+  "description": "一锅乱炖香辣过瘾，清冰箱神器",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1142,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "藕",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西兰花",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "30",
+      "unit": "ml"
+    },
+    {
+      "name": "豆瓣酱",
+      "amount": "25",
+      "unit": "g"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "10",
+      "unit": "g"
+    },
+    {
+      "name": "花椒",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "大蒜",
+      "amount": "4",
+      "unit": "瓣"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "所有食材切片切块，分别焯水或煎熟。",
+      "timer_seconds": 600,
+      "tip": "食材预处理熟"
+    },
+    {
+      "step_number": 2,
+      "title": "炒底料",
+      "instruction": "热锅下油，下豆瓣酱炒出红油，下蒜片干辣椒花椒炒香。",
+      "timer_seconds": 180,
+      "tip": "底料炒香是灵魂"
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "倒回所有食材大火翻炒，加生抽糖炒匀出锅。",
+      "timer_seconds": 300,
+      "tip": "食材裹匀酱料"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.3,
+    "carbs_g": 28.3,
+    "fat_g": 21.2
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "麻辣"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

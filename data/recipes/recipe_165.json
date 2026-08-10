@@ -1,0 +1,94 @@
+{
+  "id": "recipe_165",
+  "title": "榨菜肉丝面",
+  "description": "榨菜脆爽肉丝咸香，快手汤面",
+  "cuisine": "主食",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 987,
+  "appliances_needed": [
+    "汤锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "挂面",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪里脊",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "榨菜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒浇头",
+      "instruction": "热锅下油，肉丝炒至变色，下榨菜丝炒香，加生抽和一碗水煮开。",
+      "timer_seconds": 240,
+      "tip": "榨菜有咸味，盐少放"
+    },
+    {
+      "step_number": 2,
+      "title": "煮面",
+      "instruction": "另锅煮面至熟。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "组合",
+      "instruction": "面捞入碗，浇上榨菜肉丝汤，撒葱花。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.9,
+    "carbs_g": 79.5,
+    "fat_g": 9.7
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

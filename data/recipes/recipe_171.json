@@ -1,0 +1,102 @@
+{
+  "id": "recipe_171",
+  "title": "香菇鸡肉焖饭",
+  "description": "饭菜一锅出，香菇鸡肉香飘满屋",
+  "cuisine": "主食",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 1761,
+  "appliances_needed": [
+    "电饭煲"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "大米",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡腿",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菇",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "生姜",
+      "amount": "5",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌鸡肉",
+      "instruction": "鸡腿去骨切块，加生抽蚝油料酒姜末腌15分钟。",
+      "timer_seconds": 900,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "下锅",
+      "instruction": "米淘好加水，铺上鸡块香菇片胡萝卜丁，淋油，按煮饭键。",
+      "timer_seconds": 300,
+      "tip": "水比平时略少"
+    },
+    {
+      "step_number": 3,
+      "title": "拌匀",
+      "instruction": "煮好拌匀再焖5分钟。",
+      "timer_seconds": 300,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.9,
+    "carbs_g": 83.6,
+    "fat_g": 17.3
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "一锅出"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

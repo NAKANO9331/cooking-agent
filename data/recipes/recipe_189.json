@@ -1,0 +1,87 @@
+{
+  "id": "recipe_189",
+  "title": "醋溜土豆丝·酸辣版",
+  "description": "加干辣椒更够味，酸辣脆爽",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 390,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "2",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "醋",
+      "amount": "15",
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "土豆切细丝泡水去淀粉。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "爆香",
+      "instruction": "热锅下油，下花椒干辣椒炸香。",
+      "timer_seconds": 30,
+      "tip": "别炸糊"
+    },
+    {
+      "step_number": 3,
+      "title": "快炒",
+      "instruction": "下土豆丝大火炒2分钟，沿锅边淋醋加盐炒匀出锅。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.6,
+    "carbs_g": 28.1,
+    "fat_g": 8.2
+  },
+  "substitutions": [],
+  "tags": [
+    "素菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

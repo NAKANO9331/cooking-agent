@@ -1,0 +1,88 @@
+{
+  "id": "recipe_152",
+  "title": "腊味合蒸",
+  "description": "腊肉腊肠腊鱼三味合一，咸香下饭",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 1261,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "腊肉",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊肠",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊鱼",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "5",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "腊肉腊肠切片，腊鱼切块，码盘铺姜丝。",
+      "timer_seconds": 300,
+      "tip": "腊味本身咸，少放调料"
+    },
+    {
+      "step_number": 2,
+      "title": "调味",
+      "instruction": "淋料酒生抽。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "水开上锅蒸25分钟。",
+      "timer_seconds": 1500,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 29.6,
+    "carbs_g": 11.2,
+    "fat_g": 51.5
+  },
+  "substitutions": [],
+  "tags": [
+    "蒸菜",
+    "腊味"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

@@ -1,0 +1,76 @@
+{
+  "id": "recipe_130",
+  "title": "蒜蓉菠菜",
+  "description": "菠菜补铁，蒜香清爽",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 3,
+  "cook_time_minutes": 4,
+  "difficulty": "简单",
+  "calories_kcal": 238,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "菠菜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "菠菜洗净切段；蒜切末。",
+      "timer_seconds": 120,
+      "tip": "菠菜焯水1分钟可去草酸"
+    },
+    {
+      "step_number": 2,
+      "title": "爆炒",
+      "instruction": "热锅下油，下蒜末爆香，倒菠菜大火快炒1分钟。",
+      "timer_seconds": 90,
+      "tip": "大火快炒"
+    },
+    {
+      "step_number": 3,
+      "title": "调味",
+      "instruction": "加盐炒匀立即出锅。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.2,
+    "carbs_g": 8.8,
+    "fat_g": 8.0
+  },
+  "substitutions": [],
+  "tags": [
+    "素菜",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

@@ -1,0 +1,109 @@
+{
+  "id": "recipe_176",
+  "title": "鱼香茄子煲",
+  "description": "鱼香汁浓茄子软糯，煲仔更香",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 616,
+  "appliances_needed": [
+    "炒锅",
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "茄子",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉末",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "30",
+      "unit": "ml"
+    },
+    {
+      "name": "豆瓣酱",
+      "amount": "15",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "8",
+      "unit": "g"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "茄子切条腌盐挤水拍淀粉；调鱼香汁（生抽醋糖淀粉加水）。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "煎茄子",
+      "instruction": "热锅下油，茄子煎软盛出。",
+      "timer_seconds": 360,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "合炒煲制",
+      "instruction": "补油下肉末豆瓣酱蒜末炒香，倒回茄子淋鱼香汁，移入砂锅烧3分钟撒葱花。",
+      "timer_seconds": 240,
+      "tip": "砂锅聚香"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.8,
+    "carbs_g": 22.9,
+    "fat_g": 19.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

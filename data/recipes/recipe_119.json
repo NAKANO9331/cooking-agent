@@ -1,0 +1,81 @@
+{
+  "id": "recipe_119",
+  "title": "荷兰豆炒腊肠",
+  "description": "荷兰豆脆甜腊肠咸香，颜色漂亮",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 6,
+  "difficulty": "简单",
+  "calories_kcal": 741,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "荷兰豆",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊肠",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g"
+    },
+    {
+      "name": "大蒜",
+      "amount": "2",
+      "unit": "瓣"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "荷兰豆撕筋洗净；腊肠切片。",
+      "timer_seconds": 180,
+      "tip": "荷兰豆撕掉两侧筋"
+    },
+    {
+      "step_number": 2,
+      "title": "炒腊肠",
+      "instruction": "热锅下油，下腊肠片炒至透明出油。",
+      "timer_seconds": 120,
+      "tip": "腊肠炒出油更香"
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "下荷兰豆和蒜片大火炒2分钟，加盐炒匀出锅。",
+      "timer_seconds": 120,
+      "tip": "荷兰豆断生保持脆"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.8,
+    "carbs_g": 13.4,
+    "fat_g": 29.3
+  },
+  "substitutions": [],
+  "tags": [
+    "快手菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

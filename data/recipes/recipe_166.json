@@ -1,0 +1,97 @@
+{
+  "id": "recipe_166",
+  "title": "麻酱拌面",
+  "description": "芝麻酱浓香，五分钟搞定",
+  "cuisine": "主食",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 580,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "面条",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "芝麻酱",
+      "amount": "40",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调麻酱",
+      "instruction": "芝麻酱加生抽醋糖和2勺温水澥开。",
+      "timer_seconds": 120,
+      "tip": "温水澥开不结块"
+    },
+    {
+      "step_number": 2,
+      "title": "煮面",
+      "instruction": "面条煮熟过凉水。",
+      "timer_seconds": 300,
+      "tip": "过凉水更筋道"
+    },
+    {
+      "step_number": 3,
+      "title": "拌面",
+      "instruction": "面条加麻酱汁和黄瓜丝拌匀，撒葱花。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 9.2,
+    "carbs_g": 33.6,
+    "fat_g": 13.7
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

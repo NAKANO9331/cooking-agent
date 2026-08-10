@@ -1,0 +1,76 @@
+{
+  "id": "recipe_126",
+  "title": "蒜蓉苋菜",
+  "description": "红苋菜软嫩，蒜香浓郁",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 3,
+  "cook_time_minutes": 4,
+  "difficulty": "简单",
+  "calories_kcal": 235,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "苋菜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "4",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "苋菜洗净掐段；蒜切末。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "爆炒",
+      "instruction": "热锅下油，下蒜末爆香，倒苋菜大火快炒1分钟。",
+      "timer_seconds": 90,
+      "tip": "大火快炒"
+    },
+    {
+      "step_number": 3,
+      "title": "调味",
+      "instruction": "加盐炒匀立即出锅。",
+      "timer_seconds": 30,
+      "tip": "苋菜出水快"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.7,
+    "carbs_g": 9.5,
+    "fat_g": 8.0
+  },
+  "substitutions": [],
+  "tags": [
+    "素菜",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

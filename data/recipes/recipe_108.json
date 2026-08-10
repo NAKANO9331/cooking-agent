@@ -1,0 +1,76 @@
+{
+  "id": "recipe_108",
+  "title": "蒜蓉空心菜",
+  "description": "大火快炒，脆嫩蒜香",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 3,
+  "cook_time_minutes": 3,
+  "difficulty": "简单",
+  "calories_kcal": 220,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "空心菜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "4",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "空心菜掐段洗净沥干；蒜切末。",
+      "timer_seconds": 120,
+      "tip": "沥干水分防爆油"
+    },
+    {
+      "step_number": 2,
+      "title": "爆炒",
+      "instruction": "热锅下油，下蒜末爆香，倒空心菜大火快炒1分钟。",
+      "timer_seconds": 90,
+      "tip": "全程最大火"
+    },
+    {
+      "step_number": 3,
+      "title": "调味",
+      "instruction": "加盐炒匀立即出锅。",
+      "timer_seconds": 30,
+      "tip": "空心菜出水快，动作要快"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.8,
+    "carbs_g": 8.2,
+    "fat_g": 8.0
+  },
+  "substitutions": [],
+  "tags": [
+    "素菜",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

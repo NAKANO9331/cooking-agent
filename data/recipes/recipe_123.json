@@ -1,0 +1,87 @@
+{
+  "id": "recipe_123",
+  "title": "芦笋炒虾仁",
+  "description": "芦笋清脆虾仁弹嫩，轻食首选",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 389,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "芦笋",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "芦笋去皮切段焯水1分钟；虾去壳去虾线加料酒盐淀粉抓匀。",
+      "timer_seconds": 300,
+      "tip": "芦笋老根要削皮"
+    },
+    {
+      "step_number": 2,
+      "title": "滑虾仁",
+      "instruction": "热锅下油，虾仁炒至变红盛出。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "下芦笋大火炒1分钟，倒回虾仁加盐炒匀出锅。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.2,
+    "carbs_g": 8.4,
+    "fat_g": 8.4
+  },
+  "substitutions": [],
+  "tags": [
+    "低卡",
+    "高蛋白"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

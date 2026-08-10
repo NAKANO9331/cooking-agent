@@ -1,0 +1,107 @@
+{
+  "id": "recipe_154",
+  "title": "红烧带鱼",
+  "description": "带鱼外酥里嫩，酱汁咸甜",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 840,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "带鱼",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "25",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "老抽",
+      "amount": "3",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "醋",
+      "amount": "5",
+      "unit": "ml"
+    },
+    {
+      "name": "淀粉",
+      "amount": "10",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理",
+      "instruction": "带鱼切段，加料酒盐腌10分钟，裹薄淀粉。",
+      "timer_seconds": 600,
+      "tip": "裹粉煎不粘锅"
+    },
+    {
+      "step_number": 2,
+      "title": "煎鱼",
+      "instruction": "热锅下油，带鱼中火煎至两面金黄。",
+      "timer_seconds": 360,
+      "tip": "定型再翻面"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制",
+      "instruction": "下姜片葱段，加生抽老抽糖醋和一碗水，烧8分钟收汁。",
+      "timer_seconds": 480,
+      "tip": "汤汁收浓裹鱼"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 36.7,
+    "carbs_g": 17.2,
+    "fat_g": 22.4
+  },
+  "substitutions": [],
+  "tags": [
+    "海鲜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

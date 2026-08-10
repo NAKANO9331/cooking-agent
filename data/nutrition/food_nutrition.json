@@ -891,5 +891,113 @@
     "protein_g": 0.8,
     "fat_g": 0.2,
     "carbs_g": 3.8
+  },
+  "韭黄": {
+    "kcal": 32,
+    "protein_g": 2.4,
+    "fat_g": 0.4,
+    "carbs_g": 5.0
+  },
+  "腊肉": {
+    "kcal": 498,
+    "protein_g": 11.8,
+    "fat_g": 48.9,
+    "carbs_g": 2.9
+  },
+  "荷兰豆": {
+    "kcal": 27,
+    "protein_g": 2.5,
+    "fat_g": 0.3,
+    "carbs_g": 4.5
+  },
+  "秋葵": {
+    "kcal": 25,
+    "protein_g": 2.0,
+    "fat_g": 0.1,
+    "carbs_g": 7.1
+  },
+  "口蘑": {
+    "kcal": 22,
+    "protein_g": 3.8,
+    "fat_g": 0.3,
+    "carbs_g": 3.3
+  },
+  "杏鲍菇": {
+    "kcal": 35,
+    "protein_g": 1.3,
+    "fat_g": 0.1,
+    "carbs_g": 8.3
+  },
+  "芦笋": {
+    "kcal": 22,
+    "protein_g": 2.6,
+    "fat_g": 0.1,
+    "carbs_g": 3.4
+  },
+  "苋菜": {
+    "kcal": 25,
+    "protein_g": 2.8,
+    "fat_g": 0.3,
+    "carbs_g": 4.5
+  },
+  "腊肠": {
+    "kcal": 584,
+    "protein_g": 22.0,
+    "fat_g": 48.0,
+    "carbs_g": 15.0
+  },
+  "腊鱼": {
+    "kcal": 165,
+    "protein_g": 25.0,
+    "fat_g": 6.0,
+    "carbs_g": 3.0
+  },
+  "猪蹄": {
+    "kcal": 260,
+    "protein_g": 22.0,
+    "fat_g": 18.0,
+    "carbs_g": 0.0
+  },
+  "猪耳": {
+    "kcal": 176,
+    "protein_g": 19.0,
+    "fat_g": 11.0,
+    "carbs_g": 0.0
+  },
+  "鸡胗": {
+    "kcal": 118,
+    "protein_g": 19.2,
+    "fat_g": 2.8,
+    "carbs_g": 4.0
+  },
+  "泡椒": {
+    "kcal": 40,
+    "protein_g": 1.3,
+    "fat_g": 0.4,
+    "carbs_g": 6.7
+  },
+  "黄豆": {
+    "kcal": 390,
+    "protein_g": 35.0,
+    "fat_g": 16.0,
+    "carbs_g": 34.0
+  },
+  "榨菜": {
+    "kcal": 29,
+    "protein_g": 2.2,
+    "fat_g": 0.3,
+    "carbs_g": 4.1
+  },
+  "河粉": {
+    "kcal": 168,
+    "protein_g": 1.2,
+    "fat_g": 0.2,
+    "carbs_g": 39.0
+  },
+  "青菜": {
+    "kcal": 23,
+    "protein_g": 1.8,
+    "fat_g": 0.5,
+    "carbs_g": 3.8
   }
 }

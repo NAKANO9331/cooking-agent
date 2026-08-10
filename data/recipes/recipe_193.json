@@ -1,0 +1,98 @@
+{
+  "id": "recipe_193",
+  "title": "蒜蓉粉丝虾煲",
+  "description": "粉丝吸饱蒜香虾汁，煲仔更入味",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 680,
+  "appliances_needed": [
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "虾",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "粉丝",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "6",
+      "unit": "瓣",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "虾开背；粉丝泡软垫砂锅底；蒜切末。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒蒜蓉",
+      "instruction": "蒜末一半炸金，与生蒜加生抽蚝油糖拌匀。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煲制",
+      "instruction": "虾码粉丝上，铺蒜蓉，加半碗水，盖盖中火焖8分钟，撒葱花。",
+      "timer_seconds": 480,
+      "tip": "粉丝吸汁鲜"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 30.0,
+    "carbs_g": 35.4,
+    "fat_g": 8.9
+  },
+  "substitutions": [],
+  "tags": [
+    "宴客",
+    "海鲜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

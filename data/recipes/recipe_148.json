@@ -1,0 +1,98 @@
+{
+  "id": "recipe_148",
+  "title": "凉拌金针菇",
+  "description": "金针菇爽滑，酸辣开胃",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 3,
+  "difficulty": "简单",
+  "calories_kcal": 214,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "金针菇",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "2",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "醋",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml"
+    },
+    {
+      "name": "辣椒油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": true
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "焯水",
+      "instruction": "金针菇去根撕开，开水焯2分钟过凉挤干。",
+      "timer_seconds": 150,
+      "tip": "挤干水分"
+    },
+    {
+      "step_number": 2,
+      "title": "调汁",
+      "instruction": "蒜末加所有调料调匀。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "拌匀",
+      "instruction": "金针菇黄瓜丝加料汁拌匀。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.9,
+    "carbs_g": 11.9,
+    "fat_g": 5.5
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "低卡"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "recipe_122",
+  "title": "杏鲍菇炒肉",
+  "description": "杏鲍菇肉厚弹牙，比肉还好吃",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 432,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "杏鲍菇",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪里脊",
+      "amount": "120",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "杏鲍菇切条；肉片加生抽淀粉抓匀。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "滑肉",
+      "instruction": "热锅下油，肉片滑散至变色盛出。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "补油下杏鲍菇中火煸炒3分钟至微黄，倒回肉片加盐生抽炒匀出锅。",
+      "timer_seconds": 180,
+      "tip": "杏鲍菇煸到微黄才香"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.0,
+    "carbs_g": 13.4,
+    "fat_g": 12.3
+  },
+  "substitutions": [],
+  "tags": [
+    "下饭",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

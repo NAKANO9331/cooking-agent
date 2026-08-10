@@ -11,10 +11,13 @@ import sqlite3
 import threading
 import time
 from pathlib import Path
-
 DB_PATH = Path(__file__).resolve().parent.parent / "data" / "app.db"
 _lock = threading.Lock()
 SESSION_TTL = 7 * 24 * 3600  # 7 天
+
+# 匿名模式开关：AUTH_DISABLED=1 时跳过登录注册，所有请求以访客身份（user_id=0）
+AUTH_DISABLED = os.getenv("AUTH_DISABLED", "1") == "1"
+ANONYMOUS_USER = {"id": 0, "username": "访客"}
 
 
 def _connect() -> sqlite3.Connection:

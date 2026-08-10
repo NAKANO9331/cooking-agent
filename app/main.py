@@ -15,7 +15,7 @@ from fastapi import Depends, FastAPI, Header, HTTPException
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
-from app.auth import get_user_by_token, init_db, login, register
+from app.auth import AUTH_DISABLED, ANONYMOUS_USER, get_user_by_token, init_db, login, register
 from app.engine import recommend
 from app.nutrition import lookup
 from app.recipes import load_recipes
@@ -47,6 +47,11 @@ class FridgeRemoveRequest(BaseModel):
 
 
 def require_user(authorization: str | None = Header(default=None)) -> dict:
+    """鉴权：匿名模式（AUTH_DISABLED=1）直接放行访客；否则校验 Bearer token"""
+    if AUTH_DISABLED:
+        return ANONYMOUS_USER
+    import logging
+    logging.getLogger("uvicorn").warning(f"[debug] require_user header={authorization!r}")
     if not authorization or not authorization.startswith("Bearer "):
         raise HTTPException(status_code=401, detail="请先登录")
     user = get_user_by_token(authorization[7:].strip())
@@ -68,6 +73,12 @@ def api_register(req: AuthRequest):
 @app.post("/api/auth/login")
 def api_login(req: AuthRequest):
     return login(req.username, req.password)
+
+
+@app.get("/api/auth/status")
+def api_auth_status():
+    """前端检测：当前是否要求登录"""
+    return {"auth_required": not AUTH_DISABLED}
 
 
 @app.get("/api/auth/me")

@@ -60,7 +60,7 @@
 
   <!-- 推荐 -->
   <div class="card hidden" id="mainCard">
-    <div class="userbar">👤 <span id="curUser"></span> <button class="btn ghost" style="padding:4px 12px;font-size:12px;" onclick="logout()">退出</button></div>
+    <div class="userbar" id="userBar">👤 <span id="curUser"></span> <button class="btn ghost" style="padding:4px 12px;font-size:12px;" onclick="logout()">退出</button></div>
     <!-- 冰箱库存 -->
     <div id="fridgeBox" style="margin-bottom:14px;">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
@@ -100,6 +100,7 @@ function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'
 async function api(path, body, method = 'POST') {
   const headers = { 'Content-Type': 'application/json' };
   if (token) headers['Authorization'] = 'Bearer ' + token;
+  console.log('[debug] api', method, path, 'token=', token ? token.slice(0, 8) + '...' : 'EMPTY');
   const res = await fetch(path, { method, headers, body: body ? JSON.stringify(body) : undefined });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(data.detail || data.message || '请求失败');
@@ -114,9 +115,10 @@ async function doAuth(kind) {
   try {
     const r = await api('/api/auth/' + kind, { username, password });
     token = r.token;
+    console.log('[debug] doAuth', kind, 'token=', token ? token.slice(0, 8) + '...' : 'UNDEFINED!', 'resp=', JSON.stringify(r).slice(0, 100));
     localStorage.setItem(TOKEN_KEY, token);
     enterApp(username);
-  } catch (e) { err.textContent = e.message; }
+  } catch (e) { err.textContent = e.message; console.log('[debug] doAuth err:', e.message); }
 }
 
 function enterApp(username) {
@@ -281,8 +283,18 @@ function copyShoppingList() {
   }).catch(() => { alert('复制失败，请手动选择'); });
 }
 
-// 恢复会话
+// 恢复会话：匿名模式直接进主界面；登录模式校验 token
 (async function () {
+  try {
+    const st = await api('/api/auth/status', null, 'GET');
+    if (!st.auth_required) {
+      // 匿名模式：跳过登录，直接进入主界面
+      document.getElementById('authCard').classList.add('hidden');
+      document.getElementById('userBar').style.display = 'none';
+      enterApp('访客');
+      return;
+    }
+  } catch (e) { /* 服务不可用时保持登录界面 */ }
   if (!token) return;
   try {
     const me = await api('/api/auth/me', null, 'GET');

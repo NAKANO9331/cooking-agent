@@ -1,0 +1,91 @@
+{
+  "id": "recipe_186",
+  "title": "酱爆肉丝",
+  "description": "酱香浓郁，卷饼配饭都香",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 676,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪里脊",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "甜面酱",
+      "amount": "30",
+      "unit": "g"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "里脊切丝加料酒淀粉抓匀；葱切丝。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "滑肉丝",
+      "instruction": "热锅下油，肉丝滑散至变色盛出。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒酱合炒",
+      "instruction": "补油下甜面酱白糖炒香，下葱丝，倒回肉丝裹匀出锅。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.8,
+    "carbs_g": 12.2,
+    "fat_g": 20.1
+  },
+  "substitutions": [],
+  "tags": [
+    "下饭",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

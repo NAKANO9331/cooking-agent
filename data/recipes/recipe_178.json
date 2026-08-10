@@ -1,0 +1,92 @@
+{
+  "id": "recipe_178",
+  "title": "蒜蓉开背虾",
+  "description": "虾肉弹嫩蒜香浓郁，快手宴客菜",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 8,
+  "difficulty": "中等",
+  "calories_kcal": 604,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "虾",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "6",
+      "unit": "瓣",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理",
+      "instruction": "虾开背去虾线摆盘。",
+      "timer_seconds": 600,
+      "tip": "开背深一点"
+    },
+    {
+      "step_number": 2,
+      "title": "炒蒜蓉",
+      "instruction": "蒜末一半炸金，与生蒜加生抽蚝油糖拌匀铺虾上。",
+      "timer_seconds": 120,
+      "tip": "金银蒜"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "水开大火蒸6分钟，撒葱花浇热油。",
+      "timer_seconds": 360,
+      "tip": "虾卷曲即熟"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 39.1,
+    "carbs_g": 15.8,
+    "fat_g": 9.2
+  },
+  "substitutions": [],
+  "tags": [
+    "宴客",
+    "海鲜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

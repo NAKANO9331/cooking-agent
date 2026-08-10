@@ -1,0 +1,87 @@
+{
+  "id": "recipe_114",
+  "title": "芹菜炒香干",
+  "description": "香干咸香芹菜脆，素菜也下饭",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 6,
+  "difficulty": "简单",
+  "calories_kcal": 403,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "芹菜",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆腐干",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "3",
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "芹菜切段；香干切条。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒香干",
+      "instruction": "热锅下油，下香干中火煎至微黄。",
+      "timer_seconds": 120,
+      "tip": "煎过更香"
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "下芹菜段大火炒2分钟，加生抽盐炒匀出锅。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.8,
+    "carbs_g": 14.4,
+    "fat_g": 10.6
+  },
+  "substitutions": [],
+  "tags": [
+    "素菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

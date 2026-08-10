@@ -1,0 +1,92 @@
+{
+  "id": "recipe_197",
+  "title": "清蒸鸡翅",
+  "description": "蒸出来原汁原味，嫩滑多汁",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 25,
+  "difficulty": "简单",
+  "calories_kcal": 850,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡翅",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌鸡翅",
+      "instruction": "鸡翅划刀，加所有调料和姜丝腌20分钟。",
+      "timer_seconds": 1200,
+      "tip": "划刀入味"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸制",
+      "instruction": "水开上锅蒸25分钟。",
+      "timer_seconds": 1500,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "出锅",
+      "instruction": "撒葱花出锅。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 36.1,
+    "carbs_g": 16.4,
+    "fat_g": 23.8
+  },
+  "substitutions": [],
+  "tags": [
+    "蒸菜",
+    "低脂"
+  ],
+  "source": "人工整理",
+  "verified": false
+}
