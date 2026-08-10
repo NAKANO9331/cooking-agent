@@ -78,6 +78,17 @@
 
   <!-- 结果 -->
   <div id="results"></div>
+
+  <!-- 购物清单选择栏（动态） -->
+  <div class="card hidden" id="pickBar" style="position:sticky;bottom:16px;background:#0c4a3e;color:#fff;border:none;box-shadow:0 8px 24px rgba(12,74,62,0.35);">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+      <span id="pickInfo" style="font-size:14px;font-weight:600;"></span>
+      <button class="btn" id="pickBtn" style="background:#fff;color:#0c4a3e;margin:0;" onclick="generateShoppingList()">🛒 生成购物清单</button>
+    </div>
+  </div>
+
+  <!-- 购物清单结果 -->
+  <div id="shoppingBox" style="margin-top:16px;"></div>
 </div>
 
 <script>
@@ -171,34 +182,103 @@ async function recommend() {
 
 function render(r) {
   const box = document.getElementById('results');
+  // 保存推荐结果供购物清单使用
+  window.lastRecommend = r.matched_recipes || [];
   let html = `<div class="card"><p class="summary">${esc(r.summary)}</p></div>`;
-  if (!r.matched_recipes || !r.matched_recipes.length) {
+  if (!window.lastRecommend.length) {
     html += `<div class="card"><p>没有匹配到合适的菜谱，试试补充一两样主食材？</p></div>`;
-    box.innerHTML = html; return;
+    box.innerHTML = html; hidePickBar(); return;
   }
-  for (const rec of r.matched_recipes) {
+  window.lastRecommend.forEach((rec, idx) => {
     const totalTime = rec.prep_time_minutes + rec.cook_time_minutes;
     const missing = rec.ingredients_used.filter(i => !i.is_existing);
-    html += `<div class="card recipe">
-      <h3>${esc(rec.title)}</h3>
-      <p style="font-size:13px;color:#6b7280;">${esc(rec.description)}</p>
+    html += `<div class="card recipe" id="recCard${idx}">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+        <div style="flex:1;">
+          <h3>${esc(rec.title)}</h3>
+          <p style="font-size:13px;color:#6b7280;">${esc(rec.description)}</p>
+        </div>
+        <label style="display:flex;align-items:center;gap:4px;font-size:13px;color:#0c4a3e;cursor:pointer;white-space:nowrap;">
+          <input type="checkbox" class="pick-recipe" data-idx="${idx}" onchange="updatePickBar()"> 选它
+        </label>
+      </div>
       <div class="tags">
         <span class="tag">⏱ ${rec.prep_time_minutes}+${rec.cook_time_minutes} 分钟</span>
         <span class="tag">难度 ${esc(rec.difficulty)}</span>
-        <span class="tag">🔥 ${rec.calories_kcal} 千卡</span>
-        ${rec.appliances_needed.map(a => `<span class="tag">${esc(a)}</span>`).join('')}
+        <span class="tag">🔥 ${Math.round(rec.calories_kcal / rec.servings)} 千卡/份</span>
       </div>
       <div class="section"><b>食材</b></div>
       <div class="ing">${rec.ingredients_used.map(i =>
         `<span class="${i.is_existing ? '' : 'no'}">${esc(i.name)} ${esc(i.amount)}${esc(i.unit)}${i.is_existing ? '' : ' ⚠️缺'}</span>`).join('')}</div>
-      ${missing.length ? `<p style="font-size:12px;color:#b45309;">需要补充：${missing.map(i => esc(i.name)).join('、')}</p>` : '<p style="font-size:12px;color:#059669;">✅ 现有食材完全够做！</p>'}
+      ${missing.length ? `<p style="font-size:12px;color:#b45309;">需补充：${missing.map(i => esc(i.name)).join('、')}</p>` : '<p style="font-size:12px;color:#059669;">✅ 现有食材完全够做！</p>'}
       <div class="section"><b>步骤</b></div>
       <ol class="steps">${rec.steps.map(s =>
         `<li><b>${esc(s.title || s.step_number)}</b> ${esc(s.instruction)}${s.timer_seconds ? ` <span class="tag">⏲ ${s.timer_seconds}秒</span>` : ''}</li>`).join('')}</ol>
       <p class="why">🥗 每份约：蛋白 ${rec.nutrition_highlights.protein_g}g · 碳水 ${rec.nutrition_highlights.carbs_g}g · 脂肪 ${rec.nutrition_highlights.fat_g}g</p>
     </div>`;
-  }
+  });
   box.innerHTML = html;
+  hidePickBar();
+}
+
+// ---- 购物清单：选择栏 ----
+function hidePickBar() {
+  document.getElementById('pickBar').classList.add('hidden');
+}
+
+function updatePickBar() {
+  const checks = document.querySelectorAll('.pick-recipe:checked');
+  const bar = document.getElementById('pickBar');
+  if (!checks.length) { hidePickBar(); return; }
+  // 统计缺失食材
+  const missingNames = new Set();
+  checks.forEach(c => {
+    const rec = window.lastRecommend[+c.dataset.idx];
+    (rec.ingredients_used || []).forEach(i => { if (!i.is_existing) missingNames.add(i.name); });
+    (rec.seasonings || []).forEach(s => { if (!s.is_existing) missingNames.add(s.name); });
+  });
+  bar.classList.remove('hidden');
+  document.getElementById('pickInfo').textContent = `已选 ${checks.length} 道菜 · 缺失 ${missingNames.size} 种食材`;
+}
+
+async function generateShoppingList() {
+  const checks = document.querySelectorAll('.pick-recipe:checked');
+  if (!checks.length) return;
+  const recipes = Array.from(checks).map(c => window.lastRecommend[+c.dataset.idx]);
+  const btn = document.getElementById('pickBtn');
+  btn.disabled = true;
+  try {
+    const r = await api('/api/shopping-list/generate', { recipes });
+    renderShoppingList(r);
+  } catch (e) { alert('生成失败：' + e.message); }
+  finally { btn.disabled = false; }
+}
+
+function renderShoppingList(r) {
+  const box = document.getElementById('shoppingBox');
+  let html = `<div class="card" style="border:2px solid #0c4a3e;">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <h3 style="color:#0c4a3e;margin:0;">🛒 ${esc(r.summary)}</h3>
+      <button class="btn ghost" style="padding:6px 14px;font-size:12px;" onclick="copyShoppingList()">📋 复制清单</button>
+    </div>
+    <div id="shoppingMd" style="display:none;">${esc(r.markdown)}</div>`;
+  r.categories.forEach(cat => {
+    html += `<div style="margin-top:12px;"><b>${cat.icon} ${cat.category}</b>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">
+      ${cat.items.map(it => `<span style="font-size:13px;background:#f3f4f6;padding:5px 12px;border-radius:10px;">
+        <input type="checkbox" style="margin-right:4px;">${esc(it.name)} <b>${esc(it.amount)}${esc(it.unit)}</b>${it.optional ? '（可选）' : ''}</span>`).join('')}
+      </div></div>`;
+  });
+  html += '</div>';
+  box.innerHTML = html;
+  box.scrollIntoView({ behavior: 'smooth' });
+}
+
+function copyShoppingList() {
+  const md = document.getElementById('shoppingMd').textContent;
+  navigator.clipboard.writeText(md).then(() => {
+    alert('✅ 购物清单已复制，粘贴到微信/备忘录即可');
+  }).catch(() => { alert('复制失败，请手动选择'); });
 }
 
 // 恢复会话

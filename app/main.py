@@ -124,6 +124,21 @@ def api_fridge_clear(authorization: str | None = Header(default=None)):
     return {"items": []}
 
 
+class ShoppingListRequest(BaseModel):
+    """选中的菜（推荐结果的 matched_recipes 数组）"""
+    recipes: list[dict] = []
+
+
+@app.post("/api/shopping-list/generate")
+def api_shopping_list(req: ShoppingListRequest, authorization: str | None = Header(default=None)):
+    """购物清单：选中的菜 → 合并缺失食材 → 分类 → Markdown"""
+    require_user(authorization)
+    if not req.recipes:
+        raise HTTPException(status_code=400, detail="请至少选择一道菜")
+    from app.shopping import generate_shopping_list
+    return generate_shopping_list(req.recipes)
+
+
 @app.get("/api/recipes")
 def api_recipes():
     recipes = load_recipes()
