@@ -1,0 +1,113 @@
+{
+  "id": "recipe_049",
+  "title": "口水鸡",
+  "description": "麻辣鲜香，鸡肉嫩滑",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1133,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "辣椒油",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "花椒粉",
+      "amount": "2",
+      "unit": "g"
+    },
+    {
+      "name": "芝麻",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "大蒜",
+      "amount": "3",
+      "unit": "瓣"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮鸡",
+      "instruction": "鸡腿加姜片冷水下锅煮15分钟，关火焖5分钟，捞出冰水浸泡。",
+      "timer_seconds": 1200,
+      "tip": "冰水浸泡鸡皮更脆"
+    },
+    {
+      "step_number": 2,
+      "title": "剁块",
+      "instruction": "鸡腿切块码盘。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "调汁",
+      "instruction": "蒜末加所有调料和2勺煮鸡汤调匀，淋在鸡上，撒花生碎葱花芝麻。",
+      "timer_seconds": 120,
+      "tip": "加鸡汤汁更鲜"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 36.6,
+    "carbs_g": 12.1,
+    "fat_g": 41.9
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "川味"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

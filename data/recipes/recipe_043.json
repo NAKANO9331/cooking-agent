@@ -1,0 +1,65 @@
+{
+  "id": "recipe_043",
+  "title": "绿豆汤",
+  "description": "消暑解渴，夏日必备",
+  "cuisine": "甜品",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 614,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "绿豆",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白糖",
+      "amount": "30",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浸泡",
+      "instruction": "绿豆洗净，冷水浸泡30分钟。",
+      "timer_seconds": 1800,
+      "tip": "提前泡更容易开花"
+    },
+    {
+      "step_number": 2,
+      "title": "煮制",
+      "instruction": "绿豆加1升水，大火烧开转小火煮20分钟。",
+      "timer_seconds": 1200,
+      "tip": "中途别加冷水"
+    },
+    {
+      "step_number": 3,
+      "title": "调味",
+      "instruction": "加糖煮5分钟出锅，冷藏更佳。",
+      "timer_seconds": 300,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.8,
+    "carbs_g": 41.0,
+    "fat_g": 0.4
+  },
+  "substitutions": [],
+  "tags": [
+    "甜品",
+    "夏日"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

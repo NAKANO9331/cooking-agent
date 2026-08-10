@@ -1,0 +1,105 @@
+{
+  "id": "recipe_081",
+  "title": "扬州炒饭",
+  "description": "料足味鲜，粒粒金黄",
+  "cuisine": "主食",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1084,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "米饭",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "虾",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青豆",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "25",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "虾仁火腿胡萝卜切丁；青豆焯水1分钟；鸡蛋打散。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒配料",
+      "instruction": "热锅下油，先炒蛋盛出；再下虾仁火腿丁胡萝卜丁青豆炒1分钟。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒饭合炒",
+      "instruction": "倒入米饭炒散，倒回鸡蛋配料，加盐炒匀撒葱花出锅。",
+      "timer_seconds": 300,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 25.3,
+    "carbs_g": 48.8,
+    "fat_g": 27.4
+  },
+  "substitutions": [],
+  "tags": [
+    "主食"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

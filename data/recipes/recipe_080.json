@@ -1,0 +1,88 @@
+{
+  "id": "recipe_080",
+  "title": "蛋炒饭",
+  "description": "粒粒分明，蛋香四溢",
+  "cuisine": "主食",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 787,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "米饭",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "5",
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "隔夜饭打散；鸡蛋打散；葱切花。",
+      "timer_seconds": 120,
+      "tip": "隔夜饭水分少，粒粒分明"
+    },
+    {
+      "step_number": 2,
+      "title": "炒蛋",
+      "instruction": "热锅下油，蛋液炒至半凝固。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒饭",
+      "instruction": "倒入米饭大火炒散炒香，加盐，撒葱花翻匀出锅。",
+      "timer_seconds": 300,
+      "tip": "大火颠锅，炒出锅气"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 15.4,
+    "carbs_g": 44.0,
+    "fat_g": 17.6
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

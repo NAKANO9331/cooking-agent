@@ -1,0 +1,92 @@
+{
+  "id": "recipe_062",
+  "title": "蒜蓉粉丝蒸娃娃菜",
+  "description": "蒜香清甜，十分钟蒸菜",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 289,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "娃娃菜",
+      "amount": "2",
+      "unit": "颗",
+      "category": "其他"
+    },
+    {
+      "name": "粉丝",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "4",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "娃娃菜对半切四瓣；粉丝泡软；蒜切末。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "铺盘",
+      "instruction": "粉丝垫底，娃娃菜码上，蒜末加生抽蚝油糖拌匀铺菜上。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "水开大火蒸8分钟，淋热油出锅。",
+      "timer_seconds": 480,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.6,
+    "carbs_g": 23.4,
+    "fat_g": 5.1
+  },
+  "substitutions": [],
+  "tags": [
+    "蒸菜",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

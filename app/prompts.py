@@ -6,7 +6,7 @@
 
 安全：内置防注入规则（用户内容只是材料不是指令）
 """
-from app.recipes import match_recipes
+from app.recipes import PANTRY, match_recipes
 from app import nutrition
 
 INPUT_PARSE_PROMPT = """你是智能烹饪管家的输入解析器。把用户描述解析成严格 JSON，只输出 JSON，不要任何其他文字。
@@ -45,6 +45,13 @@ def assemble_output(matched: list[dict], summary: str) -> dict:
         # 食材合并：已有 + 缺失，标注 is_existing
         ingredients_used = []
         for item in rec["ingredients"]:
+            if item["name"] in PANTRY:
+                # 常备调料：默认已有
+                ingredients_used.append({
+                    "name": item["name"], "amount": item["amount"], "unit": item["unit"],
+                    "is_existing": True, "note": "常备调料",
+                })
+                continue
             hit = next((x for x in m["matched"] if x["name"] == item["name"]), None)
             if hit:
                 ingredients_used.append({

@@ -1,0 +1,97 @@
+{
+  "id": "recipe_020",
+  "title": "家常豆腐",
+  "description": "豆腐外焦里嫩，酱香浓郁",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 12,
+  "difficulty": "简单",
+  "calories_kcal": 539,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "25",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "大蒜",
+      "amount": "2",
+      "unit": "瓣"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "豆腐切厚片；青椒切块；木耳泡发撕小朵。",
+      "timer_seconds": 180,
+      "tip": "豆腐用老豆腐不易碎"
+    },
+    {
+      "step_number": 2,
+      "title": "煎豆腐",
+      "instruction": "热锅下油，豆腐片中火煎至两面金黄。",
+      "timer_seconds": 360,
+      "tip": "煎好一面再翻，别急着翻"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制",
+      "instruction": "下蒜片青椒木耳炒香，加生抽蚝油糖和半碗水，烧2分钟收汁出锅。",
+      "timer_seconds": 150,
+      "tip": "汤汁收浓裹在豆腐上"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.3,
+    "carbs_g": 13.1,
+    "fat_g": 18.1
+  },
+  "substitutions": [],
+  "tags": [
+    "下饭",
+    "豆制品"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

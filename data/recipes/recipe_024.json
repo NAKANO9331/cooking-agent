@@ -1,0 +1,86 @@
+{
+  "id": "recipe_024",
+  "title": "香菇油菜",
+  "description": "香菇鲜香油菜碧绿，清淡营养",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 6,
+  "difficulty": "简单",
+  "calories_kcal": 256,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "香菇",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "油菜",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "大蒜",
+      "amount": "2",
+      "unit": "瓣"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "香菇切片；油菜洗净对半切；蒜切片。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒香菇",
+      "instruction": "热锅下油，下蒜片香菇片炒2分钟。",
+      "timer_seconds": 120,
+      "tip": "香菇炒出香味"
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "下油菜大火炒2分钟，加盐蚝油炒匀出锅。",
+      "timer_seconds": 120,
+      "tip": "油菜变软即可"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.3,
+    "carbs_g": 11.2,
+    "fat_g": 8.3
+  },
+  "substitutions": [],
+  "tags": [
+    "素菜",
+    "清淡"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

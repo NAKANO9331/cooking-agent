@@ -1,0 +1,103 @@
+{
+  "id": "recipe_064",
+  "title": "红烧肉",
+  "description": "肥而不腻，入口即化，国民硬菜",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 2834,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "汤锅"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "猪五花",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "冰糖",
+      "amount": "25",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "老抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "颗"
+    },
+    {
+      "name": "桂皮",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "焯水",
+      "instruction": "五花肉切块冷水下锅加料酒焯3分钟捞出。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒糖色",
+      "instruction": "锅放少许油下冰糖，小火炒至枣红色，下肉块翻炒上色。",
+      "timer_seconds": 300,
+      "tip": "糖色炒嫩了会苦，枣红色正好"
+    },
+    {
+      "step_number": 3,
+      "title": "炖煮",
+      "instruction": "加生抽老抽料酒姜片香料和热水没过肉，小火炖50分钟，大火收汁。",
+      "timer_seconds": 3300,
+      "tip": "收汁到汤汁浓稠挂勺"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.2,
+    "carbs_g": 20.5,
+    "fat_g": 85.0
+  },
+  "substitutions": [],
+  "tags": [
+    "硬菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

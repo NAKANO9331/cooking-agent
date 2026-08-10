@@ -73,6 +73,31 @@ UNIT_TO_GRAM = {
     "瓣": 5, "片": 5, "块": 100, "把": 100, "扎": 200,
 }
 
+# 特化食材的单位重量（个/根/条/颗 的实际克数，按常见大小）
+SPECIAL_UNIT_GRAM = {
+    "鸡腿": {"个": 200, "只": 250}, "鸡翅": {"个": 50, "只": 60},
+    "鸡蛋": {"个": 50}, "鸭蛋": {"个": 70}, "皮蛋": {"个": 60},
+    "土豆": {"个": 150}, "西红柿": {"个": 100}, "洋葱": {"个": 150},
+    "茄子": {"个": 150}, "青椒": {"个": 50}, "尖椒": {"个": 30},
+    "黄瓜": {"根": 150}, "胡萝卜": {"根": 100}, "玉米": {"根": 200},
+    "鲈鱼": {"条": 500}, "鲫鱼": {"条": 300}, "草鱼": {"条": 600},
+    "娃娃菜": {"颗": 100}, "南瓜": {"个": 1000}, "红薯": {"个": 200},
+    "苹果": {"个": 200}, "橙子": {"个": 150}, "香蕉": {"根": 120},
+    "排骨": {"根": 200}, "猪排骨": {"根": 200},
+    "豆腐": {"块": 300}, "粉丝": {"把": 80}, "面条": {"把": 250},
+}
+
+
+def grams_of(name: str, amount, unit: str) -> float:
+    """把 数量+单位 换算成克（特化食材优先，回退通用表）"""
+    try:
+        amount = float(amount)
+    except (TypeError, ValueError):
+        return 0.0
+    special = SPECIAL_UNIT_GRAM.get(name or "", {})
+    per = special.get(unit, UNIT_TO_GRAM.get(unit, 1))
+    return amount * per
+
 
 def estimate(ingredients: list[dict]) -> dict:
     """估算一组食材的总营养。ingredients: [{"name","amount","unit"}, ...]
@@ -89,7 +114,7 @@ def estimate(ingredients: list[dict]) -> dict:
         except (TypeError, ValueError):
             amount = 0.0
         unit = str(item.get("unit", "g")).strip()
-        grams = amount * UNIT_TO_GRAM.get(unit, 1)
+        grams = grams_of(name, amount, unit)
         if grams <= 0:
             continue
         nut = lookup(name)

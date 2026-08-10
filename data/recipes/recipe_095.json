@@ -1,0 +1,108 @@
+{
+  "id": "recipe_095",
+  "title": "香菇滑鸡",
+  "description": "鸡肉嫩滑，香菇吸汁",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 988,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菇",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "淀粉",
+      "amount": "10",
+      "unit": "g"
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌鸡块",
+      "instruction": "鸡腿剁块，加生抽蚝油料酒淀粉糖姜片腌15分钟。",
+      "timer_seconds": 900,
+      "tip": "腌够时间才嫩"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "热锅下油，下鸡块中火炒至变色。",
+      "timer_seconds": 360,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "焖煮",
+      "instruction": "下香菇片，加半碗水焖10分钟收汁，撒葱花出锅。",
+      "timer_seconds": 600,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 34.4,
+    "carbs_g": 13.5,
+    "fat_g": 33.8
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

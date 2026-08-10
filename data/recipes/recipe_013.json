@@ -1,0 +1,81 @@
+{
+  "id": "recipe_013",
+  "title": "尖椒炒鸡蛋",
+  "description": "微辣下饭，鸡蛋吸饱尖椒香气",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 3,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 541,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "尖椒",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "大蒜",
+      "amount": "2",
+      "unit": "瓣"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "尖椒去籽切圈；鸡蛋打散；蒜切片。",
+      "timer_seconds": 120,
+      "tip": "怕辣可去籽或换青椒"
+    },
+    {
+      "step_number": 2,
+      "title": "炒蛋",
+      "instruction": "热锅下油，蛋液炒至凝固盛出。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "补油下蒜片尖椒炒1分钟，倒回鸡蛋加盐炒匀出锅。",
+      "timer_seconds": 60,
+      "tip": "尖椒炒到表面起虎皮更香"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.2,
+    "carbs_g": 9.8,
+    "fat_g": 18.4
+  },
+  "substitutions": [],
+  "tags": [
+    "下饭",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

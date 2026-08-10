@@ -1,0 +1,92 @@
+{
+  "id": "recipe_096",
+  "title": "清炒虾仁",
+  "description": "虾仁弹嫩，清淡鲜美",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 465,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "虾",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "虾去壳去虾线，加料酒盐淀粉抓匀；黄瓜胡萝卜切丁。",
+      "timer_seconds": 600,
+      "tip": "虾仁上浆更弹"
+    },
+    {
+      "step_number": 2,
+      "title": "滑虾仁",
+      "instruction": "热锅下油，虾仁滑炒至变红卷曲盛出。",
+      "timer_seconds": 60,
+      "tip": "变色即熟，别炒老"
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "补油下黄瓜丁胡萝卜丁炒1分钟，倒回虾仁加盐炒匀出锅。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.4,
+    "carbs_g": 9.2,
+    "fat_g": 8.8
+  },
+  "substitutions": [],
+  "tags": [
+    "低卡",
+    "高蛋白"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

@@ -1,0 +1,92 @@
+{
+  "id": "recipe_061",
+  "title": "梅菜扣肉",
+  "description": "五花肉软烂，梅菜吸满肉汁",
+  "cuisine": "客家菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 90,
+  "difficulty": "困难",
+  "calories_kcal": 2784,
+  "appliances_needed": [
+    "蒸锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "猪五花",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "梅菜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "老抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "15",
+      "unit": "g"
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮肉炸皮",
+      "instruction": "五花肉煮20分钟，扎孔抹老抽，皮朝下炸至金黄。",
+      "timer_seconds": 1800,
+      "tip": "炸皮时盖锅盖防溅油"
+    },
+    {
+      "step_number": 2,
+      "title": "切片调味",
+      "instruction": "肉切厚片，加生抽老抽糖料酒拌匀，皮朝下码碗。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "铺梅菜蒸",
+      "instruction": "炒香的梅菜铺肉上，蒸1小时，倒扣出锅。",
+      "timer_seconds": 3600,
+      "tip": "蒸够时间才软烂"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.6,
+    "carbs_g": 12.9,
+    "fat_g": 63.3
+  },
+  "substitutions": [],
+  "tags": [
+    "蒸菜",
+    "宴客"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

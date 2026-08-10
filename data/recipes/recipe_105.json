@@ -1,0 +1,104 @@
+{
+  "id": "recipe_105",
+  "title": "家常炒面",
+  "description": "面条劲道，菜肉一锅出",
+  "cuisine": "主食",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 753,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "面条",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "包菜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "老抽",
+      "amount": "3",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g"
+    },
+    {
+      "name": "大蒜",
+      "amount": "2",
+      "unit": "瓣"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮面",
+      "instruction": "面条煮至八分熟过凉水沥干，拌少许油防粘。",
+      "timer_seconds": 300,
+      "tip": "八分熟，炒时才不烂"
+    },
+    {
+      "step_number": 2,
+      "title": "炒配料",
+      "instruction": "热锅下油，炒蛋盛出；下蒜片包菜丝胡萝卜丝炒1分钟。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒面",
+      "instruction": "下面条大火翻炒，加生抽老抽盐，倒回鸡蛋翻匀出锅。",
+      "timer_seconds": 240,
+      "tip": "大火炒出锅气"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.3,
+    "carbs_g": 37.6,
+    "fat_g": 17.7
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

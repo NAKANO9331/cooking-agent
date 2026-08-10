@@ -1,0 +1,96 @@
+{
+  "id": "recipe_092",
+  "title": "红烧茄子",
+  "description": "软糯入味，酱香浓郁",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 12,
+  "difficulty": "中等",
+  "calories_kcal": 465,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "茄子",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "30",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "茄子切滚刀块撒盐腌10分钟挤水拍淀粉；蒜葱切末；调汁（生抽蚝油糖淀粉加3勺水）。",
+      "timer_seconds": 600,
+      "tip": "拍淀粉煎不吸油"
+    },
+    {
+      "step_number": 2,
+      "title": "煎茄子",
+      "instruction": "热锅下油，茄子煎至金黄软糯盛出。",
+      "timer_seconds": 360,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "烧汁",
+      "instruction": "锅内余油下蒜末爆香，倒回茄子淋料汁，烧2分钟收汁撒葱花。",
+      "timer_seconds": 150,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.8,
+    "carbs_g": 21.1,
+    "fat_g": 15.5
+  },
+  "substitutions": [],
+  "tags": [
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

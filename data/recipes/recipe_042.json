@@ -1,0 +1,83 @@
+{
+  "id": "recipe_042",
+  "title": "银耳莲子羹",
+  "description": "胶质满满，润燥养颜",
+  "cuisine": "甜品",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 60,
+  "difficulty": "简单",
+  "calories_kcal": 565,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "银耳",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莲子",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红枣",
+      "amount": "5",
+      "unit": "颗",
+      "category": "其他"
+    },
+    {
+      "name": "枸杞",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "冰糖",
+      "amount": "30",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡发",
+      "instruction": "银耳泡发撕小朵，莲子红枣洗净。",
+      "timer_seconds": 1800,
+      "tip": "银耳撕越小越出胶"
+    },
+    {
+      "step_number": 2,
+      "title": "炖煮",
+      "instruction": "银耳莲子加1.2升水，小火炖40分钟。",
+      "timer_seconds": 2400,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "加料",
+      "instruction": "下红枣冰糖再炖15分钟，最后撒枸杞出锅。",
+      "timer_seconds": 900,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.7,
+    "carbs_g": 44.8,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "甜品",
+    "养生"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

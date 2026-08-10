@@ -1,0 +1,75 @@
+{
+  "id": "recipe_088",
+  "title": "葱油饼",
+  "description": "外酥里软，层层葱香",
+  "cuisine": "主食",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1242,
+  "appliances_needed": [
+    "平底锅",
+    "案板"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "4",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "25",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "面粉加温水和成软面团醒20分钟。",
+      "timer_seconds": 1200,
+      "tip": "软面饼才软"
+    },
+    {
+      "step_number": 2,
+      "title": "擀饼",
+      "instruction": "面团擀薄片，抹油撒盐葱花，卷起盘成团再擀成饼。",
+      "timer_seconds": 600,
+      "tip": "卷起再擀出层次"
+    },
+    {
+      "step_number": 3,
+      "title": "煎制",
+      "instruction": "平底锅少油中小火煎至两面金黄酥脆。",
+      "timer_seconds": 480,
+      "tip": "多翻几次防糊"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.7,
+    "carbs_g": 102.4,
+    "fat_g": 14.9
+  },
+  "substitutions": [],
+  "tags": [
+    "主食"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

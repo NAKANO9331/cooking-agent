@@ -1,0 +1,103 @@
+{
+  "id": "recipe_084",
+  "title": "炸酱面",
+  "description": "酱香浓郁，菜码丰富",
+  "cuisine": "主食",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 898,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "面条",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉末",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "甜面酱",
+      "amount": "40",
+      "unit": "g"
+    },
+    {
+      "name": "豆瓣酱",
+      "amount": "15",
+      "unit": "g"
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒酱",
+      "instruction": "热锅下油，下肉末炒散出油，下葱末，加甜面酱豆瓣酱小火炒5分钟，加糖和半碗水收稠。",
+      "timer_seconds": 420,
+      "tip": "酱要小火慢炒出酱香"
+    },
+    {
+      "step_number": 2,
+      "title": "煮面",
+      "instruction": "面条煮熟过凉水。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "拌面",
+      "instruction": "面条铺黄瓜丝，浇炸酱拌匀。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 27.9,
+    "carbs_g": 40.9,
+    "fat_g": 19.1
+  },
+  "substitutions": [],
+  "tags": [
+    "主食"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

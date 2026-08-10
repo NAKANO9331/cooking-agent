@@ -1,0 +1,91 @@
+{
+  "id": "recipe_065",
+  "title": "红烧排骨",
+  "description": "色泽红亮，咸甜适口",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 1624,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "猪排骨",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "冰糖",
+      "amount": "20",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "老抽",
+      "amount": "5",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "颗"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "焯水",
+      "instruction": "排骨冷水下锅焯3分钟捞出。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒糖色",
+      "instruction": "冰糖小火炒至枣红，下排骨翻炒上色。",
+      "timer_seconds": 240,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炖煮",
+      "instruction": "加调料和热水没过排骨，小火炖35分钟收汁。",
+      "timer_seconds": 2100,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 29.0,
+    "carbs_g": 17.5,
+    "fat_g": 39.3
+  },
+  "substitutions": [],
+  "tags": [
+    "硬菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

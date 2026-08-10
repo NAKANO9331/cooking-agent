@@ -1,0 +1,93 @@
+{
+  "id": "recipe_010",
+  "title": "芹菜炒肉丝",
+  "description": "芹菜清香脆嫩，低脂清爽",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 450,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "芹菜",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪里脊",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "name": "干辣椒",
+      "amount": "3",
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "芹菜去叶切段；里脊切丝加生抽淀粉抓匀。",
+      "timer_seconds": 180,
+      "tip": "芹菜撕掉老筋更嫩"
+    },
+    {
+      "step_number": 2,
+      "title": "滑肉丝",
+      "instruction": "热锅下油，肉丝滑散至变色盛出。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "补油下芹菜大火炒2分钟，倒回肉丝加盐炒匀出锅。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.1,
+    "carbs_g": 9.6,
+    "fat_g": 13.9
+  },
+  "substitutions": [],
+  "tags": [
+    "低卡",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

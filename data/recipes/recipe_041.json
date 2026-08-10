@@ -1,0 +1,94 @@
+{
+  "id": "recipe_041",
+  "title": "疙瘩汤",
+  "description": "面疙瘩筋道，西红柿汤底开胃",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 654,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西红柿",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调面糊",
+      "instruction": "面粉加少量水搅成絮状小疙瘩。",
+      "timer_seconds": 180,
+      "tip": "水一点点加，疙瘩才小"
+    },
+    {
+      "step_number": 2,
+      "title": "炒番茄",
+      "instruction": "热锅下油，西红柿炒出汁，加600毫升水烧开。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "下疙瘩",
+      "instruction": "撒入面疙瘩煮3分钟，淋蛋液加盐，撒葱花滴香油出锅。",
+      "timer_seconds": 240,
+      "tip": "边撒边搅防粘"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.3,
+    "carbs_g": 43.5,
+    "fat_g": 11.0
+  },
+  "substitutions": [],
+  "tags": [
+    "汤羹",
+    "主食"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

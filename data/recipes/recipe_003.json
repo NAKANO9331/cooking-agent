@@ -6,34 +6,79 @@
   "prep_time_minutes": 3,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 295,
-  "appliances_needed": ["平底锅", "燃气灶"],
+  "calories_kcal": 391,
+  "appliances_needed": [
+    "平底锅",
+    "燃气灶"
+  ],
   "servings": 2,
   "ingredients": [
-    {"name": "黄瓜", "amount": "400", "unit": "g", "category": "蔬菜"},
-    {"name": "鸡蛋", "amount": "2", "unit": "个", "category": "蛋类"}
+    {
+      "name": "黄瓜",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    }
   ],
   "seasonings": [
-    {"name": "食用油", "amount": "10", "unit": "ml"},
-    {"name": "盐", "amount": "3", "unit": "g"},
-    {"name": "大蒜", "amount": "1", "unit": "瓣", "optional": true}
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "大蒜",
+      "amount": "1",
+      "unit": "瓣",
+      "optional": true
+    }
   ],
   "steps": [
-    {"step_number": 1, "title": "食材准备",
-     "instruction": "黄瓜洗净切菱形片；鸡蛋打散加1克盐；蒜切片。",
-     "timer_seconds": 0, "tip": "黄瓜去瓤更脆"},
-    {"step_number": 2, "title": "炒鸡蛋",
-     "instruction": "热锅下7毫升油，倒入蛋液炒至凝固盛出。",
-     "timer_seconds": 60, "tip": "不要炒太老"},
-    {"step_number": 3, "title": "合炒出锅",
-     "instruction": "补3毫升油，下蒜片爆香，倒黄瓜片大火快炒1分钟，加2克盐，倒回鸡蛋翻炒均匀出锅。",
-     "timer_seconds": 60, "tip": "全程大火，黄瓜断生即可，保持脆感"}
+    {
+      "step_number": 1,
+      "title": "食材准备",
+      "instruction": "黄瓜洗净切菱形片；鸡蛋打散加1克盐；蒜切片。",
+      "timer_seconds": 0,
+      "tip": "黄瓜去瓤更脆"
+    },
+    {
+      "step_number": 2,
+      "title": "炒鸡蛋",
+      "instruction": "热锅下7毫升油，倒入蛋液炒至凝固盛出。",
+      "timer_seconds": 60,
+      "tip": "不要炒太老"
+    },
+    {
+      "step_number": 3,
+      "title": "合炒出锅",
+      "instruction": "补3毫升油，下蒜片爆香，倒黄瓜片大火快炒1分钟，加2克盐，倒回鸡蛋翻炒均匀出锅。",
+      "timer_seconds": 60,
+      "tip": "全程大火，黄瓜断生即可，保持脆感"
+    }
   ],
-  "nutrition_highlights": {"protein_g": 8.0, "carbs_g": 7.2, "fat_g": 10.3},
-  "substitutions": [
-    {"ingredient": "黄瓜", "replace_with": "可用西葫芦、丝瓜替代"}
+  "nutrition_highlights": {
+    "protein_g": 12.3,
+    "carbs_g": 8.8,
+    "fat_g": 12.4
+  },
+  "substitutions": [],
+  "tags": [
+    "快手菜",
+    "低卡",
+    "减脂",
+    "10分钟"
   ],
-  "tags": ["快手菜", "低卡", "减脂", "10分钟"],
-  "source": "手工整理",
-  "verified": true
+  "source": "人工整理",
+  "verified": false
 }

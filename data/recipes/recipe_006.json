@@ -1,0 +1,117 @@
+{
+  "id": "recipe_006",
+  "title": "宫保鸡丁",
+  "description": "糊辣荔枝味，花生酥脆鸡丁嫩滑",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 926,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡胸肉",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "8",
+      "unit": "g"
+    },
+    {
+      "name": "花椒",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "10",
+      "unit": "g"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "大蒜",
+      "amount": "2",
+      "unit": "瓣"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "鸡胸切丁加料酒生抽淀粉抓匀；花生米小火炸酥；调宫保汁（生抽醋糖淀粉加2勺水）。",
+      "timer_seconds": 180,
+      "tip": "花生小火炸，别炸糊"
+    },
+    {
+      "step_number": 2,
+      "title": "滑鸡丁",
+      "instruction": "热锅下油，鸡丁滑散至变白盛出。",
+      "timer_seconds": 60,
+      "tip": "大火快炒保持嫩"
+    },
+    {
+      "step_number": 3,
+      "title": "炒料合炒",
+      "instruction": "补油下干辣椒花椒炸香，下葱段蒜片，倒鸡丁，淋宫保汁，撒花生米翻匀出锅。",
+      "timer_seconds": 90,
+      "tip": "辣椒花椒小火炸香，别炸焦"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 32.0,
+    "carbs_g": 21.9,
+    "fat_g": 28.0
+  },
+  "substitutions": [],
+  "tags": [
+    "下饭",
+    "川菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

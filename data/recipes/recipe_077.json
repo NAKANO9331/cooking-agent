@@ -1,0 +1,103 @@
+{
+  "id": "recipe_077",
+  "title": "干锅花菜",
+  "description": "干香微辣，花菜脆爽",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 614,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "花菜",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g"
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "花菜掰小朵盐水泡10分钟沥干；肉切片。",
+      "timer_seconds": 600,
+      "tip": "花菜一定沥干水"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒",
+      "instruction": "热锅下油，下肉片炒出油，下蒜片干辣椒炒香。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "干煸花菜",
+      "instruction": "下花菜中火煸炒5分钟至边缘微焦，加调料炒匀。",
+      "timer_seconds": 300,
+      "tip": "不加水，干煸才香"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.8,
+    "carbs_g": 16.9,
+    "fat_g": 23.0
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

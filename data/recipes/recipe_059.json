@@ -1,0 +1,93 @@
+{
+  "id": "recipe_059",
+  "title": "剁椒鱼头",
+  "description": "鲜辣过瘾，鱼头嫩滑",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 237,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "鲈鱼",
+      "amount": "1",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "剁椒",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "蒸鱼豉油",
+      "amount": "15",
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理",
+      "instruction": "鱼头对半开（或整条划刀），抹料酒铺姜片。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "铺剁椒",
+      "instruction": "剁椒均匀铺在鱼上，淋蒸鱼豉油。",
+      "timer_seconds": 120,
+      "tip": "剁椒铺满更入味"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "水开大火蒸12分钟，撒葱花浇热油。",
+      "timer_seconds": 720,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.6,
+    "carbs_g": 5.8,
+    "fat_g": 5.3
+  },
+  "substitutions": [],
+  "tags": [
+    "蒸菜",
+    "湘菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

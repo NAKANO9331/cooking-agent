@@ -1,0 +1,104 @@
+{
+  "id": "recipe_008",
+  "title": "木须肉",
+  "description": "鸡蛋木耳黄瓜搭配，营养均衡的家常经典",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 686,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪里脊",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "ml"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "木耳泡发撕小朵；黄瓜切片；里脊切片加料酒生抽淀粉抓匀；鸡蛋打散。",
+      "timer_seconds": 180,
+      "tip": "木耳提前泡发"
+    },
+    {
+      "step_number": 2,
+      "title": "炒蛋炒肉",
+      "instruction": "热锅下油，先炒鸡蛋盛出；再下肉片滑散至变色盛出。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "合炒出锅",
+      "instruction": "补油下木耳黄瓜片炒1分钟，倒回鸡蛋肉片，加盐炒匀出锅。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.9,
+    "carbs_g": 8.7,
+    "fat_g": 22.1
+  },
+  "substitutions": [],
+  "tags": [
+    "快手菜",
+    "营养均衡"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

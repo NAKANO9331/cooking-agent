@@ -1,0 +1,108 @@
+{
+  "id": "recipe_029",
+  "title": "孜然羊肉",
+  "description": "孜然味浓，羊肉外焦里嫩",
+  "cuisine": "西北菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 890,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "羊肉",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "孜然粉",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "辣椒粉",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "羊肉切薄片加料酒生抽淀粉抓匀腌10分钟；洋葱切丝。",
+      "timer_seconds": 600,
+      "tip": "羊肉逆纹切更嫩"
+    },
+    {
+      "step_number": 2,
+      "title": "滑炒",
+      "instruction": "热锅下油，羊肉大火快炒至变色盛出。",
+      "timer_seconds": 60,
+      "tip": "大火快炒锁汁"
+    },
+    {
+      "step_number": 3,
+      "title": "合炒",
+      "instruction": "补油下洋葱丝炒软，倒回羊肉，撒孜然粉辣椒粉盐炒匀出锅。",
+      "timer_seconds": 90,
+      "tip": "孜然最后撒香味更浓"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 30.1,
+    "carbs_g": 9.4,
+    "fat_g": 32.0
+  },
+  "substitutions": [],
+  "tags": [
+    "羊肉",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

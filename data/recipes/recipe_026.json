@@ -1,0 +1,102 @@
+{
+  "id": "recipe_026",
+  "title": "京酱肉丝",
+  "description": "咸甜酱香，葱丝打底卷着吃",
+  "cuisine": "北京菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 8,
+  "difficulty": "中等",
+  "calories_kcal": 713,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪里脊",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆腐皮",
+      "amount": "2",
+      "unit": "张",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "甜面酱",
+      "amount": "30",
+      "unit": "g"
+    },
+    {
+      "name": "白糖",
+      "amount": "10",
+      "unit": "g"
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "5",
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "里脊切丝加料酒淀粉抓匀；葱白切细丝；豆腐皮开水烫软切方块。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "滑肉丝",
+      "instruction": "热锅下油，肉丝滑散至变色盛出。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒酱合炒",
+      "instruction": "补油下甜面酱白糖小火炒香，倒回肉丝裹匀酱汁出锅，配葱丝豆皮。",
+      "timer_seconds": 120,
+      "tip": "甜面酱要炒出酱香"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 27.5,
+    "carbs_g": 15.8,
+    "fat_g": 20.3
+  },
+  "substitutions": [],
+  "tags": [
+    "北京菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

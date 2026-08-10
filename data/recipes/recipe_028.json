@@ -1,0 +1,91 @@
+{
+  "id": "recipe_028",
+  "title": "虎皮青椒",
+  "description": "虎皮焦香，酱汁咸甜微辣",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 302,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "尖椒",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "白糖",
+      "amount": "10",
+      "unit": "g"
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "尖椒去蒂洗净擦干；蒜切末；调汁（生抽醋糖盐加3勺水）。",
+      "timer_seconds": 180,
+      "tip": "青椒要擦干水分防溅油"
+    },
+    {
+      "step_number": 2,
+      "title": "煎虎皮",
+      "instruction": "热锅下油，尖椒中火煎至两面起虎皮。",
+      "timer_seconds": 300,
+      "tip": "用铲子压一压煎得均匀"
+    },
+    {
+      "step_number": 3,
+      "title": "烧汁",
+      "instruction": "下蒜末，淋入料汁，中火烧2分钟收汁出锅。",
+      "timer_seconds": 120,
+      "tip": "汤汁浓稠裹在青椒上"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.8,
+    "carbs_g": 18.1,
+    "fat_g": 8.1
+  },
+  "substitutions": [],
+  "tags": [
+    "素菜",
+    "下饭"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

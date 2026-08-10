@@ -1,0 +1,93 @@
+{
+  "id": "recipe_021",
+  "title": "番茄豆腐",
+  "description": "酸甜开胃，老少皆宜",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 476,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "西红柿",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆腐",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "5",
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "西红柿切块；豆腐切块；葱切花。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒西红柿",
+      "instruction": "热锅下油，下西红柿中火炒出汁。",
+      "timer_seconds": 120,
+      "tip": "西红柿炒出沙才够味"
+    },
+    {
+      "step_number": 3,
+      "title": "烧豆腐",
+      "instruction": "加200毫升水烧开，下豆腐加盐糖煮5分钟，撒葱花出锅。",
+      "timer_seconds": 300,
+      "tip": "轻推防碎"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.9,
+    "carbs_g": 15.7,
+    "fat_g": 13.3
+  },
+  "substitutions": [],
+  "tags": [
+    "素菜",
+    "低卡"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

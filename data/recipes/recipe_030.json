@@ -1,0 +1,88 @@
+{
+  "id": "recipe_030",
+  "title": "西红柿蛋花汤",
+  "description": "经典快手汤，酸甜暖胃",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 3,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 413,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "西红柿",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒西红柿",
+      "instruction": "热锅下油，西红柿块中火炒出汁。",
+      "timer_seconds": 90,
+      "tip": "炒出沙汤才浓"
+    },
+    {
+      "step_number": 2,
+      "title": "煮汤",
+      "instruction": "加600毫升水烧开煮2分钟。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "淋蛋花",
+      "instruction": "转小火淋入蛋液，加盐撒葱花出锅。",
+      "timer_seconds": 30,
+      "tip": "小火淋蛋液蛋花才嫩"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.2,
+    "carbs_g": 8.8,
+    "fat_g": 13.8
+  },
+  "substitutions": [],
+  "tags": [
+    "汤羹",
+    "快手菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

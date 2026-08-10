@@ -1,0 +1,83 @@
+{
+  "id": "recipe_023",
+  "title": "蒜蓉西兰花",
+  "description": "清爽脆绿，蒜香十足",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 274,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "汤锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "西兰花",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "4",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "蚝油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备料",
+      "instruction": "西兰花掰小朵盐水泡10分钟；蒜切末。",
+      "timer_seconds": 600,
+      "tip": "盐水泡去虫"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "水开下西兰花焯1分钟捞出。",
+      "timer_seconds": 60,
+      "tip": "焯水加几滴油更翠绿"
+    },
+    {
+      "step_number": 3,
+      "title": "爆炒",
+      "instruction": "热锅下油，下蒜末爆香，倒西兰花大火炒1分钟加盐炒匀出锅。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.7,
+    "carbs_g": 9.8,
+    "fat_g": 8.4
+  },
+  "substitutions": [],
+  "tags": [
+    "素菜",
+    "低卡"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

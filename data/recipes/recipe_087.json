@@ -1,0 +1,108 @@
+{
+  "id": "recipe_087",
+  "title": "猪肉白菜饺子",
+  "description": "皮薄馅大，一口爆汁",
+  "cuisine": "主食",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 2870,
+  "appliances_needed": [
+    "汤锅",
+    "案板"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白菜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "香油",
+      "amount": "10",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "ml"
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "1",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面醒面",
+      "instruction": "面粉加水和成面团醒30分钟。",
+      "timer_seconds": 1800,
+      "tip": "醒面更筋道"
+    },
+    {
+      "step_number": 2,
+      "title": "调馅",
+      "instruction": "肉剁泥加调料搅上劲；白菜剁碎挤水拌入。",
+      "timer_seconds": 900,
+      "tip": "白菜挤水防馅稀"
+    },
+    {
+      "step_number": 3,
+      "title": "包饺子煮",
+      "instruction": "擀皮包馅，水开下锅煮至浮起加半碗凉水，再开再点一次，捞出。",
+      "timer_seconds": 900,
+      "tip": "点两次水饺子熟透"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 31.0,
+    "carbs_g": 108.5,
+    "fat_g": 42.7
+  },
+  "substitutions": [],
+  "tags": [
+    "主食"
+  ],
+  "source": "人工整理",
+  "verified": false
+}

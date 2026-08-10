@@ -1,0 +1,108 @@
+{
+  "id": "recipe_068",
+  "title": "小鸡炖蘑菇",
+  "description": "榛蘑鲜香，鸡肉入味，东北名菜",
+  "cuisine": "东北菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 50,
+  "difficulty": "中等",
+  "calories_kcal": 1384,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菇",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "粉条",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "生抽",
+      "amount": "20",
+      "unit": "ml"
+    },
+    {
+      "name": "老抽",
+      "amount": "5",
+      "unit": "ml"
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g"
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "颗"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒鸡块",
+      "instruction": "鸡腿剁块，热锅下油下姜片鸡块炒至变色。",
+      "timer_seconds": 360,
+      "tip": "炒过更香"
+    },
+    {
+      "step_number": 2,
+      "title": "炖煮",
+      "instruction": "加生抽老抽料酒八角香菇和热水没过鸡块，小火炖30分钟。",
+      "timer_seconds": 1800,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "下粉条",
+      "instruction": "下粉条再炖10分钟，加盐收汁。",
+      "timer_seconds": 600,
+      "tip": "粉条吸汤，留点汤汁"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.5,
+    "carbs_g": 25.0,
+    "fat_g": 27.5
+  },
+  "substitutions": [],
+  "tags": [
+    "炖菜",
+    "东北菜"
+  ],
+  "source": "人工整理",
+  "verified": false
+}
