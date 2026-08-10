@@ -1,0 +1,97 @@
+"""消库存推荐 Agent - FastAPI 入口（多用户）
+
+接口：
+- POST /api/auth/register  注册 {username, password}
+- POST /api/auth/login     登录 → {token}
+- GET  /api/auth/me        当前用户（Bearer token）
+- POST /api/recommend      消库存推荐（需登录）{text, top_n?}
+- GET  /api/recipes        菜谱库列表
+- GET  /api/nutrition      营养查询 ?name=西红柿
+- GET  /api/health
+"""
+from pathlib import Path
+
+from fastapi import Depends, FastAPI, Header, HTTPException
+from fastapi.responses import FileResponse
+from pydantic import BaseModel
+
+from app.auth import get_user_by_token, init_db, login, register
+from app.engine import recommend
+from app.nutrition import lookup
+from app.recipes import load_recipes
+
+app = FastAPI(title="消库存推荐 Agent", version="0.1.0")
+init_db()
+
+
+class AuthRequest(BaseModel):
+    username: str
+    password: str
+
+
+class RecommendRequest(BaseModel):
+    text: str
+    top_n: int = 3
+
+
+def require_user(authorization: str | None = Header(default=None)) -> dict:
+    if not authorization or not authorization.startswith("Bearer "):
+        raise HTTPException(status_code=401, detail="请先登录")
+    user = get_user_by_token(authorization[7:].strip())
+    if user is None:
+        raise HTTPException(status_code=401, detail="登录已过期，请重新登录")
+    return user
+
+
+@app.get("/api/health")
+def health():
+    return {"status": "ok"}
+
+
+@app.post("/api/auth/register")
+def api_register(req: AuthRequest):
+    return register(req.username, req.password)
+
+
+@app.post("/api/auth/login")
+def api_login(req: AuthRequest):
+    return login(req.username, req.password)
+
+
+@app.get("/api/auth/me")
+def api_me(user: dict = Depends(require_user)):
+    return {"user_id": user["id"], "username": user["username"]}
+
+
+@app.post("/api/recommend")
+def api_recommend(req: RecommendRequest, authorization: str | None = Header(default=None)):
+    require_user(authorization)
+    try:
+        return recommend(req.text, top_n=req.top_n)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+    except Exception as e:  # noqa: BLE001
+        raise HTTPException(status_code=503, detail=f"AI 服务异常: {e}")
+
+
+@app.get("/api/recipes")
+def api_recipes():
+    recipes = load_recipes()
+    return {"total": len(recipes), "recipes": [
+        {k: r[k] for k in ("id", "title", "description", "difficulty", "calories_kcal",
+                           "prep_time_minutes", "cook_time_minutes", "tags") if k in r}
+        for r in recipes
+    ]}
+
+
+@app.get("/api/nutrition")
+def api_nutrition(name: str):
+    nut = lookup(name)
+    if nut is None:
+        raise HTTPException(status_code=404, detail=f"未找到食材: {name}")
+    return {"name": name, "per_100g": nut}
+
+
+@app.get("/")
+def index():
+    return FileResponse(Path(__file__).resolve().parent.parent / "frontend" / "index.html")

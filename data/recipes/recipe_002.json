@@ -1,0 +1,42 @@
+{
+  "id": "recipe_002",
+  "title": "肉沫焖豆腐",
+  "description": "软嫩鲜香，充分利用猪肉末和豆腐，非常下饭",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 414,
+  "appliances_needed": ["平底锅", "燃气灶"],
+  "servings": 2,
+  "ingredients": [
+    {"name": "豆腐", "amount": "200", "unit": "g", "category": "豆制品"},
+    {"name": "猪里脊", "amount": "80", "unit": "g", "category": "肉类"}
+  ],
+  "seasonings": [
+    {"name": "食用油", "amount": "10", "unit": "ml"},
+    {"name": "生抽", "amount": "15", "unit": "ml"},
+    {"name": "大蒜", "amount": "2", "unit": "瓣"},
+    {"name": "盐", "amount": "2", "unit": "g"},
+    {"name": "淀粉", "amount": "5", "unit": "g", "optional": true}
+  ],
+  "steps": [
+    {"step_number": 1, "title": "切块与爆香",
+     "instruction": "豆腐切2厘米见方小块；平底锅倒油，下蒜末和肉末中小火炒至变色。",
+     "timer_seconds": 120, "tip": "肉末炒散炒香再加调料"},
+    {"step_number": 2, "title": "调味焖煮",
+     "instruction": "加15毫升生抽翻炒均匀，放入豆腐块，加半碗清水（约100毫升）和2克盐，盖盖中小火焖5分钟。",
+     "timer_seconds": 300, "tip": "豆腐入锅后轻推即可，防止铲碎"},
+    {"step_number": 3, "title": "收汁出锅",
+     "instruction": "大火稍作收汁，让豆腐裹满汤汁后关火出锅。",
+     "timer_seconds": 60, "tip": "若有水淀粉，此时勾芡更挂汁"}
+  ],
+  "nutrition_highlights": {"protein_g": 16.7, "carbs_g": 6.4, "fat_g": 17.7},
+  "substitutions": [
+    {"ingredient": "猪里脊", "replace_with": "可用鸡胸肉末替代"},
+    {"ingredient": "淀粉", "replace_with": "可用普通面粉兑水或省略"}
+  ],
+  "tags": ["下饭", "快手菜", "高蛋白", "15分钟"],
+  "source": "手工整理",
+  "verified": true
+}

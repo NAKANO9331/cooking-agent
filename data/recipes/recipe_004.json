@@ -1,0 +1,39 @@
+{
+  "id": "recipe_004",
+  "title": "紫菜蛋花汤",
+  "description": "三分钟出锅的清淡汤品，冰箱常备食材就能做",
+  "cuisine": "汤羹",
+  "prep_time_minutes": 2,
+  "cook_time_minutes": 3,
+  "difficulty": "简单",
+  "calories_kcal": 113,
+  "appliances_needed": ["汤锅", "燃气灶"],
+  "servings": 2,
+  "ingredients": [
+    {"name": "紫菜", "amount": "5", "unit": "g", "category": "干货"},
+    {"name": "鸡蛋", "amount": "1", "unit": "个", "category": "蛋类"},
+    {"name": "小葱", "amount": "1", "unit": "根", "category": "蔬菜"}
+  ],
+  "seasonings": [
+    {"name": "香油", "amount": "3", "unit": "ml"},
+    {"name": "盐", "amount": "2", "unit": "g"}
+  ],
+  "steps": [
+    {"step_number": 1, "title": "备料",
+     "instruction": "紫菜撕小块温水泡开；鸡蛋打散；葱花切好。",
+     "timer_seconds": 0, "tip": "紫菜泡水后更干净"},
+    {"step_number": 2, "title": "煮汤",
+     "instruction": "汤锅加500毫升清水烧开，放入紫菜煮1分钟。",
+     "timer_seconds": 60, "tip": ""},
+    {"step_number": 3, "title": "淋蛋液出锅",
+     "instruction": "转小火，缓缓淋入蛋液形成蛋花，加2克盐和香油，撒葱花出锅。",
+     "timer_seconds": 30, "tip": "蛋液淋入时汤不要翻滚，蛋花才嫩"}
+  ],
+  "nutrition_highlights": {"protein_g": 4.5, "carbs_g": 3.2, "fat_g": 4.2},
+  "substitutions": [
+    {"ingredient": "紫菜", "replace_with": "可用裙带菜、虾皮替代"}
+  ],
+  "tags": ["汤羹", "低卡", "快手", "5分钟"],
+  "source": "手工整理",
+  "verified": true
+}
