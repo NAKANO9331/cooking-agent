@@ -1,0 +1,114 @@
+{
+  "id": "recipe_323",
+  "title": "金蒜子四季豆",
+  "description": "蒜香浓郁，四季豆翠绿爽脆。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 376,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "四季豆",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜子",
+      "amount": "10",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "10",
+      "unit": "粒",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "四季豆去筋后掰成寸段。蒜子取6个剁碎。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炸蒜碎",
+      "instruction": "炒锅烧热后放入少量色拉油，将蒜碎炸至金黄，取出后放在吸油纸巾上晾凉，备用。",
+      "timer_seconds": 120,
+      "tip": "小火炸制，避免炸糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒四季豆",
+      "instruction": "锅中加少许色拉油，放入其余蒜瓣及四季豆小火煸炒至四季豆变色、变软后铲出。",
+      "timer_seconds": 300,
+      "tip": "四季豆一定要煸炒成熟，若食用不熟的四季豆会造成中毒现象。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒香料",
+      "instruction": "花椒及干红辣椒放入锅中炒香。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "合炒调味",
+      "instruction": "加入四季豆继续翻炒至成熟，并加入少许酱油及盐调味即可。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.0,
+    "carbs_g": 10.7,
+    "fat_g": 15.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蒜子",
+    "干红辣椒"
+  ]
+}

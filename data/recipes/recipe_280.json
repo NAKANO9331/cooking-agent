@@ -1,0 +1,114 @@
+{
+  "id": "recipe_280",
+  "title": "鸡腿肉拌苦菊",
+  "description": "鲜嫩鸡腿肉与清新苦菊的搭配，清爽怡人。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 400,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "苦菊",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红尖椒丝",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理苦菊",
+      "instruction": "苦菊洗净，择去老叶，切段。",
+      "timer_seconds": 0,
+      "tip": "苦菊洗净后要沥干水分。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理鸡腿",
+      "instruction": "将鸡腿肉剔骨，备用。",
+      "timer_seconds": 0,
+      "tip": "用厨房剪刀辅助剔骨更方便。"
+    },
+    {
+      "step_number": 3,
+      "title": "汆烫鸡腿肉",
+      "instruction": "将剔骨肉放入滚烫的沸水锅中汆水，捞出，冲凉，控水。",
+      "timer_seconds": 120,
+      "tip": "汆水可以去除血沫和腥味。"
+    },
+    {
+      "step_number": 4,
+      "title": "切块",
+      "instruction": "将鸡腿肉放在菜板上切块。",
+      "timer_seconds": 0,
+      "tip": "大小根据个人喜好。"
+    },
+    {
+      "step_number": 5,
+      "title": "拌制",
+      "instruction": "将苦菊、鸡腿肉、红尖椒丝放入一个盛器中，加入生抽、盐、鸡精调味，最后淋花椒油拌匀装盘即可。",
+      "timer_seconds": 0,
+      "tip": "花椒油是这道菜的风味关键。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.8,
+    "carbs_g": 4.5,
+    "fat_g": 13.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "苦菊",
+    "鸡精"
+  ]
+}

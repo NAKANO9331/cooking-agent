@@ -1,12 +1,12 @@
 {
   "id": "recipe_229",
-  "title": "云片脆肉",
-  "description": "猪耳朵爽脆，糖汁调味，具有滋补强壮、美容养颜功效。",
+  "title": "葱姜炝菜心",
+  "description": "花椒油炝香，葱姜提味，简单清爽。",
   "cuisine": "家常菜",
-  "prep_time_minutes": 10,
-  "cook_time_minutes": 15,
-  "difficulty": "中等",
-  "calories_kcal": 953,
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 375,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -14,39 +14,39 @@
   "servings": 2,
   "ingredients": [
     {
-      "name": "猪耳朵",
-      "amount": "500",
+      "name": "嫩油菜心",
+      "amount": "400",
       "unit": "g",
       "category": "其他"
     }
   ],
   "seasonings": [
     {
+      "name": "花生油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
       "name": "盐",
-      "amount": "4",
+      "amount": "3",
       "unit": "g",
       "optional": false
     },
     {
-      "name": "酱油",
-      "amount": "8",
-      "unit": "ml",
-      "optional": false
-    },
-    {
-      "name": "料酒",
+      "name": "葱丝",
       "amount": "10",
-      "unit": "ml",
-      "optional": false
-    },
-    {
-      "name": "白糖",
-      "amount": "15",
       "unit": "g",
       "optional": false
     },
     {
-      "name": "葱",
+      "name": "姜末",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
       "amount": "5",
       "unit": "g",
       "optional": false
@@ -55,37 +55,44 @@
   "steps": [
     {
       "step_number": 1,
-      "title": "处理猪耳",
-      "instruction": "猪耳朵去毛，洗净。葱洗净，切成葱花。",
+      "title": "处理菜心",
+      "instruction": "油菜心洗净，切成3厘米长的段。",
       "timer_seconds": 0,
       "tip": ""
     },
     {
       "step_number": 2,
-      "title": "煮猪耳",
-      "instruction": "猪耳朵放入开水锅中，加盐、料酒、酱油煮熟。",
-      "timer_seconds": 900,
-      "tip": "煮至猪耳熟透，口感脆爽。"
+      "title": "烫熟菜心",
+      "instruction": "油菜段放入开水锅中烫熟，捞出沥干水。",
+      "timer_seconds": 60,
+      "tip": ""
     },
     {
       "step_number": 3,
-      "title": "切片",
-      "instruction": "捞出猪耳，切片。",
+      "title": "调味装盘",
+      "instruction": "油菜先放入碗中，拌入盐，取出装盘，撒上葱丝、姜末备用。",
       "timer_seconds": 0,
       "tip": ""
     },
     {
       "step_number": 4,
-      "title": "炒汁淋浇",
-      "instruction": "油锅烧热，放入白糖、盐炒成汁，淋在猪耳朵上，撒上葱花即可。",
+      "title": "制作花椒油",
+      "instruction": "锅内注入花生油烧热，下入花椒炸出香味，捞去花椒，留下花椒油备用。",
       "timer_seconds": 60,
-      "tip": "炒糖汁时注意火候，避免炒焦。"
+      "tip": "制作花椒油时要注意控制好火候，不能将花椒炸煳。"
+    },
+    {
+      "step_number": 5,
+      "title": "炝香",
+      "instruction": "将花椒油倒在油菜心上，拌匀即成。",
+      "timer_seconds": 0,
+      "tip": ""
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 47.8,
-    "carbs_g": 8.1,
-    "fat_g": 27.5
+    "protein_g": 3.8,
+    "carbs_g": 9.2,
+    "fat_g": 16.2
   },
   "substitutions": [],
   "tags": [
@@ -93,5 +100,9 @@
     "原书"
   ],
   "source": "3688道家常菜谱",
-  "verified": false
+  "verified": false,
+  "_unknown": [
+    "葱丝",
+    "姜末"
+  ]
 }

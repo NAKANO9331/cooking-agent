@@ -1,0 +1,146 @@
+{
+  "id": "recipe_302",
+  "title": "白菜拌海蜇皮",
+  "description": "清脆爽口的凉拌菜，海蜇皮搭配白菜心，夏日食用可清热解毒。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 114,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "白菜",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "海蜇",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜泥",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香菜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理白菜",
+      "instruction": "白菜洗净，取出白菜心，切丝。",
+      "timer_seconds": 0,
+      "tip": "白菜心口感更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理海蜇皮",
+      "instruction": "水发海蜇皮洗净，切成约0.5厘米宽的丝。",
+      "timer_seconds": 0,
+      "tip": "切丝均匀，方便入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理配料",
+      "instruction": "胡萝卜切细丝，香菜择下叶片。",
+      "timer_seconds": 0,
+      "tip": "胡萝卜丝增加色彩和营养。"
+    },
+    {
+      "step_number": 4,
+      "title": "汆烫海蜇皮",
+      "instruction": "将切好的海蜇皮用约80℃的水氽一下，过凉，备用。",
+      "timer_seconds": 10,
+      "tip": "水温不宜过高，时间要短，否则海蜇皮会收缩变硬。"
+    },
+    {
+      "step_number": 5,
+      "title": "混合食材",
+      "instruction": "将所有切好的材料放入不锈钢盆中。",
+      "timer_seconds": 0,
+      "tip": "使用不锈钢盆不易串味。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味装盘",
+      "instruction": "放入蒜泥，用盐、白糖、味精、醋、生抽、香油调成汁，倒入盆中拌匀即可。",
+      "timer_seconds": 0,
+      "tip": "调味汁提前调好，味道更均匀。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.1,
+    "carbs_g": 6.4,
+    "fat_g": 2.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "海蜇",
+    "蒜泥",
+    "味精"
+  ]
+}

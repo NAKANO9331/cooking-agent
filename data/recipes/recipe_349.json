@@ -1,0 +1,95 @@
+{
+  "id": "recipe_349",
+  "title": "生爆盐煎肉",
+  "description": "川味家常菜，五花肉干香，搭配青蒜和豆瓣酱，咸鲜微辣。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 1537,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青蒜",
+      "amount": "3",
+      "unit": "棵",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "郫县豆瓣",
+      "amount": "2",
+      "unit": "汤勺",
+      "optional": false
+    },
+    {
+      "name": "豆豉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "茶匙",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "五花肉切片（厚约0.3厘米），青蒜斜切成马耳片。",
+      "timer_seconds": 0,
+      "tip": "肉片切得薄厚均匀，方便成熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒肉片",
+      "instruction": "锅烧热后放入适量油，待油烧热，放入五花肉片略炒几下。加少许盐，反复煎炒直到肉片出油。",
+      "timer_seconds": 300,
+      "tip": "将肉片中的油脂煸炒出来，口感更香。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入调料",
+      "instruction": "加入郫县豆瓣和豆豉，翻炒至炒出红油。",
+      "timer_seconds": 60,
+      "tip": "炒出红油，菜品色泽更诱人。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入青蒜",
+      "instruction": "放入青蒜片，迅速翻炒几下，闻到青蒜的香味就可以关火，加少许盐调味即可。",
+      "timer_seconds": 30,
+      "tip": "青蒜断生即可，不要炒太久。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.6,
+    "carbs_g": 1.0,
+    "fat_g": 76.0
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "青蒜",
+    "郫县豆瓣"
+  ]
+}

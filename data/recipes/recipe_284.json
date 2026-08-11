@@ -1,0 +1,166 @@
+{
+  "id": "recipe_284",
+  "title": "椿芽拌鸭肠",
+  "description": "鸭肠脆嫩，椿芽清香，搭配复合调味汁，风味独特。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 300,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸭肠",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "椿芽",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芝麻酱",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜泥",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱丝",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟芝麻",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白矾",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "清洗鸭肠",
+      "instruction": "鸭肠放入盆内，加入适量白矾揉搓，用清水冲洗净。",
+      "timer_seconds": 0,
+      "tip": "白矾有助于去除鸭肠的黏液和异味。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫鸭肠",
+      "instruction": "将鸭肠放入沸水锅中快速汆至断生，捞出晾冷，切3厘米长的节。",
+      "timer_seconds": 60,
+      "tip": "汆烫时间要短，保持鸭肠脆嫩口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理椿芽",
+      "instruction": "椿芽洗净，放入沸水锅中略烫，捞出控干，切段。",
+      "timer_seconds": 30,
+      "tip": "椿芽烫一下可去除部分亚硝酸盐，并保持其香味。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制味汁",
+      "instruction": "碗内放入盐、味精、芝麻酱、白糖、醋、酱油、辣椒油、花椒油、香油、蒜泥搅拌均匀，成调味汁。",
+      "timer_seconds": 0,
+      "tip": "芝麻酱可先用少量醋或酱油澥开，再与其他调料混合。"
+    },
+    {
+      "step_number": 5,
+      "title": "拌菜装盘",
+      "instruction": "将调味汁倒入鸭肠、椿芽、葱丝中拌匀，装盘，撒上熟芝麻即成。",
+      "timer_seconds": 0,
+      "tip": "拌匀后即可食用，不宜久放。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.5,
+    "carbs_g": 7.2,
+    "fat_g": 12.8
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸭肠",
+    "椿芽",
+    "味精",
+    "蒜泥",
+    "葱丝",
+    "白矾"
+  ]
+}

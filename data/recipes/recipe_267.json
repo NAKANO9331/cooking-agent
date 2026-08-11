@@ -1,0 +1,98 @@
+{
+  "id": "recipe_267",
+  "title": "红油肚丝",
+  "description": "猪肚丝淋上红油味汁，香辣爽口。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 608,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪肚",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小香葱",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "小香葱洗净，切成葱花。",
+      "timer_seconds": 0,
+      "tip": "葱花切得细碎一些，更易出味。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮猪肚",
+      "instruction": "猪肚洗净，放入沸水锅内煮熟，捞起晾凉。",
+      "timer_seconds": 600,
+      "tip": "煮猪肚时可用筷子戳一下，能轻松穿透即熟。"
+    },
+    {
+      "step_number": 3,
+      "title": "切肚丝",
+      "instruction": "将晾凉的猪肚切成丝，装盘。",
+      "timer_seconds": 0,
+      "tip": "猪肚丝切得粗细均匀，口感更好。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味装盘",
+      "instruction": "将酱油、辣椒油、白糖、盐调成红油味汁，淋在肚丝上，撒上葱花即成。",
+      "timer_seconds": 0,
+      "tip": "味汁要提前调匀，让糖和盐充分融化。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 30.9,
+    "carbs_g": 3.6,
+    "fat_g": 17.7
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

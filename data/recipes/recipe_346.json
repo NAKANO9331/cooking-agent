@@ -1,0 +1,128 @@
+{
+  "id": "recipe_346",
+  "title": "富贵红烧肉",
+  "description": "经典红烧肉，色泽红亮，肥而不腻，搭配鹌鹑蛋，营养丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 45,
+  "difficulty": "中等",
+  "calories_kcal": 2083,
+  "appliances_needed": [
+    "炒锅",
+    "炖锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鹌鹑蛋",
+      "amount": "10",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜",
+      "amount": "1",
+      "unit": "块",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "1",
+      "unit": "截",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "2",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "红烧酱油",
+      "amount": "2",
+      "unit": "汤勺",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "1",
+      "unit": "茶匙",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "五花肉洗净、切块，鹌鹑蛋煮熟、剥皮，姜切片，葱切段。",
+      "timer_seconds": 0,
+      "tip": "五花肉切块大小均匀，方便烹饪。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒五花肉",
+      "instruction": "锅烧热，加少许油，油热后放入五花肉，煸炒至五花肉变色。",
+      "timer_seconds": 180,
+      "tip": "煸炒出多余油脂，口感不腻。"
+    },
+    {
+      "step_number": 3,
+      "title": "上色",
+      "instruction": "加入红烧酱油，翻炒均匀。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒糖色",
+      "instruction": "加入糖，炒至糖化开，且均匀包裹肉块。",
+      "timer_seconds": 60,
+      "tip": "注意火候，避免糖炒糊变苦。"
+    },
+    {
+      "step_number": 5,
+      "title": "炖煮",
+      "instruction": "将炒好的五花肉倒入炖锅，加水没过肉。大火烧开，放入葱、姜、八角和香叶，转小火炖半小时。",
+      "timer_seconds": 1800,
+      "tip": "小火慢炖，肉质更软烂。"
+    },
+    {
+      "step_number": 6,
+      "title": "收汁",
+      "instruction": "放入鹌鹑蛋，继续炖10分钟左右，大火收汁即可。",
+      "timer_seconds": 600,
+      "tip": "大火收汁时注意观察，防止烧干。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.3,
+    "carbs_g": 38.6,
+    "fat_g": 53.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鹌鹑蛋",
+    "香叶"
+  ]
+}

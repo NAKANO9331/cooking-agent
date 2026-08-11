@@ -1,0 +1,144 @@
+{
+  "id": "recipe_276",
+  "title": "小主厨沙拉",
+  "description": "色彩缤纷、营养均衡的鸡肉沙拉，适合亲子制作。",
+  "cuisine": "西式",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 760,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "鸡胸肉",
+      "amount": "1/2",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "柠檬",
+      "amount": "1/2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "清酒",
+      "amount": "15",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生菜叶",
+      "amount": "2",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "熟鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "熟虾仁",
+      "amount": "5",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "1/4",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "奶酪片",
+      "amount": "2",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "圆火腿",
+      "amount": "2",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "西红柿",
+      "amount": "1/2",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "沙拉酱",
+      "amount": "45",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮鸡胸肉",
+      "instruction": "鸡胸肉洗净下锅，放入柠檬片，倒入清酒和盐，加水煮熟。",
+      "timer_seconds": 600,
+      "tip": "煮至用筷子能轻松插入且无血水渗出即可。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理鸡肉",
+      "instruction": "煮熟的鸡胸肉捞出，顺丝切成条状。",
+      "timer_seconds": 0,
+      "tip": "顺丝切条，口感更佳。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备配料",
+      "instruction": "将熟鸡蛋切成片；青椒、奶酪片、圆火腿均切丝，西红柿切丁。",
+      "timer_seconds": 0,
+      "tip": "食材切得大小均匀，更美观。"
+    },
+    {
+      "step_number": 4,
+      "title": "处理生菜",
+      "instruction": "生菜叶洗净，沥干水，撕成片。",
+      "timer_seconds": 0,
+      "tip": "生菜一定要沥干水分，否则影响口感。"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘淋酱",
+      "instruction": "将处理好的所有食材在盘中码放好，淋上沙拉酱，拌匀食用即可。",
+      "timer_seconds": 0,
+      "tip": "可以让孩子参与摆盘，增加乐趣。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 88.0,
+    "carbs_g": 18.2,
+    "fat_g": 36.4
+  },
+  "substitutions": [],
+  "tags": [
+    "西式",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "清酒",
+    "奶酪片"
+  ]
+}

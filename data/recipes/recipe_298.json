@@ -1,0 +1,134 @@
+{
+  "id": "recipe_298",
+  "title": "川式墨斗鱼",
+  "description": "墨鱼与猪腰双鲜搭配，麻辣鲜香，口感脆嫩。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 404,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜墨鱼",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜猪腰",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "炸花生米",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "川椒油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香葱末",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "鲜墨鱼、猪腰分别处理干净，切花刀，再改刀成条。",
+      "timer_seconds": 0,
+      "tip": "猪腰需去除内部白色筋膜，以减少腥味。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫墨鱼",
+      "instruction": "将墨鱼放入沸水中汆水至熟，捞出过凉。",
+      "timer_seconds": 30,
+      "tip": "墨鱼易熟，汆烫时间不宜过长，以免口感变老。"
+    },
+    {
+      "step_number": 3,
+      "title": "汆烫猪腰",
+      "instruction": "猪腰放入沸水中汆水至熟，捞出，与墨鱼一同放入盛器中。",
+      "timer_seconds": 60,
+      "tip": "猪腰汆烫至变色卷曲即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "盛器内调入盐、鸡精、花椒油、白糖、川椒油、炸花生米。",
+      "timer_seconds": 0,
+      "tip": "川椒油可根据个人口味调整用量。"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘",
+      "instruction": "将所有食材与调料拌匀后装盘，再撒入姜末、香葱末即可。",
+      "timer_seconds": 0,
+      "tip": "撒上葱花和姜末可增加香气。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 15.4,
+    "carbs_g": 6.5,
+    "fat_g": 11.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鲜墨鱼",
+    "鸡精",
+    "川椒油",
+    "姜末"
+  ]
+}

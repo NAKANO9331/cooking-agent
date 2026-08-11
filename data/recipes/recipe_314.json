@@ -1,0 +1,120 @@
+{
+  "id": "recipe_314",
+  "title": "炸藕盒",
+  "description": "此菜皮酥、藕脆、馅儿鲜香，是老少皆宜的美味佳肴。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 785,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "藕",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肉馅",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "面粉",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "把藕去皮，洗净，切成片。",
+      "timer_seconds": 0,
+      "tip": "藕片不要切得太薄，否则夹馅时容易破裂。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制肉馅",
+      "instruction": "肉馅加适量盐、鸡精、生抽搅匀。",
+      "timer_seconds": 0,
+      "tip": "顺着一个方向搅拌肉馅，可以让肉馅更上劲。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制面糊",
+      "instruction": "将面粉、鸡蛋加水拌匀成面糊。",
+      "timer_seconds": 0,
+      "tip": "面糊的浓稠度以能挂住藕盒为宜。"
+    },
+    {
+      "step_number": 4,
+      "title": "制作藕盒",
+      "instruction": "两个藕片合起来，中间夹入肉馅。",
+      "timer_seconds": 0,
+      "tip": "夹馅时不要填得太满，以免炸制时漏出。"
+    },
+    {
+      "step_number": 5,
+      "title": "挂糊",
+      "instruction": "把做好的藕放在面糊中涂抹均匀。",
+      "timer_seconds": 0,
+      "tip": "确保藕盒表面均匀裹上面糊。"
+    },
+    {
+      "step_number": 6,
+      "title": "炸制",
+      "instruction": "把锅中放油烧热，放入藕盒，炸至金黄色时捞出，沥油，装盘即可。",
+      "timer_seconds": 180,
+      "tip": "油温控制在五成热左右，炸至定型后再翻动，防止脱糊。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 27.8,
+    "carbs_g": 45.4,
+    "fat_g": 11.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精"
+  ]
+}

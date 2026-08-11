@@ -1,0 +1,133 @@
+{
+  "id": "recipe_254",
+  "title": "酸辣土豆丝",
+  "description": "土豆丝与青红椒丝焯水后凉拌，酸辣爽口，是一道经典凉菜。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 395,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱花",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切土豆丝",
+      "instruction": "土豆去皮，洗净，切成细丝。",
+      "timer_seconds": 0,
+      "tip": "丝要切得均匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "清洗土豆丝",
+      "instruction": "土豆丝用清水淘洗几遍。",
+      "timer_seconds": 0,
+      "tip": "洗去淀粉，口感更脆。"
+    },
+    {
+      "step_number": 3,
+      "title": "切青红椒",
+      "instruction": "青椒、红椒均去蒂、籽洗净，切成细丝。",
+      "timer_seconds": 0,
+      "tip": null
+    },
+    {
+      "step_number": 4,
+      "title": "焯水",
+      "instruction": "锅中加清水烧沸，分别放入土豆丝、青红椒丝焯烫至断生。",
+      "timer_seconds": 60,
+      "tip": "断生即可，保持脆爽。"
+    },
+    {
+      "step_number": 5,
+      "title": "混合原料",
+      "instruction": "将土豆丝、青红椒丝合在一起拌匀。",
+      "timer_seconds": 0,
+      "tip": null
+    },
+    {
+      "step_number": 6,
+      "title": "调味",
+      "instruction": "将盐、味精、醋、辣椒油、香油、葱花调匀，浇在拌好的原料上即成。",
+      "timer_seconds": 0,
+      "tip": null
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.7,
+    "carbs_g": 29.0,
+    "fat_g": 7.9
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱花",
+    "味精"
+  ]
+}

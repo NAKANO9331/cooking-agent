@@ -1,0 +1,173 @@
+{
+  "id": "recipe_309",
+  "title": "香干肉丝炒芹菜",
+  "description": "香干软韧，肉丝滑嫩，芹菜爽脆。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 358,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "汤锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "芹菜",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香干",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肉丝",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "彩椒条",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱丝",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切配",
+      "instruction": "芹菜切段，香干切条，葱切粗丝，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "腌肉",
+      "instruction": "肉丝放入盐（1克）、胡椒粉、料酒和淀粉抓匀，腌渍入味。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "焯水",
+      "instruction": "将香干条、芹菜和彩椒条分别按照顺序焯水。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒肉丝",
+      "instruction": "锅烧热，倒入油，下入肉丝煸熟。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炒香干",
+      "instruction": "倒入葱丝煸香，放入香干翻炒。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "炒蔬菜",
+      "instruction": "倒入芹菜段和彩椒条，放入鲜味酱油、盐（1克）和鸡精炒匀。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "勾芡出锅",
+      "instruction": "倒入水淀粉炒匀，使汤汁裹匀食材后关火，淋入香油即可。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.7,
+    "carbs_g": 15.0,
+    "fat_g": 12.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "香干",
+    "肉丝",
+    "葱丝",
+    "鸡精"
+  ]
+}

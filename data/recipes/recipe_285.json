@@ -1,0 +1,148 @@
+{
+  "id": "recipe_285",
+  "title": "花生拌鸭胗",
+  "description": "鸭胗花刀造型美观，口感脆嫩，与五香花生仁同拌，咸鲜适口。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1142,
+  "appliances_needed": [
+    "炒锅",
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸭胗",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生仁",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "姜块",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "200",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鸭胗",
+      "instruction": "鸭胗去筋、皮后洗净，切花刀，刀口深度为鸭胗厚度的2/3，刀距0.5厘米。两刀一断，将鸭胗切成鱼鳃形。",
+      "timer_seconds": 0,
+      "tip": "切花刀时注意深度和间距，保证造型美观且易入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫鸭胗",
+      "instruction": "将切好的鸭胗放入沸水中汆至断生，捞出。",
+      "timer_seconds": 60,
+      "tip": "汆烫时间不宜过长，以免口感变老。"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制鸭胗",
+      "instruction": "将鸭胗放入碗中，加鲜汤、盐、料酒、花椒、姜块、葱段，上笼蒸至入味，取出晾凉。",
+      "timer_seconds": 600,
+      "tip": "蒸制时间根据鸭胗大小调整，以入味且保持脆嫩为佳。"
+    },
+    {
+      "step_number": 4,
+      "title": "处理花生仁",
+      "instruction": "花生仁用沸水浸泡，捞出剥去外皮，加盐、花椒、八角浸泡入味，捞出晾凉。",
+      "timer_seconds": 300,
+      "tip": "花生仁浸泡时间越长越入味。"
+    },
+    {
+      "step_number": 5,
+      "title": "拌菜装盘",
+      "instruction": "将鸭胗、花生仁放入碗中，加少许盐、花椒油、香油、味精拌匀，装盘即成。",
+      "timer_seconds": 0,
+      "tip": "调味可根据个人口味调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.5,
+    "carbs_g": 63.7,
+    "fat_g": 29.5
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸭胗",
+    "味精",
+    "姜块",
+    "葱段",
+    "鲜汤"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "recipe_337",
+  "title": "芫爆肉丝",
+  "description": "香菜与肉丝的经典搭配，清香爽口，快手易做。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 460,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪肉",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜（切段）",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红米椒（切碎）",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "生姜（切丝）",
+      "amount": "2",
+      "unit": "片",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "2.5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "0.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制肉丝",
+      "instruction": "猪肉切丝，加入少许淀粉和1克盐，抓匀后腌制几分钟。",
+      "timer_seconds": 300,
+      "tip": "时间允许的情况下，肉丝最好多腌制几分钟，可以更入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制料汁",
+      "instruction": "将剩余的盐、胡椒粉、鸡精和香油拌匀，调成料汁。",
+      "timer_seconds": 0,
+      "tip": "料汁提前调好，以免延误炒制时间。"
+    },
+    {
+      "step_number": 3,
+      "title": "滑炒肉丝",
+      "instruction": "炒锅中加少许油，烧成三成热，放入肉丝快速滑散，变色之后沥油捞出。",
+      "timer_seconds": 60,
+      "tip": "滑炒肉丝时油温不能过高，否则会粘锅底，肉质也不够滑嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "爆香",
+      "instruction": "另起锅加少许底油，烧热后放入葱姜爆香。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炒匀",
+      "instruction": "放入肉丝和香菜迅速炒匀。",
+      "timer_seconds": 30,
+      "tip": "香菜放入后炒匀即可起锅，不要加热过久，否则颜色发暗。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "倒入调好的料汁，快速炒匀后即可。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.3,
+    "carbs_g": 6.0,
+    "fat_g": 19.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "红米椒（切碎）",
+    "鸡精"
+  ]
+}

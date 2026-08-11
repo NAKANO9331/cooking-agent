@@ -137,17 +137,23 @@ def build_recipe(rec: dict, source: str, idx: int) -> dict:
     }
 
 
+def _safe_name(title: str) -> str:
+    """文件名安全化：去掉 Windows 非法字符"""
+    return re.sub(r'[\\/:*?"<>|]', "_", title)[:60]
+
+
 def validate(recipe: dict) -> list[str]:
     """菜谱校验（knowledge 类型不校验菜谱规则）"""
     errors = []
     if recipe.get("type") == "knowledge":
         return errors
+    # 模糊量词只查食材/调料字段（步骤描述里的"适量"不算）
     fuzzy = ["少许", "适量", "若干", "一点", "少量", "酌情"]
-    text = json.dumps(recipe, ensure_ascii=False)
-    for w in fuzzy:
-        if w in text:
-            errors.append(f"含模糊量词「{w}」")
-            break
+    for grp in ("ingredients", "seasonings"):
+        for it in recipe.get(grp, []):
+            if any(w in str(it.get("amount", "")) for w in fuzzy):
+                errors.append(f"{grp}含模糊量词")
+                break
     if not recipe["ingredients"]:
         errors.append("无食材")
     if len(recipe["steps"]) < 2:
@@ -206,7 +212,7 @@ def main():
             try:
                 # 知识分流：刀工/技巧/预处理 → kitchen_knowledge
                 if rec.get("type") == "knowledge":
-                    k_title = rec.get("title", "")[:40]
+                    k_title = _safe_name(rec.get("title", ""))
                     k_file = KNOWLEDGE_DIR / f"{k_title}.json"
                     if k_file.exists():
                         skipped += 1
@@ -223,16 +229,12 @@ def main():
                     skipped += 1
                     continue
                 recipe = build_recipe(rec, src_path.stem, next_idx)
-                if recipe["_unknown"]:
-                    skipped += 1
-                    print(f"  ⏭️ {recipe['title']}: 营养未知 {recipe['_unknown']}")
-                    continue
+                # 营养未知不跳过：保留 _unknown 标记，用已知食材算热量（调料类未知影响小）
                 errs = validate(recipe)
                 if errs:
                     skipped += 1
                     print(f"  ⏭️ {recipe['title']}: {'; '.join(errs)}")
                     continue
-                recipe.pop("_unknown")
                 (OUT_DIR / f"{recipe['id']}.json").write_text(
                     json.dumps(recipe, ensure_ascii=False, indent=2), encoding="utf-8")
                 existing_titles.add(recipe["title"])

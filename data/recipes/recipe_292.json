@@ -1,0 +1,121 @@
+{
+  "id": "recipe_292",
+  "title": "烧椒拌金钩",
+  "description": "虎皮青椒的焦香与海米的鲜美相结合，风味独特。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 71,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "青椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小金钩海米",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜米",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "味极鲜",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "青红椒清洗干净。小金钩海米清洗一遍，用纯净水泡3~5分钟至稍微回软，备用。",
+      "timer_seconds": 300,
+      "tip": "海米泡发时间不宜过长，稍微回软即可。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎青红椒",
+      "instruction": "锅中放少许油，加热至三四成热，放入青红椒，小火煎至表面呈虎皮色，盛出。",
+      "timer_seconds": 180,
+      "tip": "煎的时间不要太长，可以用铲子压着煎，使表皮煎得均匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理青红椒",
+      "instruction": "煎好的青红椒撕去表皮，切成细条。",
+      "timer_seconds": 0,
+      "tip": "撕去表皮口感更好。"
+    },
+    {
+      "step_number": 4,
+      "title": "拌制",
+      "instruction": "将切好的青红椒和海米放到一起，放上切碎的蒜米。加入味极鲜、香醋、鸡精、糖、香油拌匀即可。",
+      "timer_seconds": 0,
+      "tip": "加糖主要用来提鲜，量要少，别吃出甜味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 4.8,
+    "fat_g": 1.6
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "小金钩海米",
+    "蒜米",
+    "味极鲜",
+    "鸡精"
+  ]
+}

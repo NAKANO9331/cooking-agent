@@ -1,0 +1,126 @@
+{
+  "id": "recipe_240",
+  "title": "五彩茄条",
+  "description": "茄子软糯，肉末鲜香，搭配多种配料，色彩丰富，口感层次分明。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 318,
+  "appliances_needed": [
+    "平底锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "秋茄",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉馅",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小红辣椒",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "3",
+      "unit": "棵",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "1",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "蒜",
+      "amount": "2",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "豆瓣酱",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制肉馅",
+      "instruction": "肉馅中调入适量料酒，根据个人口味加入姜末，搅拌均匀后腌制10分钟。",
+      "timer_seconds": 600,
+      "tip": "腌制去腥，更入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒茄子",
+      "instruction": "平底锅中倒入适量油，烧至七成热时放入茄子条，煸炒变软后，盛出备用。",
+      "timer_seconds": 180,
+      "tip": "茄子煸炒变软，盛出备用。"
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒肉馅",
+      "instruction": "锅中留少许底油，放入肉馅煸炒至变色。",
+      "timer_seconds": 120,
+      "tip": "肉馅炒至变色，盛出待用。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒制肉酱",
+      "instruction": "根据个人口味加入适量豆瓣酱，与肉末混合炒匀，盛出待用。",
+      "timer_seconds": 60,
+      "tip": "豆瓣酱炒香，与肉末混合均匀。"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘",
+      "instruction": "炒好的茄条放入盘中，再依次将葱末、香菜末、肉末、蒜末、小红辣椒碎铺上茄条即可。",
+      "timer_seconds": 0,
+      "tip": "依次铺上配料，色彩丰富。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.4,
+    "carbs_g": 14.8,
+    "fat_g": 5.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "秋茄",
+    "小红辣椒"
+  ]
+}

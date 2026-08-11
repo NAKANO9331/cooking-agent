@@ -1,0 +1,140 @@
+{
+  "id": "recipe_289",
+  "title": "蛋网鲜虾卷",
+  "description": "用蛋液煎成网格蛋皮，卷入土豆泥、蔬菜和虾仁，色彩亮丽，口感丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1352,
+  "appliances_needed": [
+    "不粘锅",
+    "燃气灶",
+    "蒸锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "面粉",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "土豆",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "鲜虾仁",
+      "amount": "10",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "荷兰豆",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "黑胡椒碎",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "奶香沙拉酱",
+      "amount": "2",
+      "unit": "茶匙",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "虾仁去沙线后用水汆熟。土豆去皮蒸熟。",
+      "timer_seconds": 600,
+      "tip": "土豆蒸熟后更容易压成泥。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作蛋糊",
+      "instruction": "鸡蛋打散。用细网筛入面粉，再用细纱过滤一遍，倒入一次性裱花袋内，只需剪一个小孔即可。",
+      "timer_seconds": 0,
+      "tip": "面糊过滤后更细腻，挤出的蛋网更均匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理蔬菜",
+      "instruction": "胡萝卜切成半指宽细条，用开水焯两三分钟即可。黄瓜条切成与胡萝卜同宽。荷兰豆切成细条，用开水焯2分钟，待颜色稍变成深绿即可。",
+      "timer_seconds": 180,
+      "tip": "蔬菜焯水后保持脆嫩口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "处理虾仁",
+      "instruction": "虾仁放入开水锅汆至变色即可捞出。熟的虾仁对半切开，顺便将边边角角修饰一下。",
+      "timer_seconds": 60,
+      "tip": "虾仁汆熟后对半切，方便卷入。"
+    },
+    {
+      "step_number": 5,
+      "title": "制作土豆泥",
+      "instruction": "将蒸熟的土豆晾凉装密封袋内，连拍带打将之碾成豆泥即可。土豆泥内加入一大勺奶香沙拉酱和1～2克的黑胡椒碎。",
+      "timer_seconds": 0,
+      "tip": "用密封袋碾土豆泥更方便，且不会弄得到处都是。"
+    },
+    {
+      "step_number": 6,
+      "title": "煎蛋网",
+      "instruction": "不粘锅内放少许油但别有油滴。手持裱花袋沿锅内横竖挤压形成网格，加热10秒翻面即可出锅。",
+      "timer_seconds": 20,
+      "tip": "油不要多，否则蛋网不易成型。"
+    },
+    {
+      "step_number": 7,
+      "title": "卷制",
+      "instruction": "取出的蛋网要用保鲜膜封好，保持湿度和软度。将蛋网平铺在菜板上，依次将土豆泥捏成长条状平铺在最下面，以便粘住上面的食材。最后将黄瓜、胡萝卜、荷兰豆、虾仁卷入蛋网即可。",
+      "timer_seconds": 0,
+      "tip": "蛋网用保鲜膜盖住可防止变干变硬。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 89.9,
+    "carbs_g": 49.1,
+    "fat_g": 13.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "黑胡椒碎"
+  ]
+}

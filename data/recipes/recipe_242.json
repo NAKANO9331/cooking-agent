@@ -1,0 +1,96 @@
+{
+  "id": "recipe_242",
+  "title": "爽口果醋藕片",
+  "description": "藕片爽脆，果醋酸甜，冰镇后食用，清凉解暑，开胃健脾。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 2,
+  "difficulty": "简单",
+  "calories_kcal": 158,
+  "appliances_needed": [
+    "锅",
+    "冰箱"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "脆藕",
+      "amount": "1",
+      "unit": "节",
+      "category": "其他"
+    },
+    {
+      "name": "枸杞",
+      "amount": "20",
+      "unit": "粒",
+      "category": "其他"
+    },
+    {
+      "name": "纯净水",
+      "amount": "200",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "苹果醋",
+      "amount": "200",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "焯烫藕片",
+      "instruction": "锅中烧开水，放入藕片焯烫2分钟。",
+      "timer_seconds": 120,
+      "tip": "焯烫时间不要太久，否则失去爽脆口感。"
+    },
+    {
+      "step_number": 2,
+      "title": "冰镇藕片",
+      "instruction": "捞起后浸入冷水，冰镇待用。",
+      "timer_seconds": 60,
+      "tip": "立即浸入冷水，保持脆爽。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制浸泡液",
+      "instruction": "容器中倒入苹果醋，再加入适量纯净水，搅匀。",
+      "timer_seconds": 0,
+      "tip": "苹果醋和纯净水比例可根据口味调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "浸泡冷藏",
+      "instruction": "放入藕片，盖上容器，入冰箱冷藏2小时。",
+      "timer_seconds": 7200,
+      "tip": "浸泡时间越久越入味，冰镇之后更好吃。"
+    },
+    {
+      "step_number": 5,
+      "title": "装饰",
+      "instruction": "等待的过程中将枸杞洗净、泡软，吃之前装饰即可。",
+      "timer_seconds": 0,
+      "tip": "枸杞泡软，增加色彩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.8,
+    "carbs_g": 20.1,
+    "fat_g": 0.3
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "脆藕",
+    "纯净水"
+  ]
+}

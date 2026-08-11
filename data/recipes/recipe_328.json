@@ -1,0 +1,158 @@
+{
+  "id": "recipe_328",
+  "title": "炒蟹粉",
+  "description": "以土豆泥和胡萝卜泥模仿蟹粉口感，鲜美可口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 680,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "熟土豆泥",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟胡萝卜泥",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒸熟香菇",
+      "amount": "25",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟冬笋肉",
+      "amount": "25",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将土豆泥和胡萝卜泥混合在一起，装入碗中。熟冬笋肉与香菇均切成细末。鸡蛋打入碗内，加部分姜末搅匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒双泥",
+      "instruction": "炒锅烧热，倒入植物油，放入混合好的双泥，用手勺不停翻炒至松散。把双泥盛出。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒蛋",
+      "instruction": "锅内加入余下的油烧至六成热，倒入加了姜末的蛋浆炒碎。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "合炒",
+      "instruction": "再倒入炒好的双泥，拌炒均匀。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "随即加入盐、白糖、料酒、姜末、香菇末、冬笋末，翻炒均匀。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "收汁",
+      "instruction": "至汁浓入味后倒入醋，放入味精，撒上胡椒粉，装盘即可。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.0,
+    "carbs_g": 15.5,
+    "fat_g": 9.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "熟冬笋肉",
+    "味精",
+    "姜末"
+  ]
+}

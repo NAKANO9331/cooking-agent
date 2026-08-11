@@ -1,0 +1,115 @@
+{
+  "id": "recipe_293",
+  "title": "捞汁菠菜扇贝",
+  "description": "春天扇贝肥美，搭配菠菜，清爽鲜美。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 134,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "菠菜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "扇贝",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青杭椒",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红杭椒",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理菠菜",
+      "instruction": "菠菜洗净切段，放入沸水锅中焯水。焯好的菠菜过凉，控干，放入容器中，备用。",
+      "timer_seconds": 30,
+      "tip": "菠菜焯水时间要短，过凉可保持脆爽。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理扇贝",
+      "instruction": "扇贝放沸水锅中煮熟后捞出，再用温水冲洗，取肉。",
+      "timer_seconds": 180,
+      "tip": "煮扇贝时间不宜过长，以免肉质变老。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制捞汁",
+      "instruction": "青杭椒、红杭椒切圈，将调料放入一个盛器中搅拌成捞汁。",
+      "timer_seconds": 0,
+      "tip": "捞汁可根据个人口味调整酸甜咸辣。"
+    },
+    {
+      "step_number": 4,
+      "title": "装盘",
+      "instruction": "菠菜、扇贝装盘。浇入捞拌汁，点缀青杭椒圈、红杭椒圈即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.0,
+    "carbs_g": 7.1,
+    "fat_g": 3.0
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "扇贝",
+    "青杭椒",
+    "红杭椒",
+    "味精"
+  ]
+}

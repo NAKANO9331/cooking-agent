@@ -1,0 +1,202 @@
+{
+  "id": "recipe_342",
+  "title": "菠萝咕咾肉",
+  "description": "酸甜开胃，果香浓郁，肉块外酥里嫩，色彩鲜艳。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 5322,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "猪里脊肉",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菠萝",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "彩椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    },
+    {
+      "name": "蛋液",
+      "amount": "70",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "面粉",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "0.3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "番茄酱",
+      "amount": "45",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "水",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切肉腌制",
+      "instruction": "里脊肉清洗干净，切成长约2厘米的滚刀块。将肉块加入盐2克、胡椒粉、料酒及淀粉抓匀，腌渍入味。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "裹糊炸制",
+      "instruction": "将蛋液打散。腌好的里脊肉先蘸蛋液后裹面粉。锅中倒入油，加热至七成热，放入处理好的里脊肉，炸至金黄后捞出沥油。",
+      "timer_seconds": 240,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "切配料",
+      "instruction": "将菠萝切成和肉等大的块，将彩椒切成大小相仿的菱形块。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒香蒜末",
+      "instruction": "锅中放入1勺油烧热，放入切好的蒜末煸香。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炒番茄酱",
+      "instruction": "转小火，加入番茄酱翻炒。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "调制糖醋汁",
+      "instruction": "锅中加入白醋、白糖、生抽、盐和水烧开。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "勾芡",
+      "instruction": "倒入水淀粉，待汤汁烧至浓稠时下入彩椒块，翻炒均匀。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "裹汁",
+      "instruction": "放入炸好的里脊肉，炒匀后关火。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 9,
+      "title": "加入菠萝出锅",
+      "instruction": "放入菠萝块，翻炒数下，使汤汁裹匀食材，盛出即可。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.7,
+    "carbs_g": 31.3,
+    "fat_g": 173.6
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "菠萝",
+    "蛋液"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "recipe_263",
+  "title": "美极肉干",
+  "description": "五花肉炸至干香，搭配洋葱香菜，口感丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 7189,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪五花肉",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红辣椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香菜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味极鲜酱油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切配食材",
+      "instruction": "洋葱切丝，红辣椒切丝，香菜切段，五花肉切片。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "腌制肉片",
+      "instruction": "五花肉片放入碗中，倒入料酒、白糖、味极鲜酱油抓匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炸肉片",
+      "instruction": "锅中放油烧至七成热，逐片放入腌好的五花肉，炸至金黄干香捞出控油。",
+      "timer_seconds": 180,
+      "tip": "逐片放入，避免粘连。"
+    },
+    {
+      "step_number": 4,
+      "title": "拌匀装盘",
+      "instruction": "将炸好的肉片放入碗中，加入洋葱丝、香菜段，用味极鲜酱油、白醋、白糖、香油拌匀即成。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.6,
+    "carbs_g": 11.1,
+    "fat_g": 378.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "红辣椒"
+  ]
+}

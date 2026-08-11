@@ -1,0 +1,160 @@
+{
+  "id": "recipe_330",
+  "title": "豆腐丸子",
+  "description": "豆腐与猪肉结合，炸制外酥里嫩，香而不腻。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 35,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 288,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪绞肉",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜末",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菇",
+      "amount": "2",
+      "unit": "朵",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "1/4",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "淀粉",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋清",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "五香粉",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜味酱油",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备肉馅",
+      "instruction": "准备好猪绞肉。肉馅中加入葱姜末，倒入酱油，放入五香粉、胡椒粉、鸡精、香油。",
+      "timer_seconds": 0,
+      "tip": "猪绞肉最好挑选肥瘦相间的。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌渍肉馅",
+      "instruction": "加入淀粉，倒入蛋清，充分搅拌均匀，腌渍30分钟至入味。",
+      "timer_seconds": 1800,
+      "tip": "腌渍时间越长越入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "混合食材",
+      "instruction": "豆腐碾成泥，放入肉馅中。将胡萝卜和香菇切末，放到肉馅中，同时加入盐搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "豆腐碾成泥后口感更细腻。"
+    },
+    {
+      "step_number": 4,
+      "title": "团丸子",
+      "instruction": "调味后的食材团成丸子。",
+      "timer_seconds": 0,
+      "tip": "手上沾水可防粘。"
+    },
+    {
+      "step_number": 5,
+      "title": "初炸",
+      "instruction": "锅中入油，烧至约160℃，放入丸子炸至硬挺变色后捞出。",
+      "timer_seconds": 180,
+      "tip": "油温控制在160℃左右。"
+    },
+    {
+      "step_number": 6,
+      "title": "复炸",
+      "instruction": "升高油温，至锅中没有响声，放入丸子复炸至金黄色，捞出沥油即可。",
+      "timer_seconds": 120,
+      "tip": "复炸可使丸子更酥脆。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.5,
+    "carbs_g": 6.3,
+    "fat_g": 3.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "猪绞肉",
+    "葱姜末",
+    "蛋清",
+    "五香粉",
+    "鸡精"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "recipe_308",
+  "title": "栗子烧白菜",
+  "description": "色泽金黄，口感绵软、香甜，适合老年人。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 260,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "蒸锅"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "栗子",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "娃娃菜",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "南瓜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切菜",
+      "instruction": "把娃娃菜去根，切条，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "制作南瓜泥",
+      "instruction": "南瓜蒸熟，打成泥，备用。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "处理配料",
+      "instruction": "栗子煮熟去皮，胡萝卜切成花形。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒制",
+      "instruction": "锅内放油烧热，下娃娃菜稍炒，加入高汤。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调味完成",
+      "instruction": "加入栗子、南瓜泥，调味，搅拌均匀即可。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.3,
+    "carbs_g": 5.2,
+    "fat_g": 7.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "栗子",
+    "味精",
+    "鸡粉",
+    "高汤"
+  ]
+}

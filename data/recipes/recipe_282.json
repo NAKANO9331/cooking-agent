@@ -1,0 +1,123 @@
+{
+  "id": "recipe_282",
+  "title": "炝拌鸡心",
+  "description": "香辣开胃，制作简单，口感脆嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 335,
+  "appliances_needed": [
+    "煮锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡心",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青辣椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红辣椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "干辣椒段",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鸡心",
+      "instruction": "将鸡心洗净，一切为二。",
+      "timer_seconds": 0,
+      "tip": "切开后可以检查并去除内部的血块。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫鸡心",
+      "instruction": "将鸡心放入滚烫的沸水中汆水，洗净血污。",
+      "timer_seconds": 120,
+      "tip": "汆水后捞出，用清水冲洗干净。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备配料",
+      "instruction": "将青辣椒、红辣椒切成圈，备用。",
+      "timer_seconds": 0,
+      "tip": "如果不能吃辣，可以减少辣椒用量。"
+    },
+    {
+      "step_number": 4,
+      "title": "炝拌",
+      "instruction": "将鸡心、青辣椒圈、红辣椒圈、干辣椒段放入一个盛器中，将烧热的花生油泼入盛器中。",
+      "timer_seconds": 0,
+      "tip": "热油要泼在干辣椒段上，才能激发出香味。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "放入生抽调色，放入盐、鸡精调味，搅拌均匀即可。",
+      "timer_seconds": 0,
+      "tip": "趁热拌匀，让调料充分融合。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.8,
+    "carbs_g": 5.7,
+    "fat_g": 16.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡心",
+    "青辣椒",
+    "红辣椒",
+    "鸡精"
+  ]
+}

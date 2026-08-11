@@ -1,0 +1,117 @@
+{
+  "id": "recipe_306",
+  "title": "清炒芦笋",
+  "description": "口感鲜香脆爽，简单调味即可。",
+  "cuisine": "闽菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 3,
+  "difficulty": "简单",
+  "calories_kcal": 246,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "汤锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "芦笋",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱丝",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜丝",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理芦笋",
+      "instruction": "芦笋洗净，用打皮刀去掉老皮。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "切段",
+      "instruction": "芦笋放案板上切成段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "焯水",
+      "instruction": "锅中加水烧开，放入芦笋段烫一下，捞出冲凉，备用。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "爆香",
+      "instruction": "锅中加花生油烧热，放入葱丝、姜丝爆香。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "煸炒",
+      "instruction": "再把芦笋段放入，煸炒1分钟。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "加盐、鸡精调味，炒匀出锅装盘，上桌即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.9,
+    "carbs_g": 5.1,
+    "fat_g": 10.2
+  },
+  "substitutions": [],
+  "tags": [
+    "闽菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱丝",
+    "姜丝",
+    "鸡精"
+  ]
+}

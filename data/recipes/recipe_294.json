@@ -1,0 +1,127 @@
+{
+  "id": "recipe_294",
+  "title": "蛤蜊拌黄瓜",
+  "description": "蛤蜊鲜嫩，黄瓜清脆，蒜香浓郁。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 208,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "蛤蜊肉",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "嫩黄瓜",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "蒜米",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "味极鲜",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理蛤蜊",
+      "instruction": "蛤蜊放到盐水中养半天，使其吐净泥沙和污物，换水，将表皮冲洗干净。",
+      "timer_seconds": 0,
+      "tip": "盐水浓度以尝起来微咸为宜。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮蛤蜊",
+      "instruction": "锅中烧水，八九成开时倒入蛤蜊和2/3小勺盐，煮3分钟至蛤蜊开口，立即捞出。",
+      "timer_seconds": 180,
+      "tip": "煮的时间不要太长，开口即好，可以将提前开口的拣出来。"
+    },
+    {
+      "step_number": 3,
+      "title": "取肉清洗",
+      "instruction": "将煮好的蛤蜊去壳，将蛤蜊肉用原汤冲洗干净。",
+      "timer_seconds": 0,
+      "tip": "用原汤冲洗可保持鲜味。"
+    },
+    {
+      "step_number": 4,
+      "title": "处理黄瓜",
+      "instruction": "嫩黄瓜去皮，拍碎后切成小段。",
+      "timer_seconds": 0,
+      "tip": "拍碎的黄瓜更容易入味。"
+    },
+    {
+      "step_number": 5,
+      "title": "拌制",
+      "instruction": "将黄瓜、蛤蜊肉和蒜米放到一起。加入味极鲜、香醋、盐、糖、鸡精、香油，拌匀即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 11.1,
+    "carbs_g": 6.3,
+    "fat_g": 3.8
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蒜米",
+    "味极鲜",
+    "鸡精"
+  ]
+}

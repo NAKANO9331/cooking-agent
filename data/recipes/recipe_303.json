@@ -1,0 +1,145 @@
+{
+  "id": "recipe_303",
+  "title": "老醋蜇头",
+  "description": "酸爽开胃的老醋蜇头，蜇头脆嫩，醋香浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 133,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "蜇头",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "1.5",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "5",
+      "unit": "瓣",
+      "category": "其他"
+    },
+    {
+      "name": "红椒末",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜段",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "陈醋",
+      "amount": "45",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味极鲜",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浸泡蜇头",
+      "instruction": "蜇头用冷水浸泡10小时以上，中间换3次水，直至咸味基本泡掉。",
+      "timer_seconds": 36000,
+      "tip": "充分浸泡去除咸味和杂质。"
+    },
+    {
+      "step_number": 2,
+      "title": "片蜇头",
+      "instruction": "将蜇头片成抹刀片，入九成开的水中汆2~3秒钟，即刻捞出。",
+      "timer_seconds": 3,
+      "tip": "汆烫时间极短，保持脆嫩口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "过凉",
+      "instruction": "投入凉开水中浸泡凉透。",
+      "timer_seconds": 60,
+      "tip": "过凉后口感更脆。"
+    },
+    {
+      "step_number": 4,
+      "title": "处理木耳",
+      "instruction": "发好的木耳洗净。锅中烧开水，下入木耳焯水，备用。",
+      "timer_seconds": 60,
+      "tip": "木耳焯水后更卫生。"
+    },
+    {
+      "step_number": 5,
+      "title": "混合食材",
+      "instruction": "木耳晾凉。黄瓜洗净、拍碎，切块。蒜切末，红椒切末，香菜切小段。将海蜇头沥水，所有材料放到一起。",
+      "timer_seconds": 0,
+      "tip": "黄瓜拍碎更易入味。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味",
+      "instruction": "加入陈醋、味极鲜、盐、糖、香油，拌匀即成。",
+      "timer_seconds": 0,
+      "tip": "选用上好的陈醋，酸口是主导。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.5,
+    "carbs_g": 10.4,
+    "fat_g": 1.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蜇头",
+    "味极鲜"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "recipe_238",
+  "title": "蓑衣黄瓜",
+  "description": "蓑衣刀法切出的黄瓜，造型美观，口感爽脆，酸甜开胃。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 481,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "黄瓜",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜蒜末",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "醋",
+      "amount": "60",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "6",
+      "unit": "粒",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切蓑衣刀",
+      "instruction": "黄瓜与刀呈30度角连续斜切片，注意千万不要切断，斜切至黄瓜的2/3处即可。待一侧切好后，将另一侧按相同办法连刀切好，即成蓑衣刀。",
+      "timer_seconds": 0,
+      "tip": "刀工是关键，注意不要切断。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制黄瓜",
+      "instruction": "切好的黄瓜上撒一勺盐进行腌制。盐一定要撒均匀。",
+      "timer_seconds": 300,
+      "tip": "盐要撒均匀，腌制出水。"
+    },
+    {
+      "step_number": 3,
+      "title": "挤干水分",
+      "instruction": "待黄瓜中的水分全部析出，用手将其挤干。",
+      "timer_seconds": 0,
+      "tip": "挤干水分，口感更脆。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制汁料",
+      "instruction": "在盛器中加入葱姜蒜粒、糖、醋、酱油，充分调匀。",
+      "timer_seconds": 0,
+      "tip": "汁料要充分调匀，糖完全溶解。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒制",
+      "instruction": "锅热后倒入色拉油，放入花椒和黄瓜，迅速翻炒至变色，放入干红辣椒，烹入调制好的汁料即可铲出，晾凉即可。",
+      "timer_seconds": 120,
+      "tip": "大火快炒，保持黄瓜脆爽。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.5,
+    "carbs_g": 23.6,
+    "fat_g": 15.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱姜蒜末",
+    "干红辣椒"
+  ]
+}

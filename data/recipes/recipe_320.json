@@ -1,0 +1,132 @@
+{
+  "id": "recipe_320",
+  "title": "肉末南瓜",
+  "description": "鲜香软糯、营养丰富，非常适合老年人和“三高”人群食用。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 440,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "南瓜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香葱末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "南瓜洗净，去皮，切成正方块。猪肉洗净，切成肉粒。",
+      "timer_seconds": 0,
+      "tip": "南瓜块不要切得太大，方便成熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒肉末",
+      "instruction": "锅中加油烧热，放入猪肉丁煸炒，放入葱末、姜末、蒜末爆香。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "调味",
+      "instruction": "随后烹入老抽、蚝油，炒出酱香味，倒入南瓜块。",
+      "timer_seconds": 0,
+      "tip": "炒出酱香味后再加南瓜，味道更浓郁。"
+    },
+    {
+      "step_number": 4,
+      "title": "烧制",
+      "instruction": "加入适量清水，放入白糖、盐调味，大火烧开，转中火烧至入味熟透，出锅装盘，撒香葱末即可。",
+      "timer_seconds": 600,
+      "tip": "中火烧制，让南瓜充分吸收汤汁的味道。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.8,
+    "carbs_g": 13.0,
+    "fat_g": 16.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱末",
+    "姜末",
+    "蒜末"
+  ]
+}

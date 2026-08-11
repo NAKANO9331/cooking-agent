@@ -1,0 +1,101 @@
+{
+  "id": "recipe_268",
+  "title": "芹香猪肝",
+  "description": "芹菜、胡萝卜与熟猪肝凉拌，营养丰富，口感饱满。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 378,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "芹菜",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟猪肝",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切芹菜",
+      "instruction": "将芹菜洗净，切段，备用。",
+      "timer_seconds": 0,
+      "tip": "芹菜段长度与猪肝片大小相近。"
+    },
+    {
+      "step_number": 2,
+      "title": "切胡萝卜",
+      "instruction": "将胡萝卜切成块，备用。",
+      "timer_seconds": 0,
+      "tip": "胡萝卜块不宜太大，方便焯水。"
+    },
+    {
+      "step_number": 3,
+      "title": "焯水",
+      "instruction": "锅中放入滚烫的沸水，放入芹菜、胡萝卜进行焯水，捞出冲凉，控水。",
+      "timer_seconds": 60,
+      "tip": "焯水后立即冲凉，能保持蔬菜的脆嫩口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "切猪肝",
+      "instruction": "将熟猪肝切成片，备用。",
+      "timer_seconds": 0,
+      "tip": "猪肝片切得薄厚均匀。"
+    },
+    {
+      "step_number": 5,
+      "title": "拌菜",
+      "instruction": "把芹菜、胡萝卜、猪肝放入一个盛器中，放入盐、鸡精调味，拌匀即可上桌。",
+      "timer_seconds": 0,
+      "tip": "所有食材大小相近，拌出来更美观。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.3,
+    "carbs_g": 10.4,
+    "fat_g": 5.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精"
+  ]
+}

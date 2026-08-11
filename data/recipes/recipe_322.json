@@ -1,0 +1,120 @@
+{
+  "id": "recipe_322",
+  "title": "干煸四季豆",
+  "description": "干香入味，四季豆与肉末、芽菜的经典搭配。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 703,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "四季豆",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芽菜（或冬菜）",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "7.5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "熟猪油",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "四季豆择去筋，掰成两半。猪肉切末。芽菜淘洗干净，挤干水，切末。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒肉末",
+      "instruction": "炒锅加油烧热，放入猪肉末煸干水。",
+      "timer_seconds": 180,
+      "tip": "煸炒至肉末微黄出油。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒芽菜",
+      "instruction": "加入芽菜末煸香，出锅备用。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒四季豆",
+      "instruction": "炒锅烧热，倒入熟猪油，放入四季豆，煸炒至干透，待用。",
+      "timer_seconds": 300,
+      "tip": "中火煸炒，至四季豆表皮起皱。"
+    },
+    {
+      "step_number": 5,
+      "title": "合炒调味",
+      "instruction": "锅中加入猪肉末、芽菜末，倒入料酒煸至干香，放入酱油、盐、味精炒匀，出锅即可。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.2,
+    "carbs_g": 7.8,
+    "fat_g": 14.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "芽菜（或冬菜）",
+    "味精"
+  ]
+}

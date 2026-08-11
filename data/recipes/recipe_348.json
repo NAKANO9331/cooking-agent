@@ -1,0 +1,167 @@
+{
+  "id": "recipe_348",
+  "title": "红烧狮子头",
+  "description": "经典淮扬名菜，肉丸软嫩，汤汁浓郁，搭配青菜，营养均衡。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 70,
+  "difficulty": "中等",
+  "calories_kcal": 7443,
+  "appliances_needed": [
+    "炒锅",
+    "炖锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "猪五花肉",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "荸荠",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青菜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "6",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "75",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖色",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜丝",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "猪五花肉洗净，青菜择洗净；荸荠去皮，洗净；鸡蛋磕入碗中，打散。猪肉先切成小块，再粗略剁成肉馅；荸荠剁成小颗粒。",
+      "timer_seconds": 0,
+      "tip": "猪肉不要剁得太细，口感更好。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制肉馅",
+      "instruction": "将肉馅放入盆内，加入荸荠粒、鸡蛋液，调入盐、胡椒粉、料酒、水淀粉搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "顺着一个方向搅拌上劲。"
+    },
+    {
+      "step_number": 3,
+      "title": "炸肉丸",
+      "instruction": "将肉馅做成4个大小相等的肉丸，放入七成热的油锅中炸至表面呈金黄色，捞出沥油。",
+      "timer_seconds": 300,
+      "tip": "油温七成热，炸至定型上色。"
+    },
+    {
+      "step_number": 4,
+      "title": "爆香",
+      "instruction": "锅留底油烧热，下葱丝、姜丝、蒜末爆香。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炖煮",
+      "instruction": "将肉丸放入锅内，倒入适量清水，调入料酒、酱油、糖色，烧沸后撇去汤面浮沫，改用小火炖1小时。",
+      "timer_seconds": 3600,
+      "tip": "小火慢炖，使肉丸充分入味。"
+    },
+    {
+      "step_number": 6,
+      "title": "收汁",
+      "instruction": "锅入油烧至五成热，放入菜心滑熟，加入胡椒粉、味精，勾芡，起锅倒入盛肉丸的锅中，大火煮至汤汁收干即可。",
+      "timer_seconds": 300,
+      "tip": "大火收汁，使汤汁浓稠。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.2,
+    "carbs_g": 19.6,
+    "fat_g": 189.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "荸荠",
+    "味精",
+    "糖色",
+    "葱姜丝",
+    "蒜末"
+  ]
+}

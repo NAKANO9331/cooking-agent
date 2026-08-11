@@ -1,0 +1,166 @@
+{
+  "id": "recipe_319",
+  "title": "鱼香茄夹",
+  "description": "茄夹软嫩，肉馅香浓，是一道广受欢迎的人气菜肴。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 743,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "茄子",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "五花肉",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "葱末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜泥",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒末",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制肉馅",
+      "instruction": "将五花肉洗净，剁成肉泥，加入盐、酱油、淀粉搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "肉馅搅拌上劲，口感更好。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作茄夹",
+      "instruction": "将茄子洗净，切成夹刀片，中间填上调好的肉泥成茄夹，再拍上干淀粉。",
+      "timer_seconds": 0,
+      "tip": "夹刀片就是第一刀不切断，第二刀切断。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制蛋糊",
+      "instruction": "鸡蛋磕入碗中，打成鸡蛋糊。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "挂糊炸制",
+      "instruction": "茄夹挂糊下五成热油中炸至定型，捞起。",
+      "timer_seconds": 120,
+      "tip": "油温五成热，约150℃。"
+    },
+    {
+      "step_number": 5,
+      "title": "复炸",
+      "instruction": "待油烧至七成热时再次将茄夹下锅，复炸至金黄色。",
+      "timer_seconds": 60,
+      "tip": "复炸可以使茄夹更加酥脆。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "用葱末、姜末、蒜泥、辣椒末、酱油、白糖、味精、醋调成鱼香卤汁，将茄子下锅颠翻匀，淋明油，出锅装盘。",
+      "timer_seconds": 0,
+      "tip": "鱼香汁的比例可以根据个人口味调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 9.2,
+    "carbs_g": 18.9,
+    "fat_g": 27.6
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱末",
+    "姜末",
+    "蒜泥",
+    "辣椒末",
+    "味精"
+  ]
+}

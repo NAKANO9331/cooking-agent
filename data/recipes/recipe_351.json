@@ -1,0 +1,168 @@
+{
+  "id": "recipe_351",
+  "title": "梅菜扣肉",
+  "description": "经典粤菜，五花肉软烂，梅菜咸香，肥而不腻。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 50,
+  "difficulty": "中等",
+  "calories_kcal": 5431,
+  "appliances_needed": [
+    "煮锅",
+    "炒锅",
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "猪五花肉",
+      "amount": "1000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "梅菜",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜",
+      "amount": "5",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "蒜头",
+      "amount": "5",
+      "unit": "粒",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "川椒酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "深色酱油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "浅色酱油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "豆豉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红腐乳",
+      "amount": "1",
+      "unit": "块",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮肉",
+      "instruction": "将五花肉刮洗干净，放入清水锅中煮熟后取出。五花肉肉皮上用深色酱油涂抹匀。",
+      "timer_seconds": 1800,
+      "tip": "煮肉时加入姜片可以去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸肉",
+      "instruction": "烧热炒锅，下油烧至七成热，将肉放入油中，加盖炸至无响声，捞起。",
+      "timer_seconds": 300,
+      "tip": "炸肉时加盖，防止油溅出。"
+    },
+    {
+      "step_number": 3,
+      "title": "切肉",
+      "instruction": "炸好的肉块晾凉，切成长8厘米、宽4厘米、厚0.5厘米的片，排放在扣碗内，摆成风车形。",
+      "timer_seconds": 0,
+      "tip": "肉片切得薄厚均匀，摆盘美观。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味汁",
+      "instruction": "将豆豉、蒜头、红腐乳压烂，放碗内，加入川椒酒、盐、白糖、深色酱油、姜片，调成味汁。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "蒸肉",
+      "instruction": "调好的味汁倒入碗中肉片内，连碗一同放入蒸笼中，隔水蒸约40分钟后取出。",
+      "timer_seconds": 2400,
+      "tip": "蒸的时间要足，肉质才软烂。"
+    },
+    {
+      "step_number": 6,
+      "title": "蒸梅菜",
+      "instruction": "梅菜心洗净，切成长片，加白糖、浅色酱油拌匀。梅菜放在肉上，入笼再蒸5分钟后取出。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "扣肉",
+      "instruction": "滤出蒸肉中的原汁，将蒸肉扣在碟中。",
+      "timer_seconds": 0,
+      "tip": "扣肉时动作要快，保持形状完整。"
+    },
+    {
+      "step_number": 8,
+      "title": "勾芡",
+      "instruction": "将原汁烧滚，加生粉水勾稀芡，淋入碟中即可。",
+      "timer_seconds": 60,
+      "tip": "芡汁不要太浓，薄芡即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.7,
+    "carbs_g": 12.6,
+    "fat_g": 84.5
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蒜头",
+    "川椒酒",
+    "红腐乳"
+  ]
+}

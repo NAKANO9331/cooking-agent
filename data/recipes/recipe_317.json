@@ -1,0 +1,137 @@
+{
+  "id": "recipe_317",
+  "title": "彩椒炒海鲜菇",
+  "description": "色彩鲜艳，口感清爽，营养丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 142,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "海鲜菇",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青菜椒",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红菜椒",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄菜椒",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜片",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将青菜椒、红菜椒、黄菜椒洗净，去籽，切条。海鲜菇去杂质，洗净，切段。",
+      "timer_seconds": 0,
+      "tip": "彩椒去籽后口感更好。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "锅中加水烧开，放入青菜椒条、红菜椒条、黄菜椒条焯水，捞出，控水。锅中加水烧开，放入海鲜菇段焯水，捞出，控水。",
+      "timer_seconds": 120,
+      "tip": "彩椒和海鲜菇分开焯水，时间不宜过长。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香",
+      "instruction": "锅中加适量花生烧热，放入葱花和蒜片爆锅。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "翻炒彩椒",
+      "instruction": "倒入青菜椒条、红菜椒条、黄菜椒条翻炒一会儿。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "加入海鲜菇",
+      "instruction": "将青菜椒条、红菜椒条、黄菜椒条炒至七分熟，放入海鲜菇段翻炒。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "加入盐、鸡精调味，翻炒入味成熟，出锅装盘即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.2,
+    "carbs_g": 0.6,
+    "fat_g": 7.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "海鲜菇",
+    "红菜椒",
+    "黄菜椒",
+    "蒜片",
+    "葱花",
+    "鸡精"
+  ]
+}

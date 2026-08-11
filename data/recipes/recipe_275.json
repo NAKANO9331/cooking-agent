@@ -1,0 +1,91 @@
+{
+  "id": "recipe_275",
+  "title": "羊肉拌香菜",
+  "description": "羊肉与香菜的经典搭配，清爽不腻。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 789,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "羊肉",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "醋",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理羊肉",
+      "instruction": "羊肉洗净，放入锅中，加入足量水，上火烧开，撇净浮沫，捞出洗净。",
+      "timer_seconds": 0,
+      "tip": "撇净浮沫可去除腥味。"
+    },
+    {
+      "step_number": 2,
+      "title": "切肉备菜",
+      "instruction": "将煮熟的羊肉切成片；香菜择洗干净，取梗切成段，备用。",
+      "timer_seconds": 0,
+      "tip": "香菜梗比叶更脆，口感更好。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌制装盘",
+      "instruction": "将熟羊肉片、香菜段倒入盛器内，调入醋、白胡椒粉、香油、辣椒油拌匀，装盘即可。",
+      "timer_seconds": 0,
+      "tip": "根据口味调整辣椒油用量。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 29.9,
+    "carbs_g": 4.2,
+    "fat_g": 28.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

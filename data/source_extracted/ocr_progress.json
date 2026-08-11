@@ -1,6 +1,6 @@
 {
  "jpg": {
-  "done": 70,
+  "done": 202,
   "total": 202
  },
  "pdf:DM中国百面.pdf": {
@@ -16,11 +16,7 @@
   "total": 114
  },
  "pdf:DM经典湘菜100款.pdf": {
-  "done_pages": 114,
-  "total": 114
- },
- "pdf:DM经典粤菜100款.pdf": {
-  "done_pages": 114,
+  "done_pages": 60,
   "total": 114
  }
 }

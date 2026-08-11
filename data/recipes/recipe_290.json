@@ -1,0 +1,106 @@
+{
+  "id": "recipe_290",
+  "title": "捞汁虾仁土豆丝",
+  "description": "咸鲜口味，制作简单、营养丰富。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 173,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜叶",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾仁",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将土豆去皮，洗净，切成丝，泡入清水碗中。将香菜叶洗净，将胡萝卜切成丝。",
+      "timer_seconds": 0,
+      "tip": "土豆丝泡水可防止氧化变黑，并去除部分淀粉。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "将虾仁汆熟，土豆丝和胡萝卜丝分别焯至断生，捞出控水。",
+      "timer_seconds": 60,
+      "tip": "焯水时间不宜过长，保持脆爽口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "装盘",
+      "instruction": "将焯好的土豆丝、胡萝卜丝和虾仁一同放入盛器中，摆上香菜叶。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "放入盐、鸡精，浇入生抽，搅拌均匀装盘即可。",
+      "timer_seconds": 0,
+      "tip": "调味料可根据个人口味调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.4,
+    "carbs_g": 18.2,
+    "fat_g": 0.2
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精"
+  ]
+}

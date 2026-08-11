@@ -111,6 +111,27 @@ def refresh_cache() -> None:
     _cache = None
 
 
+def find_by_title(query: str, limit: int = 5) -> list[dict]:
+    """指定点菜：按菜名模糊匹配（包含关系），返回候选菜谱
+
+    匹配优先级：完整包含 > 关键词包含；按菜名长度排序（越短越精确）
+    """
+    q = (query or "").strip()
+    if not q:
+        return []
+    recipes = load_recipes()
+    exact, partial = [], []
+    for rec in recipes:
+        title = rec.get("title", "")
+        if q == title:
+            exact.append(rec)
+        elif q in title or title in q:
+            partial.append(rec)
+    exact.sort(key=lambda r: len(r.get("title", "")))
+    partial.sort(key=lambda r: len(r.get("title", "")))
+    return (exact + partial)[:limit]
+
+
 # 常备调料：不参与覆盖率/缺失计算（葱姜蒜干辣椒等冰箱常备）
 PANTRY = {"小葱", "大葱", "大蒜", "生姜", "干辣椒", "花椒", "八角", "桂皮", "香叶", "香菜"}
 

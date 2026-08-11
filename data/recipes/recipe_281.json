@@ -1,0 +1,112 @@
+{
+  "id": "recipe_281",
+  "title": "木耳腐竹拌鸡丝",
+  "description": "高蛋白、低脂肪，营养均衡的凉拌菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 992,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "腐竹",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟鸡肉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡发腐竹",
+      "instruction": "将腐竹用温水泡软后捞出，切成细条。",
+      "timer_seconds": 0,
+      "tip": "用温水泡发更快，且口感更好。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理鸡肉",
+      "instruction": "将熟鸡肉撕成条，备用。",
+      "timer_seconds": 0,
+      "tip": "顺着鸡肉纹理撕，更整齐。"
+    },
+    {
+      "step_number": 3,
+      "title": "焯水",
+      "instruction": "锅中放入滚烫的沸水，放入腐竹、黑木耳、胡萝卜焯水，捞出，冲凉。",
+      "timer_seconds": 120,
+      "tip": "焯水后过凉水，能保持爽脆口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "拌制",
+      "instruction": "把腐竹、黑木耳、胡萝卜、鸡肉、香菜放入一个盛器中，放入盐、鸡精、香油调味，搅拌均匀装盘即可。",
+      "timer_seconds": 0,
+      "tip": "所有食材沥干水分后再拌，味道更佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 48.1,
+    "carbs_g": 18.2,
+    "fat_g": 25.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精"
+  ]
+}

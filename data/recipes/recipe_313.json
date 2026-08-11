@@ -1,0 +1,120 @@
+{
+  "id": "recipe_313",
+  "title": "三色炒藕丁",
+  "description": "香脆可口，色彩缤纷，制作简单，却让人百食不厌。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 410,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "藕",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "彩椒",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肉丁",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "孜然",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将藕去皮，洗净，切成丁。将彩椒去蒂，洗净，切成丁，备用。",
+      "timer_seconds": 0,
+      "tip": "藕丁和彩椒丁大小切得均匀一些，方便成熟和入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "先将藕丁放入滚烫的水中焯水5分钟。放入彩椒焯水，捞出，冲凉，控水。",
+      "timer_seconds": 300,
+      "tip": "焯水后过凉水可以保持食材爽脆的口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒肉丁",
+      "instruction": "锅中依次放入油、孜然、肉丁，炒至肉丁变色。",
+      "timer_seconds": 0,
+      "tip": "孜然先下锅可以更好地释放香味。"
+    },
+    {
+      "step_number": 4,
+      "title": "翻炒",
+      "instruction": "放入藕丁、彩椒丁，翻炒均匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调味出锅",
+      "instruction": "用盐、鸡精、生抽调味，翻炒至食材入味成熟，出锅装盘即可。",
+      "timer_seconds": 0,
+      "tip": "调味后快速翻炒，避免食材出水影响口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.2,
+    "carbs_g": 30.2,
+    "fat_g": 8.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "肉丁",
+    "鸡精"
+  ]
+}

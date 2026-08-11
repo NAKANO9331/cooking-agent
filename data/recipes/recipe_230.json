@@ -1,53 +1,71 @@
 {
   "id": "recipe_230",
-  "title": "红油肚丝",
-  "description": "猪肚丝淋上红油味汁，香辣爽口。",
+  "title": "糖醋辣白菜",
+  "description": "酸甜微辣，爽脆开胃。",
   "cuisine": "凉菜",
-  "prep_time_minutes": 10,
-  "cook_time_minutes": 10,
-  "difficulty": "简单",
-  "calories_kcal": 608,
+  "prep_time_minutes": 35,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 388,
   "appliances_needed": [
-    "煮锅",
+    "炒锅",
     "燃气灶"
   ],
   "servings": 2,
   "ingredients": [
     {
-      "name": "猪肚",
-      "amount": "400",
+      "name": "大白菜",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红辣椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "嫩姜",
+      "amount": "10",
       "unit": "g",
       "category": "其他"
     }
   ],
   "seasonings": [
     {
-      "name": "小香葱",
+      "name": "盐",
       "amount": "10",
       "unit": "g",
       "optional": false
     },
     {
-      "name": "辣椒油",
-      "amount": "15",
-      "unit": "g",
+      "name": "香油",
+      "amount": "7",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "7",
+      "unit": "ml",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "5",
+      "amount": "45",
       "unit": "g",
       "optional": false
     },
     {
-      "name": "酱油",
-      "amount": "15",
-      "unit": "g",
+      "name": "醋",
+      "amount": "45",
+      "unit": "ml",
       "optional": false
     },
     {
-      "name": "盐",
-      "amount": "3",
+      "name": "花椒粒",
+      "amount": "7",
       "unit": "g",
       "optional": false
     }
@@ -55,37 +73,44 @@
   "steps": [
     {
       "step_number": 1,
-      "title": "准备食材",
-      "instruction": "小香葱洗净，切成葱花。",
+      "title": "处理白菜",
+      "instruction": "白菜取菜帮洗净，切细丝，菜叶切宽条。",
       "timer_seconds": 0,
-      "tip": "葱花切得细碎一些，更易出味。"
+      "tip": ""
     },
     {
       "step_number": 2,
-      "title": "煮猪肚",
-      "instruction": "猪肚洗净，放入沸水锅内煮熟，捞起晾凉。",
-      "timer_seconds": 600,
-      "tip": "煮猪肚时可用筷子戳一下，能轻松穿透即熟。"
+      "title": "腌制白菜",
+      "instruction": "菜帮、菜叶同放大盆中，撒上盐拌匀，腌30分钟。",
+      "timer_seconds": 1800,
+      "tip": ""
     },
     {
       "step_number": 3,
-      "title": "切肚丝",
-      "instruction": "将晾凉的猪肚切成丝，装盘。",
+      "title": "准备配料",
+      "instruction": "红辣椒去籽，切丝。嫩姜切细丝。白菜腌至变软时取出，用流水冲一下，挤干水分，放入盛器中。",
       "timer_seconds": 0,
-      "tip": "猪肚丝切得均匀，口感更好。"
+      "tip": ""
     },
     {
       "step_number": 4,
-      "title": "调味装盘",
-      "instruction": "将酱油、辣椒油、白糖、盐调成红油味汁，淋在肚丝上，撒上葱花即成。",
+      "title": "制作料汁",
+      "instruction": "锅中放入香油和色拉油烧热，放入花椒粒小火爆香，捞出弃去花椒粒。加入红辣椒丝和姜丝，翻炒。加入白糖和醋，一滚立即关火，做成料汁。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "拌匀腌制",
+      "instruction": "在白菜中倒入用姜丝和红辣椒丝调好的料汁，放凉后食用即可。",
       "timer_seconds": 0,
-      "tip": "味汁要提前调匀，让糖和盐充分融化。"
+      "tip": ""
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 30.9,
-    "carbs_g": 3.6,
-    "fat_g": 17.7
+    "protein_g": 2.7,
+    "carbs_g": 30.2,
+    "fat_g": 7.6
   },
   "substitutions": [],
   "tags": [
@@ -93,5 +118,9 @@
     "原书"
   ],
   "source": "3688道家常菜谱",
-  "verified": false
+  "verified": false,
+  "_unknown": [
+    "红辣椒",
+    "嫩姜"
+  ]
 }

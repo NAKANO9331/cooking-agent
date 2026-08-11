@@ -1,0 +1,118 @@
+{
+  "id": "recipe_251",
+  "title": "酸汤葫芦丝",
+  "description": "西葫芦切丝冰镇后，浇上酸辣开胃的料汁，清爽解腻。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 79,
+  "appliances_needed": [
+    "切刀",
+    "砧板"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜西葫芦",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "小米辣",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "陈醋",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "糙米醋",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "美极鲜酱油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "柠檬",
+      "amount": "0.5",
+      "unit": "个",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切西葫芦",
+      "instruction": "将西葫芦表面清洗干净，不用去皮，用切刀切成薄片，再改刀成细丝。",
+      "timer_seconds": 0,
+      "tip": "切片要均匀，丝要细。"
+    },
+    {
+      "step_number": 2,
+      "title": "冰镇西葫芦丝",
+      "instruction": "将切成细丝的西葫芦放入冰水内浸泡10分钟，使其有一些硬度，口感更好。",
+      "timer_seconds": 600,
+      "tip": "冰镇后口感更脆。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制料汁",
+      "instruction": "将美极鲜酱油、生抽、糙米醋依次加入调料碗中，再将姜蒜末、小米辣圈浸泡起来，最后挤入鲜柠檬汁调拌均匀。",
+      "timer_seconds": 0,
+      "tip": "料汁提前调好，味道更融合。"
+    },
+    {
+      "step_number": 4,
+      "title": "装盘",
+      "instruction": "泡好的西葫丝捞出装入盘中，浇上调料即可。",
+      "timer_seconds": 0,
+      "tip": null
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.9,
+    "carbs_g": 7.7,
+    "fat_g": 0.3
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "柠檬"
+  ]
+}

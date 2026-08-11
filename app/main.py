@@ -99,6 +99,22 @@ def api_recommend(req: RecommendRequest, authorization: str | None = Header(defa
         raise HTTPException(status_code=503, detail=f"AI 服务异常: {e}")
 
 
+class SpecifyRequest(BaseModel):
+    dish: str
+    use_fridge: bool = True
+
+
+@app.post("/api/specify")
+def api_specify(req: SpecifyRequest, authorization: str | None = Header(default=None)):
+    """指定点菜（查缺补漏）：点菜 → 对照冰箱算差额"""
+    user = require_user(authorization)
+    from app.engine import specify
+    try:
+        return specify(req.dish, user_id=user["id"], use_fridge=req.use_fridge)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+
+
 @app.get("/api/fridge")
 def api_fridge_get(authorization: str | None = Header(default=None)):
     """我的冰箱库存"""

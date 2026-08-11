@@ -1,0 +1,140 @@
+{
+  "id": "recipe_278",
+  "title": "口水鸡",
+  "description": "集麻辣鲜香嫩爽于一身，让人口水直流。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 849,
+  "appliances_needed": [
+    "煮锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "仔公鸡",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黑芝麻",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "油酥花生仁",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花生酱",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "花椒面",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "冷鸡汤",
+      "amount": "50",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "小葱",
+      "amount": "2",
+      "unit": "根",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备配料",
+      "instruction": "小葱洗净，切成葱花；油酥花生仁用刀背砸成碎末。",
+      "timer_seconds": 0,
+      "tip": "花生仁不要砸得太碎，保留一些颗粒感更好。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香芝麻",
+      "instruction": "黑芝麻用筷子擀一下，放入无油锅中炒香。",
+      "timer_seconds": 60,
+      "tip": "小火炒制，闻到香味即可，防止炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮鸡",
+      "instruction": "仔公鸡处理干净，入沸水汤锅中煮至刚熟时捞起。",
+      "timer_seconds": 600,
+      "tip": "煮制时间根据鸡的大小调整，用筷子能轻松插入鸡腿最厚处且无血水渗出即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "斩件装盘",
+      "instruction": "将公鸡晾凉后斩成5厘米长、1厘米宽的条，装盘。",
+      "timer_seconds": 0,
+      "tip": "晾凉后再斩，鸡皮更紧实，不易碎。"
+    },
+    {
+      "step_number": 5,
+      "title": "调制味汁",
+      "instruction": "用香油把花生酱搅散，加盐、辣椒油、冷鸡汤、花椒面、黑芝麻、油酥花生仁拌匀，调成麻辣味汁。",
+      "timer_seconds": 0,
+      "tip": "冷鸡汤是味汁鲜美关键，没有可用凉开水代替。"
+    },
+    {
+      "step_number": 6,
+      "title": "淋汁成菜",
+      "instruction": "将麻辣味汁淋在鸡肉上，撒上葱花即成。",
+      "timer_seconds": 0,
+      "tip": "淋汁后稍等片刻再上桌，更入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.7,
+    "carbs_g": 14.3,
+    "fat_g": 37.0
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "仔公鸡",
+    "冷鸡汤"
+  ]
+}

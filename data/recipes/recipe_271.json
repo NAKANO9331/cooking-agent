@@ -1,0 +1,95 @@
+{
+  "id": "recipe_271",
+  "title": "火腿皮蛋豆腐",
+  "description": "嫩豆腐与皮蛋、脆皮肠凉拌，口感丰富，芝麻油是点睛之笔。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 729,
+  "appliances_needed": [],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "嫩豆腐",
+      "amount": "2",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "皮蛋",
+      "amount": "1",
+      "unit": "颗",
+      "category": "其他"
+    },
+    {
+      "name": "脆皮肠",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芝麻油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "小葱",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "嫩豆腐抓碎，皮蛋和脆皮肠切丁。",
+      "timer_seconds": 0,
+      "tip": "豆腐抓碎后口感更细腻。"
+    },
+    {
+      "step_number": 2,
+      "title": "混合食材",
+      "instruction": "将皮蛋丁放入碎豆腐中，再加入脆皮肠。",
+      "timer_seconds": 0,
+      "tip": "皮蛋和脆皮肠丁大小均匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味",
+      "instruction": "加入盐，充分拌匀。",
+      "timer_seconds": 0,
+      "tip": "盐量可根据口味调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "淋油装盘",
+      "instruction": "加入芝麻油，撒少许葱花，拌匀即可。",
+      "timer_seconds": 0,
+      "tip": "芝麻油不要省略，它与皮蛋的味道是绝配。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 19.1,
+    "carbs_g": 11.2,
+    "fat_g": 27.2
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

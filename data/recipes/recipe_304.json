@@ -1,0 +1,139 @@
+{
+  "id": "recipe_304",
+  "title": "菜心蜇皮",
+  "description": "清爽脆嫩的菜心拌蜇皮，加入橄榄油和麻油，风味独特。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 76,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "娃娃菜心",
+      "amount": "1",
+      "unit": "棵",
+      "category": "其他"
+    },
+    {
+      "name": "即食海蜇皮",
+      "amount": "1",
+      "unit": "袋",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "红椒丝",
+      "amount": "8",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "橄榄油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "麻油",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备材料",
+      "instruction": "准备好各种材料。",
+      "timer_seconds": 0,
+      "tip": "即食海蜇皮可减少处理时间。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理蜇皮",
+      "instruction": "将蜇皮冲洗干净，用八成热的水快速烫2~3秒钟，捞出投入凉开水，备用。",
+      "timer_seconds": 3,
+      "tip": "快速烫一下可杀菌并保持口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理配料",
+      "instruction": "将菜心清洗干净，切丝。香菜切段，红椒切丝，蒜切末。将以上材料与蜇皮放在一起。",
+      "timer_seconds": 0,
+      "tip": "菜心切丝后更易入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "加入橄榄油、盐、糖、鸡精、生抽、香醋和麻油，将所有食材和调味料拌匀即可。",
+      "timer_seconds": 0,
+      "tip": "加少许糖可以提味，但量要少。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.3,
+    "carbs_g": 7.2,
+    "fat_g": 0.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "即食海蜇皮",
+    "橄榄油",
+    "鸡精",
+    "麻油"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "recipe_269",
+  "title": "温拌腰花",
+  "description": "腰花配以泡椒味汁，温拌而成，酸辣开胃。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 568,
+  "appliances_needed": [
+    "炒锅",
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪腰",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡椒",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜头",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理腰花",
+      "instruction": "猪腰处理干净，剞麦穗花刀，下沸水锅中汆水，捞出装盘，待用。",
+      "timer_seconds": 120,
+      "tip": "剞花刀时注意深度，不要切断。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备配料",
+      "instruction": "泡椒洗净，剁碎。姜洗净，切末。蒜头去皮，切成蒜蓉。",
+      "timer_seconds": 0,
+      "tip": "配料剁得越碎，味道越容易释放。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒味汁",
+      "instruction": "油锅烧热，放入泡椒、姜末、蒜蓉、盐翻炒成味汁。",
+      "timer_seconds": 120,
+      "tip": "用中小火炒，避免炒糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "拌制",
+      "instruction": "将炒好的味汁倒在腰花上，拌匀即可。",
+      "timer_seconds": 0,
+      "tip": "趁热拌匀，让腰花充分吸收味汁。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 31.1,
+    "carbs_g": 2.0,
+    "fat_g": 11.3
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蒜头"
+  ]
+}

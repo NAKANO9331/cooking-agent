@@ -1,0 +1,148 @@
+{
+  "id": "recipe_297",
+  "title": "双脆拌蛏子",
+  "description": "蛏子、海蜇皮和黄瓜的爽脆组合，口感丰富。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 56,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "竹蛏",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜丝",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "即食海蜇皮",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜米",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "味极鲜",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "橄榄油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理竹蛏",
+      "instruction": "将竹蛏放到盐水中养半天，让其吐净污物。",
+      "timer_seconds": 0,
+      "tip": "盐水浓度以尝起来微咸为宜。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮竹蛏",
+      "instruction": "锅中放水烧至八成开，倒入料酒，放入葱姜片，放入竹蛏。煮1~2分钟至蛏子开口后捞出。",
+      "timer_seconds": 120,
+      "tip": "煮的时间不宜过长，开口即捞出。"
+    },
+    {
+      "step_number": 3,
+      "title": "取肉清洗",
+      "instruction": "去壳留肉，将蛏子肉用原汤涮洗几遍至蛏肉干净，备用。",
+      "timer_seconds": 0,
+      "tip": "用原汤冲洗可保持鲜味。"
+    },
+    {
+      "step_number": 4,
+      "title": "准备配料",
+      "instruction": "黄瓜切粗丝。即食海蜇丝冲洗后和蛏子、黄瓜丝放到一起，撒上蒜米。",
+      "timer_seconds": 0,
+      "tip": "海蜇丝冲洗可去除多余盐分。"
+    },
+    {
+      "step_number": 5,
+      "title": "拌制",
+      "instruction": "加上调味料拌匀即可。",
+      "timer_seconds": 0,
+      "tip": "花椒油添加后风味独特。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.8,
+    "carbs_g": 4.9,
+    "fat_g": 0.3
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "竹蛏",
+    "即食海蜇皮",
+    "蒜米",
+    "葱姜片",
+    "味极鲜",
+    "橄榄油"
+  ]
+}

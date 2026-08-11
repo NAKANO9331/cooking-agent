@@ -1,0 +1,134 @@
+{
+  "id": "recipe_305",
+  "title": "香菇炒油菜",
+  "description": "香菇鲜香，油菜翠绿，清爽可口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 375,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "油菜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菇",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "植物油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "油菜洗净，沥干；香菇择洗干净，撕成小块。",
+      "timer_seconds": 0,
+      "tip": "油菜挑选较小的，一片一片撕下，更容易入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒油菜",
+      "instruction": "锅内油烧热，放入油菜急火快炒，炒蔫后加少许盐盛出，备用。",
+      "timer_seconds": 60,
+      "tip": "炒油菜的时候要大火快炒，即将出锅时放点盐调味，这样炒出的油菜不出水且能保持翠绿的颜色。"
+    },
+    {
+      "step_number": 3,
+      "title": "摆盘",
+      "instruction": "将油菜摆在盘中，可自己做点造型。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "爆香蒜末",
+      "instruction": "锅内重新放油烧热，放入蒜末爆香。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炒香菇",
+      "instruction": "加入香菇翻炒，放入适量盐、白糖、蚝油。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "调味",
+      "instruction": "炒熟后关火，放少许鸡精调味。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "装盘",
+      "instruction": "将炒好的香菇倒在摆好盘的油菜上即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.4,
+    "carbs_g": 9.7,
+    "fat_g": 15.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精",
+    "蒜末"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "recipe_333",
+  "title": "韭香豆干",
+  "description": "韭菜与豆干同炒，香味浓郁，初春时节烹制味道最佳。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 187,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "韭菜",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆干",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红尖椒",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将豆干切成丝，备用。将韭菜择去烂叶，洗净，切成段，备用。将红尖椒洗净，切成条，备用。",
+      "timer_seconds": 0,
+      "tip": "韭菜切段长度适中。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水豆干",
+      "instruction": "锅中放入滚烫的沸水，放入豆腐干焯水，捞出，冲凉，控水。",
+      "timer_seconds": 60,
+      "tip": "焯水可去除豆腥味。"
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒配料",
+      "instruction": "锅中放入适量的花生油，放入韭菜、红尖椒条煸炒至七成熟。",
+      "timer_seconds": 60,
+      "tip": "韭菜炒至七成熟即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "合炒调味",
+      "instruction": "放入豆干条煸炒，放入盐、鸡精、生抽调味调色，煸炒成熟，出锅即可。",
+      "timer_seconds": 60,
+      "tip": "快速翻炒，保持韭菜脆嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.2,
+    "carbs_g": 4.6,
+    "fat_g": 7.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "豆干",
+    "鸡精"
+  ]
+}

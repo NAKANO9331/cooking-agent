@@ -1,0 +1,112 @@
+{
+  "id": "recipe_259",
+  "title": "炝拌金针腐竹丝",
+  "description": "清爽开胃的凉拌菜，腐竹与金针菇的搭配口感丰富。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 1328,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "彩椒",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腐竹",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "金针菇",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "干辣椒段",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡发腐竹",
+      "instruction": "将腐竹放入温水中泡发30分钟，捞出后切成粗条。",
+      "timer_seconds": 1800,
+      "tip": "用温水泡发，凉水费时，热水易泡得过软。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理配菜",
+      "instruction": "彩椒去蒂洗净切条，金针菇洗净备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "焯水",
+      "instruction": "将腐竹、彩椒丝、金针菇放入沸水中焯水，捞出冲凉，控水。",
+      "timer_seconds": 60,
+      "tip": "焯水时间不宜过长，保持脆嫩口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "装盘调味",
+      "instruction": "将焯好的食材放入盛器，泼入滚烫的花生油，加入生抽、盐、鸡精翻拌均匀即可。",
+      "timer_seconds": 0,
+      "tip": "泼油能激发出干辣椒的香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 48.1,
+    "carbs_g": 35.8,
+    "fat_g": 38.2
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精"
+  ]
+}

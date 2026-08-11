@@ -1,0 +1,164 @@
+{
+  "id": "recipe_336",
+  "title": "肉末茄条",
+  "description": "茄条炸制后与肉末同炒，酸甜适口，下饭好菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 3000,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "杭茄",
+      "amount": "3",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉末",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜末",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青红椒末",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "淀粉",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油",
+      "amount": "300",
+      "unit": "毫升",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理茄子",
+      "instruction": "将杭茄洗净后切条，盆中放入清水，撒入一小撮盐，将茄条浸泡到清水里约15分钟。",
+      "timer_seconds": 900,
+      "tip": "茄子泡入盐水中能避免颜色发黑。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备配料",
+      "instruction": "将猪肉切末。准备好葱姜蒜末和青红椒末。",
+      "timer_seconds": 0,
+      "tip": "配料切得越细越好。"
+    },
+    {
+      "step_number": 3,
+      "title": "裹粉",
+      "instruction": "将泡好的茄条攥干水分，放入淀粉颠匀，使茄条均匀裹满淀粉。",
+      "timer_seconds": 0,
+      "tip": "攥干水分可防止炸制时溅油。"
+    },
+    {
+      "step_number": 4,
+      "title": "炸茄条",
+      "instruction": "锅中倒入油，烧至八成热。将茄条投入锅中，炸数秒钟至茄条变成金黄色，立即捞出沥油。",
+      "timer_seconds": 30,
+      "tip": "炸制茄条要高油温，以免吸入过多的油。炸至变色即可，不要炸过头影响卖相和口感。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒肉末",
+      "instruction": "锅中放入1勺油烧热，放入葱姜蒜末炒出香味，放入猪肉末炒至变色。",
+      "timer_seconds": 60,
+      "tip": "肉末炒至变色即可。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味",
+      "instruction": "烹入料酒、生抽，加入香醋和糖。",
+      "timer_seconds": 30,
+      "tip": "调味汁可根据口味调整。"
+    },
+    {
+      "step_number": 7,
+      "title": "合炒出锅",
+      "instruction": "放入茄条翻炒均匀。放入青红椒末，加入盐和香油，炒匀后关火即可。",
+      "timer_seconds": 60,
+      "tip": "快速翻炒，使茄条均匀裹上酱汁。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.0,
+    "carbs_g": 18.7,
+    "fat_g": 154.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "杭茄",
+    "葱姜末"
+  ]
+}

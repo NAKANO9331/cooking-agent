@@ -1,0 +1,115 @@
+{
+  "id": "recipe_247",
+  "title": "麻汁豇豆",
+  "description": "豇豆富含B族维生素和维生素C，可助消化、增食欲，搭配芝麻酱，风味浓郁。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 177,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豇豆",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "芝麻酱",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜泥",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "油泼辣子",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理豇豆",
+      "instruction": "豇豆洗净，控干水，切成2～3厘米长的小段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "焯豇豆",
+      "instruction": "豇豆段放入沸水锅中，加盐焯烫至熟，捞出浸凉。",
+      "timer_seconds": 300,
+      "tip": "加盐焯水可保持豇豆翠绿。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制味汁",
+      "instruction": "芝麻酱加水（比例为1∶1）搅拌至成糊状，加入蒜泥、酱油、鸡精、香油、油泼辣子、盐，调匀成味汁。",
+      "timer_seconds": 0,
+      "tip": "芝麻酱加水后要朝一个方向搅拌，使其充分融合。"
+    },
+    {
+      "step_number": 4,
+      "title": "拌匀装盘",
+      "instruction": "调好的味汁倒入豇豆中，拌匀即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.2,
+    "carbs_g": 2.8,
+    "fat_g": 7.8
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "豇豆",
+    "蒜泥",
+    "鸡精",
+    "油泼辣子"
+  ]
+}

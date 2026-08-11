@@ -1,0 +1,173 @@
+{
+  "id": "recipe_257",
+  "title": "香辣海带丝",
+  "description": "爽脆海带丝搭配香辣花生碎，酸辣开胃，是夏日餐桌的绝佳凉菜。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 968,
+  "appliances_needed": [
+    "煮锅",
+    "炒锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "海带丝",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小红辣椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "麻辣花生",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒酱",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "海带丝洗净、切段。红椒去籽、蒂，切细丝。小红辣椒和干辣椒切碎。麻辣花生切碎。",
+      "timer_seconds": 0,
+      "tip": "海带丝表面有一层黏液，不要过分清洗，否则会有很多营养物质流失。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯烫红椒丝",
+      "instruction": "锅中烧水，水开后放入红椒丝，焯烫几秒捞出。",
+      "timer_seconds": 10,
+      "tip": "红椒丝焯烫时间要短，保持脆爽。"
+    },
+    {
+      "step_number": 3,
+      "title": "冷却红椒丝",
+      "instruction": "迅速放入冷水中浸泡，待冷却后捞出沥干。",
+      "timer_seconds": 30,
+      "tip": "过冷水可以保持红椒丝的鲜艳颜色和爽脆口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "焯烫海带丝",
+      "instruction": "再将海带丝放入沸水中焯烫2分钟。",
+      "timer_seconds": 120,
+      "tip": "海带丝焯烫时间不宜过长，以免口感过软。"
+    },
+    {
+      "step_number": 5,
+      "title": "冷却海带丝",
+      "instruction": "浸入冷水中，待冷却后捞出沥干。",
+      "timer_seconds": 30,
+      "tip": "过冷水可以去除海带丝的黏液。"
+    },
+    {
+      "step_number": 6,
+      "title": "混合调味",
+      "instruction": "将海带丝和红椒丝混合，加入生抽、醋、糖和盐。",
+      "timer_seconds": 0,
+      "tip": "调味料可以根据个人口味调整。"
+    },
+    {
+      "step_number": 7,
+      "title": "爆香辣椒",
+      "instruction": "另起锅，入少许油烧热，放入辣椒酱和辣椒碎爆香。",
+      "timer_seconds": 30,
+      "tip": "用中小火爆香，避免炒糊。"
+    },
+    {
+      "step_number": 8,
+      "title": "炒香花生碎",
+      "instruction": "香味溢出后放入花生碎，充分炒匀，即可关火。",
+      "timer_seconds": 30,
+      "tip": "花生碎炒香即可，不要炒太久。"
+    },
+    {
+      "step_number": 9,
+      "title": "浇热油",
+      "instruction": "趁热将辣椒花生碎和热油一起倒入海带丝中。",
+      "timer_seconds": 0,
+      "tip": "热油能激发香味，是这道菜的灵魂。"
+    },
+    {
+      "step_number": 10,
+      "title": "淋香油拌匀",
+      "instruction": "再加入少许香油，充分拌匀即可。",
+      "timer_seconds": 0,
+      "tip": "香油提香，使口感更丰富。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.5,
+    "carbs_g": 71.5,
+    "fat_g": 22.8
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "小红辣椒",
+    "辣椒酱"
+  ]
+}

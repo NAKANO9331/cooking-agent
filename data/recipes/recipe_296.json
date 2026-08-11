@@ -1,0 +1,142 @@
+{
+  "id": "recipe_296",
+  "title": "海虹拌菠菜",
+  "description": "海虹鲜美，菠菜清爽，花椒油增添风味。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 78,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "海虹",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菠菜",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜米",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "橄榄油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "味极鲜",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理海虹",
+      "instruction": "将海虹择净杂物，用流水充分清洗干净。",
+      "timer_seconds": 0,
+      "tip": "去除足丝和泥沙。"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸海虹",
+      "instruction": "开水上屉，盖上锅盖，旺火蒸2~3分钟至海虹开口。",
+      "timer_seconds": 180,
+      "tip": "时间不宜过长，否则会缩得比较小。"
+    },
+    {
+      "step_number": 3,
+      "title": "取肉",
+      "instruction": "晾凉后去壳取肉。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "处理菠菜",
+      "instruction": "菠菜清洗干净，水开后下锅。烫5~6秒钟即刻捞出，放到纯净水中过凉。",
+      "timer_seconds": 6,
+      "tip": "烫软变色后即刻捞出，保持清爽口感。"
+    },
+    {
+      "step_number": 5,
+      "title": "切配",
+      "instruction": "将菠菜切3~4厘米长的段，和海虹肉放到一起。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "拌制",
+      "instruction": "加入蒜米、橄榄油、味极鲜、醋、糖、鸡精、盐和花椒油，拌匀，盛入容器即可。",
+      "timer_seconds": 0,
+      "tip": "花椒油添加后别具风味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.9,
+    "carbs_g": 7.0,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "海虹",
+    "蒜米",
+    "橄榄油",
+    "味极鲜",
+    "鸡精"
+  ]
+}

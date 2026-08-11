@@ -1,0 +1,158 @@
+{
+  "id": "recipe_331",
+  "title": "炸炒豆腐",
+  "description": "豆腐炸制后与蔬菜同炒，外酥里嫩，酸甜可口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 454,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "内酯豆腐",
+      "amount": "1",
+      "unit": "盒",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟笋片",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "面粉",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱片、姜末",
+      "amount": "12",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "800",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "35",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将内酯豆腐切长方块，滚上面粉，放在盘中。青椒去蒂、籽，洗净，切成片。",
+      "timer_seconds": 0,
+      "tip": "豆腐滚面粉可防止炸制时溅油。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸豆腐",
+      "instruction": "炒锅置旺火上烧热，倒入植物油烧至六七成热，放入豆腐块炸至表皮呈金黄色，倒出沥油。",
+      "timer_seconds": 180,
+      "tip": "油温要高，炸至金黄即可。"
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒配料",
+      "instruction": "炒锅内留少量植物油，放入姜末、葱片、笋片、青椒片略煸。",
+      "timer_seconds": 60,
+      "tip": "煸炒出香味。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味勾芡",
+      "instruction": "加入酱油、白糖、盐、味精、鲜汤、料酒，烧沸后用水淀粉勾芡。",
+      "timer_seconds": 60,
+      "tip": "勾芡使汤汁浓稠。"
+    },
+    {
+      "step_number": 5,
+      "title": "翻炒出锅",
+      "instruction": "倒入炸过的豆腐，迅速翻炒，淋入醋、明油，出锅装盘即成。",
+      "timer_seconds": 30,
+      "tip": "快速翻炒，保持豆腐酥脆。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.6,
+    "carbs_g": 14.8,
+    "fat_g": 17.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "熟笋片",
+    "葱片、姜末",
+    "味精",
+    "鲜汤"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "recipe_273",
+  "title": "大蒜炝牛肚",
+  "description": "牛肚条配以蒜蓉、红油等调料炝制，口感脆爽筋道。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 402,
+  "appliances_needed": [
+    "炒锅",
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "牛肚",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜蓉",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒段",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理牛肚",
+      "instruction": "牛肚洗净，切条。",
+      "timer_seconds": 0,
+      "tip": "牛肚条切得粗细均匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫牛肚",
+      "instruction": "牛肚条放入沸水锅中汆烫熟，捞出沥水。",
+      "timer_seconds": 120,
+      "tip": "汆烫时间不宜过长，以免口感变老。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒料",
+      "instruction": "锅烧热下油，放干辣椒段爆一下，然后倒料酒，加酱油，依次放入红油、蒜蓉、盐。",
+      "timer_seconds": 60,
+      "tip": "爆香干辣椒时用中小火，防止炒糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "淋汁",
+      "instruction": "撒上葱花，翻炒炒匀，盛出淋在牛肚上即可。",
+      "timer_seconds": 30,
+      "tip": "将料汁均匀淋在牛肚上，拌匀食用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 37.3,
+    "carbs_g": 3.1,
+    "fat_g": 4.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蒜蓉",
+    "葱花",
+    "红油"
+  ]
+}

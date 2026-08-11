@@ -1,0 +1,127 @@
+{
+  "id": "recipe_264",
+  "title": "蒜泥白肉",
+  "description": "经典川菜，蒜香浓郁，肥而不腻。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 2717,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪五花肉",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莴笋",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜泥汁",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "浓缩鸡汁",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理五花肉",
+      "instruction": "五花肉洗净，入开水锅汆水，捞出。",
+      "timer_seconds": 120,
+      "tip": "汆水去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理莴笋",
+      "instruction": "莴笋去皮切丝，焯水后捞出。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煮肉",
+      "instruction": "锅内加水烧开，放入葱花、姜、盐、花椒和肉，煮至肉熟透后捞出，晾凉切片。",
+      "timer_seconds": 600,
+      "tip": "煮至筷子能轻松插入即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "卷制装盘",
+      "instruction": "用五花肉片将莴笋丝卷成卷，装盘。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调汁浇淋",
+      "instruction": "将蒜泥、酱汁、鸡汁、辣椒油放入碗中调成味汁，浇在盘中即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.4,
+    "carbs_g": 4.3,
+    "fat_g": 134.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蒜泥汁",
+    "浓缩鸡汁",
+    "葱花"
+  ]
+}

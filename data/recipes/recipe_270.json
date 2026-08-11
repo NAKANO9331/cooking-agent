@@ -1,0 +1,126 @@
+{
+  "id": "recipe_270",
+  "title": "椒油拌腰花",
+  "description": "腰花、木耳、莴笋搭配花椒油味汁，清爽麻香。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 604,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪腰",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莴笋",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水发木耳",
+      "amount": "25",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花椒油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡汤",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理腰花",
+      "instruction": "将猪腰除去外皮，片成两半。片去猪腰上的腰臊，在片开的面上切麦穗花刀，再将猪腰切成块。",
+      "timer_seconds": 0,
+      "tip": "腰臊一定要片干净，否则会有异味。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆腰花",
+      "instruction": "将猪腰块放入沸水锅中汆熟，捞出沥干水。",
+      "timer_seconds": 120,
+      "tip": "汆水时间不宜过长，以免口感变老。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理配菜",
+      "instruction": "木耳切成两半，莴笋切成象眼片，分别放入沸水锅中焯水，捞出。",
+      "timer_seconds": 60,
+      "tip": "焯水后立即过凉水，保持脆爽。"
+    },
+    {
+      "step_number": 4,
+      "title": "调汁",
+      "instruction": "将鸡汤、酱油、料酒、盐、味精、花椒油放入碗内，调匀成味汁。",
+      "timer_seconds": 0,
+      "tip": "味汁可提前调好，让调料充分融合。"
+    },
+    {
+      "step_number": 5,
+      "title": "拌制",
+      "instruction": "将腰花、木耳、莴笋放入碗内，倒入味汁拌匀即成。",
+      "timer_seconds": 0,
+      "tip": "拌匀后稍微腌制片刻，更入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 32.0,
+    "carbs_g": 5.6,
+    "fat_g": 11.8
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "味精",
+    "鸡汤"
+  ]
+}

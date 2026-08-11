@@ -1,0 +1,69 @@
+{
+  "id": "recipe_291",
+  "title": "凉拌桃花虾",
+  "description": "咸鲜适中，制作简单，可搭配凉粉。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 3,
+  "cook_time_minutes": 2,
+  "difficulty": "简单",
+  "calories_kcal": 287,
+  "appliances_needed": [],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "桃花虾",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小香葱",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香醋",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "准备好桃花虾（熟制的）。小香葱洗净，切小象眼段。",
+      "timer_seconds": 0,
+      "tip": "桃花虾是熟制的，可直接食用。"
+    },
+    {
+      "step_number": 2,
+      "title": "拌制",
+      "instruction": "将小香葱和桃花虾拌匀，浇上香醋，淋上香油即可。",
+      "timer_seconds": 0,
+      "tip": "如有凉粉，可加少许盐拌在一起，风味更佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.1,
+    "carbs_g": 8.3,
+    "fat_g": 3.5
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

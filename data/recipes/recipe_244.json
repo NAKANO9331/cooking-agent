@@ -1,0 +1,101 @@
+{
+  "id": "recipe_244",
+  "title": "橄榄油拌双脆",
+  "description": "清新爽脆的口感，可让疲劳一天的人顿时精神焕发。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 3,
+  "cook_time_minutes": 2,
+  "difficulty": "简单",
+  "calories_kcal": 181,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "藕",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "烤秋葵干",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红尖椒",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "橄榄油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "藕洗净，去皮，切成条，冲洗干净。红尖椒洗净，去籽，切条，用开水烫一下捞出。",
+      "timer_seconds": 0,
+      "tip": "藕条切好后冲洗可去除表面淀粉，口感更脆。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯藕条",
+      "instruction": "锅中加水烧开，放入藕条焯熟，捞出冲凉，控水。",
+      "timer_seconds": 120,
+      "tip": "焯水时间不宜过长，保持爽脆口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味",
+      "instruction": "将藕条放入盛器中，加盐、鸡精调味。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "拌匀装盘",
+      "instruction": "随后放入红尖椒条和烤秋葵干，淋橄榄油拌匀，装盘上桌即可。",
+      "timer_seconds": 0,
+      "tip": "橄榄油最后淋入，可保留其香气。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.1,
+    "carbs_g": 20.9,
+    "fat_g": 0.3
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精",
+    "橄榄油"
+  ]
+}

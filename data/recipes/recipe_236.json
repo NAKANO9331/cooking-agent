@@ -1,0 +1,100 @@
+{
+  "id": "recipe_236",
+  "title": "爽口五彩芹丝",
+  "description": "嫩绿爽脆的芹菜与多彩的食材相搭配，使成菜色彩斑斓、营养加倍。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 35,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 72,
+  "appliances_needed": [
+    "盛器"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "芹菜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "紫甘蓝",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡发木耳",
+      "instruction": "将木耳放入盛器中，放入适量的温水，泡制半小时。",
+      "timer_seconds": 1800,
+      "tip": "温水泡发木耳，口感更佳。"
+    },
+    {
+      "step_number": 2,
+      "title": "切芹菜",
+      "instruction": "将芹菜切成丝，备用。",
+      "timer_seconds": 0,
+      "tip": "只取芹菜梗，口感更脆嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "切紫甘蓝",
+      "instruction": "将紫甘蓝切成丝，备用。",
+      "timer_seconds": 0,
+      "tip": "紫甘蓝切丝后口感更佳。"
+    },
+    {
+      "step_number": 4,
+      "title": "混合食材",
+      "instruction": "将芹菜、紫甘蓝、木耳放入一个盛器中。",
+      "timer_seconds": 0,
+      "tip": "确保所有食材沥干水分。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味装盘",
+      "instruction": "放入盐、鸡精调味，搅拌均匀即可装盘。",
+      "timer_seconds": 0,
+      "tip": "现拌现食，风味更佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.0,
+    "carbs_g": 7.7,
+    "fat_g": 0.3
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精"
+  ]
+}

@@ -1,53 +1,65 @@
 {
   "id": "recipe_235",
-  "title": "炒猪肝胡萝卜玉米",
-  "description": "色彩鲜艳，营养丰富，简单快手的家常小炒。",
-  "cuisine": "家常菜",
-  "prep_time_minutes": 10,
+  "title": "凉拌芹菜叶",
+  "description": "清爽解腻，营养丰富，降压利尿。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 396,
+  "calories_kcal": 159,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
   ],
-  "servings": 2,
+  "servings": 1,
   "ingredients": [
     {
-      "name": "熟猪肝",
-      "amount": "100",
+      "name": "芹菜叶",
+      "amount": "50",
       "unit": "g",
       "category": "其他"
     },
     {
-      "name": "胡萝卜",
-      "amount": "0.5",
-      "unit": "根",
-      "category": "其他"
-    },
-    {
-      "name": "熟玉米粒",
-      "amount": "100",
-      "unit": "g",
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
       "category": "其他"
     }
   ],
   "seasonings": [
     {
-      "name": "盐",
+      "name": "姜末",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
       "amount": "5",
-      "unit": "g",
+      "unit": "ml",
       "optional": false
     },
     {
-      "name": "糖",
-      "amount": "2.5",
-      "unit": "g",
+      "name": "生抽",
+      "amount": "5",
+      "unit": "ml",
       "optional": false
     },
     {
-      "name": "食用油",
-      "amount": "10",
+      "name": "醋",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
       "unit": "ml",
       "optional": false
     }
@@ -55,43 +67,47 @@
   "steps": [
     {
       "step_number": 1,
-      "title": "准备食材",
-      "instruction": "胡萝卜去皮切半圆薄片。",
+      "title": "处理芹菜叶",
+      "instruction": "芹菜叶洗净，沥干水。",
       "timer_seconds": 0,
-      "tip": "胡萝卜尽量切薄片，比较易熟。"
+      "tip": ""
     },
     {
       "step_number": 2,
-      "title": "炒胡萝卜",
-      "instruction": "锅中加入2茶匙油，烧热后放入胡萝卜片煸炒。",
-      "timer_seconds": 120,
+      "title": "摊蛋皮",
+      "instruction": "鸡蛋磕入碗中打散，入热油锅摊成蛋皮，取出切小片。",
+      "timer_seconds": 60,
       "tip": ""
     },
     {
       "step_number": 3,
-      "title": "炒猪肝",
-      "instruction": "胡萝卜片炒软之后放入猪肝，翻炒均匀。",
-      "timer_seconds": 60,
-      "tip": "这道菜也可以用生猪肝，建议先炒猪肝。"
+      "title": "焯水芹菜叶",
+      "instruction": "芹菜叶入开水锅中焯水，捞出控干。",
+      "timer_seconds": 30,
+      "tip": ""
     },
     {
       "step_number": 4,
-      "title": "调味出锅",
-      "instruction": "加入玉米粒、盐和糖，炒匀即可。",
-      "timer_seconds": 60,
+      "title": "调味拌匀",
+      "instruction": "将芹菜叶和蛋皮同放容器中，加入姜末、蒜末、辣椒油、生抽、醋、香油拌匀，盛盘即可。",
+      "timer_seconds": 0,
       "tip": ""
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 14.8,
-    "carbs_g": 17.4,
-    "fat_g": 8.2
+    "protein_g": 7.7,
+    "carbs_g": 4.3,
+    "fat_g": 12.5
   },
   "substitutions": [],
   "tags": [
-    "家常菜",
+    "凉菜",
     "原书"
   ],
   "source": "3688道家常菜谱",
-  "verified": false
+  "verified": false,
+  "_unknown": [
+    "姜末",
+    "蒜末"
+  ]
 }

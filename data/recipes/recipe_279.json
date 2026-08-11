@@ -1,0 +1,106 @@
+{
+  "id": "recipe_279",
+  "title": "棒棒鸡",
+  "description": "鸡肉松软，味汁香辣，用木棒捶打是特色。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 576,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "嫩鸡腿肉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡脯肉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "红辣椒油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "芝麻酱",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制味汁",
+      "instruction": "将辣椒油、芝麻酱、盐、白糖、料酒放入碗中搅匀，制成味汁。",
+      "timer_seconds": 0,
+      "tip": "芝麻酱可先用少量香油或温水澥开，更易调匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮鸡肉",
+      "instruction": "将嫩鸡腿肉、鸡脯肉放入汤锅内，加入清水、料酒、盐煮约10分钟，肉熟时捞出，控水放凉。",
+      "timer_seconds": 600,
+      "tip": "煮制时间不宜过长，否则鸡肉变老。"
+    },
+    {
+      "step_number": 3,
+      "title": "捶打撕丝",
+      "instruction": "用小木棒轻捶鸡肉，使肉质疏松，将鸡肉撕成丝。",
+      "timer_seconds": 0,
+      "tip": "捶打能让鸡肉纤维松散，更容易撕成均匀的丝。"
+    },
+    {
+      "step_number": 4,
+      "title": "浇汁成菜",
+      "instruction": "将鸡丝放入盘内，将味汁浇在鸡丝上即成。",
+      "timer_seconds": 0,
+      "tip": "也可将味汁单独盛放，蘸食。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.4,
+    "carbs_g": 4.2,
+    "fat_g": 23.7
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡脯肉"
+  ]
+}

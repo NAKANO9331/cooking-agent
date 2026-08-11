@@ -1,0 +1,110 @@
+{
+  "id": "recipe_312",
+  "title": "蜜汁莲藕",
+  "description": "糯米软糯，莲藕香甜，经典甜品。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 180,
+  "difficulty": "困难",
+  "calories_kcal": 981,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "莲藕",
+      "amount": "800",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糯米",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "冰糖",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "麦芽糖",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理莲藕",
+      "instruction": "莲藕刷洗干净，在一节藕的一头切下约3厘米长的小块（留着当盖子用）。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "泡糯米",
+      "instruction": "糯米淘洗干净，稍微浸泡后沥干水。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "填糯米",
+      "instruction": "将糯米塞进莲藕孔中，用筷子压紧糯米，边填边在桌上轻敲，使米塞得紧实。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "封口",
+      "instruction": "把切下的藕块盖上，插上牙签使其牢固。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "煮藕",
+      "instruction": "将藕放进锅内，加水没过藕，大火煮滚，再转小火煮约2小时。",
+      "timer_seconds": 7200,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "加糖煮制",
+      "instruction": "加入冰糖，小火煮1小时，常翻动莲藕以免粘锅（此时若甜度不够可再加糖或麦芽糖）。",
+      "timer_seconds": 3600,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "切片食用",
+      "instruction": "煮至汤汁浓稠后关火。食用前将藕捞出，切成小片即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.8,
+    "carbs_g": 57.6,
+    "fat_g": 0.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "糯米",
+    "麦芽糖"
+  ]
+}

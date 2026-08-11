@@ -1,0 +1,104 @@
+{
+  "id": "recipe_246",
+  "title": "麻汁豆角",
+  "description": "芝麻酱细滑醇香，豆角爽脆清甜，两者一浓一淡，相得益彰。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 297,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豆角",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芝麻酱",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生酱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理豆角",
+      "instruction": "把豆角择去老根，洗净。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "调制麻汁",
+      "instruction": "蒜切成碎蓉放进碗中，加入花生酱、芝麻酱、生抽、盐、香醋搅匀。",
+      "timer_seconds": 0,
+      "tip": "芝麻酱和花生酱可先用少量温水澥开，更容易搅匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "焯豆角",
+      "instruction": "锅内加水烧开，放入豆角焯水，至其变色、稍软即熟。",
+      "timer_seconds": 300,
+      "tip": "豆角一定要焯熟，以免中毒。"
+    },
+    {
+      "step_number": 4,
+      "title": "装盘",
+      "instruction": "捞出烫好的豆角，切大段，排入盘中，备用。把搅好的调料汁浇在排好的豆角上。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.0,
+    "carbs_g": 14.6,
+    "fat_g": 7.7
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

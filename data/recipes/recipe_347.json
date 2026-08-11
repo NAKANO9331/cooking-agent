@@ -1,0 +1,142 @@
+{
+  "id": "recipe_347",
+  "title": "外婆红烧肉",
+  "description": "外婆亲传的红烧肉，加入慈姑、腐乳和番茄沙司，风味独特。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 5565,
+  "appliances_needed": [
+    "炒锅",
+    "炖锅",
+    "燃气灶"
+  ],
+  "servings": 5,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "amount": "1000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "慈姑",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "红腐乳",
+      "amount": "2",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "番茄沙司",
+      "amount": "2",
+      "unit": "茶匙",
+      "category": "其他"
+    },
+    {
+      "name": "柠檬",
+      "amount": "2",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "4",
+      "unit": "片",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "大料",
+      "amount": "3",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "1",
+      "unit": "块",
+      "optional": false
+    },
+    {
+      "name": "迷迭香",
+      "amount": "1",
+      "unit": "茶匙",
+      "optional": false
+    },
+    {
+      "name": "冰糖",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "焯水",
+      "instruction": "锅内加入清水，放入柠檬、大料、五花肉，烧至水开后去浮沫，捞出控干水分。",
+      "timer_seconds": 600,
+      "tip": "加入柠檬可以去腥增香。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备配料",
+      "instruction": "慈姑去皮，切成滚刀块。红腐乳、番茄沙司调和均匀，做成汁料后待用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒糖色",
+      "instruction": "炒锅烧热后加入色拉油、冰糖烧至化开，起青烟时放五花肉翻炒至糖色均匀。慈姑放锅内同炒至糖色均匀铲出。",
+      "timer_seconds": 300,
+      "tip": "炒糖色注意火候，避免炒糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮",
+      "instruction": "炒锅洗净后放色拉油，加香葱段、姜片，放入五花肉和慈姑。汁料内加热水，放锅中烧开转小火炖制1小时即可。",
+      "timer_seconds": 3600,
+      "tip": "小火慢炖，肉质软糯。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 19.5,
+    "carbs_g": 10.0,
+    "fat_g": 107.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "慈姑",
+    "红腐乳",
+    "番茄沙司",
+    "柠檬",
+    "大料",
+    "迷迭香"
+  ]
+}

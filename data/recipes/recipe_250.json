@@ -1,0 +1,122 @@
+{
+  "id": "recipe_250",
+  "title": "剁椒手撕蒜薹",
+  "description": "手撕蒜薹搭配剁椒和煮花生，口感爽脆，香辣开胃。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 1595,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "蒜薹",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "剁辣椒",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "大料",
+      "amount": "2",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "1",
+      "unit": "块",
+      "optional": false
+    },
+    {
+      "name": "小茴香",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "自制葱油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮花生",
+      "instruction": "将花生与大料、桂皮、小茴香、盐一同放入锅中，加水煮熟后浸泡入味。",
+      "timer_seconds": 600,
+      "tip": "浸泡时间越长越入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯蒜薹",
+      "instruction": "锅内加水烧开，将蒜薹放入水中焯过。",
+      "timer_seconds": 60,
+      "tip": "焯水时间不宜过长，保持脆嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理蒜薹",
+      "instruction": "用刀将煮好的蒜薹根端轻轻切开一小部分，然后用手顺着破裂方向轻轻撕开，尽量不使其断开。",
+      "timer_seconds": 0,
+      "tip": "撕开时动作要轻，保持蒜薹完整。"
+    },
+    {
+      "step_number": 4,
+      "title": "装盘",
+      "instruction": "将撕好的蒜薹放入盛器中码放整齐。",
+      "timer_seconds": 0,
+      "tip": null
+    },
+    {
+      "step_number": 5,
+      "title": "调味拌匀",
+      "instruction": "将剁椒、葱油、煮花生与蒜薹一起调拌均匀即可。",
+      "timer_seconds": 0,
+      "tip": null
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 33.5,
+    "carbs_g": 47.2,
+    "fat_g": 55.5
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "剁辣椒",
+    "大料",
+    "小茴香",
+    "自制葱油"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "recipe_287",
+  "title": "粉皮松花蛋",
+  "description": "爽滑粉皮搭配松花蛋，淋上麻辣味汁，口感丰富，风味独特。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 151,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "松花蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "粉皮",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香辣酱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香菜段",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "粉皮用温开水洗一下，切成1厘米宽的长条。松花蛋剥去外壳，洗净后剖成瓣。",
+      "timer_seconds": 0,
+      "tip": "粉皮用温水洗可去除表面粘液，口感更爽滑。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制味汁",
+      "instruction": "用盐、酱油、醋、香辣酱、葱花、辣椒油、花椒粉、香油调匀，制成麻辣味汁。",
+      "timer_seconds": 0,
+      "tip": "麻辣味汁可根据个人口味调整辣椒油和花椒粉的用量。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌菜装盘",
+      "instruction": "将粉皮、松花蛋拌匀后装盘，淋上麻辣味汁，撒上香菜段即成。",
+      "timer_seconds": 0,
+      "tip": "食用松花蛋可配姜末和醋解毒。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.5,
+    "carbs_g": 1.6,
+    "fat_g": 7.6
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "松花蛋",
+    "粉皮",
+    "香辣酱",
+    "葱花"
+  ]
+}

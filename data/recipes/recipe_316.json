@@ -1,0 +1,126 @@
+{
+  "id": "recipe_316",
+  "title": "竹香鲜蘑",
+  "description": "腐竹搭配鲜平菇，口感丰富，营养均衡。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 3,
+  "difficulty": "简单",
+  "calories_kcal": 885,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜平菇",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腐竹",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡发腐竹",
+      "instruction": "腐竹用温水发制3小时，用清水洗净，改刀切成段。",
+      "timer_seconds": 10800,
+      "tip": "夏天用凉水，冬天用温水，这样泡好的腐竹才整洁美观。如用热水来泡，则腐竹易碎。一般泡3～5小时即可。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理平菇",
+      "instruction": "鲜平菇洗净，撕成条。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "焯水",
+      "instruction": "炒锅上火，倒入清水烧沸，放入平菇条焯水，捞出用清水冲凉，挤净水，备用。",
+      "timer_seconds": 60,
+      "tip": "焯水后挤干水分，可以去除平菇的土腥味。"
+    },
+    {
+      "step_number": 4,
+      "title": "爆香",
+      "instruction": "净锅上火，倒入色拉油烧热，下入葱、姜爆香，放入平菇条、腐竹。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调味出锅",
+      "instruction": "调入盐、酱油、味精炒熟，淋香油，装盘即可。",
+      "timer_seconds": 0,
+      "tip": "腐竹可以久存，但应放在干燥通风之处。腐竹可搭配各种荤素原材料，热炒、凉拌、做汤均可，应用广泛。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 33.9,
+    "carbs_g": 18.1,
+    "fat_g": 26.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鲜平菇",
+    "味精"
+  ]
+}

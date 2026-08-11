@@ -1,0 +1,134 @@
+{
+  "id": "recipe_255",
+  "title": "日式土豆沙拉",
+  "description": "绵软土豆泥搭配火腿蔬菜，清爽可口的日式经典沙拉。",
+  "cuisine": "日式",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 865,
+  "appliances_needed": [
+    "微波炉",
+    "煮锅",
+    "炒锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "三明治火腿",
+      "amount": "120",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "沙拉酱",
+      "amount": "5",
+      "unit": "大匙",
+      "optional": false
+    },
+    {
+      "name": "青芥辣",
+      "amount": "5",
+      "unit": "厘米",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "胡萝卜、黄瓜均洗净去皮，切小薄片。火腿切丁。土豆去皮，洗净，切块。",
+      "timer_seconds": 0,
+      "tip": "土豆切块大小均匀，方便蒸熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "加热土豆",
+      "instruction": "将土豆块放入微波容器内，加盖，高火加热5分钟，取出放凉。",
+      "timer_seconds": 300,
+      "tip": "若没有微波炉，可将土豆上蒸锅蒸熟，效果差不多。"
+    },
+    {
+      "step_number": 3,
+      "title": "制作土豆泥",
+      "instruction": "将蒸好的土豆块放入保鲜袋内，用擀面杖擀成泥。",
+      "timer_seconds": 0,
+      "tip": "制熟的土豆放入保鲜袋中，再用擀面杖擀成泥，既可以使土豆泥细腻，又不会弄得到处都是。"
+    },
+    {
+      "step_number": 4,
+      "title": "焯熟胡萝卜",
+      "instruction": "锅中加水烧开，入胡萝卜片焯熟，捞出沥干。",
+      "timer_seconds": 60,
+      "tip": "胡萝卜焯水时间不宜过长，保持脆感。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮鸡蛋",
+      "instruction": "鸡蛋凉水下锅，煮熟，捞出，去壳，切成细末。",
+      "timer_seconds": 480,
+      "tip": "鸡蛋煮熟后立即用冷水冲一下，更容易剥壳。"
+    },
+    {
+      "step_number": 6,
+      "title": "混合调味",
+      "instruction": "将处理好的所有原料放入碗内，加入沙拉酱、青芥辣、盐。",
+      "timer_seconds": 0,
+      "tip": "青芥辣用量可根据个人口味调整。"
+    },
+    {
+      "step_number": 7,
+      "title": "冷藏入味",
+      "instruction": "搅拌均匀，加盖，放入冰箱冷藏2小时后食用，味道更佳。",
+      "timer_seconds": 7200,
+      "tip": "冷藏后口感更佳，风味更融合。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.3,
+    "carbs_g": 35.6,
+    "fat_g": 22.9
+  },
+  "substitutions": [],
+  "tags": [
+    "日式",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "青芥辣"
+  ]
+}

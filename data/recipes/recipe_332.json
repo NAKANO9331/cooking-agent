@@ -1,0 +1,106 @@
+{
+  "id": "recipe_332",
+  "title": "大葱烧煎豆腐",
+  "description": "豆腐煎至金黄，与大葱同烧，葱香浓郁，热辣滚烫。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 356,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将豆腐切成薄片。将大葱切段，再切成粗条。将木耳撕成小朵。",
+      "timer_seconds": 0,
+      "tip": "豆腐切薄片更易入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎豆腐",
+      "instruction": "锅中放入花生油，放入豆腐，煎至豆腐呈金黄色。",
+      "timer_seconds": 180,
+      "tip": "煎至两面金黄。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香葱条",
+      "instruction": "锅中留有少许花生油，放入葱条爆香。",
+      "timer_seconds": 30,
+      "tip": "葱条爆香后味道更浓郁。"
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒调味",
+      "instruction": "放入煎豆腐煸炒，再倒入生抽调色。加入少量的水，进行煸炒。放入盐、鸡精调味，炒至原料熟透，出锅即可。",
+      "timer_seconds": 120,
+      "tip": "加水煸炒使豆腐更入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.6,
+    "carbs_g": 8.4,
+    "fat_g": 13.0
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精"
+  ]
+}

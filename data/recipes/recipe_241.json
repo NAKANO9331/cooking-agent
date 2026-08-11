@@ -1,0 +1,107 @@
+{
+  "id": "recipe_241",
+  "title": "农家拌三鲜",
+  "description": "芸豆、茄子、土豆蒸熟后淋上蒜泥，原汁原味，清爽可口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 194,
+  "appliances_needed": [
+    "蒸锅",
+    "盛器"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "芸豆",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "茄子",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "土豆",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜泥",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将芸豆去除老筋，洗净，备用。将土豆去皮，洗净，切成粗条。将茄子洗净，切成茄条，备用。",
+      "timer_seconds": 0,
+      "tip": "芸豆去筋，口感更佳。"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸制食材",
+      "instruction": "将茄子、芸豆、土豆放入锅中蒸熟。",
+      "timer_seconds": 900,
+      "tip": "蒸至食材软烂。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制蒜泥",
+      "instruction": "将蒜泥放入盛器中，放入盐、鸡精、生抽调味调色，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "蒜泥调味，充分搅拌。"
+    },
+    {
+      "step_number": 4,
+      "title": "装盘",
+      "instruction": "将蒸熟的芸豆、土豆、茄子放入盘中，淋上调好的蒜泥，即可上桌。",
+      "timer_seconds": 0,
+      "tip": "要等食材晾凉之后再淋蒜泥，并且要现淋、现拌、现食。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.8,
+    "carbs_g": 20.6,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蒜泥",
+    "鸡精"
+  ]
+}

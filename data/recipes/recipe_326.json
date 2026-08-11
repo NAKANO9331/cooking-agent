@@ -1,0 +1,121 @@
+{
+  "id": "recipe_326",
+  "title": "干煸土豆条",
+  "description": "外酥里嫩，香辣过瘾。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 534,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "辣椒面",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切土豆",
+      "instruction": "将土豆洗净，去皮，切条，备用。",
+      "timer_seconds": 0,
+      "tip": "土豆切条时，应尽量切得均匀，这样可使成菜更美观。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸土豆",
+      "instruction": "锅中放入花生油，烧至六成热，放入土豆条，炸至金黄色。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "准备配料",
+      "instruction": "干辣椒洗净，切段；香菜洗净，切段，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "爆香",
+      "instruction": "锅中放入适量花生油，放入葱花、干辣椒段爆香。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "煸炒调味",
+      "instruction": "放入炸好的土豆条进行煸炒。放入盐、鸡精、辣椒面调味调色，加入香菜段，翻炒成熟，出锅即可上桌。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.9,
+    "carbs_g": 28.7,
+    "fat_g": 15.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱花",
+    "鸡精",
+    "辣椒面"
+  ]
+}

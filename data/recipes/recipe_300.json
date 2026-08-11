@@ -1,0 +1,136 @@
+{
+  "id": "recipe_300",
+  "title": "葱拌八带",
+  "description": "鲜嫩爽脆的葱拌八带，酸香开胃，是经典下酒菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 42,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "八带",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜片",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜丝和葱片",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味极鲜",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理八带",
+      "instruction": "八带清洗干净。锅入水烧至八九成热，倒入1勺料酒和葱姜片，放入八带，倒入1/2小勺醋，烧开。",
+      "timer_seconds": 0,
+      "tip": "加醋可以使八带更脆爽。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫八带",
+      "instruction": "汆至变色、八带腿打卷、头部变硬，捞出，投入凉开水中过凉。",
+      "timer_seconds": 60,
+      "tip": "汆八带时间不要过长，根据大小适当调节。"
+    },
+    {
+      "step_number": 3,
+      "title": "改刀",
+      "instruction": "将八带改刀、去口器，小八带可以不必切。",
+      "timer_seconds": 0,
+      "tip": "口器汆熟后取出更方便。"
+    },
+    {
+      "step_number": 4,
+      "title": "准备配料",
+      "instruction": "姜丝切好，小葱切小象眼段。",
+      "timer_seconds": 0,
+      "tip": "葱段大小适中，便于入味。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "加入味极鲜、香醋、鸡精、香油。",
+      "timer_seconds": 0,
+      "tip": "根据个人口味调整醋的用量。"
+    },
+    {
+      "step_number": 6,
+      "title": "装盘",
+      "instruction": "拌匀，装入容器即可。",
+      "timer_seconds": 0,
+      "tip": "拌匀后稍微腌制片刻更入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.2,
+    "carbs_g": 0.5,
+    "fat_g": 1.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "八带",
+    "葱姜片",
+    "姜丝和葱片",
+    "味极鲜",
+    "鸡精"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "recipe_341",
+  "title": "酥炸里脊排",
+  "description": "色泽金黄，皮酥肉嫩，是一道绝妙的下酒菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 4884,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "里脊肉",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "面包糠",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切肉腌制",
+      "instruction": "将里脊肉切成正方形，再切成薄片。将正方形的里脊放入盛器中，放入盐腌制入味，备用。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "裹淀粉",
+      "instruction": "把肉放在淀粉里涂抹均匀。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "裹蛋液",
+      "instruction": "鸡蛋磕入盛器中打散，放入鸡精搅匀，把里脊肉放进沾匀。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "裹面包糠",
+      "instruction": "将面包糠撒在里脊肉上面。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炸制",
+      "instruction": "锅中放入花生油，把里脊肉放进去炸至外表呈金黄色、内部熟透即可。",
+      "timer_seconds": 240,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "切块装盘",
+      "instruction": "捞出里脊排放凉，切成块。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.7,
+    "carbs_g": 15.8,
+    "fat_g": 170.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "里脊肉",
+    "面包糠",
+    "鸡精"
+  ]
+}

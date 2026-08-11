@@ -1,0 +1,107 @@
+{
+  "id": "recipe_329",
+  "title": "客家酿豆腐",
+  "description": "嫩豆腐酿入肉馅，清蒸而成，口感鲜嫩，造型美观。",
+  "cuisine": "客家菜",
+  "prep_time_minutes": 7,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 127,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "嫩豆腐",
+      "amount": "1",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "里脊肉",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小香葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "1",
+      "unit": "片",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "牛肉粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "豆腐对角切开成四块三角形，肉切碎，姜葱切末。将适量牛肉粉放入肉馅中。",
+      "timer_seconds": 0,
+      "tip": "牛肉粉可用鸡精代替。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制肉馅",
+      "instruction": "加入一大勺酱油，放入葱姜末，顺着一个方向将肉馅搅拌均匀，备用。",
+      "timer_seconds": 0,
+      "tip": "顺着一个方向搅拌可使肉馅上劲。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理豆腐",
+      "instruction": "用筷子等工具将豆腐中心位置掏出一个小孔。",
+      "timer_seconds": 0,
+      "tip": "掏孔时注意不要弄破豆腐。"
+    },
+    {
+      "step_number": 4,
+      "title": "酿入肉馅",
+      "instruction": "将调好的肉馅酿入小孔中。",
+      "timer_seconds": 0,
+      "tip": "肉馅不要酿得过满，否则蒸制过程中会影响豆腐的造型。"
+    },
+    {
+      "step_number": 5,
+      "title": "蒸制",
+      "instruction": "蒸锅上汽后放入酿好的豆腐，蒸8分钟即可。",
+      "timer_seconds": 480,
+      "tip": "蒸制时间不宜过长，以免豆腐变老。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.7,
+    "carbs_g": 5.8,
+    "fat_g": 2.0
+  },
+  "substitutions": [],
+  "tags": [
+    "客家菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "里脊肉"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "recipe_295",
+  "title": "毛蛤蜊拌菠菜",
+  "description": "毛蛤蜊鲜美，菠菜爽脆，蒜香提味。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 488,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "毛蛤蜊",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菠菜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "5",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "味极鲜",
+      "amount": "45",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理毛蛤蜊",
+      "instruction": "毛蛤蜊用小刷子沿着壳的纹路清洗干净。",
+      "timer_seconds": 0,
+      "tip": "仔细刷洗壳纹，去除泥沙。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮毛蛤蜊",
+      "instruction": "水烧开，放入蛤蜊煮2~3分钟至开口，捞出。",
+      "timer_seconds": 180,
+      "tip": "汆水时间要短，否则肉会变皮。"
+    },
+    {
+      "step_number": 3,
+      "title": "取肉",
+      "instruction": "毛蛤蜊取净肉。",
+      "timer_seconds": 0,
+      "tip": "蛤蜊肉也可以用澄清的蛤蜊原汤清洗几遍。"
+    },
+    {
+      "step_number": 4,
+      "title": "处理菠菜",
+      "instruction": "菠菜焯水，3~5秒钟后捞出，入凉开水过凉。",
+      "timer_seconds": 5,
+      "tip": "焯水时间要短，投入凉开水可以保证脆爽口感。"
+    },
+    {
+      "step_number": 5,
+      "title": "切配",
+      "instruction": "菠菜沥水切4厘米长的段，大蒜切末，放入蛤蜊肉。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "拌制",
+      "instruction": "加味极鲜、香醋、香油、鸡精和糖拌匀即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 30.0,
+    "carbs_g": 18.9,
+    "fat_g": 5.8
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "味极鲜",
+    "鸡精"
+  ]
+}

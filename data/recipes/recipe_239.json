@@ -1,0 +1,124 @@
+{
+  "id": "recipe_239",
+  "title": "川辣黄瓜",
+  "description": "麻辣鲜香，爽脆可口，是一道经典的川味凉菜。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 536,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "黄瓜",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒段",
+      "amount": "45",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花椒",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "7",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "黄瓜洗净，切成条，削去瓤。干辣椒切成段，备用。",
+      "timer_seconds": 0,
+      "tip": "削去瓤，口感更脆。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制味汁",
+      "instruction": "碗内放盐、白糖、醋和少许清汤，对成味汁。",
+      "timer_seconds": 0,
+      "tip": "味汁要调匀，糖完全溶解。"
+    },
+    {
+      "step_number": 3,
+      "title": "炸花椒",
+      "instruction": "炒锅加油烧热，放入花椒炸香后捞出。",
+      "timer_seconds": 30,
+      "tip": "小火炸香，避免炸糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "炸辣椒",
+      "instruction": "再放入干辣椒，炸至呈棕红色。",
+      "timer_seconds": 30,
+      "tip": "注意火候，避免炸糊。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒黄瓜",
+      "instruction": "将锅离火，再放入黄瓜条翻炒均匀，加入香油后调拌均匀。",
+      "timer_seconds": 60,
+      "tip": "离火翻炒，保持黄瓜脆爽。"
+    },
+    {
+      "step_number": 6,
+      "title": "装盘调味",
+      "instruction": "起锅装盘，晾凉后浇上调好的味汁即可。",
+      "timer_seconds": 0,
+      "tip": "晾凉后浇汁，风味更佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.5,
+    "carbs_g": 21.2,
+    "fat_g": 20.6
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

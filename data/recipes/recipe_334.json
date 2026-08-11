@@ -1,0 +1,100 @@
+{
+  "id": "recipe_334",
+  "title": "青蒜鸡蛋干",
+  "description": "鸡蛋干煎至金黄，与青蒜、青椒同炒，简单快手。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 73,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋干",
+      "amount": "1",
+      "unit": "袋",
+      "category": "其他"
+    },
+    {
+      "name": "青蒜苗",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "蒜子",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "鲜红辣椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切配食材",
+      "instruction": "长方形鸡蛋干对切开，再斜线切开成三角形。将三角形部分再分切成3~4份，待用。青蒜苗洗净后切成寸段。青椒去籽，切成方块。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋干切三角形更美观。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎鸡蛋干",
+      "instruction": "炒锅烧热后加入少许油，放入鸡蛋干、蒜子煎至金黄。",
+      "timer_seconds": 120,
+      "tip": "煎至两面金黄。"
+    },
+    {
+      "step_number": 3,
+      "title": "合炒调味",
+      "instruction": "青椒、蒜苗、鲜红辣椒与煎好的鸡蛋干同炒，加入酱油、盐调味即可。",
+      "timer_seconds": 60,
+      "tip": "快速翻炒，保持蔬菜脆嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.3,
+    "carbs_g": 8.4,
+    "fat_g": 0.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蒜子",
+    "鲜红辣椒"
+  ]
+}

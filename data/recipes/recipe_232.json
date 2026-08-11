@@ -1,12 +1,12 @@
 {
   "id": "recipe_232",
-  "title": "羊肉拌香菜",
-  "description": "羊肉与香菜的经典搭配，清爽不腻，简单快手。",
-  "cuisine": "家常菜",
-  "prep_time_minutes": 10,
-  "cook_time_minutes": 10,
+  "title": "炝拌生菜",
+  "description": "蒜香浓郁，微辣爽口，简单快手。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 789,
+  "calories_kcal": 307,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -14,77 +14,106 @@
   "servings": 2,
   "ingredients": [
     {
-      "name": "羊肉",
-      "amount": "300",
-      "unit": "g",
+      "name": "生菜",
+      "amount": "2",
+      "unit": "棵",
       "category": "其他"
     },
     {
-      "name": "香菜",
-      "amount": "100",
-      "unit": "g",
+      "name": "独蒜",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "红干椒",
+      "amount": "4",
+      "unit": "个",
       "category": "其他"
     }
   ],
   "seasonings": [
     {
-      "name": "醋",
+      "name": "植物油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "酱油",
       "amount": "15",
       "unit": "ml",
       "optional": false
     },
     {
-      "name": "白胡椒粉",
-      "amount": "2",
-      "unit": "g",
+      "name": "白醋",
+      "amount": "15",
+      "unit": "ml",
       "optional": false
     },
     {
-      "name": "香油",
+      "name": "生抽",
       "amount": "5",
       "unit": "ml",
       "optional": false
     },
     {
-      "name": "辣椒油",
-      "amount": "10",
-      "unit": "ml",
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
       "optional": false
     }
   ],
   "steps": [
     {
       "step_number": 1,
-      "title": "处理羊肉",
-      "instruction": "羊肉洗净，放入锅中，加入足量水，上火烧开，撇净浮沫，捞出洗净。",
-      "timer_seconds": 600,
-      "tip": "撇净浮沫可使汤清肉净，去除腥味。"
+      "title": "准备配料",
+      "instruction": "将蒜切碎，制成蒜蓉。红干椒切段，备用。",
+      "timer_seconds": 0,
+      "tip": ""
     },
     {
       "step_number": 2,
-      "title": "切肉备菜",
-      "instruction": "将煮熟的羊肉切成片；香菜择洗干净，取梗切成段，备用。",
+      "title": "调制味汁",
+      "instruction": "蒜蓉放入碗中，加酱油、生抽、白醋、白糖、盐调成味汁。",
       "timer_seconds": 0,
-      "tip": "香菜梗比叶更脆，口感更好。"
+      "tip": ""
     },
     {
       "step_number": 3,
-      "title": "拌制装盘",
-      "instruction": "将熟羊肉片、香菜段倒入盛器内，调入醋、白胡椒粉、香油、辣椒油，充分拌匀，装盘即可。",
+      "title": "制作辣椒油",
+      "instruction": "炒锅加油烧热，放入红干椒炒香，将辣椒油倒入味汁碗中。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "拌菜",
+      "instruction": "生菜洗净，撕成小块，沥干水，放入盛器中，淋入味汁拌匀，装盘即可。",
       "timer_seconds": 0,
-      "tip": "根据个人口味调整辣椒油用量。"
+      "tip": ""
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 29.9,
-    "carbs_g": 4.2,
-    "fat_g": 28.8
+    "protein_g": 0.7,
+    "carbs_g": 3.9,
+    "fat_g": 15.0
   },
   "substitutions": [],
   "tags": [
-    "家常菜",
+    "凉菜",
     "原书"
   ],
   "source": "3688道家常菜谱",
-  "verified": false
+  "verified": false,
+  "_unknown": [
+    "独蒜",
+    "红干椒"
+  ]
 }

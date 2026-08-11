@@ -1,0 +1,88 @@
+{
+  "id": "recipe_288",
+  "title": "手撕虾仁鲜笋",
+  "description": "春季时令菜，鲜笋脆嫩，虾仁鲜美，花椒油炝香，清爽可口。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 119,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜笋",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾仁",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花椒",
+      "amount": "10",
+      "unit": "粒",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理虾仁",
+      "instruction": "鲜虾去皮，入水汆熟后晾凉。",
+      "timer_seconds": 60,
+      "tip": "虾仁汆熟即可，保持鲜嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理鲜笋",
+      "instruction": "鲜笋洗净去皮，切成大小合适的条块。锅中烧好开水后加盐煮开，放入鲜笋块煮开，以去除其青涩味。",
+      "timer_seconds": 180,
+      "tip": "煮笋可去除涩味，时间不宜过长。"
+    },
+    {
+      "step_number": 3,
+      "title": "撕虾仁",
+      "instruction": "煮好的虾仁用手撕开成小块。",
+      "timer_seconds": 0,
+      "tip": "手撕比刀切更能保持虾仁的口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "炝油装盘",
+      "instruction": "把烧热的花椒油炝于鲜笋虾仁上即可。",
+      "timer_seconds": 0,
+      "tip": "花椒油要烧热后炝入，才能激发出香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 9.7,
+    "carbs_g": 4.8,
+    "fat_g": 0.8
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鲜笋"
+  ]
+}

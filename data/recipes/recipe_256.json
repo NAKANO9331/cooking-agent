@@ -1,0 +1,102 @@
+{
+  "id": "recipe_256",
+  "title": "蜜糖紫薯百合",
+  "description": "紫薯与百合的艳丽搭配，淋上桂花蜜，清甜软糯，赏心悦目。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 194,
+  "appliances_needed": [
+    "煮锅",
+    "炒锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "紫薯",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "鲜百合",
+      "amount": "1",
+      "unit": "袋",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "桂花蜜",
+      "amount": "4",
+      "unit": "茶匙",
+      "optional": false
+    },
+    {
+      "name": "干桂花",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "冰糖",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮紫薯",
+      "instruction": "紫薯去皮，切成宽条后放入冷水中煮开，大约10分钟后用筷子轻触至可变软即可。",
+      "timer_seconds": 600,
+      "tip": "煮至筷子能轻松插入即可，不要煮过头。"
+    },
+    {
+      "step_number": 2,
+      "title": "冷却紫薯",
+      "instruction": "煮好的紫薯迅速放入冷水中冷却，不要使其变软。",
+      "timer_seconds": 60,
+      "tip": "迅速冷却可以保持紫薯的完整形状。"
+    },
+    {
+      "step_number": 3,
+      "title": "焯烫百合",
+      "instruction": "鲜百合放入开水中焯烫1分钟，使其颜色变雪白即可捞出。",
+      "timer_seconds": 60,
+      "tip": "焯烫时间不宜过长，以免百合变软烂。"
+    },
+    {
+      "step_number": 4,
+      "title": "熬制糖浆",
+      "instruction": "桂花蜜加入干桂花及冰糖熬煮至糖汁黏稠。",
+      "timer_seconds": 180,
+      "tip": "小火慢熬，不断搅拌，防止粘锅。"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘",
+      "instruction": "将紫薯条层叠摆放成井字形，放入百合，浇入桂花糖浆即可。",
+      "timer_seconds": 0,
+      "tip": "摆盘可以发挥创意，让菜品更美观。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.1,
+    "carbs_g": 22.9,
+    "fat_g": 0.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "桂花蜜",
+    "干桂花"
+  ]
+}

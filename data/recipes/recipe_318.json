@@ -1,0 +1,127 @@
+{
+  "id": "recipe_318",
+  "title": "家味地三鲜",
+  "description": "茄子、土豆、四季豆的经典组合，咸鲜下饭。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 501,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "圆茄子",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "四季豆",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "土豆",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "冰糖",
+      "amount": "10",
+      "unit": "粒",
+      "optional": false
+    },
+    {
+      "name": "大料",
+      "amount": "1",
+      "unit": "颗",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "圆茄子去皮，切成厚片。四季豆掰成寸段。土豆切成与四季豆同宽的长条。",
+      "timer_seconds": 0,
+      "tip": "茄子去皮后口感更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎茄子",
+      "instruction": "圆茄子切成厚片，放入加了色拉油的炒锅内煎制。",
+      "timer_seconds": 120,
+      "tip": "煎茄子时用中火，煎至两面金黄。"
+    },
+    {
+      "step_number": 3,
+      "title": "盛出茄子",
+      "instruction": "茄子煎至软烂后铲出控油。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒土豆四季豆",
+      "instruction": "土豆条及四季豆一起放入锅中煸炒至成熟。",
+      "timer_seconds": 180,
+      "tip": "四季豆一定要炒熟，否则可能引起中毒。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒糖色",
+      "instruction": "炒锅内加入少量色拉油及冰糖、大料。冰糖化开时放入煎好的茄子，炒匀糖色后加入蚝油。",
+      "timer_seconds": 60,
+      "tip": "炒糖色时要用小火，避免炒糊。"
+    },
+    {
+      "step_number": 6,
+      "title": "合炒出锅",
+      "instruction": "四季豆与土豆同时加入锅中，与茄子一起翻炒收匀汤汁，撒上蒜末即可出锅。",
+      "timer_seconds": 60,
+      "tip": "最后撒蒜末可以增加香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.6,
+    "carbs_g": 25.3,
+    "fat_g": 15.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "大料",
+    "蒜末"
+  ]
+}

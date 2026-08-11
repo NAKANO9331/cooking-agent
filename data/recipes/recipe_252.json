@@ -1,0 +1,104 @@
+{
+  "id": "recipe_252",
+  "title": "紫米山药",
+  "description": "紫米与山药泥的搭配，口感软糯，香甜可口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 257,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶",
+    "方形饼干模具"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "山药",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "紫米",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糯米",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白糖",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "炼乳",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浸泡米",
+      "instruction": "紫米与糯米混合后用水浸泡大约2小时。",
+      "timer_seconds": 7200,
+      "tip": "浸泡后更容易蒸熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸制",
+      "instruction": "山药去皮，与紫米、糯米放入蒸锅中，蒸约30分钟。",
+      "timer_seconds": 1800,
+      "tip": "山药和米可以一起蒸。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味紫米饭",
+      "instruction": "蒸好的紫米饭内加入白糖后调拌均匀。",
+      "timer_seconds": 0,
+      "tip": null
+    },
+    {
+      "step_number": 4,
+      "title": "制作山药泥",
+      "instruction": "蒸熟的山药碾成山药泥，加入炼乳调拌均匀。",
+      "timer_seconds": 0,
+      "tip": "山药泥要细腻。"
+    },
+    {
+      "step_number": 5,
+      "title": "装模成型",
+      "instruction": "紫米饭放入模具最下面，山药泥置于紫米饭上面，将模具周围多余部分磨平整理干净，并轻轻退下模具，装入盘中即可。",
+      "timer_seconds": 0,
+      "tip": "脱模时动作要轻，保持形状完整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 31.2,
+    "fat_g": 0.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "紫米",
+    "糯米",
+    "炼乳"
+  ]
+}

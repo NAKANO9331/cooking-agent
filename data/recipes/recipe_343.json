@@ -1,0 +1,126 @@
+{
+  "id": "recipe_343",
+  "title": "湖南辣椒小炒肉",
+  "description": "香辣爽口、肉香浓郁，是湖南省传统名菜。",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 785,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青杭椒",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红杭椒",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜薹",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "老干妈风味豆豉",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切配食材",
+      "instruction": "五花肉切片；蒜薹洗净，切段。青杭椒、红杭椒斜切段，大蒜切片。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒五花肉",
+      "instruction": "起锅烧热花生油，煸熟五花肉。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒蒜片",
+      "instruction": "加蒜片略炒。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒配料",
+      "instruction": "放入青红杭椒、蒜薹煸炒。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调味出锅",
+      "instruction": "加入老干妈豆豉、蚝油、老抽调味炒熟即可。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.3,
+    "carbs_g": 15.2,
+    "fat_g": 33.4
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "青杭椒",
+    "红杭椒"
+  ]
+}

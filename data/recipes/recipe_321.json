@@ -1,0 +1,133 @@
+{
+  "id": "recipe_321",
+  "title": "松仁玉米",
+  "description": "以清香的松仁与甜脆的玉米为主料，嚼起来满口生香。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 816,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "玉米粒",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "松仁",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青豆",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "胡萝卜切粒。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "把玉米粒、青豆、胡萝卜焯水，备用。",
+      "timer_seconds": 60,
+      "tip": "焯水可保持蔬菜色泽和口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "炸松仁",
+      "instruction": "把松仁炸熟，备用。",
+      "timer_seconds": 120,
+      "tip": "小火炸至微黄即可，防止炸糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒制",
+      "instruction": "锅内放入植物油，把过好水的玉米、青豆、胡萝卜放入，加调料调味。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "勾芡装盘",
+      "instruction": "用水淀粉勾芡，装盘撒上松仁即可。",
+      "timer_seconds": 30,
+      "tip": "勾芡后快速翻炒均匀，使汤汁包裹食材。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.7,
+    "carbs_g": 32.6,
+    "fat_g": 6.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "松仁",
+    "味精",
+    "鸡粉"
+  ]
+}

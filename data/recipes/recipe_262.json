@@ -1,0 +1,126 @@
+{
+  "id": "recipe_262",
+  "title": "香拌里脊丝",
+  "description": "滑嫩里脊丝搭配香菜，清爽不腻，适合凉食。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 769,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪里脊肉",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "2",
+      "unit": "滴",
+      "optional": false
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱丝",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切肉上浆",
+      "instruction": "里脊肉顶刀切成细丝，用盐、湿淀粉抓匀，封油静置20分钟。",
+      "timer_seconds": 1200,
+      "tip": "上浆封油可使肉丝更滑嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "滑炒肉丝",
+      "instruction": "炒锅烧热倒油，油温七成热时下里脊丝快速滑炒至变色，铲出。",
+      "timer_seconds": 120,
+      "tip": "锅要烧热再倒油，避免粘锅。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香调味",
+      "instruction": "炒锅洗净烧热，加少量油，用蒜末爆香，加入里脊丝、蚝油、老抽炒匀。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "装盘",
+      "instruction": "出锅后加入葱丝、香菜，炝入辣椒油即可。",
+      "timer_seconds": 0,
+      "tip": "此菜晾凉食用效果更佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 27.1,
+    "carbs_g": 13.1,
+    "fat_g": 25.1
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蒜末",
+    "干红辣椒",
+    "葱丝"
+  ]
+}

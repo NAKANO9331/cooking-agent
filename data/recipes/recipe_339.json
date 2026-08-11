@@ -1,0 +1,153 @@
+{
+  "id": "recipe_339",
+  "title": "川味水煮肉片",
+  "description": "麻辣鲜香，肉片滑嫩，配菜爽脆，是经典的川味下饭菜。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1213,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "汤锅"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "猪里脊",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "郫县豆瓣酱",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟芝麻",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "圆白菜",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "3",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将花椒焙香，研成花椒面。将白芝麻炒熟。圆白菜手撕成块。将猪里脊切成约5毫米厚的片，加入盐。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "腌制肉片",
+      "instruction": "将湿淀粉倒入腌好的猪里脊肉片内，抓匀。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒制底料",
+      "instruction": "将郫县豆瓣酱剁碎。炒锅烧热后加入色拉油、葱花、干红辣椒和花椒10粒，爆香，放入剁好的郫县豆瓣酱，煸出红油，加清水。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒制垫菜",
+      "instruction": "圆白菜与干红辣椒炒熟，出锅垫入盘底。",
+      "timer_seconds": 120,
+      "tip": "垫菜使用的圆白菜也可用生菜、油麦菜等其他绿叶蔬菜代替。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮肉片",
+      "instruction": "炒锅中水开后将肉片分次放入并拨散。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "装盘淋油",
+      "instruction": "煮至变色成熟后捞出置于炒好的圆白菜上，浇上部分汤汁，撒上花椒面、蒜末、熟芝麻，最后炝入辣椒油即可。",
+      "timer_seconds": 60,
+      "tip": "最后淋入成菜的汤汁只要没过肉片就好，不用太多。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 32.3,
+    "carbs_g": 15.7,
+    "fat_g": 24.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "干红辣椒",
+    "蒜末",
+    "葱花"
+  ]
+}

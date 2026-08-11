@@ -1,0 +1,125 @@
+{
+  "id": "recipe_286",
+  "title": "皮蛋豆腐",
+  "description": "嫩滑豆腐搭配皮蛋，淋上咸鲜味汁，简单清爽，是常见家常凉菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 527,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "皮蛋",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "嫩豆腐（内酯豆腐）",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青尖椒",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红尖椒",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切豆腐",
+      "instruction": "将嫩豆腐放入盘中，用刀切成小块。",
+      "timer_seconds": 0,
+      "tip": "内酯豆腐很嫩，切的时候动作要轻。"
+    },
+    {
+      "step_number": 2,
+      "title": "切配料",
+      "instruction": "将皮蛋去皮，切碎。将青尖椒、红尖椒切成丁，备用。",
+      "timer_seconds": 0,
+      "tip": "皮蛋切碎更易铺在豆腐上。"
+    },
+    {
+      "step_number": 3,
+      "title": "摆盘",
+      "instruction": "将皮蛋放在豆腐上，再放上青尖椒丁、红尖椒丁。",
+      "timer_seconds": 0,
+      "tip": "摆盘可以随意一些，更显家常。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味汁",
+      "instruction": "碗中放入盐、鸡精、生抽、香油、辣椒油调成味汁。",
+      "timer_seconds": 0,
+      "tip": "调味汁可根据个人口味调整比例。"
+    },
+    {
+      "step_number": 5,
+      "title": "浇汁",
+      "instruction": "将调好的汁浇入盛豆腐的盘中即可。",
+      "timer_seconds": 0,
+      "tip": "浇汁后即可食用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 19.1,
+    "carbs_g": 8.8,
+    "fat_g": 16.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精"
+  ]
+}
