@@ -91,12 +91,20 @@ def api_me(user: dict = Depends(require_user)):
 def api_recommend(req: RecommendRequest, authorization: str | None = Header(default=None)):
     user = require_user(authorization)
     try:
-        return recommend(req.text, top_n=req.top_n, user_id=user["id"],
-                         use_fridge=req.use_fridge, save_to_fridge=req.save_to_fridge)
+        # 第二阶段：LangGraph 状态机（Guardrail→环境→RAG→规则→反思→输出）
+        from app.graph import run_graph
+        return run_graph(req.text, user_id=user["id"], top_n=req.top_n,
+                         mode="fridge", thread_id=f"r{user['id']}")
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
     except Exception as e:  # noqa: BLE001
-        raise HTTPException(status_code=503, detail=f"AI 服务异常: {e}")
+        # 状态机异常时回退旧引擎（可靠性兜底）
+        from app.engine import recommend
+        try:
+            return recommend(req.text, top_n=req.top_n, user_id=user["id"],
+                             use_fridge=req.use_fridge, save_to_fridge=req.save_to_fridge)
+        except Exception as e2:
+            raise HTTPException(status_code=503, detail=f"AI 服务异常: {e} / {e2}")
 
 
 class SpecifyRequest(BaseModel):
@@ -113,6 +121,48 @@ def api_specify(req: SpecifyRequest, authorization: str | None = Header(default=
         return specify(req.dish, user_id=user["id"], use_fridge=req.use_fridge)
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
+
+
+class PrepRequest(BaseModel):
+    recipes: list[dict]
+
+
+@app.post("/api/prep-checklist")
+def api_prep_checklist(req: PrepRequest):
+    """备菜流水线：选中菜谱 → 洗切/腌制/调汁/开火 时间线 + Master Timeline"""
+    from app.prep import build_master_timeline, build_prep_checklist
+    checklist = build_prep_checklist(req.recipes)
+    timeline = build_master_timeline(req.recipes)
+    return {"checklist": checklist, "master_timeline": timeline}
+
+
+@app.get("/api/env/context")
+def api_env_context():
+    """MCP 环境上下文（时间/天气）"""
+    from app.envtools import build_env_context
+    return build_env_context()
+
+
+@app.get("/api/rag/search")
+def api_rag_search(q: str = "", k: int = 5):
+    """RAG 语义检索（菜谱/代换/知识）"""
+    from app.rag import search
+    if not q.strip():
+        return {"results": []}
+    return {"results": search(q.strip(), k=min(k, 10))}
+
+
+@app.get("/api/substitutions")
+def api_substitutions(name: str):
+    """查食材代换方案"""
+    from app.rag import get_substitution, search
+    sub = get_substitution(name)
+    if sub:
+        return {"name": name, **sub}
+    hits = search(f"没有{name} 用什么代替", k=1, type_filter="substitution")
+    if hits:
+        return {"name": name, "hint": hits[0]["content"]}
+    raise HTTPException(status_code=404, detail=f"未找到「{name}」的代换方案")
 
 
 @app.get("/api/fridge")
