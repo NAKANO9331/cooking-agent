@@ -1,0 +1,124 @@
+{
+  "id": "recipe_755",
+  "title": "虾酱马鲛鱼砂锅",
+  "description": "马鲛鱼与五花肉搭配台山虾酱，砂锅焖制，咸香浓郁。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 764,
+  "appliances_needed": [
+    "平底锅",
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "马鲛鱼中段",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "五花肉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "台山虾酱",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "纯净水",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "取马鲛鱼中段改刀成厚约1厘米的大片，一般每份需要2片。",
+      "timer_seconds": 0,
+      "tip": "鱼片厚度均匀，便于煎制。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎鱼",
+      "instruction": "平底锅入底油烧至四成热，下入马鲛鱼片煎至两面金黄。",
+      "timer_seconds": 300,
+      "tip": "四成热油温约120°C，避免煎糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制五花肉",
+      "instruction": "五花肉片加虾酱、生粉、生抽、盐和纯净水50克一同搅匀，腌制片刻。",
+      "timer_seconds": 300,
+      "tip": "加入生粉可使肉质滑嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "砂锅焖制",
+      "instruction": "砂锅烧热，放入煎好的马鲛鱼，倒入腌好的五花肉和汁水，撒上葱段，加盖焖煮至熟透。",
+      "timer_seconds": 600,
+      "tip": "焖煮时保持小火，防止粘底。"
+    },
+    {
+      "step_number": 5,
+      "title": "出锅",
+      "instruction": "出锅前撒上葱花即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.5,
+    "carbs_g": 2.2,
+    "fat_g": 30.9
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

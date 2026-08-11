@@ -6,7 +6,7 @@
   "prep_time_minutes": 60,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 2525,
+  "calories_kcal": 2686,
   "appliances_needed": [
     "案板",
     "擀面杖",
@@ -18,31 +18,31 @@
   "ingredients": [
     {
       "name": "面粉",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "时令蔬菜",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "猪肉丁",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "花生碎",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     }
@@ -50,37 +50,37 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "食用碱",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "芝麻盐",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒜泥",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "红油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "炸酱",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     }
@@ -137,9 +137,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 21.3,
-    "carbs_g": 95.2,
-    "fat_g": 16.7
+    "protein_g": 21.5,
+    "carbs_g": 96.5,
+    "fat_g": 20.4
   },
   "substitutions": [],
   "tags": [
@@ -150,9 +150,6 @@
   "verified": false,
   "_unknown": [
     "时令蔬菜",
-    "食用碱",
-    "蒜泥",
-    "红油",
     "炸酱"
   ]
 }

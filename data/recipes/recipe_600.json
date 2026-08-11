@@ -1,0 +1,110 @@
+{
+  "id": "recipe_600",
+  "title": "火爆鹅肠",
+  "description": "鹅肠脆嫩，豆瓣红油香辣，大火快炒30秒",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 527,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜鹅肠",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "陈村视水",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "菜籽油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣碎",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鹅肠",
+      "instruction": "鲜鹅肠用陈村视水泡一下，然后冰镇",
+      "timer_seconds": 300,
+      "tip": "视水泡后冰镇使鹅肠脆嫩"
+    },
+    {
+      "step_number": 2,
+      "title": "爆香调料",
+      "instruction": "锅入菜籽油烧至四成热，下入花椒、姜末、葱末爆香",
+      "timer_seconds": 30,
+      "tip": "小火爆香"
+    },
+    {
+      "step_number": 3,
+      "title": "炒豆瓣",
+      "instruction": "放入郫县豆瓣碎煸炒出红油",
+      "timer_seconds": 60,
+      "tip": "炒出红油增色增香"
+    },
+    {
+      "step_number": 4,
+      "title": "快炒鹅肠",
+      "instruction": "放入鹅肠大火快炒30秒，淋花椒油即可关火装盘",
+      "timer_seconds": 30,
+      "tip": "大火快炒保持脆嫩"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 15.9,
+    "carbs_g": 2.6,
+    "fat_g": 20.6
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

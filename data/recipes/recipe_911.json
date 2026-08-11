@@ -1,0 +1,101 @@
+{
+  "id": "recipe_911",
+  "title": "黄油扭扭条",
+  "description": "黄油香气浓郁，造型可爱，口感酥脆的饼干条。",
+  "cuisine": "西式烘焙",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 768,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘",
+    "擀面杖",
+    "刀"
+  ],
+  "servings": 26,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "130.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "糖粉",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "全蛋液",
+      "amount": "10.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "混合面团",
+      "instruction": "黄油软化后，和糖粉、鸡蛋混合在一起，揉成面团。面团比较干，因为面粉的吸水性不同，可适当调整鸡蛋液用量。",
+      "timer_seconds": 0,
+      "tip": "若面团过干，可增加8g鸡蛋液。"
+    },
+    {
+      "step_number": 2,
+      "title": "松弛面团",
+      "instruction": "将揉好的面团盖上保鲜膜，松弛15分钟。",
+      "timer_seconds": 900,
+      "tip": "松弛让面团更易擀开。"
+    },
+    {
+      "step_number": 3,
+      "title": "擀片切条",
+      "instruction": "把松弛好的面团放在案板上，擀成厚度约0.3厘米的薄片，用刀切成一条条的长条。",
+      "timer_seconds": 0,
+      "tip": "案板上撒少许干粉防粘。"
+    },
+    {
+      "step_number": 4,
+      "title": "扭成条",
+      "instruction": "两手拿起一根长条的两端，扭几圈，形成螺旋状。",
+      "timer_seconds": 0,
+      "tip": "扭的时候力度均匀，防止断裂。"
+    },
+    {
+      "step_number": 5,
+      "title": "刷蛋液烘烤",
+      "instruction": "在扭好的长条上刷一层全蛋液，放入预热好的烤箱烤焙。",
+      "timer_seconds": 900,
+      "tip": "烤箱预热至180℃，烤约15分钟至表面金黄。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 4.9,
+    "fat_g": 0.7
+  },
+  "substitutions": [],
+  "tags": [
+    "西式烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

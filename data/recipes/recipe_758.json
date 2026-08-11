@@ -1,0 +1,116 @@
+{
+  "id": "recipe_758",
+  "title": "香煎鱼嘴",
+  "description": "外皮金黄酥脆，肉质鲜嫩，酱香浓郁的煎鱼嘴。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 235,
+  "appliances_needed": [
+    "平底锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "胖头鱼鱼嘴",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "均安辣酱",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蛋液",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "粘米粉",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜蒜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花雕酒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "陈皮末",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼嘴",
+      "instruction": "将鱼头剖开，取出面颊肉，斜刀洗净后用棉布吸干水分。",
+      "timer_seconds": 0,
+      "tip": "吸干水分可以防止煎制时溅油，并让鱼皮更易煎脆。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制鱼嘴",
+      "instruction": "将所有调料（均安辣酱、蛋液、粘米粉、姜蒜末、花雕酒、蚝油、陈皮末、胡椒粉）与鱼嘴混合，腌制片刻。",
+      "timer_seconds": 0,
+      "tip": "腌制时间不宜过长，以免过咸。"
+    },
+    {
+      "step_number": 3,
+      "title": "煎制鱼嘴",
+      "instruction": "平底锅入油烧至五成热，下入鱼嘴，带皮一面朝上，煎3分钟。",
+      "timer_seconds": 180,
+      "tip": "五成热油温约为150℃，油面微微波动。"
+    },
+    {
+      "step_number": 4,
+      "title": "翻面煎制",
+      "instruction": "将鱼皮和鱼肉两面煎黄以后，翻面，继续煎2分钟。",
+      "timer_seconds": 120,
+      "tip": "煎制过程中保持中小火，确保内外熟透且不焦糊。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.6,
+    "carbs_g": 10.1,
+    "fat_g": 2.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

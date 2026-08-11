@@ -1,0 +1,148 @@
+{
+  "id": "recipe_654",
+  "title": "红烧鳝鱼",
+  "description": "浓油赤酱，鲜香微甜，鳝鱼软嫩入味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 2978,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "活鳝鱼",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜丝",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱末",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白芝麻",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白糖",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "90.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "100",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鳝鱼",
+      "instruction": "活鳝鱼宰杀，去骨去内脏，洗净后切段备用。",
+      "timer_seconds": 0,
+      "tip": "鳝鱼黏液可用盐搓洗去除。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水去腥",
+      "instruction": "锅中加入清水3000克，放入盐90克，大火烧沸后，下入鳝鱼段焯水，捞出沥干水分。",
+      "timer_seconds": 120,
+      "tip": "焯水可去除腥味和多余黏液。"
+    },
+    {
+      "step_number": 3,
+      "title": "过油定型",
+      "instruction": "炒锅倒入宽油，旺火烧至七成热（约180℃），下入焯好的鳝鱼段，快速滑油至表面微黄，捞出控油。",
+      "timer_seconds": 60,
+      "tip": "过油可使鳝鱼更紧实，但时间不宜过长。"
+    },
+    {
+      "step_number": 4,
+      "title": "煸香调料",
+      "instruction": "另起锅，加入底油，下入葱末、姜丝煸炒出香味。",
+      "timer_seconds": 30,
+      "tip": "小火煸炒，防止焦糊。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味烧制",
+      "instruction": "放入过油后的鳝鱼段，加入料酒、酱油、白糖、胡椒粉和适量清水（约200克），大火烧开后转小火烧制。",
+      "timer_seconds": 300,
+      "tip": "烧制时间根据鳝鱼大小调整，至汤汁浓稠。"
+    },
+    {
+      "step_number": 6,
+      "title": "收汁出锅",
+      "instruction": "待汤汁收浓，加入味精，淋入香油，撒上白芝麻，翻匀即可出锅。",
+      "timer_seconds": 60,
+      "tip": "收汁时注意火候，避免粘锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 137.5,
+    "carbs_g": 65.5,
+    "fat_g": 73.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,12 +1,12 @@
 {
   "id": "recipe_521",
   "title": "山西刀削面炸酱卤",
-  "description": "酱香浓郁，五花肉酥烂，是刀削面的经典搭配。",
+  "description": "酱香浓郁，五花肉酥烂，是刀削面的经典搭配。（商用批量配方，热量为整锅参考）",
   "cuisine": "山西面食",
   "prep_time_minutes": 20,
   "cook_time_minutes": 30,
   "difficulty": "中等",
-  "calories_kcal": 496,
+  "calories_kcal": 8042,
   "appliances_needed": [
     "炒锅",
     "燃气灶",
@@ -16,67 +16,67 @@
   "ingredients": [
     {
       "name": "葱伴侣甜面酱",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "袋",
       "category": "其他"
     },
     {
       "name": "干黄酱",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "袋",
       "category": "其他"
     },
     {
       "name": "香葱叶",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "八角",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "干花椒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "五花肉粒",
-      "amount": "2500",
+      "amount": "1250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜米",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜片",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱花",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "锦珍豆瓣酱",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "清水",
-      "amount": "1000",
+      "amount": "1000.0",
       "unit": "ml",
       "category": "其他"
     }
@@ -84,37 +84,37 @@
   "seasonings": [
     {
       "name": "白酒",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "老陈醋",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "老抽",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     }
@@ -157,9 +157,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 3.1,
-    "carbs_g": 10.2,
-    "fat_g": 1.4
+    "protein_g": 17.5,
+    "carbs_g": 18.6,
+    "fat_g": 94.0
   },
   "substitutions": [],
   "tags": [
@@ -168,14 +168,6 @@
   ],
   "source": "ocr_DM中国百面",
   "verified": false,
-  "_unknown": [
-    "干黄酱",
-    "五花肉粒",
-    "姜米",
-    "蒜片",
-    "葱花",
-    "白酒",
-    "鸡精",
-    "味精"
-  ]
+  "_unknown": [],
+  "_bulk": true
 }

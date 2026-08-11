@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 0,
   "difficulty": "简单",
-  "calories_kcal": 79,
+  "calories_kcal": 88,
   "appliances_needed": [
     "切刀",
     "砧板"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "鲜西葫芦",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,43 +23,43 @@
   "seasonings": [
     {
       "name": "小米辣",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "陈醋",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "糙米醋",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "美极鲜酱油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
@@ -101,9 +101,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 1.9,
-    "carbs_g": 7.7,
-    "fat_g": 0.3
+    "protein_g": 2.0,
+    "carbs_g": 8.4,
+    "fat_g": 0.5
   },
   "substitutions": [],
   "tags": [
@@ -112,7 +112,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "柠檬"
-  ]
+  "_unknown": []
 }

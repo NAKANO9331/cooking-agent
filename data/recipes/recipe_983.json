@@ -1,0 +1,191 @@
+{
+  "id": "recipe_983",
+  "title": "秘制卤水鸭",
+  "description": "用多种香料和老鸡、扇骨熬制的卤水卤制鸭子，风味浓郁，回味悠长。（商用批量配方，热量为整锅参考）",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 230,
+  "difficulty": "困难",
+  "calories_kcal": 5823,
+  "appliances_needed": [
+    "炒锅",
+    "汤桶",
+    "燃气灶"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "白条鸭",
+      "amount": "2.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "老鸡",
+      "amount": "2.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "扇骨",
+      "amount": "4.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "15.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "南姜",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "丁香",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "陈皮",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "甘草",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "草果",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小茴香",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒王",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "100.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "冰糖",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "米酒",
+      "amount": "50.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒香香料",
+      "instruction": "取空锅放入油，将南姜、八角、桂皮、花椒、丁香、陈皮、甘草、香叶、草果、小茴香、干辣椒一起放入锅中炒香。",
+      "timer_seconds": 300,
+      "tip": "炒香料时要用小火，慢慢炒出香味。"
+    },
+    {
+      "step_number": 2,
+      "title": "熬制卤水",
+      "instruction": "准备汤桶，放入15斤水、老鸡、扇骨、生抽、冰糖、米酒、盐和炒好的料包，大火烧开后转小火烧制3小时，然后过滤出卤水。",
+      "timer_seconds": 10800,
+      "tip": "小火慢熬才能将食材和香料的味道充分释放。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理鸭子",
+      "instruction": "将鸭子改刀，放入沸水中焯水，捞出冲冷水，然后吸干水分。",
+      "timer_seconds": 300,
+      "tip": "焯水后冲冷水可以使鸭皮更爽脆。"
+    },
+    {
+      "step_number": 4,
+      "title": "卤制鸭子",
+      "instruction": "将处理好的鸭子放入调制好的卤汁中，小火卤50分钟。",
+      "timer_seconds": 3000,
+      "tip": "卤制时间要控制好，使鸭子入味且肉质不老。"
+    },
+    {
+      "step_number": 5,
+      "title": "风干",
+      "instruction": "捞出卤好的鸭子放凉，挂起风干30分钟。",
+      "timer_seconds": 1800,
+      "tip": "风干可以使鸭皮更干爽，口感更好。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 53.4,
+    "carbs_g": 29.7,
+    "fat_g": 43.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典1",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

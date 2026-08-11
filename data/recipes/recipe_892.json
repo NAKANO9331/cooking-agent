@@ -1,0 +1,135 @@
+{
+  "id": "recipe_892",
+  "title": "口蘑墨鱼菌汤面",
+  "description": "菌香浓郁，以墨鱼、口蘑为主料熬制汤底，面条鲜美。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 2637,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "煮锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "口蘑",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "墨鱼",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "面条",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "菜籽油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒粒",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "中坝口蘑酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡发处理食材",
+      "instruction": "口蘑2000克加温水泡发，捞出洗净切片。墨鱼500克放入冷水中浸泡。",
+      "timer_seconds": 1800,
+      "tip": "墨鱼浸泡时间要足够，以便去除腥味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制菌料",
+      "instruction": "锅菜籽油500克、鸡油300克烧至四成热，下花椒粒30克小火炸香，下入口蘑片，小火煸炒。",
+      "timer_seconds": 300,
+      "tip": "小火煸炒口蘑，使其香味充分释放。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制面碗底料",
+      "instruction": "碗中调入中坝口蘑酱油5克、盐2克、白胡椒粉、白糖、味精各1克，淋面汤50克搅匀，捞入煮好的面条100克。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "装碗完成",
+      "instruction": "取口蘑片50克放进漏勺，下入菌汤100克，表面撒葱花10克即成。",
+      "timer_seconds": 0,
+      "tip": "菌汤是这道面的灵魂，要确保汤底浓郁。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 60.4,
+    "carbs_g": 48.0,
+    "fat_g": 105.2
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

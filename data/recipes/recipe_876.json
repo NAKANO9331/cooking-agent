@@ -1,0 +1,79 @@
+{
+  "id": "recipe_876",
+  "title": "腊八豆蒸猪手",
+  "description": "猪手搭配腊八豆蒸制，咸香软糯。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 1360,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪手",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "腊八豆",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "其他调料（如生抽、盐等）",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红椒圈",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理猪手",
+      "instruction": "猪手洗净，用细流水冲洗1小时去除腥味。",
+      "timer_seconds": 3600,
+      "tip": "冲洗时间要足够，能有效去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "调味装盘",
+      "instruction": "将猪手与除腊八豆外的所有调料拌匀，装入盘中。",
+      "timer_seconds": 0,
+      "tip": "调料要拌匀，使猪手均匀入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "在猪手顶端放上腊八豆，放入蒸锅蒸熟。",
+      "timer_seconds": 1800,
+      "tip": "蒸制时间根据猪手大小调整，确保软烂。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 57.6,
+    "carbs_g": 2.8,
+    "fat_g": 46.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,193 @@
+{
+  "id": "recipe_984",
+  "title": "红曲卤水鸭",
+  "description": "色泽红亮，卤香浓郁，肉质酥烂的整鸭菜肴。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 50,
+  "difficulty": "中等",
+  "calories_kcal": 4792,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "铁盘"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "光鸭",
+      "amount": "5.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "2000.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "3.0",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "4.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "草果",
+      "amount": "2.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "香茅草",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "丁香",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红曲米",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花雕酒",
+      "amount": "250.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "南乳汁",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鸭子",
+      "instruction": "将光鸭洗杀干净，冲净血水备用。",
+      "timer_seconds": 0,
+      "tip": "确保鸭身无残留血水，以免影响成品味道。"
+    },
+    {
+      "step_number": 2,
+      "title": "飞水",
+      "instruction": "锅内烧开水，将鸭子全部放入飞水，捞出洗净后放铁盘里备用。",
+      "timer_seconds": 300,
+      "tip": "飞水可去除浮沫和腥味。"
+    },
+    {
+      "step_number": 3,
+      "title": "涂抹生抽",
+      "instruction": "将150克生抽均匀涂抹在每只鸭子全身。",
+      "timer_seconds": 0,
+      "tip": "涂抹生抽有助于上色和入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "炸制鸭子",
+      "instruction": "锅中下入2000克色拉油，烧至七成热，将鸭子一只一只下锅炸至表面金黄。",
+      "timer_seconds": 600,
+      "tip": "炸制时注意翻动，确保受热均匀。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒香料",
+      "instruction": "锅内留底油烧热，加姜片煸香，再加入香叶、八角、桂皮、草果、香茅草、丁香煸炒出香味。",
+      "timer_seconds": 120,
+      "tip": "小火煸炒，避免香料炒糊。"
+    },
+    {
+      "step_number": 6,
+      "title": "调制卤汤",
+      "instruction": "加入红曲米30克、高汤4000克，再加入盐、味精、鸡精、花雕酒半瓶、南乳汁30克，大火烧开。",
+      "timer_seconds": 300,
+      "tip": "红曲米可先用少量热水泡开，颜色更均匀。"
+    },
+    {
+      "step_number": 7,
+      "title": "卤制鸭子",
+      "instruction": "将炸好的鸭子下入卤汤中，大火烧开后转小火烧40分钟。",
+      "timer_seconds": 2400,
+      "tip": "小火慢卤，使鸭肉充分入味。"
+    },
+    {
+      "step_number": 8,
+      "title": "收汁冷却",
+      "instruction": "大火收汁，起锅后封上保鲜膜，扎几个小洞，晾凉后改刀装盘即可。",
+      "timer_seconds": 600,
+      "tip": "收汁时注意观察，避免糊锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.9,
+    "carbs_g": 39.3,
+    "fat_g": 25.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典2",
+  "verified": false,
+  "_unknown": []
+}

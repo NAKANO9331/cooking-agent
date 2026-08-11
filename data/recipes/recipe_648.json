@@ -1,0 +1,98 @@
+{
+  "id": "recipe_648",
+  "title": "龙井虾仁",
+  "description": "鲜嫩虾仁配以龙井茶香，清雅爽口",
+  "cuisine": "浙菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 520,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜活大河虾",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "龙井新茶",
+      "amount": "2.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋清",
+      "amount": "0.5",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "水淀粉",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理虾仁",
+      "instruction": "河虾去壳，挤出虾肉，洗净后纳入盆中，加盐3克拌匀腌制片刻。",
+      "timer_seconds": 0,
+      "tip": "虾仁洗净后可用厨房纸吸干水分，更易入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "泡茶",
+      "instruction": "龙井新茶用沸水50克冲泡放置1分钟，出茶汁30克，留剩余的茶叶和茶汁待用。",
+      "timer_seconds": 60,
+      "tip": "泡茶时间不宜过长，以免茶味过浓。"
+    },
+    {
+      "step_number": 3,
+      "title": "滑炒虾仁",
+      "instruction": "炒锅滑透，入宽油中火烧至130℃，下入虾仁滑炒至变色，捞出沥油。",
+      "timer_seconds": 120,
+      "tip": "油温控制在130℃左右，避免虾仁过老。"
+    },
+    {
+      "step_number": 4,
+      "title": "烹茶汁",
+      "instruction": "锅中留少许油，倒入茶汁和茶叶，加入虾仁快速翻炒，用水淀粉勾芡，淋入料酒，炒匀即可出锅。",
+      "timer_seconds": 60,
+      "tip": "勾芡要薄，突出虾仁的鲜嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 49.1,
+    "carbs_g": 10.2,
+    "fat_g": 2.0
+  },
+  "substitutions": [],
+  "tags": [
+    "浙菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

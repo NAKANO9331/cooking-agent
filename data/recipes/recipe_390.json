@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 25,
   "difficulty": "中等",
-  "calories_kcal": 815,
+  "calories_kcal": 1152,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "鸡翅",
-      "amount": "350",
+      "amount": "350.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,73 +23,73 @@
   "seasonings": [
     {
       "name": "生抽",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "红油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香醋",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "大蒜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "瓣",
       "optional": false
     },
     {
       "name": "姜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "片",
       "optional": false
     },
     {
       "name": "八角",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "颗",
       "optional": false
     },
     {
       "name": "干红椒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "四川麻辣火锅料",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     }
@@ -139,9 +139,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 32.4,
-    "carbs_g": 22.2,
-    "fat_g": 21.0
+    "protein_g": 34.4,
+    "carbs_g": 27.1,
+    "fat_g": 37.4
   },
   "substitutions": [],
   "tags": [
@@ -150,8 +150,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "红油",
-    "四川麻辣火锅料"
-  ]
+  "_unknown": []
 }

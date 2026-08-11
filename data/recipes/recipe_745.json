@@ -1,0 +1,191 @@
+{
+  "id": "recipe_745",
+  "title": "农家海鲜大盘炖",
+  "description": "草鱼、走地鸡与多种海鲜同炖，汤汁浓郁，鲜味层层叠加。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 1973,
+  "appliances_needed": [
+    "炒锅",
+    "炖锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "海鲩皖（草鱼）",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "农家走地鸡",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "沙虾",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白贝",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊肠",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊肉",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鲍汁",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "美极鲜味汁",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干葱头碎",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜蒜",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香葱段",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红椒圈",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "致美斋生抽",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "骨头汤",
+      "amount": "1000.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "草鱼宰杀治净，切块；走地鸡斩块；沙虾剪须，白贝吐沙洗净；腊肠、腊肉切片备用。",
+      "timer_seconds": 0,
+      "tip": "鱼块可先用少许盐和料酒腌制去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎香鱼块",
+      "instruction": "炒锅烧热，下油，放入鱼块煎至两面微黄，盛出备用。",
+      "timer_seconds": 180,
+      "tip": "煎鱼时锅要热，油要足，避免粘锅。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香辅料",
+      "instruction": "锅中留底油，下入干葱头碎、姜蒜末、腊肠片、腊肉片炒香。",
+      "timer_seconds": 60,
+      "tip": "腊味炒出油更香。"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮",
+      "instruction": "放入煎好的鱼块、鸡块，倒入骨头汤1000克，加入美极鲜味汁、蚝油、鲍汁、生抽、盐、味精、鸡粉、白糖，大火烧开转小火炖煮20分钟。",
+      "timer_seconds": 1200,
+      "tip": "小火慢炖使汤汁浓郁。"
+    },
+    {
+      "step_number": 5,
+      "title": "加入海鲜",
+      "instruction": "放入沙虾和白贝，继续炖煮5分钟至虾变红、白贝开口。",
+      "timer_seconds": 300,
+      "tip": "海鲜易熟，最后放入保持鲜嫩。"
+    },
+    {
+      "step_number": 6,
+      "title": "收汁装盘",
+      "instruction": "大火收汁至略浓稠，撒上香葱段和红椒圈，即可出锅。",
+      "timer_seconds": 120,
+      "tip": "收汁时注意翻动，防止粘底。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 63.4,
+    "carbs_g": 8.1,
+    "fat_g": 22.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

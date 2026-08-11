@@ -1,0 +1,128 @@
+{
+  "id": "recipe_699",
+  "title": "栗子松子炒迷你粽子",
+  "description": "外酥香内软糯，栗子松子增香，猪油提味",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 1189,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "迷你小粽子",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "栗子",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "松子",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "高汤",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "猪油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "海鲜酱",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜末",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "青红椒片",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "预处理粽子",
+      "instruction": "迷你小粽子煮熟后剥去粽叶，备用。",
+      "timer_seconds": 0,
+      "tip": "粽子需完全煮熟，便于后续炒制。"
+    },
+    {
+      "step_number": 2,
+      "title": "拉油粽子",
+      "instruction": "锅中倒入适量油，烧至六成热，下入粽子拉油至表面金黄酥香，捞出沥油。",
+      "timer_seconds": 120,
+      "tip": "拉油使粽子外酥内软。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香调料",
+      "instruction": "锅下猪油烧至四成热，下葱姜末爆香。",
+      "timer_seconds": 30,
+      "tip": "猪油能增加香气。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒制",
+      "instruction": "加入栗子、松子、粽子，调入海鲜酱、白糖、生抽、蚝油，加高汤翻炒均匀，最后下青红椒片略炒即可。",
+      "timer_seconds": 180,
+      "tip": "高汤使味道更醇厚。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 11.6,
+    "carbs_g": 90.5,
+    "fat_g": 20.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

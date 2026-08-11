@@ -1,0 +1,99 @@
+{
+  "id": "recipe_884",
+  "title": "陕西凉皮",
+  "description": "口感软滑、略带筋度，有米皮和面皮之分。",
+  "cuisine": "陕西小吃",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 2728,
+  "appliances_needed": [
+    "大锅",
+    "平底锅状模具",
+    "凉水盆"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "450.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "麻酱",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调面糊",
+      "instruction": "面粉500克纳人盆中，撒入盐5克，倒入清水270克顺同一个方向搅匀，接着加入90克清水搅匀，最后再淋90克清水，调成细糊。",
+      "timer_seconds": 0,
+      "tip": "分次加水，顺一个方向搅拌，面糊要细腻无颗粒。"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸制",
+      "instruction": "大锅加清水烧沸。取一平底锅状模具，舀入一勺面糊，晃匀，放入沸水锅中，盖上锅盖蒸至面皮鼓起大泡。",
+      "timer_seconds": 180,
+      "tip": "模具要提前刷油防粘。"
+    },
+    {
+      "step_number": 3,
+      "title": "冷却",
+      "instruction": "取出模具放入凉水中冷却，用手指沿边缘将凉皮揭下。",
+      "timer_seconds": 60,
+      "tip": "冷却后更容易揭下，且口感更筋道。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "将蒸好的凉皮切条，加入麻酱、盐、味精调匀即可。",
+      "timer_seconds": 0,
+      "tip": "麻酱要提前用温水澥开。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.0,
+    "carbs_g": 104.3,
+    "fat_g": 15.1
+  },
+  "substitutions": [],
+  "tags": [
+    "陕西小吃",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,136 @@
+{
+  "id": "recipe_705",
+  "title": "酱油肉（腌猪头）",
+  "description": "传统腌腊肉品，经腌制、晾晒、蒸制而成，风味浓郁",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 4909,
+  "appliances_needed": [
+    "蒸箱",
+    "烤箱",
+    "炒锅"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "新鲜猪头",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "带皮五花肉",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "400.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白酒",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "1.0",
+      "unit": "块",
+      "optional": false
+    },
+    {
+      "name": "茴香",
+      "amount": "5.0",
+      "unit": "颗",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "3.0",
+      "unit": "瓣",
+      "optional": false
+    },
+    {
+      "name": "水",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理原料",
+      "instruction": "新鲜猪头用淡盐水洗净，晾干表面；带皮五花肉烧掉毛，改刀成长20厘米的条",
+      "timer_seconds": 0,
+      "tip": "猪头劈开便于入味"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "将酱油、白糖、白酒、盐、花椒、桂皮、茴香、八角、水混合烧开，凉透后倒入盛器内，放入猪头和五花肉浸泡",
+      "timer_seconds": 0,
+      "tip": "腌制时间至少24小时"
+    },
+    {
+      "step_number": 3,
+      "title": "晾晒",
+      "instruction": "取出腌好的猪头和五花肉，挂于阴凉通风处晾干表面",
+      "timer_seconds": 0,
+      "tip": "晾至表面微干"
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "将晾好的肉放入蒸箱，蒸1个小时",
+      "timer_seconds": 3600,
+      "tip": "蒸至熟透"
+    },
+    {
+      "step_number": 5,
+      "title": "改刀",
+      "instruction": "将蒸好的猪头捞出去骨，改刀成片；五花肉切片",
+      "timer_seconds": 0,
+      "tip": "趁热改刀更易成型"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.6,
+    "carbs_g": 74.1,
+    "fat_g": 51.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

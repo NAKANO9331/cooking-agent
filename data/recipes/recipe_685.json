@@ -1,0 +1,115 @@
+{
+  "id": "recipe_685",
+  "title": "蒲菜狮子头",
+  "description": "肥瘦相间的肉圆搭配清甜蒲菜，口感软糯，汤鲜味美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 3590,
+  "appliances_needed": [
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "猪五花肉",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒲菜",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "河虾",
+      "amount": "5.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜水",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "料酒",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生粉",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理蒲菜",
+      "instruction": "蒲菜剥去硬壳，切除根部，洗净备用。",
+      "timer_seconds": 0,
+      "tip": "蒲菜老的部分要去除干净，口感更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作肉馅",
+      "instruction": "五花肉细切粗斩成肉馅，纳盆，加入葱姜水、料酒、盐、胡椒粉、生粉，顺一个方向搅拌上劲。",
+      "timer_seconds": 0,
+      "tip": "搅拌时少量多次加入葱姜水，让肉馅充分吸收水分。"
+    },
+    {
+      "step_number": 3,
+      "title": "团肉圆",
+      "instruction": "将肉馅团成约50克的肉圆。",
+      "timer_seconds": 0,
+      "tip": "手上沾点水，肉圆表面更光滑。"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮",
+      "instruction": "砂锅入清水烧开，下入肉圆，转小火炖煮约30分钟，加入蒲菜和河虾，再煮5分钟至食材熟透，加盐调味即可。",
+      "timer_seconds": 2100,
+      "tip": "小火慢炖，肉圆更嫩，汤色更清。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 46.9,
+    "carbs_g": 7.1,
+    "fat_g": 105.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

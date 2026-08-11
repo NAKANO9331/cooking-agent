@@ -1,0 +1,294 @@
+{
+  "id": "recipe_753",
+  "title": "脆皮乳鸽",
+  "description": "皮脆肉嫩，卤香浓郁的经典粤式脆皮乳鸽。（商用批量配方，热量为整锅参考）",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 45,
+  "cook_time_minutes": 20,
+  "difficulty": "困难",
+  "calories_kcal": 8801,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "烤箱或风干设备"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "乳鸽",
+      "amount": "2.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "30.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "良姜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "甘草",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草果",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "陈皮",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "当归",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小茴香",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "沙姜",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "砂仁",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香叶",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "党参",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "罗汉果",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "白芷",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白蔻",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红枣",
+      "amount": "6.0",
+      "unit": "颗",
+      "category": "其他"
+    },
+    {
+      "name": "丁香",
+      "amount": "8.0",
+      "unit": "粒",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "广源白",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡汁",
+      "amount": "80.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "80.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花雕酒",
+      "amount": "75.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "广东米酒",
+      "amount": "75.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鱼露",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "1500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "大红浙醋",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "麦芽糖",
+      "amount": "80.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白酒",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制白卤水",
+      "instruction": "高汤30斤下入葱段、姜片各100克及香料包（八角、良姜各50克、甘草40克、桂皮35克、草果、陈皮各30克、当归、小茴香、沙姜各25克、砂仁20克、香叶、党参各15克、罗汉果2个、白芷、白蔻各10克、干红枣6颗、丁香8粒），加生抽200克、广源白100克、鸡汁、味精各80克、花雕酒、广东米酒各75克、盐60克、老抽、蚝油、鱼露各50克，大火烧开转小火熬制。",
+      "timer_seconds": 1800,
+      "tip": "香料包用纱布包好，熬制时撇去浮沫。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理乳鸽",
+      "instruction": "选择生长期在20天左右、净重在250-350克的雏鸽，宰杀治净，洗净血水后吸干水分。",
+      "timer_seconds": 0,
+      "tip": "确保鸽子表面无水分，便于上皮水。"
+    },
+    {
+      "step_number": 3,
+      "title": "浸卤",
+      "instruction": "白卤水烧开，提着鸽头下入并晃动，让其受热均匀，小火浸煮约15分钟至熟。",
+      "timer_seconds": 900,
+      "tip": "保持卤水微沸，避免鸽皮破损。"
+    },
+    {
+      "step_number": 4,
+      "title": "上皮水",
+      "instruction": "将鸽子捞出，用毛巾擦干表面水分，均匀淋上脆皮水（白醋1500克、大红浙醋200克、麦芽糖80克、白酒15克、食粉3克混合，小火熬至麦芽糖融化）。",
+      "timer_seconds": 0,
+      "tip": "脆皮水要趁热淋，确保均匀覆盖。"
+    },
+    {
+      "step_number": 5,
+      "title": "风干",
+      "instruction": "将挂好脆皮水的鸽子挂起来，在通风处风干30分钟。",
+      "timer_seconds": 1800,
+      "tip": "风干时间越长，表皮越脆。"
+    },
+    {
+      "step_number": 6,
+      "title": "炸制",
+      "instruction": "锅入宽油烧至七成热，用钩子钩起乳鸽，一手提钩，一手用热油不断淋浇鸽身，至表皮金黄酥脆。",
+      "timer_seconds": 300,
+      "tip": "油温控制在180℃左右，淋油时注意安全。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 232.4,
+    "carbs_g": 455.2,
+    "fat_g": 155.3
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

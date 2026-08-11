@@ -1,0 +1,140 @@
+{
+  "id": "recipe_623",
+  "title": "红油牛蛙",
+  "description": "以极烫红油浇淋烫熟牛蛙，最大程度保持鲜嫩，麻辣鲜香。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 2073,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "牛蛙",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青笋片",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜段",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜段",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "红油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "李锦记香辣酱",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干青花椒",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "豆瓣",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "豆豉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理牛蛙",
+      "instruction": "牛蛙宰杀治净，去皮后斩成块。",
+      "timer_seconds": 0,
+      "tip": "牛蛙块不宜过大，以便快速烫熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒底料",
+      "instruction": "锅入底油烧至四成热，下入李锦记香辣酱、豆瓣、豆豉等调料拌匀炒香。",
+      "timer_seconds": 0,
+      "tip": "小火炒香，避免炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "烫熟原料",
+      "instruction": "另起锅倒入红油烧至七成热，将牛蛙块、青笋片、芹菜段放入盆中，加入炒好的底料，浇入极烫的红油将原料烫熟。",
+      "timer_seconds": 60,
+      "tip": "红油温度要高，才能快速烫熟并保持鲜嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "激香",
+      "instruction": "在表面撒上干辣椒、干青花椒、香菜段，再淋上少量热红油激出香味，最后加鸡精、鸡粉、盐调味即可。",
+      "timer_seconds": 0,
+      "tip": "激热油时要一边倒油一边搅拌，使香味均匀。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 49.9,
+    "carbs_g": 16.9,
+    "fat_g": 29.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

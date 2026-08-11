@@ -1,0 +1,98 @@
+{
+  "id": "recipe_649",
+  "title": "炸腐皮卷",
+  "description": "酥松可口的豆腐皮卷，配以猪肉馅，外酥里嫩",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 224,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "泗乡豆腐皮",
+      "amount": "12.0",
+      "unit": "张",
+      "category": "其他"
+    },
+    {
+      "name": "猪里脊肉",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋黄",
+      "amount": "0.5",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "黄酒",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制肉馅",
+      "instruction": "猪里脊肉用刀剁成肉馅，加黄酒4克、盐1克、味精1克、蛋黄半个，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "肉馅搅拌至起胶，口感更佳。"
+    },
+    {
+      "step_number": 2,
+      "title": "包卷腐皮",
+      "instruction": "修好的豆腐皮逐层揭开，每四张为一组，铺上肉馅，松松卷起成卷。",
+      "timer_seconds": 0,
+      "tip": "卷豆腐皮时不可太紧，松松卷起即可。"
+    },
+    {
+      "step_number": 3,
+      "title": "切段",
+      "instruction": "腐皮卷平均切成5段，切好后竖立放置。",
+      "timer_seconds": 0,
+      "tip": "竖立放置可保持形状。"
+    },
+    {
+      "step_number": 4,
+      "title": "炸制",
+      "instruction": "锅入宽油烧至三成热，下入腐皮卷，用勺子一直翻动，炸至金黄酥松，捞出沥油。",
+      "timer_seconds": 300,
+      "tip": "油温保持三成热，过高易炸焦。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.8,
+    "carbs_g": 0.8,
+    "fat_g": 5.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

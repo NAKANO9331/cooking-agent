@@ -1,0 +1,100 @@
+{
+  "id": "recipe_830",
+  "title": "腊味合蒸",
+  "description": "腊肉、腊鸡、腊鱼组合蒸制，咸香浓郁，造型美观。（商用批量配方，热量为整锅参考）",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 91182,
+  "appliances_needed": [
+    "蒸箱",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "腊肉",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊鸡",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊鱼",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "茶油",
+      "amount": "10.0",
+      "unit": "斤",
+      "optional": false
+    },
+    {
+      "name": "粗辣椒面",
+      "amount": "10.0",
+      "unit": "斤",
+      "optional": false
+    },
+    {
+      "name": "老干妈辣酱",
+      "amount": "10.0",
+      "unit": "斤",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理腊肉",
+      "instruction": "将腊肉的皮烧焦后刮去杂质，飞水后切厚约5毫米的片。",
+      "timer_seconds": 0,
+      "tip": "烧皮可去除腊肉腥味，飞水去咸。"
+    },
+    {
+      "step_number": 2,
+      "title": "摆盘",
+      "instruction": "腊肉片转圈摆入码斗中，中间摆腊鸡块、腊鱼块，顶端再盖一层腊鸡块。",
+      "timer_seconds": 0,
+      "tip": "摆盘要紧凑，蒸后形状更美观。"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "将摆好的腊味封保鲜膜，入蒸箱蒸熟，取出后拼成盘。",
+      "timer_seconds": 2400,
+      "tip": "蒸约40分钟，确保腊味软糯。"
+    },
+    {
+      "step_number": 4,
+      "title": "制作辣酱",
+      "instruction": "锅入10斤茶油烧至五成热，下入10斤粗辣椒面不断搅拌，小火熬香，下入老干妈辣酱10斤，搅拌均匀即可。",
+      "timer_seconds": 600,
+      "tip": "小火慢熬，防止辣椒面糊底。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 287.9,
+    "carbs_g": 819.5,
+    "fat_g": 2045.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

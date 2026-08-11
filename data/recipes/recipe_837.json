@@ -1,0 +1,96 @@
+{
+  "id": "recipe_837",
+  "title": "红壳虾",
+  "description": "红壳虾洗净去头去鳃，开背去虾线后烧制",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 1460,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "红壳虾",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理虾",
+      "instruction": "红壳虾洗净，去头去鳃，开背去虾线",
+      "timer_seconds": 0,
+      "tip": "开背去虾线更入味"
+    },
+    {
+      "step_number": 2,
+      "title": "烧制",
+      "instruction": "锅中放油，下姜蒜爆香，放入处理好的虾翻炒，加入生抽、白糖、料酒和适量水，小火烧制10分钟，最后转大火收汁",
+      "timer_seconds": 600,
+      "tip": "小火慢烧入味，大火收汁"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 53.6,
+    "carbs_g": 32.8,
+    "fat_g": 2.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

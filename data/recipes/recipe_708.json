@@ -1,0 +1,84 @@
+{
+  "id": "recipe_708",
+  "title": "山药蒸咸猪尾",
+  "description": "咸猪尾搭配山药清蒸，咸鲜软糯，鸡油增香。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 25,
+  "difficulty": "简单",
+  "calories_kcal": 1482,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "咸猪尾",
+      "amount": "350.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "山药",
+      "amount": "150.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "鸡油",
+      "amount": "30.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "葱丝",
+      "amount": "15.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "红椒丝",
+      "amount": "5.0",
+      "unit": "克",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "山药去皮、洗净粘液，改刀成长条，焯水备用；咸猪尾用细流水冲洗去除多余盐分。",
+      "timer_seconds": 0,
+      "tip": "山药焯水可去除粘液，口感更清爽。"
+    },
+    {
+      "step_number": 2,
+      "title": "装盘蒸制",
+      "instruction": "将山药条整齐码入盘底，摆上猪尾段，淋上鸡油（可增香提色），覆盖保鲜膜或盘子，放入蒸锅大火蒸25分钟。",
+      "timer_seconds": 1500,
+      "tip": "覆盖可防止水汽滴入，保持原味。"
+    },
+    {
+      "step_number": 3,
+      "title": "点缀出锅",
+      "instruction": "蒸好后取出，撒上葱丝和红椒丝点缀即可。",
+      "timer_seconds": 0,
+      "tip": "鸡油可提前融化后淋入，更均匀。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 31.4,
+    "carbs_g": 9.9,
+    "fat_g": 64.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

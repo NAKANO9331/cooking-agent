@@ -1,0 +1,156 @@
+{
+  "id": "recipe_927",
+  "title": "戚风蛋糕",
+  "description": "口感细腻柔软如丝绸的经典戚风蛋糕，通过打发蛋白制作，是烘焙爱好者的必修课。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 1412,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "8寸圆模",
+    "面粉筛",
+    "刮刀"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "5.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "85.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜牛奶",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖（加入蛋白）",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖（加入蛋黄）",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备材料",
+      "instruction": "准备所有材料，低筋面粉过筛备用。将蛋白和蛋黄分离，分别放入两个干净无油无水的容器中。",
+      "timer_seconds": 0,
+      "tip": "盛放蛋白的容器必须无油无水，否则影响打发。"
+    },
+    {
+      "step_number": 2,
+      "title": "打发蛋白（第一次加糖）",
+      "instruction": "用打蛋器打发蛋白，当出现鱼眼泡的时候，加入1/3的细砂糖（20g）。",
+      "timer_seconds": 0,
+      "tip": "开始用低速，打出大泡后加糖。"
+    },
+    {
+      "step_number": 3,
+      "title": "打发蛋白（第二次加糖）",
+      "instruction": "继续搅打到蛋白开始变浓稠，呈较细腻泡沫时，再加入1/3的细砂糖（20g）。",
+      "timer_seconds": 0,
+      "tip": "此时可以转为中高速。"
+    },
+    {
+      "step_number": 4,
+      "title": "打发蛋白（第三次加糖）",
+      "instruction": "继续搅打，到蛋白比较浓稠，表面出现纹路时，加入剩下的1/3细砂糖（20g）。",
+      "timer_seconds": 0,
+      "tip": "注意观察状态，防止打发过度。"
+    },
+    {
+      "step_number": 5,
+      "title": "检查蛋白霜状态",
+      "instruction": "继续打一会儿，当提起打蛋器，蛋白能拉出一个短小直立的尖角，即达到干性发泡状态。",
+      "timer_seconds": 0,
+      "tip": "干性发泡是戚风蛋糕成功的关键。"
+    },
+    {
+      "step_number": 6,
+      "title": "制作蛋黄糊",
+      "instruction": "将5个蛋黄加入30g细砂糖，用打蛋器轻轻打散，不要打发。",
+      "timer_seconds": 0,
+      "tip": "轻轻搅拌即可，避免蛋黄发白。"
+    },
+    {
+      "step_number": 7,
+      "title": "加入油和奶",
+      "instruction": "在打散的蛋黄里加入40g色拉油和40g牛奶，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "充分搅拌至乳化，表面无油星。"
+    },
+    {
+      "step_number": 8,
+      "title": "混合面粉",
+      "instruction": "在蛋黄混合物里加入过筛后的低筋面粉，用刮刀翻拌均匀，成为细腻的蛋黄糊。",
+      "timer_seconds": 0,
+      "tip": "采用翻拌或切拌手法，避免画圈起筋。"
+    },
+    {
+      "step_number": 9,
+      "title": "混合蛋白霜和蛋黄糊",
+      "instruction": "盛1/3打发好的蛋白霜到蛋黄糊中，用刮刀翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "从底部往上翻拌，动作要快且轻柔。"
+    },
+    {
+      "step_number": 10,
+      "title": "倒入模具",
+      "instruction": "将混合好的蛋糕糊倒入8寸圆模中，抹平表面，用力震几下，震出大气泡。",
+      "timer_seconds": 0,
+      "tip": "震模可以防止蛋糕内部有空洞。"
+    },
+    {
+      "step_number": 11,
+      "title": "烘烤",
+      "instruction": "将模具放入预热至150℃的烤箱下层，烤约40分钟。",
+      "timer_seconds": 2400,
+      "tip": "具体时间根据自家烤箱调整，可用牙签插入蛋糕中心，拔出无粘物即熟。"
+    },
+    {
+      "step_number": 12,
+      "title": "倒扣脱模",
+      "instruction": "蛋糕出炉后立即倒扣在冷却架上，完全冷却后脱模。",
+      "timer_seconds": 0,
+      "tip": "倒扣可以防止蛋糕回缩塌陷。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.5,
+    "carbs_g": 20.1,
+    "fat_g": 8.1
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

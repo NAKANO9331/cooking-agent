@@ -1,0 +1,146 @@
+{
+  "id": "recipe_614",
+  "title": "酸辣鱼片",
+  "description": "酸辣开胃，鱼片滑嫩，泡椒风味浓郁",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1964,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "草鱼",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红薯粉",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪油",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡油",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡红椒",
+      "amount": "3.0",
+      "unit": "段",
+      "category": "其他"
+    },
+    {
+      "name": "香葱碎",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末（表面）",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "野山椒水",
+      "amount": "100.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浆鱼片",
+      "instruction": "将草鱼片成鱼片，加入红薯粉20克抓匀备用",
+      "timer_seconds": 0,
+      "tip": "鱼片要薄厚均匀，上浆时不停搅打，若大量制作需搅打半小时"
+    },
+    {
+      "step_number": 2,
+      "title": "熬汤底",
+      "instruction": "锅入猪油、鸡油各30克烧至五成热，下入姜末、蒜末各10克炒香，加入适量汤，调入野山椒水100克、白醋30克、味精、鸡精各5克，小火熬3分钟",
+      "timer_seconds": 180,
+      "tip": "小火熬制让味道融合"
+    },
+    {
+      "step_number": 3,
+      "title": "煮鱼片",
+      "instruction": "在汤中下入浆好的鱼片，小火煮至熟透，倒入盆中",
+      "timer_seconds": 120,
+      "tip": "小火煮保持鱼片嫩滑"
+    },
+    {
+      "step_number": 4,
+      "title": "浇油",
+      "instruction": "在表面撒蒜末5克、香葱碎10克、泡红椒3段，浇入烧至六成热的葱油15克即可",
+      "timer_seconds": 0,
+      "tip": "葱油烧至六成热激出香味"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 85.3,
+    "carbs_g": 17.0,
+    "fat_g": 63.7
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

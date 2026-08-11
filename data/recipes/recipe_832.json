@@ -1,0 +1,78 @@
+{
+  "id": "recipe_832",
+  "title": "蒜蓉红薯叶",
+  "description": "红薯叶洗净挤干，猪油快炒，蒜香浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 440,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "红薯叶",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "猪油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理红薯叶",
+      "instruction": "红薯叶用清水洗净，挤干水分。",
+      "timer_seconds": 0,
+      "tip": "挤干水分可避免炒时出水。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "净锅滑透，下猪油烧至五成热，下入蒜末爆香，加入红薯叶快速翻炒，调入盐和生抽。",
+      "timer_seconds": 180,
+      "tip": "大火快炒，保持脆嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.5,
+    "carbs_g": 15.8,
+    "fat_g": 15.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

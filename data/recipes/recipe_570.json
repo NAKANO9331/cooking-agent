@@ -1,0 +1,145 @@
+{
+  "id": "recipe_570",
+  "title": "基础红油",
+  "description": "川菜必备调料，香辣红亮。（商用批量配方，热量为整锅参考）",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 19156,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "菜籽油",
+      "amount": "1250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡油",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大红袍干花椒",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "二荆条干辣椒",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "千朝天椒",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "3.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "香叶",
+      "amount": "10.0",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "草果",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "丁香",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "核桃仁",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红花椒粒",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "辣椒面",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒香香料",
+      "instruction": "花生、核桃仁、干红花椒粒干炒出香，春碎后与辣椒面500克混合均匀。",
+      "timer_seconds": 180,
+      "tip": "小火干炒，避免炒糊。"
+    },
+    {
+      "step_number": 2,
+      "title": "熬制红油",
+      "instruction": "锅入菜籽油2500克烧至四成热，下葱段、姜片各250克、大红袍干花椒、二荆条干辣椒各150克、千朝天椒60克、八角3个、香叶10片、草果2个、丁香10克，小火熬40分钟，待锅中水汽蒸发，香味溢出。",
+      "timer_seconds": 2400,
+      "tip": "保持小火，让香料充分释放香味。"
+    },
+    {
+      "step_number": 3,
+      "title": "混合辣椒面",
+      "instruction": "将熬好的热油倒入混合好的辣椒面中，边倒边搅拌，使辣椒面均匀受热，静置冷却后即成红油。",
+      "timer_seconds": 0,
+      "tip": "油温不宜过高，以免辣椒面焦糊。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.2,
+    "carbs_g": 83.4,
+    "fat_g": 178.2
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

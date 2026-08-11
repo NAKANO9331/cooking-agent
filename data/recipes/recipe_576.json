@@ -1,0 +1,175 @@
+{
+  "id": "recipe_576",
+  "title": "干锅牛蛙",
+  "description": "麻辣干香，牛蛙嫩滑，配菜丰富。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 935,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "干锅"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "小牛蛙",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜段",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "厚土豆片",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莴笋片",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒段",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红美人椒段",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒段",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒粒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜片",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干锅酱",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "米酒",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "淀粉",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋清",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "干锅油",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制牛蛙",
+      "instruction": "小牛蛙去皮、宰杀治净，加料酒、盐、淀粉、蛋清抓匀腌制。",
+      "timer_seconds": 600,
+      "tip": "腌制10分钟，使牛蛙入味且嫩滑。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香调料",
+      "instruction": "锅入干锅油40克烧至五成热，下入干辣椒段30克、花椒粒10克、姜片、蒜片各15克爆香，放入干锅酱60克小火炒出香味。",
+      "timer_seconds": 0,
+      "tip": "小火炒酱，防止粘锅。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制辅料",
+      "instruction": "投入辅料（芹菜段、土豆片、莴笋片、青红椒段）大火翻炒出香。",
+      "timer_seconds": 120,
+      "tip": "大火快炒，保持蔬菜脆感。"
+    },
+    {
+      "step_number": 4,
+      "title": "焖煮牛蛙",
+      "instruction": "放入炸好的牛蛙翻炒3分钟，放米酒100克翻匀加盖小火焖1分钟。",
+      "timer_seconds": 240,
+      "tip": "加盖焖煮使牛蛙熟透并吸收汤汁。"
+    },
+    {
+      "step_number": 5,
+      "title": "出锅装盘",
+      "instruction": "开盖大火翻匀，待水汽去尽，将辅料垫入干锅底，牛蛙摆在上面。",
+      "timer_seconds": 60,
+      "tip": "大火收汁，使干锅更干香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 38.2,
+    "carbs_g": 34.6,
+    "fat_g": 2.9
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "干锅酱",
+    "干锅油"
+  ]
+}

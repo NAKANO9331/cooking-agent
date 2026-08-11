@@ -1,0 +1,154 @@
+{
+  "id": "recipe_872",
+  "title": "腊八豆焖猪脚",
+  "description": "猪脚软糯，腊八豆干香，酸菜提味，汤汁浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 2818,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "喷枪"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "猪脚",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酸菜碎",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小米辣圈",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊八豆",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "浏阳豆豉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "龙牌酱油",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "美极鲜味汁",
+      "amount": "70.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "李锦记蒸鱼豉油",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理猪脚",
+      "instruction": "猪脚洗净，用喷枪喷5分钟至表皮焦黄，剁成4厘米长的块，飞水备用。",
+      "timer_seconds": 300,
+      "tip": "喷枪处理可去毛并增香。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸猪脚",
+      "instruction": "将猪脚块放入油锅炸至表面金黄，捞出沥油。",
+      "timer_seconds": 300,
+      "tip": "炸制时间根据火候调整，至表皮酥脆。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香料",
+      "instruction": "锅中放油烧至五成热，下小米辣圈200克、蒜末100克爆香，加入腊八豆150克、浏阳豆豉100克煸香。",
+      "timer_seconds": 120,
+      "tip": "腊八豆先过油口感更干。"
+    },
+    {
+      "step_number": 4,
+      "title": "焖煮猪脚",
+      "instruction": "放入炸好的猪脚块5000克翻炒均匀，下炒好的酸菜碎1000克，调入龙牌酱油100克、美极鲜味汁70克、蚝油、盐、味精、李锦记蒸鱼豉油各50克翻炒均匀，烹入白醋30克，冲入鱼汤（高度以没过原料为度）1000克，大火烧开转小火焖煮至猪脚软糯。",
+      "timer_seconds": 1800,
+      "tip": "焖煮时间约30分钟，至汤汁浓稠。"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘点缀",
+      "instruction": "将焖好的猪脚连汤带料倒入盛器中，点缀葱花5克即可上桌。",
+      "timer_seconds": 0,
+      "tip": "葱花增香，趁热食用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.0,
+    "carbs_g": 20.6,
+    "fat_g": 12.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

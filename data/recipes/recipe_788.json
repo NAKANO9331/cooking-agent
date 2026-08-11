@@ -1,0 +1,165 @@
+{
+  "id": "recipe_788",
+  "title": "招远蒸丸",
+  "description": "原名“招远蒸丸”，原料搭配合理，口感不腻，制作复杂但美味。",
+  "cuisine": "鲁菜",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 30,
+  "difficulty": "困难",
+  "calories_kcal": 6572,
+  "appliances_needed": [
+    "蒸锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "五花肉馅（肥三瘦七）",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜梗段",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳丝",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿丁",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡透的海米",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋皮丝",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋清",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱末",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "陈醋",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "1000.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制肉馅",
+      "instruction": "肉馅加入酱油5克、胡椒粉、盐、味精、鸡蛋清，搅打30分钟至上劲。",
+      "timer_seconds": 1800,
+      "tip": "搅打要充分，口感才嫩"
+    },
+    {
+      "step_number": 2,
+      "title": "制作蒸丸",
+      "instruction": "将搅打好的肉馅挤成丸子，放入蒸锅蒸熟，不要蒸老。",
+      "timer_seconds": 600,
+      "tip": "控制火候，避免蒸老"
+    },
+    {
+      "step_number": 3,
+      "title": "调制汤汁",
+      "instruction": "锅内放酱油5克，加入高汤烧开，调入适量盐、味精、鸡精、胡椒粉、白糖。",
+      "timer_seconds": 120,
+      "tip": "汤汁烧开即可"
+    },
+    {
+      "step_number": 4,
+      "title": "烩制",
+      "instruction": "放入蒸丸350克，撒入蛋皮丝烧开，无需勾芡。",
+      "timer_seconds": 180,
+      "tip": "轻轻推动，保持丸子完整"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 25.2,
+    "carbs_g": 7.9,
+    "fat_g": 105.4
+  },
+  "substitutions": [],
+  "tags": [
+    "鲁菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

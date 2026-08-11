@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 1108,
+  "calories_kcal": 1095,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "芦笋",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "百合",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "大虾",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,25 +35,25 @@
   "seasonings": [
     {
       "name": "葱花",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒜片",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
@@ -65,13 +65,13 @@
     },
     {
       "name": "水淀粉",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "植物油",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "ml",
       "optional": false
     }
@@ -107,8 +107,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 20.9,
-    "carbs_g": 54.7,
+    "protein_g": 21.1,
+    "carbs_g": 53.3,
     "fat_g": 9.5
   },
   "substitutions": [],
@@ -118,9 +118,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱花",
-    "蒜片",
-    "味精"
-  ]
+  "_unknown": []
 }

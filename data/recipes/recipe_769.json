@@ -1,0 +1,96 @@
+{
+  "id": "recipe_769",
+  "title": "豆酱煮杂鱼",
+  "description": "用黄豆酱和普宁豆酱煮制多种海鱼，味道咸鲜带甘，鱼肉嫩滑。",
+  "cuisine": "潮汕菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 487,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "杂鱼（橡皮鱼、龙利鱼、沙尖鱼、小黄鱼等）",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜丝",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹丝",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "清水",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "浓汤",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄豆酱",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "普宁豆酱",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理杂鱼",
+      "instruction": "将杂鱼宰杀治净，放入盆中，倒入盐水浸泡2分钟，捞出备用。",
+      "timer_seconds": 120,
+      "tip": "盐水浸泡可以去腥并让鱼肉更紧实。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮制",
+      "instruction": "将浓汤和清水混合倒入锅中烧沸，下入处理好的杂鱼，调入黄豆酱、普宁豆酱、姜丝和芹丝，煮至鱼肉熟透即可。",
+      "timer_seconds": 300,
+      "tip": "根据鱼的大小调整煮制时间，避免鱼肉过老。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 39.5,
+    "carbs_g": 8.0,
+    "fat_g": 6.0
+  },
+  "substitutions": [],
+  "tags": [
+    "潮汕菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

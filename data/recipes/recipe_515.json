@@ -6,7 +6,7 @@
   "prep_time_minutes": 60,
   "cook_time_minutes": 30,
   "difficulty": "困难",
-  "calories_kcal": 143,
+  "calories_kcal": 5049,
   "appliances_needed": [
     "炒锅",
     "案板"
@@ -15,103 +15,103 @@
   "ingredients": [
     {
       "name": "中筋粉",
-      "amount": "1000",
+      "amount": "1000.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "食盐",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "清水",
-      "amount": "700",
+      "amount": "700.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "食用碱",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鲜加吉鱼",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "条",
       "category": "其他"
     },
     {
       "name": "五花肉丁",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱末",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜末",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "生抽",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "加吉鱼汤",
-      "amount": "1500",
+      "amount": "1500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "草菇老抽",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "盐",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "味精",
-      "amount": "6",
+      "amount": "6.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "木耳丝",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "水淀粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蛋清",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "加吉鱼块",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     }
@@ -169,9 +169,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.4,
-    "carbs_g": 5.6,
-    "fat_g": 0.0
+    "protein_g": 39.2,
+    "carbs_g": 130.8,
+    "fat_g": 14.5
   },
   "substitutions": [],
   "tags": [
@@ -180,16 +180,5 @@
   ],
   "source": "ocr_DM中国百面",
   "verified": false,
-  "_unknown": [
-    "中筋粉",
-    "食用碱",
-    "鲜加吉鱼",
-    "五花肉丁",
-    "葱末",
-    "姜末",
-    "加吉鱼汤",
-    "味精",
-    "蛋清",
-    "加吉鱼块"
-  ]
+  "_unknown": []
 }

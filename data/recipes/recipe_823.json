@@ -1,0 +1,112 @@
+{
+  "id": "recipe_823",
+  "title": "荷叶腊肉蒸麦仁",
+  "description": "腊肉与麦仁同蒸，荷叶饼搭配，咸香软糯",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 480,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 3312,
+  "appliances_needed": [
+    "蒸箱",
+    "清水盆"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "腊肉",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "荷叶小饼",
+      "amount": "10.0",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "麦仁",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浸泡腊肉",
+      "instruction": "腊肉用清水浸泡一夜，捞出沥干",
+      "timer_seconds": 43200,
+      "tip": "浸泡去除多余盐分"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸腊肉",
+      "instruction": "将腊肉蒸熟，切成片",
+      "timer_seconds": 1800,
+      "tip": "蒸至筷子能穿透"
+    },
+    {
+      "step_number": 3,
+      "title": "准备麦仁",
+      "instruction": "麦仁洗净，铺在蒸盘底部",
+      "timer_seconds": 0,
+      "tip": "麦仁可提前浸泡半小时"
+    },
+    {
+      "step_number": 4,
+      "title": "摆盘",
+      "instruction": "将蒸好的腊肉片盖在麦仁上",
+      "timer_seconds": 0,
+      "tip": "均匀铺开"
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "撒上所有调料，封保鲜膜",
+      "timer_seconds": 0,
+      "tip": "调料混合均匀后撒入"
+    },
+    {
+      "step_number": 6,
+      "title": "蒸制",
+      "instruction": "入蒸箱蒸制，使味道融合",
+      "timer_seconds": 1800,
+      "tip": "蒸至麦仁软糯"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 43.7,
+    "carbs_g": 88.4,
+    "fat_g": 127.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

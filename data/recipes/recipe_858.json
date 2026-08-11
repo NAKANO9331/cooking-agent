@@ -1,0 +1,109 @@
+{
+  "id": "recipe_858",
+  "title": "高压锅炖甲鱼",
+  "description": "甲鱼飞水去脂，与调料入高压锅压制，肉质软烂入味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 2055,
+  "appliances_needed": [
+    "高压锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "甲鱼",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "甲鱼",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒",
+      "amount": "3.0",
+      "unit": "个",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "宰杀处理",
+      "instruction": "甲鱼宰杀治净，斩成2.5厘米见方的块。",
+      "timer_seconds": 0,
+      "tip": "甲鱼宰杀后需彻底清洗，去除内脏和黄油。"
+    },
+    {
+      "step_number": 2,
+      "title": "飞水去脂",
+      "instruction": "甲鱼块飞水，摘去脂肪。",
+      "timer_seconds": 120,
+      "tip": "飞水可去除血沫和腥味，摘去脂肪使汤更清爽。"
+    },
+    {
+      "step_number": 3,
+      "title": "高压压制",
+      "instruction": "将甲鱼块及所有调料（盐、葱、姜、蒜、料酒、生抽、干辣椒）放入高压锅中，加适量水，压制30分钟。",
+      "timer_seconds": 1800,
+      "tip": "高压锅上汽后转小火，保持压力均匀。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 57.3,
+    "carbs_g": 40.1,
+    "fat_g": 19.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

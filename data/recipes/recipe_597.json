@@ -1,0 +1,135 @@
+{
+  "id": "recipe_597",
+  "title": "水豆豉爆牛蛙",
+  "description": "以水豆豉和肉末炒香，搭配牛蛙和辣椒，麻辣鲜香",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 440,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "去皮牛蛙块",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青二荆条辣椒圈",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红小米辣圈",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜片",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水豆豉酱",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣鲜露",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "藤椒油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制牛蛙",
+      "instruction": "牛蛙块洗净沥干，加盐、鸡精、料酒腌制10分钟",
+      "timer_seconds": 600,
+      "tip": "腌制去腥增底味"
+    },
+    {
+      "step_number": 2,
+      "title": "滑炒牛蛙",
+      "instruction": "锅入底油烧至六成热，下蒜片、姜片爆香，倒入牛蛙滑炒至变色",
+      "timer_seconds": 120,
+      "tip": "大火快炒保持嫩滑"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香调料",
+      "instruction": "下入水豆豉酱小火煸香，加入辣鲜露",
+      "timer_seconds": 60,
+      "tip": "小火煸出酱香"
+    },
+    {
+      "step_number": 4,
+      "title": "加入辣椒",
+      "instruction": "放入青二荆条辣椒圈、红小米辣圈翻匀",
+      "timer_seconds": 60,
+      "tip": "辣椒断生即可"
+    },
+    {
+      "step_number": 5,
+      "title": "出锅",
+      "instruction": "淋藤椒油，翻匀装盘",
+      "timer_seconds": 0,
+      "tip": "藤椒油提香增麻"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 34.6,
+    "carbs_g": 10.1,
+    "fat_g": 4.2
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

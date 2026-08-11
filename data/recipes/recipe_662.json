@@ -1,0 +1,104 @@
+{
+  "id": "recipe_662",
+  "title": "银鱼干烧茄子",
+  "description": "长茄拉油后与银鱼干同烧，口感软糯鲜香。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 75,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "长茄",
+      "amount": "1.0",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "银鱼干",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香菜段",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理茄子",
+      "instruction": "长茄洗净后削去头尾，切成两段，在切面改十字刀。",
+      "timer_seconds": 0,
+      "tip": "十字刀有助于入味和成熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "拉油",
+      "instruction": "锅入宽油烧至五成热，下入茄子，拉油后捞出待用。",
+      "timer_seconds": 120,
+      "tip": "五成热油温约150℃，拉油时间不宜过长。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "锅中留底油，下入银鱼干略炒，加入拉过油的茄子，调入生抽、盐、糖、味精，翻炒均匀。",
+      "timer_seconds": 180,
+      "tip": "银鱼干可提前用温水稍泡，口感更佳。"
+    },
+    {
+      "step_number": 4,
+      "title": "装盘",
+      "instruction": "将炒好的茄子整齐地摆入盘中，撒上香菜段即可。",
+      "timer_seconds": 0,
+      "tip": "摆盘整齐更美观。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.0,
+    "carbs_g": 3.7,
+    "fat_g": 0.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

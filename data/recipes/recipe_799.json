@@ -1,0 +1,174 @@
+{
+  "id": "recipe_799",
+  "title": "酥带鱼配咸菜烙饼",
+  "description": "带鱼酥香骨软，搭配咸菜和烙饼，风味独特。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 4686,
+  "appliances_needed": [
+    "高压锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "带鱼尾",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "疙瘩咸菜",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "面粉",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "250.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "胡椒粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "30.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "花雕酒",
+      "amount": "500.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "米醋",
+      "amount": "1200.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "100",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小茴香",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理带鱼",
+      "instruction": "带鱼尾10斤改刀成寸段，加入适量胡椒粉、花椒、料酒腌制去腥。",
+      "timer_seconds": 600,
+      "tip": "腌制时间约10分钟，可去腥入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备咸菜",
+      "instruction": "疙瘩咸菜3斤洗净，切成1厘米厚的片。",
+      "timer_seconds": 0,
+      "tip": "咸菜片不宜太薄，以免酥制时散碎。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制汤汁",
+      "instruction": "将花雕酒1瓶、米醋1200克、酱油400克、白糖200克、干辣椒50克、八角20克、小茴香10克、香叶10克烧开。",
+      "timer_seconds": 300,
+      "tip": "烧开即可，让香料味道释放。"
+    },
+    {
+      "step_number": 4,
+      "title": "高压锅压制",
+      "instruction": "高压锅底部垫竹篱，放入带鱼段和咸菜片，倒入烧开的汤汁，盖上盖子上火加热，上汽后压制约30分钟至骨酥。",
+      "timer_seconds": 1800,
+      "tip": "高压锅上汽后转小火，保持压力稳定。"
+    },
+    {
+      "step_number": 5,
+      "title": "制作烙饼",
+      "instruction": "面粉加水和成面团，汤10分钟后揉匀，按照做葱油饼的做法，擀成饼坯。",
+      "timer_seconds": 600,
+      "tip": "面团饧发后更柔韧，烙饼口感更好。"
+    },
+    {
+      "step_number": 6,
+      "title": "烙饼",
+      "instruction": "将饼坯放入平底锅或电饼铛烙至两面金黄熟透，取出切块备用。",
+      "timer_seconds": 600,
+      "tip": "烙饼时火候不宜过大，以免外糊里生。"
+    },
+    {
+      "step_number": 7,
+      "title": "装盘",
+      "instruction": "打开高压锅，取80克疙瘩咸菜切条，入盘垫底，取200克带鱼摆在上面，旁边配切块的烙饼200克即可上桌。",
+      "timer_seconds": 0,
+      "tip": "客人用饼夹着咸菜和带鱼食用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.1,
+    "carbs_g": 78.5,
+    "fat_g": 4.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

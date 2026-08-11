@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 20,
   "difficulty": "中等",
-  "calories_kcal": 660,
+  "calories_kcal": 640,
   "appliances_needed": [
     "汤锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "白萝卜",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "排骨",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "胡萝卜",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,25 +35,25 @@
   "seasonings": [
     {
       "name": "大葱段",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜片",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     }
@@ -110,9 +110,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 12.3,
-    "carbs_g": 8.4,
-    "fat_g": 15.6
+    "protein_g": 13.5,
+    "carbs_g": 9.6,
+    "fat_g": 13.8
   },
   "substitutions": [],
   "tags": [
@@ -121,8 +121,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "姜片",
-    "鸡精"
-  ]
+  "_unknown": []
 }

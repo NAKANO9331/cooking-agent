@@ -1,0 +1,77 @@
+{
+  "id": "recipe_725",
+  "title": "黑椒黑松露菌王酱汁",
+  "description": "黑椒与黑松露结合的浓郁菌香酱汁",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 28,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "黑椒汁",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黑松露碎",
+      "amount": "2.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清汤",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白糖",
+      "amount": "1.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒制酱汁",
+      "instruction": "锅下底油烧热，下黑椒汁10克和黑松露碎2克炒匀，倒入清汤50克小火熬匀",
+      "timer_seconds": 300,
+      "tip": "小火熬制使酱汁浓稠"
+    },
+    {
+      "step_number": 2,
+      "title": "调味",
+      "instruction": "下鸡粉2克、白糖1克调味，勾芡即成菌王酱汁",
+      "timer_seconds": 60,
+      "tip": "勾芡使酱汁挂壁"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.3,
+    "carbs_g": 3.5,
+    "fat_g": 0.9
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

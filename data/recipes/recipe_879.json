@@ -1,0 +1,72 @@
+{
+  "id": "recipe_879",
+  "title": "臭豆腐酿肉",
+  "description": "臭豆腐外酥内嫩，酿入肉馅，咸香入味",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 3563,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "臭豆腐",
+      "amount": "16.0",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "肉馅",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生粉",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "100",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "酿肉馅",
+      "instruction": "用小刀从臭豆腐侧面开口，酿入肉馅，肉馅表面裹匀生粉。",
+      "timer_seconds": 0,
+      "tip": "开口不要太大，防止肉馅漏出"
+    },
+    {
+      "step_number": 2,
+      "title": "炸臭豆腐",
+      "instruction": "锅入宽油烧至七成热，下入臭豆腐炸至表面金黄酥脆，捞出沥油。",
+      "timer_seconds": 180,
+      "tip": "油温七成热约180℃，炸至浮起即可"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 82.0,
+    "carbs_g": 61.0,
+    "fat_g": 131.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,130 @@
+{
+  "id": "recipe_588",
+  "title": "泡椒炒鸡杂",
+  "description": "旺火爆炒鸡杂，泡椒提味，酸辣开胃。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 514,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡胗",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡肠",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡姜",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡红椒",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "豆瓣酱",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "鸡胗切片，鸡肠切段，芹菜切片，泡姜切片，泡红椒切段。",
+      "timer_seconds": 0,
+      "tip": "鸡杂要洗净，去除异味。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒底料",
+      "instruction": "锅中倒入底油30克烧热，下入豆瓣碎10克煸炒出红油。",
+      "timer_seconds": 30,
+      "tip": "油温要高，快速煸炒出香味。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒鸡杂",
+      "instruction": "加入鸡胗片和鸡肠段，大火翻炒至变色。",
+      "timer_seconds": 120,
+      "tip": "旺火快炒，保持鸡杂脆嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "加入芹菜片、泡姜片、泡红椒段，调入料酒5克、盐3克、鸡粉4克、白胡椒粉2克，翻炒均匀即可。",
+      "timer_seconds": 60,
+      "tip": "最后调味要快，避免久炒。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.1,
+    "carbs_g": 8.6,
+    "fat_g": 17.7
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "鸡肠"
+  ]
+}

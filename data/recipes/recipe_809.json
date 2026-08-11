@@ -1,0 +1,78 @@
+{
+  "id": "recipe_809",
+  "title": "韭菜炒墨鱼豆",
+  "description": "韭菜与墨鱼豆大火快炒，鲜嫩爽脆，简单快手。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 268,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "韭菜",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "墨鱼豆",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切韭菜",
+      "instruction": "韭菜洗净，切成段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅下底油烧热，下韭菜大火翻炒均匀，下入墨鱼豆继续大火翻匀，调入生抽、盐、味精，快速翻炒均匀即可出锅。",
+      "timer_seconds": 120,
+      "tip": "墨鱼豆不要炒老了，用大火快速翻匀即可出锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 19.8,
+    "carbs_g": 12.1,
+    "fat_g": 1.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

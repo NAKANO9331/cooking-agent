@@ -1,0 +1,91 @@
+{
+  "id": "recipe_817",
+  "title": "酱爆桃仁鸡丁",
+  "description": "鸡肉软嫩、桃仁酥脆，酱汁裹紧原料，不流不淌，经典酱爆手法。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1490,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡腿肉",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "去皮核桃仁",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "北京黄酱",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜水",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炸核桃仁",
+      "instruction": "核桃仁入三成热油（约150℃）炸至浅金黄色捞出，沥油备用。",
+      "timer_seconds": 120,
+      "tip": "核桃仁后熟现象严重，炸至浅金黄即可，余温会使其进一步成熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒酱",
+      "instruction": "锅放底油烧热，下葱姜水、北京黄酱、白糖、料酒，小火炒化并熬至粘稠。",
+      "timer_seconds": 180,
+      "tip": "黄酱和白糖配比要适宜，糖多则酱汁变稀挂不住；炒酱火候关键，需炒至粘稠。"
+    },
+    {
+      "step_number": 3,
+      "title": "裹酱成菜",
+      "instruction": "放入鸡腿肉丁和炸好的核桃仁，快速翻裹均匀，使酱汁裹紧原料，出锅装盘。",
+      "timer_seconds": 60,
+      "tip": "动作要快，保持鸡肉软嫩、桃仁酥脆。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 29.6,
+    "carbs_g": 31.1,
+    "fat_g": 57.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

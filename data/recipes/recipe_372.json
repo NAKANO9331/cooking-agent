@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 15,
   "difficulty": "简单",
-  "calories_kcal": 318,
+  "calories_kcal": 885,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "牛柳",
-      "amount": "450",
+      "amount": "450.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "芥蓝",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "彩椒条",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,49 +35,49 @@
   "seasonings": [
     {
       "name": "黑胡椒碎",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "黑胡椒粉",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "美极鲜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生粉",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "植物油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     }
@@ -127,9 +127,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.1,
-    "carbs_g": 6.0,
-    "fat_g": 15.0
+    "protein_g": 54.1,
+    "carbs_g": 16.9,
+    "fat_g": 17.6
   },
   "substitutions": [],
   "tags": [
@@ -138,12 +138,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "牛柳",
-    "芥蓝",
-    "黑胡椒碎",
-    "味精",
-    "黑胡椒粉",
-    "美极鲜"
-  ]
+  "_unknown": []
 }

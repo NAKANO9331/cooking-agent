@@ -1,0 +1,140 @@
+{
+  "id": "recipe_960",
+  "title": "咖啡蛋塔",
+  "description": "利用小三角奶酪制作蛋塔皮，搭配咖啡风味的蛋塔水，制作时间短，随做随吃。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 1729,
+  "appliances_needed": [
+    "烤箱",
+    "蛋塔模",
+    "碗",
+    "搅拌器"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "面粉（中筋或低筋）",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小三角奶酪",
+      "amount": "2.0",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "130.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "速溶咖啡粉",
+      "amount": "1.8",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备蛋塔皮材料",
+      "instruction": "抓住小三角奶酪上的红线，把奶酪包装撕开。",
+      "timer_seconds": 0,
+      "tip": "奶酪提前软化更易混合。"
+    },
+    {
+      "step_number": 2,
+      "title": "混合面团",
+      "instruction": "把黄油软化，和面粉、三角奶酪一起放入碗中，揉成一个光滑的面团。",
+      "timer_seconds": 0,
+      "tip": "黄油需提前软化至室温。"
+    },
+    {
+      "step_number": 3,
+      "title": "分割面团",
+      "instruction": "把面团分成6等份。",
+      "timer_seconds": 0,
+      "tip": "等分可保证蛋塔大小均匀。"
+    },
+    {
+      "step_number": 4,
+      "title": "捏制塔皮",
+      "instruction": "取一个小面团，放进蛋塔模，用大拇指捏好，使面团均匀贴合模具。",
+      "timer_seconds": 0,
+      "tip": "塔皮底部要薄，边缘略厚。"
+    },
+    {
+      "step_number": 5,
+      "title": "完成所有塔皮",
+      "instruction": "用同样的方法，把6个蛋塔皮都捏好。",
+      "timer_seconds": 0,
+      "tip": "捏好后可冷藏定型。"
+    },
+    {
+      "step_number": 6,
+      "title": "制作蛋塔水",
+      "instruction": "在牛奶中加入糖和速溶咖啡粉，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "咖啡粉需完全溶解。"
+    },
+    {
+      "step_number": 7,
+      "title": "加入鸡蛋",
+      "instruction": "加入鸡蛋，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "轻轻搅拌，避免产生过多气泡。"
+    },
+    {
+      "step_number": 8,
+      "title": "过筛蛋液",
+      "instruction": "为了保证烤好的蛋塔水细腻嫩滑，需要把蛋液过筛。",
+      "timer_seconds": 0,
+      "tip": "过筛可去除蛋筋和气泡。"
+    },
+    {
+      "step_number": 9,
+      "title": "烘烤",
+      "instruction": "将蛋塔水倒入塔皮中，放入预热好的烤箱，以180℃烤约25分钟，至表面金黄。",
+      "timer_seconds": 1500,
+      "tip": "烘烤时间根据烤箱调整，观察上色。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 11.7,
+    "carbs_g": 16.9,
+    "fat_g": 19.1
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

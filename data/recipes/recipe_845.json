@@ -1,0 +1,84 @@
+{
+  "id": "recipe_845",
+  "title": "梳子碱发猪生肠",
+  "description": "用碱腌制使生肠脆嫩，剪成梳子状后焯水，口感爽脆。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 80,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 980,
+  "appliances_needed": [
+    "细流水冲洗设备",
+    "铁钉",
+    "剪刀",
+    "盆",
+    "锅",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "猪生肠",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食用碱",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "冲洗",
+      "instruction": "猪生肠10斤放在细流水下冲1小时，洗净。",
+      "timer_seconds": 3600,
+      "tip": "冲洗去除异味和杂质。"
+    },
+    {
+      "step_number": 2,
+      "title": "剪梳子状",
+      "instruction": "将洗净的猪生肠授顺挂在铁钉上，用剪刀将生肠剪成梳子状。",
+      "timer_seconds": 0,
+      "tip": "剪成梳子状便于入味和成熟。"
+    },
+    {
+      "step_number": 3,
+      "title": "改刀",
+      "instruction": "将剪好的猪生肠改刀成段。",
+      "timer_seconds": 0,
+      "tip": "段的大小适中，便于食用。"
+    },
+    {
+      "step_number": 4,
+      "title": "腌制",
+      "instruction": "肠段纳盆，加入食用碱150克抓匀腌制20分钟。",
+      "timer_seconds": 1200,
+      "tip": "碱腌制使肠变脆嫩。"
+    },
+    {
+      "step_number": 5,
+      "title": "焯水",
+      "instruction": "猪生肠用碱腌制20分钟后，入沸水焯20秒。",
+      "timer_seconds": 20,
+      "tip": "焯水时间短，保持脆感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.4,
+    "carbs_g": 0.0,
+    "fat_g": 9.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

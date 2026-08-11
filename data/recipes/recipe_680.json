@@ -1,0 +1,92 @@
+{
+  "id": "recipe_680",
+  "title": "椒盐土豆河虾",
+  "description": "河虾与土豆搭配，香酥可口",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 548,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "河虾",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小土豆",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香葱花",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理河虾",
+      "instruction": "河虾剪去须、足，洗净备用",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炸土豆",
+      "instruction": "炒锅入宽油烧至六成热，放入切好的小土豆块炸至金黄捞出",
+      "timer_seconds": 180,
+      "tip": "土豆炸至外酥内软"
+    },
+    {
+      "step_number": 3,
+      "title": "炒虾",
+      "instruction": "锅留底油，下葱花爆香，放入河虾炒至变色",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "加入炸好的土豆，撒盐和味精翻炒均匀",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.7,
+    "carbs_g": 14.6,
+    "fat_g": 3.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,109 @@
+{
+  "id": "recipe_930",
+  "title": "海绵蛋糕",
+  "description": "全蛋打发制作的海绵蛋糕，口感松软，适合做蛋糕底。",
+  "cuisine": "西点",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 2214,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋盆",
+    "电动打蛋器",
+    "橡皮刮刀",
+    "锅"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "植物油或熔化的黄油",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备材料",
+      "instruction": "鸡蛋提前从冰箱拿出回温，低筋面粉过筛备用。",
+      "timer_seconds": 0,
+      "tip": "回温有助于全蛋打发。"
+    },
+    {
+      "step_number": 2,
+      "title": "混合鸡蛋和糖",
+      "instruction": "将鸡蛋打入大盆中，一次性加入细砂糖150g。",
+      "timer_seconds": 0,
+      "tip": "使用稍微大点的盆，方便打发。"
+    },
+    {
+      "step_number": 3,
+      "title": "隔水加热打发",
+      "instruction": "锅中放入热水，将打蛋盆坐在热水上，用电动打蛋器打发至体积膨胀、颜色发白，提起打蛋器滴落的面糊纹路不易消失。",
+      "timer_seconds": 0,
+      "tip": "隔水加热有助于糖溶解和打发。"
+    },
+    {
+      "step_number": 4,
+      "title": "筛入面粉",
+      "instruction": "分3~4次将低筋面粉筛入蛋糊中，用橡皮刮刀小心地从底部往上翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "翻拌动作要轻，避免消泡。"
+    },
+    {
+      "step_number": 5,
+      "title": "加入油脂",
+      "instruction": "将植物油或熔化的黄油沿盆边倒入，轻轻翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "油脂最后加，减少消泡。"
+    },
+    {
+      "step_number": 6,
+      "title": "入模和震模",
+      "instruction": "将蛋糕糊倒入模具，抹平表面，端起来用力震几下，排出大气泡。",
+      "timer_seconds": 0,
+      "tip": "震模使蛋糕组织更均匀。"
+    },
+    {
+      "step_number": 7,
+      "title": "烘烤",
+      "instruction": "放入预热好的烤箱，以170℃烤约30分钟，至表面金黄，用牙签插入无湿糊即可。",
+      "timer_seconds": 1800,
+      "tip": "具体时间根据烤箱调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.8,
+    "carbs_g": 38.2,
+    "fat_g": 9.9
+  },
+  "substitutions": [],
+  "tags": [
+    "西点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

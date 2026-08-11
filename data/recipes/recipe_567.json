@@ -6,7 +6,7 @@
   "prep_time_minutes": 30,
   "cook_time_minutes": 60,
   "difficulty": "困难",
-  "calories_kcal": 157,
+  "calories_kcal": 4318,
   "appliances_needed": [
     "炒锅",
     "蒸锅",
@@ -18,67 +18,49 @@
   "ingredients": [
     {
       "name": "肥公鸭",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "只",
       "category": "其他"
     },
     {
       "name": "盐",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "花椒",
-      "amount": "40",
-      "unit": "g",
-      "category": "其他"
-    },
-    {
-      "name": "香樟叶",
-      "amount": "50",
+      "amount": "40.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "茉莉花茶",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "黄酒",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "糟汁",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "胡椒粉",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "味精",
-      "amount": "10",
-      "unit": "g",
-      "category": "其他"
-    },
-    {
-      "name": "柏树枝",
-      "amount": "7500",
-      "unit": "g",
-      "category": "其他"
-    },
-    {
-      "name": "锯木屑",
-      "amount": "5000",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -86,7 +68,7 @@
   "seasonings": [
     {
       "name": "茉莉花茶（熏料）",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "optional": false
     }
@@ -136,9 +118,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.4,
-    "carbs_g": 3.8,
-    "fat_g": 0.4
+    "protein_g": 18.7,
+    "carbs_g": 28.8,
+    "fat_g": 20.9
   },
   "substitutions": [],
   "tags": [
@@ -147,15 +129,5 @@
   ],
   "source": "skel_ocr_DM经典川菜100款",
   "verified": false,
-  "_unknown": [
-    "肥公鸭",
-    "香樟叶",
-    "茉莉花茶",
-    "黄酒",
-    "糟汁",
-    "味精",
-    "柏树枝",
-    "锯木屑",
-    "茉莉花茶（熏料）"
-  ]
+  "_unknown": []
 }

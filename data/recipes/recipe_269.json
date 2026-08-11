@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 568,
+  "calories_kcal": 591,
   "appliances_needed": [
     "炒锅",
     "煮锅",
@@ -16,25 +16,25 @@
   "ingredients": [
     {
       "name": "猪腰",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "泡椒",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜头",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     }
@@ -42,7 +42,7 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     }
@@ -78,8 +78,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 31.1,
-    "carbs_g": 2.0,
+    "protein_g": 31.6,
+    "carbs_g": 4.8,
     "fat_g": 11.3
   },
   "substitutions": [],
@@ -89,7 +89,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "蒜头"
-  ]
+  "_unknown": []
 }

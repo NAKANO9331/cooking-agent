@@ -1,0 +1,118 @@
+{
+  "id": "recipe_875",
+  "title": "野山椒蒸鱼头",
+  "description": "酸辣鲜香的蒸鱼头，野山椒风味独特",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 674,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶",
+    "炒锅"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鱼头",
+      "amount": "1.0",
+      "unit": "个（约1250克）",
+      "category": "其他"
+    },
+    {
+      "name": "野山椒",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "二汤",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒面",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "野山椒水",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼头",
+      "instruction": "将鱼头从鳃处横切开，修平整，洗净沥干。",
+      "timer_seconds": 0,
+      "tip": "横切面平整更易入味"
+    },
+    {
+      "step_number": 2,
+      "title": "制作汤汁",
+      "instruction": "锅内放入野山椒水150克、二汤50克，加入干辣椒面5克，烧开后放盐、味精调味，制成汤汁。",
+      "timer_seconds": 300,
+      "tip": "汤汁要烧开使调料充分融合"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制",
+      "instruction": "将鱼头放入汤汁中腌制10分钟，使内外入味。",
+      "timer_seconds": 600,
+      "tip": "鱼嘴内塞入调料，可以使鱼头内外都入味"
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "将腌制好的鱼头放入蒸锅，大火蒸15-20分钟至熟透。",
+      "timer_seconds": 1200,
+      "tip": "根据鱼头大小调整时间"
+    },
+    {
+      "step_number": 5,
+      "title": "淋油",
+      "instruction": "出锅后淋上热油激香。",
+      "timer_seconds": 0,
+      "tip": "热油能提升香气"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.0,
+    "carbs_g": 8.3,
+    "fat_g": 13.9
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

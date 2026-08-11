@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "简单",
-  "calories_kcal": 38,
+  "calories_kcal": 574,
   "appliances_needed": [
     "炒锅",
     "汤锅"
@@ -15,57 +15,51 @@
   "ingredients": [
     {
       "name": "肥牛片",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "黄瓜",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "根",
-      "category": "其他"
-    },
-    {
-      "name": "豆汤",
-      "amount": "700",
-      "unit": "ml",
       "category": "其他"
     }
   ],
   "seasonings": [
     {
       "name": "盐",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡粉",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡汁",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "胡椒粉",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     }
@@ -101,9 +95,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.7,
-    "carbs_g": 3.0,
-    "fat_g": 0.1
+    "protein_g": 12.6,
+    "carbs_g": 5.3,
+    "fat_g": 22.9
   },
   "substitutions": [],
   "tags": [
@@ -112,11 +106,5 @@
   ],
   "source": "ocr_DM经典川菜100款",
   "verified": false,
-  "_unknown": [
-    "肥牛片",
-    "豆汤",
-    "鸡粉",
-    "鸡精",
-    "鸡汁"
-  ]
+  "_unknown": []
 }

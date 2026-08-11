@@ -1,0 +1,72 @@
+{
+  "id": "recipe_835",
+  "title": "酸菜炒蚕豆",
+  "description": "蚕豆与酸菜、青椒同炒，酸香开胃",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 323,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "蚕豆",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酸菜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒碎",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮蚕豆",
+      "instruction": "锅入清水，下蚕豆煮约3分钟至豆瓣完全分开，捞出沥干水。",
+      "timer_seconds": 180,
+      "tip": "煮至豆瓣分开即可，不要过烂。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "热锅下油，放入蚕豆翻炒，加入调料（10克、5克、3克）翻匀，调入剩余调料，大火快速炒匀入味，下入青椒碎、酸菜炒匀即可。",
+      "timer_seconds": 300,
+      "tip": "大火快炒，保持蚕豆口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.6,
+    "carbs_g": 30.2,
+    "fat_g": 0.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

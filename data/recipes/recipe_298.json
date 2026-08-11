@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 404,
+  "calories_kcal": 653,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "鲜墨鱼",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鲜猪腰",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "炸花生米",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,43 +35,43 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "川椒油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜末",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香葱末",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -114,9 +114,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 15.4,
-    "carbs_g": 6.5,
-    "fat_g": 11.1
+    "protein_g": 30.6,
+    "carbs_g": 8.8,
+    "fat_g": 16.8
   },
   "substitutions": [],
   "tags": [
@@ -125,10 +125,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鲜墨鱼",
-    "鸡精",
-    "川椒油",
-    "姜末"
-  ]
+  "_unknown": []
 }

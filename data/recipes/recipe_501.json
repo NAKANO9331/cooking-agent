@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "牛奶",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "ml",
       "category": "其他"
     }
@@ -23,7 +23,7 @@
   "seasonings": [
     {
       "name": "蜂蜜",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     }

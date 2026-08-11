@@ -1,0 +1,98 @@
+{
+  "id": "recipe_704",
+  "title": "南乳汁烧五花肉",
+  "description": "五花肉肥而不腻，南乳汁的咸香与白糖的甜味完美融合，色泽红亮。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 60,
+  "difficulty": "简单",
+  "calories_kcal": 2643,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "南乳汁",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "焯水",
+      "instruction": "五花肉入沸水中略氽，捞出沥干水分。",
+      "timer_seconds": 120,
+      "tip": "焯水去腥，捞出后可用温水冲洗。"
+    },
+    {
+      "step_number": 2,
+      "title": "改刀",
+      "instruction": "将五花肉切成大小均匀的块。",
+      "timer_seconds": 0,
+      "tip": "切块大小约3厘米见方。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制",
+      "instruction": "改好刀的肉块加南乳汁、白糖、葱段、姜片、鸡精，加适量水没过肉块，大火烧开转小火慢炖约50分钟至肉酥烂。",
+      "timer_seconds": 3000,
+      "tip": "小火慢炖使肉更入味，注意翻动防粘底。"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁装盘",
+      "instruction": "取出将肉块摆入盘中，原汁收浓后淋在肉上即可。",
+      "timer_seconds": 300,
+      "tip": "收汁至浓稠，色泽红亮。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.9,
+    "carbs_g": 27.0,
+    "fat_g": 53.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

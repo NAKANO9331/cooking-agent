@@ -1,0 +1,97 @@
+{
+  "id": "recipe_586",
+  "title": "姜汁豇豆",
+  "description": "姜味浓郁，豇豆爽脆，酸香开胃。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 239,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "长豇豆",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "老姜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芝麻油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制姜汁",
+      "instruction": "老姜切片，放入盘中加清水浸泡，制成姜汁。",
+      "timer_seconds": 600,
+      "tip": "浸泡时间越长，姜味越浓。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理豇豆",
+      "instruction": "长豇豆去头、去筋，洗净后放入沸水中焯熟，捞出沥干。",
+      "timer_seconds": 180,
+      "tip": "焯水时间不宜过长，保持爽脆口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味装盘",
+      "instruction": "将焯好的豇豆加盐、保宁醋、酱油、味精、芝麻油以及姜末、姜汁拌匀即成。",
+      "timer_seconds": 0,
+      "tip": "调料可根据口味调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.4,
+    "carbs_g": 13.2,
+    "fat_g": 5.5
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

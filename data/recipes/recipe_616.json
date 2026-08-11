@@ -1,0 +1,147 @@
+{
+  "id": "recipe_616",
+  "title": "番茄鱼",
+  "description": "草鱼配番茄汤，酸鲜开胃，浇热油激香。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1991,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "草鱼",
+      "amount": "1200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜香菇片",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "去皮番茄肉",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "番茄汤",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱段",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "草鱼宰杀治净，剔除大骨和鱼刺，鱼肉切片或块备用。",
+      "timer_seconds": 0,
+      "tip": "鱼骨可留作熬汤。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香辅料",
+      "instruction": "锅入底油烧至五成热，下入姜片、木耳、香菇片、番茄肉炒香。",
+      "timer_seconds": 0,
+      "tip": "番茄肉炒软出汁更佳。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮汤调味",
+      "instruction": "倒入番茄汤，调入糖5克、盐8克、鸡精4克、生抽3克、白胡椒粉2克，大火烧开。",
+      "timer_seconds": 300,
+      "tip": "烧开后转中火煮2分钟让味道融合。"
+    },
+    {
+      "step_number": 4,
+      "title": "下鱼煮熟",
+      "instruction": "放入鱼片煮至刚熟，撒香葱段5克。",
+      "timer_seconds": 120,
+      "tip": "鱼片变白即可，不宜久煮。"
+    },
+    {
+      "step_number": 5,
+      "title": "浇油上桌",
+      "instruction": "将鱼盛入碗中，浇入七成热油30克激香即可。",
+      "timer_seconds": 0,
+      "tip": "热油能激发葱香和椒香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 53.8,
+    "carbs_g": 18.4,
+    "fat_g": 23.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

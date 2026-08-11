@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 387,
+  "calories_kcal": 491,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "嫩白菜",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "海米",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菜段",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,49 +35,49 @@
   "seasonings": [
     {
       "name": "料酒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "勺",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "勺",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "勺",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "勺",
       "optional": false
     },
     {
       "name": "花生油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     }
@@ -127,9 +127,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 4.1,
-    "carbs_g": 9.4,
-    "fat_g": 15.6
+    "protein_g": 15.2,
+    "carbs_g": 9.9,
+    "fat_g": 16.2
   },
   "substitutions": [],
   "tags": [
@@ -138,8 +138,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "海米",
-    "味精"
-  ]
+  "_unknown": []
 }

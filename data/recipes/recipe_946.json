@@ -1,0 +1,162 @@
+{
+  "id": "recipe_946",
+  "title": "肉松沙拉酱面包",
+  "description": "咸香肉松与酸甜沙拉酱搭配，卷入松软面包，口感丰富。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1890,
+  "appliances_needed": [
+    "烤箱",
+    "燃气灶"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "高筋面粉",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "120.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干酵母",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "奶粉",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "全蛋",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "沙拉酱",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "肉松",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "全蛋液",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "圆火腿片",
+      "amount": "3.0",
+      "unit": "片",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作面包面团",
+      "instruction": "将所有面包配料揉成面团，揉至能拉出薄膜的扩展阶段，在室温下发酵到2.5倍大（28℃下约1小时）。",
+      "timer_seconds": 3600,
+      "tip": "面团要揉至扩展阶段，面包才松软。"
+    },
+    {
+      "step_number": 2,
+      "title": "擀面片",
+      "instruction": "将中间发酵好的面团在案板上擀成长方形面片，案板上撒一些面粉防粘。",
+      "timer_seconds": 0,
+      "tip": "面片厚度要均匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "铺馅料",
+      "instruction": "在面片上挤上一层沙拉酱，撒上一层肉松，下端留出至少1cm宽的空隙不要挤。",
+      "timer_seconds": 0,
+      "tip": "下端留空隙便于收口。"
+    },
+    {
+      "step_number": 4,
+      "title": "刷蛋液",
+      "instruction": "在面片下端留出的1cm空隙处刷上一层全蛋液。",
+      "timer_seconds": 0,
+      "tip": "蛋液起粘合作用。"
+    },
+    {
+      "step_number": 5,
+      "title": "卷起",
+      "instruction": "把面片从上至下卷起来（从没有刷全蛋液的一端开始卷），要卷紧。",
+      "timer_seconds": 0,
+      "tip": "卷紧防止烘烤时散开。"
+    },
+    {
+      "step_number": 6,
+      "title": "切分",
+      "instruction": "把长面团横切5刀，切成6个一样大小的小面团。",
+      "timer_seconds": 0,
+      "tip": "切面朝上摆放。"
+    },
+    {
+      "step_number": 7,
+      "title": "装模",
+      "instruction": "把切好的小面团放在直径10cm的面包纸托里，切面朝上。",
+      "timer_seconds": 0,
+      "tip": "纸托可防止粘连。"
+    },
+    {
+      "step_number": 8,
+      "title": "装饰与烘烤",
+      "instruction": "将圆火腿片对半切开，放在面团表面。将面团直接放在烤盘上，进行最后发酵至两倍大，然后放入预热好的烤箱，以180℃烘烤约15分钟。",
+      "timer_seconds": 900,
+      "tip": "烘烤时间和温度根据自家烤箱调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 9.4,
+    "carbs_g": 41.4,
+    "fat_g": 12.0
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,92 @@
+{
+  "id": "recipe_800",
+  "title": "炒蛋黄糊",
+  "description": "蛋黄与糖、淀粉炒制，口感浓稠似布丁，香甜软糯。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 2820,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鸡蛋黄",
+      "amount": "6.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "300.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白糖",
+      "amount": "125.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "绿豆淀粉",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟猪油",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制蛋黄糊",
+      "instruction": "蛋黄放入汤碗中，加白糖、淀粉、清水搅匀成糊。",
+      "timer_seconds": 0,
+      "tip": "搅拌至无干粉颗粒。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "原锅内倒入蛋黄液、猪油30克，入锅推炒。",
+      "timer_seconds": 0,
+      "tip": "火候要适当，火太旺容易炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "分次淋油",
+      "instruction": "边炒边淋猪油，先淋猪油10克，继续搅炒至粘稠似浆糊时再淋猪油10克。",
+      "timer_seconds": 120,
+      "tip": "搅速度也要越来越快，加快原料对猪油的吸收。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒至浓稠",
+      "instruction": "最后炒至蛋液像布丁冻一样浓稠、很难推动即可出锅。",
+      "timer_seconds": 120,
+      "tip": "炒至此粘度就差不多可以出锅了。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 18.3,
+    "carbs_g": 48.2,
+    "fat_g": 48.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

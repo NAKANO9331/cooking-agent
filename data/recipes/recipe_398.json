@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 4526,
+  "calories_kcal": 951,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "小黄花",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "条",
       "category": "其他"
     }
@@ -23,7 +23,7 @@
   "seasonings": [
     {
       "name": "生抽",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
@@ -35,7 +35,7 @@
     },
     {
       "name": "料酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
@@ -47,7 +47,7 @@
     },
     {
       "name": "葱姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
@@ -59,7 +59,7 @@
     },
     {
       "name": "油",
-      "amount": "500",
+      "amount": "100",
       "unit": "ml",
       "optional": false
     }
@@ -116,9 +116,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.9,
-    "carbs_g": 1.8,
-    "fat_g": 249.8
+    "protein_g": 1.8,
+    "carbs_g": 3.1,
+    "fat_g": 50.2
   },
   "substitutions": [],
   "tags": [
@@ -127,9 +127,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "小黄花",
-    "葱姜片",
-    "五香粉"
-  ]
+  "_unknown": []
 }

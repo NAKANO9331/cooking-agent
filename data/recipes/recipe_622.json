@@ -1,0 +1,104 @@
+{
+  "id": "recipe_622",
+  "title": "红汤泥鳅面疙瘩",
+  "description": "红汤浓郁，泥鳅鲜嫩，面疙瘩软糯入味",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 50,
+  "difficulty": "困难",
+  "calories_kcal": 704,
+  "appliances_needed": [
+    "高压锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "泥鳅",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "面疙瘩",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒段",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒段",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜藿香叶碎",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮面疙瘩",
+      "instruction": "锅入红汤1000克烧开，调入盐3克、味精2克、鸡精2克，下入提前制好的面疙瘩100克，中火煮2分钟。",
+      "timer_seconds": 120,
+      "tip": "面疙瘩煮至浮起即可"
+    },
+    {
+      "step_number": 2,
+      "title": "加入泥鳅",
+      "instruction": "放入预制好的泥鳅250克以及青、红椒段各20克，小火再次烧开。",
+      "timer_seconds": 60,
+      "tip": "小火慢烧，让泥鳅入味"
+    },
+    {
+      "step_number": 3,
+      "title": "调味出锅",
+      "instruction": "投入鲜藿香叶碎20克搅匀，出锅盛入碗中，再撒入鲜藿香叶碎5克，点缀薄片。",
+      "timer_seconds": 0,
+      "tip": "藿香叶增香，最后撒入提味"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.8,
+    "carbs_g": 23.3,
+    "fat_g": 2.2
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,109 @@
+{
+  "id": "recipe_992",
+  "title": "肉花肠（另一配方）",
+  "description": "使用混合淀粉和多种调料制作的肉花肠。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 4768,
+  "appliances_needed": [
+    "大盆",
+    "搅拌工具"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "精肉",
+      "amount": "1.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "肥肉",
+      "amount": "0.2",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "3.0",
+      "unit": "两",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "10.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "大松花蛋",
+      "amount": "18.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "8.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "4.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "混合淀粉",
+      "amount": "1.5",
+      "unit": "两",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备混合淀粉",
+      "instruction": "将玉米淀粉1斤、姜粉5克、蒜粉5克、白胡椒粉5克、春发牌8388排骨增香粉20克搅拌均匀，制成混合淀粉。",
+      "timer_seconds": 0,
+      "tip": "混合淀粉可提前制作，密封保存。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制肉馅",
+      "instruction": "将1斤精肉（精肉8肥肉2）、盐8克、糖8克、味精4克、乳化剂4克、混合淀粉1.5两、水3两搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "搅拌至肉馅粘稠上劲。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入蛋液",
+      "instruction": "将10斤鸡蛋和18个大松花蛋、盐60克、味精16克加入肉馅中，继续搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "松花蛋可提前切碎，更易混合。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 38.2,
+    "carbs_g": 15.6,
+    "fat_g": 28.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典2",
+  "verified": false,
+  "_unknown": []
+}

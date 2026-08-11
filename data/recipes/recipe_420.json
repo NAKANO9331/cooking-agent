@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 308,
+  "calories_kcal": 368,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "河虾",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "红辣椒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "青蒜",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "根",
       "category": "其他"
     },
     {
       "name": "蒜",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "瓣",
       "category": "其他"
     }
@@ -41,13 +41,13 @@
   "seasonings": [
     {
       "name": "生抽",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -83,9 +83,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 28.6,
-    "carbs_g": 7.0,
-    "fat_g": 1.2
+    "protein_g": 27.6,
+    "carbs_g": 11.9,
+    "fat_g": 4.0
   },
   "substitutions": [],
   "tags": [
@@ -94,8 +94,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "红辣椒",
-    "青蒜"
-  ]
+  "_unknown": []
 }

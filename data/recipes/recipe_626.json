@@ -1,0 +1,161 @@
+{
+  "id": "recipe_626",
+  "title": "粉蒸牛肉",
+  "description": "牛肉裹米粉碎配南瓜蒸制，浇糊辣油激香，麻辣鲜香",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 842,
+  "appliances_needed": [
+    "蒸锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "牛肉",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "南瓜块",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "米粉碎",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜碎",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜碎",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱碎",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣碎",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糟汁",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "豆腐乳汁",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒碎",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糊辣椒碎",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "陈醋",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糊辣油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制牛肉",
+      "instruction": "牛肉去除筋膜，顶刀切成片，放入碗中加酱油10克、郫县豆瓣碎8克、糟汁、豆腐乳汁、红糖各5克，花椒碎3克抓匀。",
+      "timer_seconds": 600,
+      "tip": "抓匀后腌制10分钟入味"
+    },
+    {
+      "step_number": 2,
+      "title": "拌粉蒸制",
+      "instruction": "将米粉碎100克与腌好的牛肉拌匀，南瓜块350克垫底，铺上牛肉，入蒸锅蒸制。",
+      "timer_seconds": 3600,
+      "tip": "米粉碎要均匀裹在牛肉上"
+    },
+    {
+      "step_number": 3,
+      "title": "浇油激香",
+      "instruction": "将糊辣椒碎20克、蒜碎、香菜碎、香葱碎各15克，陈醋8克，盐5克，糖4克所有调料搅匀，浇入烧至七成热的糊辣油10克激香，淋在蒸好的牛肉上。",
+      "timer_seconds": 0,
+      "tip": "油温七成热，激出香味"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.1,
+    "carbs_g": 40.4,
+    "fat_g": 4.2
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "糊辣椒碎",
+    "糊辣油"
+  ]
+}

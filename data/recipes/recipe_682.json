@@ -1,0 +1,130 @@
+{
+  "id": "recipe_682",
+  "title": "熏牛蛙腿",
+  "description": "批量制作熏牛蛙腿，热食凉食皆可，冷食需刷香油防干。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 2191,
+  "appliances_needed": [
+    "炒锅",
+    "蒸架",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "牛蛙腿",
+      "amount": "1750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄酒",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "红糖",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "茴香",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "甘草",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理牛蛙腿",
+      "instruction": "牛蛙10斤宰杀去内脏，取牛蛙腿（约3.5斤），撕掉外皮，洗净后入沸水焯水，捞出沥干。",
+      "timer_seconds": 120,
+      "tip": "焯水去腥，保持肉质紧实。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "加入葱、姜末各20克、黄酒15克抓匀，腌制5分钟。",
+      "timer_seconds": 300,
+      "tip": "腌制时间不宜过长，以免过咸。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备熏料",
+      "instruction": "锅内加入熏料（红糖50克、色拉油50克、茴香5克、甘草3克、花椒3克），搅匀。",
+      "timer_seconds": 0,
+      "tip": "熏料以红糖为主，搭配清油，一次性使用。"
+    },
+    {
+      "step_number": 4,
+      "title": "熏制",
+      "instruction": "摆上算子，放上腌好的牛蛙腿，盖上锅盖，开火熏制至牛蛙腿熟透，表面呈金黄色。",
+      "timer_seconds": 600,
+      "tip": "熏制时火候不宜过大，避免焦糊。"
+    },
+    {
+      "step_number": 5,
+      "title": "冷却处理",
+      "instruction": "熏好的牛蛙腿热食或凉食皆可。若冷食，放置在阴凉但不通风的地方自然冷却，待不冒热气时刷一层香油，防止风干。",
+      "timer_seconds": 0,
+      "tip": "冷食时刷香油保持湿润。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 31.8,
+    "carbs_g": 5.6,
+    "fat_g": 6.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

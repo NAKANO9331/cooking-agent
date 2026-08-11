@@ -1,0 +1,99 @@
+{
+  "id": "recipe_972",
+  "title": "秘制熏鸡",
+  "description": "熏香浓郁，皮脆肉嫩",
+  "cuisine": "卤味",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 213,
+  "appliances_needed": [
+    "炒锅",
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鸡",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "老姜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "30.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香料（如八角、桂皮）",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备",
+      "instruction": "将鸡清洗干净，老姜切片备用。",
+      "timer_seconds": 0,
+      "tip": "鸡要选新鲜，处理干净。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "用盐、酱油、糖和香料腌制鸡30分钟。",
+      "timer_seconds": 1800,
+      "tip": "腌制时间越长越入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "将腌好的鸡放入蒸锅，大火蒸30分钟至熟。",
+      "timer_seconds": 1800,
+      "tip": "蒸制时间根据鸡大小调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "熏制",
+      "instruction": "在炒锅中放糖和茶叶，架上蒸熟的鸡，小火熏5分钟至表面金黄。",
+      "timer_seconds": 300,
+      "tip": "熏制时注意火候，避免焦糊。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.4,
+    "carbs_g": 5.1,
+    "fat_g": 1.3
+  },
+  "substitutions": [],
+  "tags": [
+    "卤味",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典1",
+  "verified": false,
+  "_unknown": []
+}

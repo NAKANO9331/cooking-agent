@@ -1,0 +1,115 @@
+{
+  "id": "recipe_907",
+  "title": "红酸汤米粉",
+  "description": "酸辣开胃的贵州特色红酸汤米粉，配以丰富配菜。",
+  "cuisine": "贵州菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 1556,
+  "appliances_needed": [
+    "电锅",
+    "锅"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "米粉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳丝",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆腐皮",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生菜叶",
+      "amount": "1.0",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "番茄碎",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "油酥花生米",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "红母酸",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "2000.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制酸汤底",
+      "instruction": "将红母酸500克、高汤4000克、白醋60克、盐20克入锅调匀，加热备用。",
+      "timer_seconds": 0,
+      "tip": "红母酸是贵州野生小番茄发酵而成，酸味浓郁。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮米粉",
+      "instruction": "将电锅中的水温调至60℃，下入米粉150克浸煮30秒，捞出沥干。",
+      "timer_seconds": 30,
+      "tip": "水温不宜过高，保持60℃浸煮使米粉口感滑嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "装碗配菜",
+      "instruction": "将煮好的米粉倒入碗中，加红酸汤400克、木耳丝30克（提前氽熟）、豆腐皮40克（提前过水）、生菜叶1片、番茄碎20克、油酥花生米15克即可上桌。",
+      "timer_seconds": 0,
+      "tip": "木耳和豆腐皮需提前处理熟。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 81.0,
+    "carbs_g": 196.5,
+    "fat_g": 46.4
+  },
+  "substitutions": [],
+  "tags": [
+    "贵州菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

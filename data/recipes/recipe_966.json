@@ -1,0 +1,95 @@
+{
+  "id": "recipe_966",
+  "title": "羊角酥",
+  "description": "酥脆千层酥皮卷成羊角状，撒糖烘烤，可搭配卡仕达酱或鲜奶油。",
+  "cuisine": "西点",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 132,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘",
+    "螺管工具",
+    "毛刷"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "千层酥皮面团",
+      "amount": "1.0",
+      "unit": "份",
+      "category": "其他"
+    },
+    {
+      "name": "全蛋液",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白砂糖",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备酥皮",
+      "instruction": "按照千层酥皮的制作方法做好千层酥皮，擀成0.3cm厚的薄片。",
+      "timer_seconds": 0,
+      "tip": "酥皮需保持低温，操作迅速。"
+    },
+    {
+      "step_number": 2,
+      "title": "刷蛋液",
+      "instruction": "取一根长条，在其中一面上刷一层全蛋液。",
+      "timer_seconds": 0,
+      "tip": "蛋液帮助酥皮粘合。"
+    },
+    {
+      "step_number": 3,
+      "title": "卷制",
+      "instruction": "拿起长条的一端，绕着螺管从尖端开始卷起来，一直卷到螺管末端。",
+      "timer_seconds": 0,
+      "tip": "卷时稍微拉紧，使层次更分明。"
+    },
+    {
+      "step_number": 4,
+      "title": "撒糖入盘",
+      "instruction": "卷好后，在表面撒上一层白砂糖，平放入烤盘，收口压紧。",
+      "timer_seconds": 0,
+      "tip": "收口朝下放置，防止散开。"
+    },
+    {
+      "step_number": 5,
+      "title": "烘烤",
+      "instruction": "放入预热好的烤箱，以180℃烘烤约20分钟，至表面金黄。",
+      "timer_seconds": 1200,
+      "tip": "烘烤时间根据烤箱调整。"
+    },
+    {
+      "step_number": 6,
+      "title": "脱模冷却",
+      "instruction": "烤好后，趁热把螺管抽出，等羊角酥完全冷却后，在中间填入卡仕达酱或打发的鲜奶油。",
+      "timer_seconds": 0,
+      "tip": "完全冷却后再填充，避免馅料融化。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.7,
+    "carbs_g": 3.5,
+    "fat_g": 0.6
+  },
+  "substitutions": [],
+  "tags": [
+    "西点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

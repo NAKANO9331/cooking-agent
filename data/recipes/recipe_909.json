@@ -1,0 +1,93 @@
+{
+  "id": "recipe_909",
+  "title": "简单蛋白饼干",
+  "description": "原料简单、步骤简单，口感酥脆的入门级饼干。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 12,
+  "difficulty": "简单",
+  "calories_kcal": 842,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "裱花袋"
+  ],
+  "servings": 16,
+  "ingredients": [
+    {
+      "name": "蛋白",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "中筋面粉",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糖粉",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "软化黄油",
+      "instruction": "黄油室温软化至柔软状态，注意不要熔化成液态。",
+      "timer_seconds": 0,
+      "tip": "软化程度直接影响面糊状态。"
+    },
+    {
+      "step_number": 2,
+      "title": "加入蛋白",
+      "instruction": "分3次加入蛋白，每次用打蛋器搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "分次加入可避免油水分离。"
+    },
+    {
+      "step_number": 3,
+      "title": "混合面粉",
+      "instruction": "将中筋面粉过筛后加入，继续用打蛋器搅拌均匀，形成细腻可流动的糊状。",
+      "timer_seconds": 0,
+      "tip": "搅拌至无干粉即可，不要过度。"
+    },
+    {
+      "step_number": 4,
+      "title": "裱花成型",
+      "instruction": "将面糊装入中号圆孔裱花袋，在涂油或垫油纸的烤盘上挤出形状。",
+      "timer_seconds": 0,
+      "tip": "烤盘需防粘处理。"
+    },
+    {
+      "step_number": 5,
+      "title": "烘烤",
+      "instruction": "烤箱预热至180℃，烤约12分钟至表面金黄。",
+      "timer_seconds": 720,
+      "tip": "烘烤时间根据饼干大小调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.6,
+    "carbs_g": 5.4,
+    "fat_g": 3.1
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

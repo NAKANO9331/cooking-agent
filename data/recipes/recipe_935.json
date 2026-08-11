@@ -1,0 +1,111 @@
+{
+  "id": "recipe_935",
+  "title": "蔓越莓麦芬",
+  "description": "经典蔓越莓麦芬，操作简单，果干酸甜可口。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 25,
+  "difficulty": "简单",
+  "calories_kcal": 980,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "橡皮刮刀",
+    "面粉筛"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡打粉",
+      "amount": "6.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "植物油",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蔓越莓干",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "混合液体",
+      "instruction": "在碗中倒入牛奶，加入植物油，加入打散的鸡蛋液，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "液体材料需充分混合。"
+    },
+    {
+      "step_number": 2,
+      "title": "混合干性材料",
+      "instruction": "把面粉、泡打粉、盐、糖、蔓越莓干混合均匀。",
+      "timer_seconds": 0,
+      "tip": "蔓越莓干可用葡萄干替代，制作葡萄干口味。"
+    },
+    {
+      "step_number": 3,
+      "title": "混合面糊",
+      "instruction": "将液体混合物和干性混合物混合，翻拌到干性材料全部湿润即可。",
+      "timer_seconds": 0,
+      "tip": "不要过度搅拌，以免面糊起筋。"
+    },
+    {
+      "step_number": 4,
+      "title": "装模烘烤",
+      "instruction": "立即装入模具，1/2至2/3满，放入预热好的烤箱烘烤。",
+      "timer_seconds": 1500,
+      "tip": "混合后需立即入模，否则影响膨发。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.8,
+    "carbs_g": 23.8,
+    "fat_g": 6.1
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

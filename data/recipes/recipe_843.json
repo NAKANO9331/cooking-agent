@@ -1,0 +1,110 @@
+{
+  "id": "recipe_843",
+  "title": "腊八豆炒肉",
+  "description": "腊八豆与五花肉、猪前腿肉同炒，咸香下饭",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 4098,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "amount": "450.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪前腿肉",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊八豆",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "自制暗辣椒",
+      "amount": "90.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "凉开水",
+      "amount": "9.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "45.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "腊八豆提前炸好，放入保鲜盒备用；五花肉和猪前腿肉切片；自制暗辣椒剁碎备用。",
+      "timer_seconds": 0,
+      "tip": "选肉注意选净重230斤左右的猪，太大的太肥"
+    },
+    {
+      "step_number": 2,
+      "title": "炒五花肉",
+      "instruction": "锅入底油烧至五成热，下入五花肉片煸炒至出油。",
+      "timer_seconds": 120,
+      "tip": "油温五成热时下肉，避免粘锅"
+    },
+    {
+      "step_number": 3,
+      "title": "炒前腿肉",
+      "instruction": "下入猪前腿肉片，边炒边用手勺播击，使肉片散开。",
+      "timer_seconds": 180,
+      "tip": "手勺播击可让肉片更均匀受热"
+    },
+    {
+      "step_number": 4,
+      "title": "调味炒匀",
+      "instruction": "加入腊八豆、自制暗辣椒、盐、白醋和凉开水，翻炒均匀至入味。",
+      "timer_seconds": 120,
+      "tip": "腊八豆已炸过，最后加入保持口感"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 37.4,
+    "carbs_g": 15.1,
+    "fat_g": 89.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

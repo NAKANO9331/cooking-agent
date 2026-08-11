@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 30,
+  "calories_kcal": 1072,
   "appliances_needed": [
     "电压力锅",
     "豆浆机",
@@ -16,31 +16,31 @@
   "ingredients": [
     {
       "name": "糯米",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "火腿",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "片",
       "category": "其他"
     },
     {
       "name": "生菜叶",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "片",
       "category": "其他"
     },
     {
       "name": "辣白菜",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "榨菜",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     }
@@ -112,9 +112,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.9,
-    "carbs_g": 1.1,
-    "fat_g": 0.8
+    "protein_g": 11.8,
+    "carbs_g": 118.3,
+    "fat_g": 2.3
   },
   "substitutions": [],
   "tags": [
@@ -123,7 +123,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "糯米"
-  ]
+  "_unknown": []
 }

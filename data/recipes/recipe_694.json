@@ -1,0 +1,86 @@
+{
+  "id": "recipe_694",
+  "title": "芋芳蒸制配盐蟹糊",
+  "description": "芋芳软糯，搭配自制咸鲜蟹糊，口味浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 437,
+  "appliances_needed": [
+    "蒸箱",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "芋芳",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "自制盐蟹糊",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "蒸芋芳",
+      "instruction": "芋芳洗净，带皮放入蒸箱中蒸熟。",
+      "timer_seconds": 1800,
+      "tip": "蒸制时间根据芋芳大小调整，用筷子能轻松插入即可。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制汤汁",
+      "instruction": "锅入高汤，调入盐、鸡粉，烧开。",
+      "timer_seconds": 120,
+      "tip": "高汤可提前熬制，味道更鲜美。"
+    },
+    {
+      "step_number": 3,
+      "title": "装盘",
+      "instruction": "将蒸好的芋芳去皮，放入盘中，淋上调好的汤汁，搭配盐蟹糊食用。",
+      "timer_seconds": 0,
+      "tip": "盐蟹糊口味较重，可根据个人喜好调整用量。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.9,
+    "carbs_g": 35.6,
+    "fat_g": 4.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

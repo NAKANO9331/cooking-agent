@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 376,
+  "calories_kcal": 1872,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "四季豆",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜子",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "干红辣椒",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "花椒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "粒",
       "category": "其他"
     }
@@ -41,19 +41,19 @@
   "seasonings": [
     {
       "name": "酱油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "色拉油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     }
@@ -96,9 +96,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 3.0,
-    "carbs_g": 10.7,
-    "fat_g": 15.9
+    "protein_g": 33.0,
+    "carbs_g": 162.7,
+    "fat_g": 26.4
   },
   "substitutions": [],
   "tags": [
@@ -107,8 +107,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "蒜子",
-    "干红辣椒"
-  ]
+  "_unknown": []
 }

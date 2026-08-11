@@ -1,0 +1,118 @@
+{
+  "id": "recipe_668",
+  "title": "荠菜香菇糯米团",
+  "description": "荠菜香菇肉末馅，澄面糯米皮，软糯鲜香（商用批量配方，热量为整锅参考）",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 30480,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "蒸锅"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "荠菜",
+      "amount": "10.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "香菇末",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "精肉末",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "澄面",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糯米粉",
+      "amount": "10.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "猪油",
+      "amount": "1.2",
+      "unit": "斤",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱油",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理荠菜",
+      "instruction": "荠菜10斤洗净、焯水至熟，捞出挤干水分（此时约为6斤）后切末",
+      "timer_seconds": 300,
+      "tip": "焯水后挤干水分，去除涩味"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制馅料",
+      "instruction": "锅入葱油烧至三成热，下香菇末350克、精肉末250克、盐25克、鸡粉10克小火煸炒至香，加入荠菜末拌匀",
+      "timer_seconds": 300,
+      "tip": "小火煸炒，避免炒焦"
+    },
+    {
+      "step_number": 3,
+      "title": "制作面团",
+      "instruction": "澄面1500克纳盆，倒入沸水烫熟，下糯米粉10斤、猪油1.2斤和匀，揉至表面光滑、内部无疙瘩",
+      "timer_seconds": 600,
+      "tip": "沸水烫面，面团更柔软"
+    },
+    {
+      "step_number": 4,
+      "title": "包制成型",
+      "instruction": "将面团下成每个重约75克的剂子，分别包入馅料50克，捏紧后揉成球形",
+      "timer_seconds": 0,
+      "tip": "收口要捏紧，防止蒸时露馅"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 56.7,
+    "carbs_g": 538.1,
+    "fat_g": 76.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

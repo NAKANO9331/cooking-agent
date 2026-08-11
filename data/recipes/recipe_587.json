@@ -1,0 +1,96 @@
+{
+  "id": "recipe_587",
+  "title": "麻酱莴笋叶",
+  "description": "芝麻酱香浓郁，莴笋叶清爽，简单美味。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 740,
+  "appliances_needed": [],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "嫩莴笋叶",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "芝麻酱",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生酱",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "冷鲜汤",
+      "amount": "35.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白芝麻",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制酱汁",
+      "instruction": "将芝麻酱、花生酱、白糖、香油、冷鲜汤、白芝麻混合，所有调料混匀成酱汁备用。",
+      "timer_seconds": 0,
+      "tip": "冷鲜汤可逐步加入，调整酱汁浓稠度。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理莴笋叶",
+      "instruction": "莴笋叶洗净，改刀成10厘米长的段。",
+      "timer_seconds": 0,
+      "tip": "选择嫩叶，口感更佳。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌菜",
+      "instruction": "将酱汁与莴笋叶拌匀即可装盘。",
+      "timer_seconds": 0,
+      "tip": "现拌现吃，避免出水。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.8,
+    "carbs_g": 16.3,
+    "fat_g": 30.6
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "冷鲜汤"
+  ]
+}

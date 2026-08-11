@@ -1,0 +1,257 @@
+{
+  "id": "recipe_575",
+  "title": "冒菜红汤及冒菜",
+  "description": "麻辣鲜香的川式冒菜，批量预制红汤，食材丰富。（商用批量配方，热量为整锅参考）",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 11286,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "牛油",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菜籽油",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "90.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "郫县豆瓣碎",
+      "amount": "450.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "永川豆豉碎",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草果",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "排草",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "辣椒面",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜汤",
+      "amount": "2250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冰糖",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "6.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糟汁",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "绍酒",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香肠",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "毛肚",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄喉",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳（泡发）",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜段",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蘑菇",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "土豆片",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "藕片",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红薯宽粉（泡软）",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "炸丸子",
+      "amount": "5.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜红椒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "红油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒制底料",
+      "instruction": "锅入牛油250克、菜籽油300克烧至五成热，下入花椒15克、干辣椒90克、姜末30克爆香，放入郫县豆瓣碎450克、永川豆豉碎150克小火煸炒出红油，加草果、桂皮、排草各30克煸香，加辣椒面750克炒匀。",
+      "timer_seconds": 0,
+      "tip": "小火煸炒豆瓣和豆豉，避免炒焦。"
+    },
+    {
+      "step_number": 2,
+      "title": "熬制红汤",
+      "instruction": "倒入鲜汤4500克，调盐100克、冰糖30克、胡椒粉6克、糟汁、绍酒各60克，大火烧开转小火熬30分钟，打去渣滓。",
+      "timer_seconds": 1800,
+      "tip": "熬制后打去料渣，使汤更清爽。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备食材",
+      "instruction": "香肠60克斜刀改成片；毛肚100克、黄喉80克洗净汆水备用。",
+      "timer_seconds": 0,
+      "tip": "毛肚和黄喉汆水时间不宜过长，保持脆嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "冒煮食材",
+      "instruction": "泡发的木耳30克、芹菜段30克、蘑菇60克、土豆片80克、藕片80克、泡软的红薯宽粉80克，炸丸子5个放入锅中煮熟，捞出煮入味。",
+      "timer_seconds": 300,
+      "tip": "根据食材易熟程度分次下锅。"
+    },
+    {
+      "step_number": 5,
+      "title": "装碗浇汤",
+      "instruction": "捞出装入碗中，浇入红汤400克，淋六成热红油30克，撒香菜、香葱、鲜红椒。",
+      "timer_seconds": 0,
+      "tip": "红油烧至六成热再淋，激发出香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 93.9,
+    "carbs_g": 199.0,
+    "fat_g": 207.9
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

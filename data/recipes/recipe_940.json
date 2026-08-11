@@ -1,0 +1,157 @@
+{
+  "id": "recipe_940",
+  "title": "花生重油蛋糕",
+  "description": "浓郁花生香气的重油蛋糕，搭配自制花生糖粉和花生奶油，口感丰富。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 4934,
+  "appliances_needed": [
+    "烤箱",
+    "食物料理机",
+    "电动打蛋器",
+    "打蛋盆",
+    "蛋糕模"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "125.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "115.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖（或糖粉）",
+      "amount": "115.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生糖粉",
+      "amount": "45.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "30.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "泡打粉",
+      "amount": "2.5",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花生仁（带红衣）",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白砂糖",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生酱（幼滑型）",
+      "amount": "135.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄油（花生奶油用）",
+      "amount": "90.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖粉",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "动物性淡奶油",
+      "amount": "100.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作花生糖粉",
+      "instruction": "将100g花生仁和50g白砂糖一起放入食物料理机的研磨杯，打碎成粉末，即成花生糖粉。",
+      "timer_seconds": 0,
+      "tip": "花生仁带红衣，打碎后更香。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作花生奶油",
+      "instruction": "将135g花生酱、90g黄油、30g糖粉混合，用电动打蛋器搅打均匀，再分次加入100ml动物性淡奶油，继续搅打至顺滑。",
+      "timer_seconds": 0,
+      "tip": "淡奶油需提前回温，避免油水分离。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备蛋糕糊",
+      "instruction": "将125g黄油软化，加入115g细砂糖打发至颜色变浅、体积蓬松。分次加入2个鸡蛋，每次都要充分搅打均匀。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋需提前回温，少量多次加入以防油水分离。"
+    },
+    {
+      "step_number": 4,
+      "title": "混合粉类",
+      "instruction": "将115g低筋面粉和2.5ml泡打粉混合过筛，加入黄油糊中，用刮刀翻拌均匀。再加入45g花生糖粉和30ml牛奶，继续翻拌至无干粉。",
+      "timer_seconds": 0,
+      "tip": "翻拌手法要轻，避免面粉起筋。"
+    },
+    {
+      "step_number": 5,
+      "title": "烘烤",
+      "instruction": "将蛋糕糊倒入模具，抹平表面。放入预热至170℃的烤箱中层，烤约35-40分钟，直到表面金黄，用牙签插入无湿粉即可。",
+      "timer_seconds": 2400,
+      "tip": "烘烤时间根据自家烤箱调整，最后几分钟注意观察上色。"
+    },
+    {
+      "step_number": 6,
+      "title": "装饰",
+      "instruction": "蛋糕出炉后脱模晾凉，将制作好的花生奶油涂抹在蛋糕表面或夹层，即可享用。",
+      "timer_seconds": 0,
+      "tip": "也可以撒上少许花生碎增加口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.3,
+    "carbs_g": 61.1,
+    "fat_g": 55.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

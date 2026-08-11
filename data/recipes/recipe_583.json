@@ -1,0 +1,139 @@
+{
+  "id": "recipe_583",
+  "title": "凉粉拌脆椒",
+  "description": "酸辣爽滑，脆椒花生增香，口感层次丰富",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 850,
+  "appliances_needed": [
+    "碗"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "绿豆凉粉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜红小米辣碎",
+      "amount": "7.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "油辣椒",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜泥",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜末",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱碎",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "脆椒碎",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生碎",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "12.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切凉粉",
+      "instruction": "凉粉改刀成筷子头粗的条，放入碗中",
+      "timer_seconds": 0,
+      "tip": "切条均匀，便于入味"
+    },
+    {
+      "step_number": 2,
+      "title": "加调料",
+      "instruction": "在碗中加入调料B（盐、味精、白糖、生抽、保宁醋、红油、香油），依次放入油辣椒、蒜泥，再放入脆椒碎、花生碎、芹菜末、香葱碎",
+      "timer_seconds": 0,
+      "tip": "先放油辣椒和蒜泥，再放脆椒碎等，使香味充分融合"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 19.0,
+    "carbs_g": 54.6,
+    "fat_g": 15.5
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "脆椒碎"
+  ]
+}

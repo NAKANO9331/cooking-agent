@@ -1,0 +1,134 @@
+{
+  "id": "recipe_675",
+  "title": "荠菜面疙瘩烧毛蟹",
+  "description": "毛蟹与荠菜面疙瘩同烧，鲜香浓郁，面疙瘩筋道有嚼劲。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1539,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "毛蟹",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "面疙瘩",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酸菜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "毛豆米",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "高汤",
+      "amount": "1000.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理面疙瘩",
+      "instruction": "将面疙瘩放入沸水中飞水，捞出后控净水分。",
+      "timer_seconds": 120,
+      "tip": "飞水时间不宜过长，以免面疙瘩过软。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香配料",
+      "instruction": "锅入底油烧至四成热，下葱姜末爆香，加入酸菜、木耳、毛豆米翻炒均匀。",
+      "timer_seconds": 120,
+      "tip": "底油温度控制在四成热，避免炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制毛蟹",
+      "instruction": "放入毛蟹，倒入高汤1000克，加入盐5克、香醋3克、味精2克、鸡粉2克调味，大火烧开。",
+      "timer_seconds": 300,
+      "tip": "高汤可提前熬制，味道更鲜美。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入面疙瘩",
+      "instruction": "将飞水后的面疙瘩放入锅中，与毛蟹一同烧制，待汤汁收浓、面疙瘩入味即可。",
+      "timer_seconds": 600,
+      "tip": "烧制过程中可轻轻翻动，防止粘锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 35.6,
+    "carbs_g": 123.2,
+    "fat_g": 11.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

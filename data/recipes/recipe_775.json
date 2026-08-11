@@ -1,0 +1,125 @@
+{
+  "id": "recipe_775",
+  "title": "墨鱼饼",
+  "description": "外酥里嫩，鲜香多汁的墨鱼饼，裹春卷皮丝炸制金黄",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 2132,
+  "appliances_needed": [
+    "电炸炉",
+    "漏勺",
+    "搅拌盆"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "大墨鱼",
+      "amount": "1.0",
+      "unit": "只（7-8斤）",
+      "category": "其他"
+    },
+    {
+      "name": "皮冻",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "春卷皮",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "马蹄粉",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜末",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理墨鱼",
+      "instruction": "墨鱼去头、撕去表皮，放细流水下冲洗干净，打成茸",
+      "timer_seconds": 0,
+      "tip": "确保墨鱼完全去净表皮，口感更细腻"
+    },
+    {
+      "step_number": 2,
+      "title": "调制墨鱼茸",
+      "instruction": "墨鱼茸加马蹄粉、葱姜末、盐、白糖、胡椒粉，搅打上劲",
+      "timer_seconds": 0,
+      "tip": "搅打至粘稠有弹性"
+    },
+    {
+      "step_number": 3,
+      "title": "挤丸子",
+      "instruction": "用手挤成重约35克的丸子",
+      "timer_seconds": 0,
+      "tip": "大小均匀，便于炸制"
+    },
+    {
+      "step_number": 4,
+      "title": "包皮冻",
+      "instruction": "将丸子压成饼状，包入一块皮冻丁（皮冻切成约1克的小丁）",
+      "timer_seconds": 0,
+      "tip": "皮冻丁要完全包裹，防止炸时漏出"
+    },
+    {
+      "step_number": 5,
+      "title": "裹春卷皮丝",
+      "instruction": "放入盛有春卷皮丝的袋中，裹匀春卷皮丝",
+      "timer_seconds": 0,
+      "tip": "裹匀后轻轻压实，防止脱落"
+    },
+    {
+      "step_number": 6,
+      "title": "炸制",
+      "instruction": "放入漏勺，入电炸炉小火炸至金黄、熟透，捞出",
+      "timer_seconds": 300,
+      "tip": "小火慢炸，确保内部熟透且外皮金黄"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.6,
+    "carbs_g": 53.1,
+    "fat_g": 23.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

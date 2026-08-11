@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 375,
+  "calories_kcal": 380,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "嫩油菜心",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,31 +23,31 @@
   "seasonings": [
     {
       "name": "花生油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱丝",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜末",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -90,8 +90,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 3.8,
-    "carbs_g": 9.2,
+    "protein_g": 3.9,
+    "carbs_g": 9.8,
     "fat_g": 16.2
   },
   "substitutions": [],
@@ -101,8 +101,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱丝",
-    "姜末"
-  ]
+  "_unknown": []
 }

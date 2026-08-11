@@ -1,0 +1,171 @@
+{
+  "id": "recipe_757",
+  "title": "顺德鲩鱼焖萝卜",
+  "description": "即捞即煮，原汁原味，鱼鲜与萝卜清甜交融。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 2607,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "草鲩鱼",
+      "amount": "1250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白萝卜",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜粒",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "炸蒜子",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "烧肉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "炸蒜子",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "炸姜块",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西芹段",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱段",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "高汤",
+      "amount": "750.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "米酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粒",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "鲩鱼宰杀治净，去头留尾，鱼身切块备用。",
+      "timer_seconds": 0,
+      "tip": "鱼要新鲜，即宰即煮。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎鱼",
+      "instruction": "锅入色拉油50克烧至五成热，下入鱼块煎至两面金黄，捞出备用。",
+      "timer_seconds": 300,
+      "tip": "煎鱼时火候适中，避免鱼皮破损。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香配料",
+      "instruction": "另起锅入油25克烧至七成热，下入炸蒜子、炸姜块、姜片爆香。",
+      "timer_seconds": 0,
+      "tip": "爆香出香味即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "焖煮",
+      "instruction": "放入煎好的鱼块、白萝卜、烧肉，倒入高汤750克，加白糖、米酒、盐、鸡粉、胡椒粒，大火烧开转小火焖煮20分钟。",
+      "timer_seconds": 1200,
+      "tip": "焖煮至萝卜软烂，汤汁浓稠。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁装盘",
+      "instruction": "加入西芹段、香葱段，略煮片刻，收汁后装盘即成。",
+      "timer_seconds": 120,
+      "tip": "西芹和葱段最后放，保持脆嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 62.7,
+    "carbs_g": 20.5,
+    "fat_g": 35.6
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

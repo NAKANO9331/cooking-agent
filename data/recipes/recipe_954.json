@@ -1,0 +1,128 @@
+{
+  "id": "recipe_954",
+  "title": "酸奶小酥饼",
+  "description": "用酸奶和植物油制作的简单小酥饼，口感酥松。",
+  "cuisine": "西式",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 962,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘",
+    "大碗",
+    "手"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "原味酸奶",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "植物油",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡打粉",
+      "amount": "7.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "细砂糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "混合粉类",
+      "instruction": "将低筋面粉和泡打粉混合过筛入大碗。",
+      "timer_seconds": 0,
+      "tip": "过筛可以让粉类更蓬松，混合更均匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "加入油和糖",
+      "instruction": "在面粉里倒入植物油（或熔化的黄油）、细砂糖和盐。",
+      "timer_seconds": 0,
+      "tip": "使用熔化的黄油风味更佳。"
+    },
+    {
+      "step_number": 3,
+      "title": "抓匀成疙瘩状",
+      "instruction": "用手把植物油和面粉抓匀，成为疙瘩状的混合物。",
+      "timer_seconds": 0,
+      "tip": "不要过度揉搓，保持松散状态。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入酸奶",
+      "instruction": "在面粉里倒入原味酸奶。",
+      "timer_seconds": 0,
+      "tip": "酸奶可以增加湿润度和风味。"
+    },
+    {
+      "step_number": 5,
+      "title": "揉成面团",
+      "instruction": "用手把酸奶和面粉混合，揉30秒左右，揉成面团。",
+      "timer_seconds": 30,
+      "tip": "一开始混合时可能感觉干，继续揉捏即可成团。"
+    },
+    {
+      "step_number": 6,
+      "title": "分割面团",
+      "instruction": "把面团分成8份，每一个小面团都稍稍搓成圆球。",
+      "timer_seconds": 0,
+      "tip": "大小尽量均匀，烘烤时受热更一致。"
+    },
+    {
+      "step_number": 7,
+      "title": "排入烤盘",
+      "instruction": "把小面团排入烤盘，每个面团间留出较大空隙。",
+      "timer_seconds": 0,
+      "tip": "留出空隙防止烘烤时粘连。"
+    },
+    {
+      "step_number": 8,
+      "title": "烘烤",
+      "instruction": "将烤盘放入预热好的烤箱中烘烤至表面金黄。",
+      "timer_seconds": 900,
+      "tip": "烤箱预热至180℃，烤约15分钟。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.4,
+    "carbs_g": 15.8,
+    "fat_g": 5.0
+  },
+  "substitutions": [],
+  "tags": [
+    "西式",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

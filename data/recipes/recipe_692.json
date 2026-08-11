@@ -1,0 +1,110 @@
+{
+  "id": "recipe_692",
+  "title": "菱白炒粉丝",
+  "description": "菱白丝与粉丝、鸡蛋同炒，口感清爽，制作快捷。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 920,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "菱白",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡好的粉丝",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜丝",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "菜籽油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理菱白",
+      "instruction": "菱白切丝，入三成热的色拉油中快速滑油，捞出控油。",
+      "timer_seconds": 0,
+      "tip": "滑油可锁住水分，保持口感脆嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒鸡蛋",
+      "instruction": "锅入底油烧至四成热，打入鸡蛋炒碎，盛出备用。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋炒碎后盛出，避免后续炒老。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制主料",
+      "instruction": "锅内重新入菜籽油烧至四成热，下葱姜末爆香，下入菱白丝、泡好的粉丝和胡萝卜丝翻炒。",
+      "timer_seconds": 0,
+      "tip": "粉丝泡好后沥干水分，避免粘锅。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "加入炒好的鸡蛋、盐和鸡精，大火翻炒均匀即可出锅。",
+      "timer_seconds": 0,
+      "tip": "大火快炒，保持菱白脆爽。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.0,
+    "carbs_g": 93.5,
+    "fat_g": 7.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

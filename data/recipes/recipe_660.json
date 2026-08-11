@@ -1,0 +1,117 @@
+{
+  "id": "recipe_660",
+  "title": "烤鱼（带鳞）",
+  "description": "带鳞烤鱼，油脂融入肉质，口感滋润鲜嫩",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1545,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鱼",
+      "amount": "1250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱条",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西芹段",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "自制酱（李锦记叉烧酱、烧汁、日本味淋按2:1:1调匀）",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "日本清酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "鱼宰杀去内脏，不去鳞片，冲净。",
+      "timer_seconds": 0,
+      "tip": "保留鳞片，烤制时油脂会融化渗入肉中。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "将鱼身带鳞一面刷匀自制酱，加入葱段、洋葱条、西芹段、日本清酒、味精、鸡粉腌制。",
+      "timer_seconds": 600,
+      "tip": "叉烧酱和烧汁有咸味，注意控制盐分。"
+    },
+    {
+      "step_number": 3,
+      "title": "铺底料",
+      "instruction": "托盘底部铺上蔬菜料（葱段、洋葱条、西芹段）。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "刷酱",
+      "instruction": "洗掉鱼身腌料，鱼鳞一面刷匀自制酱。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "烤制",
+      "instruction": "将鱼摆入托盘中，入烤箱烤15分钟。",
+      "timer_seconds": 900,
+      "tip": "烤箱温度不能设得太高，一定不要超过200℃。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 52.9,
+    "carbs_g": 5.9,
+    "fat_g": 16.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

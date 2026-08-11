@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 1146,
+  "calories_kcal": 1216,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,31 +15,31 @@
   "ingredients": [
     {
       "name": "圆茄子",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "鲜虾仁",
-      "amount": "6",
+      "amount": "6.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "葱姜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜末",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "冰糖",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "颗",
       "category": "其他"
     }
@@ -47,25 +47,25 @@
   "seasonings": [
     {
       "name": "大料",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "颗",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "茶匙",
       "optional": false
     },
     {
       "name": "蚝油",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "茶匙",
       "optional": false
     },
     {
       "name": "色拉油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     }
@@ -129,9 +129,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 45.4,
-    "carbs_g": 59.8,
-    "fat_g": 17.0
+    "protein_g": 46.0,
+    "carbs_g": 66.8,
+    "fat_g": 17.6
   },
   "substitutions": [],
   "tags": [
@@ -140,9 +140,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱姜",
-    "蒜末",
-    "大料"
-  ]
+  "_unknown": []
 }

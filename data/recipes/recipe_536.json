@@ -6,7 +6,7 @@
   "prep_time_minutes": 60,
   "cook_time_minutes": 30,
   "difficulty": "中等",
-  "calories_kcal": 3922,
+  "calories_kcal": 4396,
   "appliances_needed": [
     "炒锅",
     "汤锅"
@@ -15,43 +15,43 @@
   "ingredients": [
     {
       "name": "猪后腿二刀肉",
-      "amount": "2000",
+      "amount": "1000.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鳝鱼段",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "豌豆尖",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "泡白萝卜丁",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "芹菜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鲜面条",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     }
@@ -59,97 +59,97 @@
   "seasonings": [
     {
       "name": "猪油",
-      "amount": "400",
+      "amount": "100",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "永川豆豉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "甜面酱",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "红酱油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "35",
+      "amount": "35.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "郫县豆瓣",
-      "amount": "180",
+      "amount": "180.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱段",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜片",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "保宁醋",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "面条鲜酱油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "红油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒粉",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     }
@@ -206,9 +206,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 17.6,
-    "carbs_g": 60.1,
-    "fat_g": 401.9
+    "protein_g": 238.3,
+    "carbs_g": 113.5,
+    "fat_g": 331.2
   },
   "substitutions": [],
   "tags": [
@@ -217,14 +217,5 @@
   ],
   "source": "ocr_DM中国百面",
   "verified": false,
-  "_unknown": [
-    "猪后腿二刀肉",
-    "鳝鱼段",
-    "鸡精",
-    "味精",
-    "郫县豆瓣",
-    "葱段",
-    "姜片",
-    "红油"
-  ]
+  "_unknown": []
 }

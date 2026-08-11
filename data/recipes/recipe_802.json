@@ -1,0 +1,85 @@
+{
+  "id": "recipe_802",
+  "title": "胶白炒对虾",
+  "description": "胶州大白菜心与对虾同炒，鲜嫩爽口，胶白脆甜，虾肉鲜美。",
+  "cuisine": "鲁菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 543,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "胶州大白菜心及叶",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "山东大对虾",
+      "amount": "2.0",
+      "unit": "只",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花生油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱末",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "将胶州大白菜心及叶撕成大片；对虾去掉须、脚、沙线，切成段。",
+      "timer_seconds": 0,
+      "tip": "菜心撕片更易入味，虾段大小均匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "爆锅",
+      "instruction": "锅下花生油烧热，下葱末、姜末爆锅，炒出香味。",
+      "timer_seconds": 0,
+      "tip": "油温七成热时下葱姜，避免炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "加入对虾段翻炒至变色，再下白菜片，快速翻炒至菜叶变软，虾肉熟透即可出锅。",
+      "timer_seconds": 120,
+      "tip": "大火快炒，保持白菜脆嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.9,
+    "carbs_g": 10.4,
+    "fat_g": 16.2
+  },
+  "substitutions": [],
+  "tags": [
+    "鲁菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

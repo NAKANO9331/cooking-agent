@@ -1,0 +1,79 @@
+{
+  "id": "recipe_848",
+  "title": "青尖椒炒泥鳅",
+  "description": "青尖椒与泥鳅的香辣快炒，鲜辣入味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 512,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "青尖椒",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泥鳅",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "青尖椒洗净，纵向一剖二，切长约1厘米的段待用。泥鳅杀洗干净，加适量盐（约3克）腌制。",
+      "timer_seconds": 0,
+      "tip": "泥鳅要彻底洗净，去除黏液。"
+    },
+    {
+      "step_number": 2,
+      "title": "过油",
+      "instruction": "锅入宽油烧至六成热，下入泥鳅仔快速过油，捞出沥油。",
+      "timer_seconds": 30,
+      "tip": "过油速度要快，保持泥鳅鲜嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "锅中留底油，放入青尖椒段翻炒出香味，加入过油后的泥鳅，加剩余调料（盐、其他调料）快速翻炒入味即可。",
+      "timer_seconds": 120,
+      "tip": "全程大火快炒，避免泥鳅变老。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 27.9,
+    "carbs_g": 8.0,
+    "fat_g": 13.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

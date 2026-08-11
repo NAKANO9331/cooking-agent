@@ -1,0 +1,131 @@
+{
+  "id": "recipe_936",
+  "title": "巧克力麦芬",
+  "description": "用乳化法制作的经典巧克力麦芬，口感湿润松软。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 1368,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "橡皮刮刀",
+    "纸杯"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "85.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "可可粉",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糖粉",
+      "amount": "85.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "80.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "0.625",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "泡打粉",
+      "amount": "2.5",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "小苏打",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备粉类",
+      "instruction": "将低筋面粉、可可粉、泡打粉、小苏打混合后过筛。",
+      "timer_seconds": 0,
+      "tip": "过筛可使粉类混合均匀，避免结块。"
+    },
+    {
+      "step_number": 2,
+      "title": "打发黄油",
+      "instruction": "黄油软化后，用打蛋器稍微打发，至表面光滑。",
+      "timer_seconds": 60,
+      "tip": "黄油软化至手指能轻松按出坑即可。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入糖和鸡蛋",
+      "instruction": "分3次加入打散的鸡蛋液，并搅拌均匀。每次都要完全吸收后再加下一次。",
+      "timer_seconds": 120,
+      "tip": "分次加入可防止油水分离。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入牛奶和粉类",
+      "instruction": "倒入牛奶（此时不需要搅拌），再倒入过筛后的粉类混合物。",
+      "timer_seconds": 0,
+      "tip": "先倒牛奶再倒粉，可减少面粉飞溅。"
+    },
+    {
+      "step_number": 5,
+      "title": "翻拌面糊",
+      "instruction": "用橡皮刮刀轻轻翻拌均匀，至光滑无颗粒。",
+      "timer_seconds": 60,
+      "tip": "不要过度搅拌，以免面糊起筋。"
+    },
+    {
+      "step_number": 6,
+      "title": "装杯烘烤",
+      "instruction": "把拌好的面糊倒入纸杯，1/2至2/3满。放入预热好的烤箱中烘烤。",
+      "timer_seconds": 1200,
+      "tip": "面糊装至2/3满，烘烤时才会膨胀得漂亮。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.8,
+    "carbs_g": 40.2,
+    "fat_g": 17.2
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

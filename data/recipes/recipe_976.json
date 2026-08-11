@@ -1,0 +1,85 @@
+{
+  "id": "recipe_976",
+  "title": "招聘豉油鸡",
+  "description": "豉油香甜，色泽红亮",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 40,
+  "difficulty": "简单",
+  "calories_kcal": 337,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鸡",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "老姜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "豉油（酱油）",
+      "amount": "100.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "20.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮制",
+      "instruction": "将豉油、糖、料酒和姜片煮开，放入鸡，小火煮30分钟。",
+      "timer_seconds": 1800,
+      "tip": "中途翻面使上色均匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "浸泡",
+      "instruction": "关火后让鸡在豉油汁中浸泡10分钟。",
+      "timer_seconds": 600,
+      "tip": "浸泡更入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "切件",
+      "instruction": "捞出鸡，斩件装盘，淋上豉油汁。",
+      "timer_seconds": 0,
+      "tip": "切件要均匀。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.3,
+    "carbs_g": 11.2,
+    "fat_g": 1.3
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典1",
+  "verified": false,
+  "_unknown": []
+}

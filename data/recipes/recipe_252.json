@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 30,
   "difficulty": "中等",
-  "calories_kcal": 257,
+  "calories_kcal": 622,
   "appliances_needed": [
     "蒸锅",
     "燃气灶",
@@ -16,19 +16,19 @@
   "ingredients": [
     {
       "name": "山药",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "紫米",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "糯米",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     }
@@ -36,13 +36,13 @@
   "seasonings": [
     {
       "name": "白糖",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "炼乳",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     }
@@ -85,9 +85,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.9,
-    "carbs_g": 31.2,
-    "fat_g": 0.1
+    "protein_g": 4.8,
+    "carbs_g": 71.7,
+    "fat_g": 0.8
   },
   "substitutions": [],
   "tags": [
@@ -96,9 +96,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "紫米",
-    "糯米",
-    "炼乳"
-  ]
+  "_unknown": []
 }

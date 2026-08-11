@@ -1,0 +1,101 @@
+{
+  "id": "recipe_962",
+  "title": "香酥草莓派",
+  "description": "酥脆派皮搭配香甜草莓馅和杏仁酥粒，口感丰富。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 35,
+  "difficulty": "中等",
+  "calories_kcal": 1916,
+  "appliances_needed": [
+    "烤箱",
+    "派盘",
+    "烤盘",
+    "擀面杖",
+    "搅拌碗"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "60.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "草莓",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作派皮",
+      "instruction": "黄油软化后倒入低筋面粉，混合成粗粒状，加入水揉成面团，松弛后擀成薄片，盖在派盘上，贴合后移去多余面片。",
+      "timer_seconds": 0,
+      "tip": "面团松弛有助于擀开不收缩。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作杏仁酥粒",
+      "instruction": "黄油软化后加入细砂糖，搅拌成酥粒状。",
+      "timer_seconds": 0,
+      "tip": "酥粒冷藏后更易操作。"
+    },
+    {
+      "step_number": 3,
+      "title": "制作草莓馅",
+      "instruction": "草莓切丁，加入细砂糖混合，静置出汁后备用。",
+      "timer_seconds": 0,
+      "tip": "草莓丁大小均匀便于烤制。"
+    },
+    {
+      "step_number": 4,
+      "title": "组装并烘烤",
+      "instruction": "将草莓馅倒入派皮，撒上杏仁酥粒，放入预热好的烤箱，180℃烤35分钟。",
+      "timer_seconds": 2100,
+      "tip": "烤至表面金黄，馅料冒泡即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.3,
+    "carbs_g": 36.4,
+    "fat_g": 16.9
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

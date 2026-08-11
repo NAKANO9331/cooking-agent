@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 872,
+  "calories_kcal": 916,
   "appliances_needed": [
     "炒锅",
     "燃气灶",
@@ -16,25 +16,25 @@
   "ingredients": [
     {
       "name": "鲜核桃",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "莴笋",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "胡萝卜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "西芹",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     }
@@ -42,25 +42,25 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "植物油",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     }
@@ -96,9 +96,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 5.7,
-    "carbs_g": 9.5,
-    "fat_g": 26.3
+    "protein_g": 6.5,
+    "carbs_g": 12.5,
+    "fat_g": 26.4
   },
   "substitutions": [],
   "tags": [
@@ -107,8 +107,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "西芹",
-    "味精"
-  ]
+  "_unknown": []
 }

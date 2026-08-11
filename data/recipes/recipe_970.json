@@ -1,0 +1,141 @@
+{
+  "id": "recipe_970",
+  "title": "蔓越莓司康",
+  "description": "外酥内软的英式快速面包，加入酸甜蔓越莓干，搭配牛奶或茶，是经典的下午茶点心。",
+  "cuisine": "西式糕点",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 753,
+  "appliances_needed": [
+    "烤箱",
+    "烤箱",
+    "擀面杖",
+    "圆形切模",
+    "烤盘",
+    "刷子"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "全蛋液",
+      "amount": "15.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "45.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "蔓越莓干",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡打粉",
+      "amount": "4.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "混合粉类",
+      "instruction": "将低筋面粉、泡打粉和盐混合过筛。",
+      "timer_seconds": 0,
+      "tip": "过筛可使粉类混合均匀，口感更细腻。"
+    },
+    {
+      "step_number": 2,
+      "title": "搓入黄油",
+      "instruction": "把糖、软化的黄油和过筛的粉类物混合，用手搓匀，呈粗玉米粉状态。",
+      "timer_seconds": 0,
+      "tip": "黄油无需完全软化，切小块后用手搓成粗粒状。"
+    },
+    {
+      "step_number": 3,
+      "title": "揉成面团",
+      "instruction": "在面粉里加入全蛋液、牛奶，揉成面团。",
+      "timer_seconds": 0,
+      "tip": "揉成团即可，不要过度揉捏，以免起筋。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入蔓越莓",
+      "instruction": "倒入蔓越莓干，轻轻揉30秒，使蔓越莓干均匀分布在面团中。",
+      "timer_seconds": 30,
+      "tip": "轻轻揉，避免将蔓越莓干揉碎。"
+    },
+    {
+      "step_number": 5,
+      "title": "擀开面片",
+      "instruction": "用擀面杖把面团擀成1.5cm厚的面片。",
+      "timer_seconds": 0,
+      "tip": "厚度要均匀，保证烘烤时受热一致。"
+    },
+    {
+      "step_number": 6,
+      "title": "切割成型",
+      "instruction": "在面片上用直径4.5cm的圆形切模切出圆面片。",
+      "timer_seconds": 0,
+      "tip": "切模可沾少许面粉防粘。"
+    },
+    {
+      "step_number": 7,
+      "title": "刷蛋液",
+      "instruction": "将切好的圆面片排入烤盘，在表面刷一层全蛋液。",
+      "timer_seconds": 0,
+      "tip": "刷蛋液可使表面烤出漂亮的金黄色。"
+    },
+    {
+      "step_number": 8,
+      "title": "烘烤",
+      "instruction": "将烤盘放入预热好的烤箱，烤至表面金黄。",
+      "timer_seconds": 1200,
+      "tip": "烤箱预热至200℃，烤约20分钟，至表面金黄即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.5,
+    "carbs_g": 10.4,
+    "fat_g": 2.9
+  },
+  "substitutions": [],
+  "tags": [
+    "西式糕点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

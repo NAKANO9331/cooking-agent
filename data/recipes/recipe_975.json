@@ -1,0 +1,93 @@
+{
+  "id": "recipe_975",
+  "title": "秘制手撕风干鸡",
+  "description": "风干后肉质紧实，手撕风味独特",
+  "cuisine": "卤味",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 120,
+  "difficulty": "困难",
+  "calories_kcal": 187,
+  "appliances_needed": [
+    "炒锅",
+    "晾架",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鸡",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "老姜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "30.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制",
+      "instruction": "用盐、花椒和料酒腌制鸡30分钟。",
+      "timer_seconds": 1800,
+      "tip": "按摩鸡身帮助入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "风干",
+      "instruction": "将腌好的鸡挂在通风处风干2小时。",
+      "timer_seconds": 7200,
+      "tip": "风干使肉质紧实。"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "将风干鸡蒸30分钟至熟。",
+      "timer_seconds": 1800,
+      "tip": "蒸制时间根据鸡大小调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "手撕",
+      "instruction": "待鸡稍凉后，用手撕成条状装盘。",
+      "timer_seconds": 0,
+      "tip": "手撕更入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.1,
+    "carbs_g": 2.9,
+    "fat_g": 1.5
+  },
+  "substitutions": [],
+  "tags": [
+    "卤味",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典1",
+  "verified": false,
+  "_unknown": []
+}

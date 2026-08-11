@@ -1,0 +1,90 @@
+{
+  "id": "recipe_957",
+  "title": "迷你可颂",
+  "description": "用丹麦面团制作的小牛角面包，层次分明，口感酥脆。",
+  "cuisine": "西式烘焙",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 118,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘",
+    "擀面杖",
+    "刀"
+  ],
+  "servings": 12,
+  "ingredients": [
+    {
+      "name": "丹麦面包面团",
+      "amount": "1.0",
+      "unit": "份",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "全蛋液",
+      "amount": "1.0",
+      "unit": "个",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切三角形",
+      "instruction": "把丹麦面团擀成厚0.4cm的薄片以后，用刀切成底边长约8cm的三角形。",
+      "timer_seconds": 0,
+      "tip": "三角形底边长度决定可颂大小。"
+    },
+    {
+      "step_number": 2,
+      "title": "切底边",
+      "instruction": "在小三角形的底边正中切一刀。",
+      "timer_seconds": 0,
+      "tip": "切口深度约1cm。"
+    },
+    {
+      "step_number": 3,
+      "title": "卷起",
+      "instruction": "把切好的底边翻上来，慢慢往上卷。",
+      "timer_seconds": 0,
+      "tip": "卷的时候要轻，保持层次。"
+    },
+    {
+      "step_number": 4,
+      "title": "收口",
+      "instruction": "快卷好的时候，在顶部的小尖上刷一层全蛋液，然后完全卷起来。",
+      "timer_seconds": 0,
+      "tip": "蛋液帮助收口粘合。"
+    },
+    {
+      "step_number": 5,
+      "title": "摆放发酵",
+      "instruction": "把卷好的小牛角排放在烤盘上，每个牛角之间留出一点空隙，发酵到原来的约2倍大（大约40分钟~1个小时）。",
+      "timer_seconds": 3000,
+      "tip": "发酵时间视温度而定。"
+    },
+    {
+      "step_number": 6,
+      "title": "烘烤",
+      "instruction": "最后发酵好的面团，在表面刷一层全蛋液，放进预热好的烤箱烤焙。",
+      "timer_seconds": 900,
+      "tip": "参考温度190℃，烤约15分钟至金黄。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 0.2,
+    "fat_g": 0.6
+  },
+  "substitutions": [],
+  "tags": [
+    "西式烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

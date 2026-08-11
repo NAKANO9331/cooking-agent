@@ -1,0 +1,84 @@
+{
+  "id": "recipe_678",
+  "title": "雪菜炒河虾",
+  "description": "河虾鲜嫩，雪菜咸香，酱香提味",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 216,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "河虾",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐渍雪菜",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "清汤",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "河虾剪须，洗净备用；盐渍雪菜切碎备用。",
+      "timer_seconds": 0,
+      "tip": "雪菜提前浸泡去部分盐分。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅入底油烧至四成热，下入河虾和雪菜，倒入清汤100克，加特制面酱、味精、料酒、胡椒粉，翻炒均匀至熟即可。",
+      "timer_seconds": 180,
+      "tip": "用酱油制作面酱可以使酱香更浓郁。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.8,
+    "carbs_g": 1.9,
+    "fat_g": 2.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

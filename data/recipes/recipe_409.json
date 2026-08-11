@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 8,
   "difficulty": "简单",
-  "calories_kcal": 394,
+  "calories_kcal": 399,
   "appliances_needed": [
     "蒸锅",
     "炒锅",
@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "name": "偏口鱼",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "条",
       "category": "其他"
     }
@@ -24,37 +24,37 @@
   "seasonings": [
     {
       "name": "葱姜",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "蒸鱼豉油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "油",
-      "amount": "35",
+      "amount": "35.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "红椒丝",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "粒",
       "optional": false
     },
@@ -110,8 +110,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 1.4,
-    "carbs_g": 6.8,
+    "protein_g": 1.6,
+    "carbs_g": 7.3,
     "fat_g": 18.1
   },
   "substitutions": [],
@@ -121,8 +121,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "偏口鱼",
-    "葱姜"
-  ]
+  "_unknown": []
 }

@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 25,
   "difficulty": "中等",
-  "calories_kcal": 784,
+  "calories_kcal": 1068,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,31 +15,31 @@
   "ingredients": [
     {
       "name": "羊肉",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "白萝卜",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "根",
       "category": "其他"
     },
     {
       "name": "鲜香菇",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "肥肉末",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "芹菜末",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     }
@@ -47,61 +47,61 @@
   "seasonings": [
     {
       "name": "葱姜汁",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "胡椒粉",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "高汤",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "香菜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡蛋液",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "植物油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "淀粉",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     }
@@ -158,9 +158,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 17.9,
-    "carbs_g": 10.4,
-    "fat_g": 16.9
+    "protein_g": 24.4,
+    "carbs_g": 13.8,
+    "fat_g": 22.5
   },
   "substitutions": [],
   "tags": [
@@ -169,10 +169,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "肥肉末",
-    "葱姜汁",
-    "味精",
-    "高汤"
-  ]
+  "_unknown": []
 }

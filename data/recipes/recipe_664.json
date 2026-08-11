@@ -1,0 +1,97 @@
+{
+  "id": "recipe_664",
+  "title": "干豆饼炒韭菜",
+  "description": "干豆饼泡发后与韭菜同炒，口感酥软。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 279,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "韭菜",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干豆饼",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜末",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干椒粒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理干豆饼",
+      "instruction": "干豆饼用刀敲成小块，加清水浸泡至软。",
+      "timer_seconds": 600,
+      "tip": "浸泡时间约10分钟，至豆饼变软。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香调料",
+      "instruction": "锅入底油烧至四成热，下姜末、干椒粒炒香。",
+      "timer_seconds": 30,
+      "tip": "四成热油温约120℃。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "下入泡好的干豆饼和韭菜，调入盐、味精、鸡精，大火翻炒均匀。",
+      "timer_seconds": 120,
+      "tip": "韭菜易熟，大火快炒保持口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.8,
+    "carbs_g": 17.1,
+    "fat_g": 2.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

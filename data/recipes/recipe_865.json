@@ -1,0 +1,103 @@
+{
+  "id": "recipe_865",
+  "title": "荷包蛋烧肉",
+  "description": "荷包蛋与肉类同烧，家常下饭",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 1457,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "荷包蛋",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肉类（如五花肉）",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "3.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备荷包蛋",
+      "instruction": "将荷包蛋切块待用。",
+      "timer_seconds": 0,
+      "tip": "荷包蛋可提前煎好，切块大小均匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理肉类",
+      "instruction": "将肉类切块，与荷包蛋一同备用。",
+      "timer_seconds": 0,
+      "tip": "肉类可选五花肉，切块后焯水去腥。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制",
+      "instruction": "锅中放油，加入肉类煸炒至变色，加入荷包蛋块，倒入酱油、盐、味精、糖、料酒和适量水，大火烧开转小火焖煮至入味。",
+      "timer_seconds": 600,
+      "tip": "焖煮时间约10分钟，使味道充分融合。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 32.5,
+    "carbs_g": 13.2,
+    "fat_g": 59.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

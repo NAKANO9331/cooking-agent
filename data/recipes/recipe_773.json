@@ -1,0 +1,122 @@
+{
+  "id": "recipe_773",
+  "title": "豆豉蒸排骨",
+  "description": "排骨致嫩，豆豉酱香浓郁，蒸制而成",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 739,
+  "appliances_needed": [
+    "蒸箱",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "半肥半瘦带骨猪腩",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "绍酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "自制豆豉酱",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜茸",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干淀粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "改刀",
+      "instruction": "猪腩改刀成2厘米见方的块，要求块块带骨，冲净后控至半干",
+      "timer_seconds": 0,
+      "tip": "块块带骨口感更好"
+    },
+    {
+      "step_number": 2,
+      "title": "上浆",
+      "instruction": "加所有调料搅打至排骨充分吸收汁水，用干淀粉拌匀，在排骨表面形成薄薄一层",
+      "timer_seconds": 0,
+      "tip": "干淀粉锁水致嫩"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "将腌好的猪腩块摆入笼屉里，入蒸箱蒸15分钟",
+      "timer_seconds": 900,
+      "tip": "蒸制时间要足，确保熟透"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.8,
+    "carbs_g": 8.0,
+    "fat_g": 34.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,123 @@
+{
+  "id": "recipe_633",
+  "title": "白萝卜炖牛肉",
+  "description": "牛肉软烂，萝卜清甜，汤汁浓郁，暖身佳品。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 150,
+  "difficulty": "中等",
+  "calories_kcal": 1994,
+  "appliances_needed": [
+    "炖锅",
+    "燃气灶"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "黄牛肉",
+      "amount": "1250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白萝卜",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜块",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "料酒",
+      "amount": "100.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "香葱碎",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "黄牛肉冲尽血水，改刀成2厘米见方的大块；白萝卜切块；姜块拍破。",
+      "timer_seconds": 0,
+      "tip": "牛肉块大小均匀，炖煮时成熟度一致。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水去沫",
+      "instruction": "将牛肉放入锅中，加清水4000克浸没，大火烧开后打去浮沫。",
+      "timer_seconds": 300,
+      "tip": "打净浮沫，汤色更清亮。"
+    },
+    {
+      "step_number": 3,
+      "title": "炖煮牛肉",
+      "instruction": "下入姜块（拍破）50克、葱段25克、花椒5克、料酒100克，转小火炖2小时。",
+      "timer_seconds": 7200,
+      "tip": "小火慢炖，使牛肉酥烂。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入萝卜",
+      "instruction": "加入白萝卜块，继续炖煮至萝卜软烂。",
+      "timer_seconds": 1800,
+      "tip": "萝卜易熟，后放可保持形状。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味出锅",
+      "instruction": "走菜时锅内入牛肉500克、萝卜300克，浇原汤2000克，调入盐5克、味精3克大火烧开，关火盛入盆中，撒香葱碎5克即可上桌。",
+      "timer_seconds": 300,
+      "tip": "大火烧开即可，不宜久煮。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 33.0,
+    "carbs_g": 14.0,
+    "fat_g": 6.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

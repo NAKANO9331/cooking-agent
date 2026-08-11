@@ -1,0 +1,85 @@
+{
+  "id": "recipe_573",
+  "title": "卤兔头",
+  "description": "麻辣鲜香的卤兔头，色泽红亮，油润脆滑",
+  "cuisine": "川菜",
+  "prep_time_minutes": 720,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 876,
+  "appliances_needed": [
+    "炒锅",
+    "不锈钢桶",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "鲜兔头",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜块",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱结",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "料酒",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "解冻清洗",
+      "instruction": "将兔头解冻，冲洗干净。",
+      "timer_seconds": 0,
+      "tip": "最好选用去皮速冻兔头"
+    },
+    {
+      "step_number": 2,
+      "title": "腌渍码味",
+      "instruction": "将洗净的兔头加入姜块50克、葱结50克、盐100克、料酒500克拌匀，腌渍码味12小时。",
+      "timer_seconds": 43200,
+      "tip": "腌渍时间要足，使入味充分"
+    },
+    {
+      "step_number": 3,
+      "title": "卤制",
+      "instruction": "将腌好的兔头放入烧开的辣卤水中，小火卤制约40分钟，关火浸泡20分钟。",
+      "timer_seconds": 2400,
+      "tip": "卤好后及时捞出，避免过咸"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.0,
+    "carbs_g": 1.7,
+    "fat_g": 1.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

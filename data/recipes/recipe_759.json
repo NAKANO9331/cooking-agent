@@ -1,0 +1,129 @@
+{
+  "id": "recipe_759",
+  "title": "大良野鸡卷",
+  "description": "以水牛奶和野鸡卷为主料的传统粤式蒸炸菜品",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1948,
+  "appliances_needed": [
+    "炒锅",
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "水牛奶",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大良野鸡卷",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "虾仁",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿丁",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "叉烧丁",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "炸榄仁",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蛋清",
+      "amount": "10.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "100",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮牛奶",
+      "instruction": "将水牛奶倒入净锅，煮沸后关火。",
+      "timer_seconds": 0,
+      "tip": "选用水牛奶口感更佳"
+    },
+    {
+      "step_number": 2,
+      "title": "调制奶糊",
+      "instruction": "将生粉下入水牛奶中，搅拌均匀，再加入蛋清、鸡粉、盐，继续搅拌至无颗粒。",
+      "timer_seconds": 0,
+      "tip": "生粉需完全溶解"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "将调好的奶糊倒入容器中，放入蒸锅，大火蒸10分钟至凝固。",
+      "timer_seconds": 600,
+      "tip": "蒸制时间根据容器大小调整"
+    },
+    {
+      "step_number": 4,
+      "title": "炸制",
+      "instruction": "净锅上火烧红，下入花生油，油温六成热时，将蒸好的奶块裹上野鸡卷、虾仁、火腿丁、叉烧丁、炸榄仁，入油锅炸至金黄酥脆。",
+      "timer_seconds": 180,
+      "tip": "油温不宜过高，避免外焦里生"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 32.9,
+    "carbs_g": 16.5,
+    "fat_g": 32.1
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

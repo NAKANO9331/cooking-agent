@@ -1,0 +1,105 @@
+{
+  "id": "recipe_855",
+  "title": "筒子骨烧回鱼",
+  "description": "筒子骨熬汤增鲜，回鱼块烧制，汤浓味美",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 5125,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "汤锅"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "筒子骨",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "回鱼",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "菜籽油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理筒子骨",
+      "instruction": "筒子骨10斤洗净、飞水、过凉，放入汤锅中加水熬煮成高汤。",
+      "timer_seconds": 1800,
+      "tip": "飞水去除血沫，高汤更清澈"
+    },
+    {
+      "step_number": 2,
+      "title": "处理回鱼",
+      "instruction": "回鱼宰杀治净，切成长约3厘米的块，待用。",
+      "timer_seconds": 0,
+      "tip": "鱼块稍大，烧制时不易碎"
+    },
+    {
+      "step_number": 3,
+      "title": "煎鱼",
+      "instruction": "锅入菜籽油，加盐2克烧至五成热，放入鱼块煎至断生。",
+      "timer_seconds": 180,
+      "tip": "煎鱼定型后翻动"
+    },
+    {
+      "step_number": 4,
+      "title": "烧制",
+      "instruction": "加入筒子骨高汤和调味品，烧开后转小火焖煮至汤汁浓稠。",
+      "timer_seconds": 900,
+      "tip": "高汤增鲜，焖煮时间可适当延长"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 56.1,
+    "carbs_g": 15.1,
+    "fat_g": 60.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,143 @@
+{
+  "id": "recipe_786",
+  "title": "糖色烧鱼",
+  "description": "糖色红亮，鱼肉鲜嫩，辅料丰富，咸甜适口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 1416,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "冰鲜鱼",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜丁",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜丁",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "辣椒圈",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬笋丁",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菇丁",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "榨菜丁",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肥瘦肉丁",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "1000.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白糖",
+      "amount": "75.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "鱼从胸部开刀，去掉鱼鳃、内脏，洗净备用。",
+      "timer_seconds": 0,
+      "tip": "选冰鲜鱼，不要用冻鱼，否则肉质发死。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒糖色",
+      "instruction": "锅下5克底油，下入白糖小火炒成浅黄的糖色。",
+      "timer_seconds": 60,
+      "tip": "糖色炒得略欠一点即下辅料，避免炒老发苦。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香辅料",
+      "instruction": "下入葱姜丁、蒜丁、辣椒圈、冬笋丁、香菇丁、榨菜丁、肥瘦肉丁，快速翻炒两下。",
+      "timer_seconds": 30,
+      "tip": "翻炒要快，让糖色与辅料融合。"
+    },
+    {
+      "step_number": 4,
+      "title": "烧制",
+      "instruction": "倒入高汤，调入少许盐，放入处理好的鱼，小火煨入味。",
+      "timer_seconds": 900,
+      "tip": "小火慢烧，让鱼肉充分吸收汤汁。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁出锅",
+      "instruction": "大火收汁至浓稠，出锅装盘。",
+      "timer_seconds": 120,
+      "tip": "最后收汁要适度，避免糊锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 31.5,
+    "carbs_g": 26.0,
+    "fat_g": 12.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": [
+    "辣椒圈"
+  ]
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 60,
   "cook_time_minutes": 120,
   "difficulty": "中等",
-  "calories_kcal": 717,
+  "calories_kcal": 1069,
   "appliances_needed": [
     "砂锅",
     "蒸锅",
@@ -17,13 +17,13 @@
   "ingredients": [
     {
       "name": "牛尾中段",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "胡萝卜",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     }
@@ -31,61 +31,61 @@
   "seasonings": [
     {
       "name": "葱段",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜片",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "八角",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "黄酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒜瓣",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "湿淀粉",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     }
@@ -135,9 +135,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 5.5,
-    "carbs_g": 70.5,
-    "fat_g": 7.2
+    "protein_g": 27.9,
+    "carbs_g": 66.7,
+    "fat_g": 17.4
   },
   "substitutions": [],
   "tags": [
@@ -146,12 +146,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "牛尾中段",
-    "葱段",
-    "姜片",
-    "黄酒",
-    "蒜瓣",
-    "味精"
-  ]
+  "_unknown": []
 }

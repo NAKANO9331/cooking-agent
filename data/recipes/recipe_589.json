@@ -1,0 +1,117 @@
+{
+  "id": "recipe_589",
+  "title": "青椒炒肉片",
+  "description": "二荆条青椒与猪后腿肉同炒，香辣下饭。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 1038,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪后腿肉",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "二荆条青椒",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "猪后腿肉切片，二荆条青椒切段。",
+      "timer_seconds": 0,
+      "tip": "肉片切薄，更易入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制肉片",
+      "instruction": "猪后腿肉片加盐6克、糖5克、酱油10克、料酒4克拌匀，腌制片刻。",
+      "timer_seconds": 300,
+      "tip": "腌制让肉片更入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒青椒",
+      "instruction": "取二荆条青椒下入净锅，小火煸炒至表面微焦，盛出备用。",
+      "timer_seconds": 120,
+      "tip": "干煸青椒能增加焦香。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒肉片",
+      "instruction": "锅中加油烧热，下入腌好的肉片大火翻炒至变色。",
+      "timer_seconds": 120,
+      "tip": "大火快炒，肉片更嫩。"
+    },
+    {
+      "step_number": 5,
+      "title": "合炒调味",
+      "instruction": "加入煸好的青椒，调入盐6克、鸡精4克，翻匀即可。",
+      "timer_seconds": 60,
+      "tip": "最后调味要快，避免久炒。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.1,
+    "carbs_g": 8.7,
+    "fat_g": 41.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

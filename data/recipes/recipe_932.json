@@ -1,0 +1,80 @@
+{
+  "id": "recipe_932",
+  "title": "蓝莓装饰蛋糕",
+  "description": "制作精美绝伦的蓝莓装饰蛋糕，以海绵蛋糕为底，装饰蓝莓，口感松软香甜。",
+  "cuisine": "西点",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 283,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "6寸圆模"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "砂糖",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糖粉",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备蛋糊",
+      "instruction": "将2个鸡蛋提前从冰箱取出回温，打入打蛋盆中，加入25g砂糖。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋回温有助于打发"
+    },
+    {
+      "step_number": 2,
+      "title": "打发蛋液",
+      "instruction": "用打蛋器持续搅打，直到蛋液产生稠密泡沫，变得越来越浓稠。",
+      "timer_seconds": 300,
+      "tip": "打发至提起打蛋器滴落蛋糊不马上消失，能画出清晰纹路"
+    },
+    {
+      "step_number": 3,
+      "title": "制作海绵蛋糕",
+      "instruction": "将打发好的蛋糊倒入6寸圆模，放入预热好的烤箱烘烤。",
+      "timer_seconds": 1800,
+      "tip": "烘烤时间约30分钟，具体根据烤箱调整"
+    },
+    {
+      "step_number": 4,
+      "title": "装饰蛋糕",
+      "instruction": "蛋糕冷却后脱模，表面筛上糖粉，装饰蓝莓。",
+      "timer_seconds": 0,
+      "tip": "糖粉适量，蓝莓可随意摆放"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.3,
+    "carbs_g": 37.5,
+    "fat_g": 8.8
+  },
+  "substitutions": [],
+  "tags": [
+    "西点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

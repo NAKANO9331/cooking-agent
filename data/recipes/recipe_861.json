@@ -1,0 +1,53 @@
+{
+  "id": "recipe_861",
+  "title": "炒鳝鱼",
+  "description": "鳝鱼段炒制，油温七成热逼出香味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 267,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鳝鱼",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鳝鱼",
+      "instruction": "鳝鱼宰杀治净，改刀成长3厘米的段。",
+      "timer_seconds": 0,
+      "tip": "鳝鱼要新鲜，宰杀后尽快处理。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅中放油烧至七成热，下鳝鱼段快速翻炒，逼出香味。",
+      "timer_seconds": 180,
+      "tip": "油温七成为宜，太低逼不出香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 27.0,
+    "carbs_g": 1.8,
+    "fat_g": 2.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 97,
+  "calories_kcal": 503,
   "appliances_needed": [
     "炒锅",
     "锅盖",
@@ -16,31 +16,31 @@
   "ingredients": [
     {
       "name": "手擀面",
-      "amount": "350",
+      "amount": "350.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "芸豆丝",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱花",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜片",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "生蒜末",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -48,25 +48,25 @@
   "seasonings": [
     {
       "name": "槐茂酱油",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "槐茂醋",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     }
@@ -116,9 +116,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 1.7,
-    "carbs_g": 4.5,
-    "fat_g": 2.6
+    "protein_g": 8.9,
+    "carbs_g": 46.7,
+    "fat_g": 3.4
   },
   "substitutions": [],
   "tags": [
@@ -127,10 +127,5 @@
   ],
   "source": "ocr_DM中国百面",
   "verified": false,
-  "_unknown": [
-    "手擀面",
-    "葱花",
-    "蒜片",
-    "生蒜末"
-  ]
+  "_unknown": []
 }

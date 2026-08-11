@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 806,
+  "calories_kcal": 810,
   "appliances_needed": [
     "平底锅",
     "燃气灶",
@@ -16,25 +16,25 @@
   "ingredients": [
     {
       "name": "芹菜叶",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "胡萝卜",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "面粉",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     }
@@ -42,19 +42,19 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花生油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     }
@@ -111,9 +111,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 10.9,
-    "carbs_g": 48.6,
-    "fat_g": 18.3
+    "protein_g": 11.0,
+    "carbs_g": 48.8,
+    "fat_g": 18.4
   },
   "substitutions": [],
   "tags": [
@@ -122,7 +122,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鸡精"
-  ]
+  "_unknown": []
 }

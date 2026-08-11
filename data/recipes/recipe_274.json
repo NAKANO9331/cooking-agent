@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 199,
+  "calories_kcal": 309,
   "appliances_needed": [
     "煮锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "大头菜",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "牛肚",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "虾仁",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "豆腐干",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,37 +41,37 @@
   "seasonings": [
     {
       "name": "红尖椒",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香菜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "麻油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     }
@@ -135,9 +135,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 16.4,
-    "carbs_g": 4.4,
-    "fat_g": 1.9
+    "protein_g": 18.8,
+    "carbs_g": 10.2,
+    "fat_g": 4.7
   },
   "substitutions": [],
   "tags": [
@@ -146,9 +146,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "大头菜",
-    "鸡精",
-    "麻油"
-  ]
+  "_unknown": []
 }

@@ -1,0 +1,146 @@
+{
+  "id": "recipe_596",
+  "title": "泡椒爆双脆",
+  "description": "猪肝猪腰搭配泡椒，酸辣脆嫩，下饭佳品",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 621,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "黄沙猪肝",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪腰",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莴笋叶",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡发的木耳",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡姜片",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡红椒段",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "野山椒段",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理猪腰",
+      "instruction": "猪腰去膜，从中间对剖为二，去除内部白色筋膜，改刀成花刀块。",
+      "timer_seconds": 0,
+      "tip": "去除筋膜可去腥，花刀便于快速熟透。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理猪肝",
+      "instruction": "猪肝买回后不必清洗，避免过多水分，直接切片，上浆时先下粉、再加盐，避免猪肝出水。",
+      "timer_seconds": 0,
+      "tip": "先下粉锁住水分，再加盐调味，保持嫩滑。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制料汁",
+      "instruction": "将所有调料（酱油5克、盐3克、白糖2克、白胡椒粉2克、味精2克、水淀粉20克、鲜汤25克）在小碗中兑成料汁备用。",
+      "timer_seconds": 0,
+      "tip": "提前兑汁可缩短爆炒时间。"
+    },
+    {
+      "step_number": 4,
+      "title": "爆炒出锅",
+      "instruction": "锅入底油20克烧至六成热，下入泡姜片、泡红椒段、野山椒段炒香，加入猪肝和猪腰大火快炒，倒入料汁翻匀，加入莴笋叶和木耳炒至断生即可。",
+      "timer_seconds": 120,
+      "tip": "全程大火，动作迅速，保持脆嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.2,
+    "carbs_g": 9.3,
+    "fat_g": 6.3
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,122 @@
+{
+  "id": "recipe_740",
+  "title": "香煎胖头鱼",
+  "description": "胖头鱼鱼肉厚实，煎至金黄，配以丝瓜洋葱，咸鲜适口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 75,
+  "appliances_needed": [
+    "平底锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "胖头鱼",
+      "amount": "1.0",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "丝瓜",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香葱段",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红椒片",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼肉",
+      "instruction": "胖头鱼宰杀治净，去头尾，片掉大刺，取中间较厚部分的鱼肉，带脊骨切成厚片。",
+      "timer_seconds": 0,
+      "tip": "选择鱼身肉厚处，带脊骨切厚片，口感更佳。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制鱼肉",
+      "instruction": "将切好的鱼肉加盐、白糖、酱油、生粉抓拌均匀，腌制片刻。",
+      "timer_seconds": 300,
+      "tip": "抓拌均匀，让调料充分入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "煎制鱼肉",
+      "instruction": "平底锅加热，下入腌制好的鱼肉，煎至两面金黄。",
+      "timer_seconds": 300,
+      "tip": "中小火慢煎，避免外焦里生。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒制辅料",
+      "instruction": "锅中留底油，放入香葱段、姜片、红椒片、丝瓜和洋葱片翻炒，再加入煎好的鱼肉，翻炒均匀即可。",
+      "timer_seconds": 180,
+      "tip": "丝瓜和洋葱易熟，大火快炒保持脆嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.2,
+    "carbs_g": 8.3,
+    "fat_g": 0.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,109 @@
+{
+  "id": "recipe_610",
+  "title": "烩鱿鱼杂拌",
+  "description": "多种食材烩制，口感丰富，咸鲜适口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 672,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "鲜鱿鱼筒",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "卤猪舌",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "卤猪心",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莴笋条",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜条",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱿鱼",
+      "instruction": "鱿鱼去掉表面的白膜，改刀成条或圈。",
+      "timer_seconds": 0,
+      "tip": "撕去白膜可去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制底料",
+      "instruction": "锅入底油烧至四成热，下入鱿鱼、卤猪舌、卤猪心、莴笋条、胡萝卜条，翻炒均匀。",
+      "timer_seconds": 60,
+      "tip": "四成热油温约120℃。"
+    },
+    {
+      "step_number": 3,
+      "title": "烩制",
+      "instruction": "加入酱油、盐、味精翻匀，调入高汤，中火烩1分钟。",
+      "timer_seconds": 60,
+      "tip": "烩制时间不宜过长，保持食材口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.1,
+    "carbs_g": 5.2,
+    "fat_g": 10.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,91 @@
+{
+  "id": "recipe_973",
+  "title": "金牌扒鸡",
+  "description": "肉质酥烂，卤香浓郁",
+  "cuisine": "卤味",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 90,
+  "difficulty": "中等",
+  "calories_kcal": 299,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鸡",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "老姜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "50.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "30.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香料（如八角、桂皮、香叶）",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制",
+      "instruction": "用酱油、糖、料酒和香料腌制鸡30分钟。",
+      "timer_seconds": 1800,
+      "tip": "腌制入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "卤制",
+      "instruction": "将鸡放入卤水中，小火卤制60分钟至酥烂。",
+      "timer_seconds": 3600,
+      "tip": "火候要小，避免肉质过老。"
+    },
+    {
+      "step_number": 3,
+      "title": "收汁",
+      "instruction": "捞出鸡，将卤汁收浓后淋在鸡上。",
+      "timer_seconds": 300,
+      "tip": "收汁提升风味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.7,
+    "carbs_g": 8.9,
+    "fat_g": 1.4
+  },
+  "substitutions": [],
+  "tags": [
+    "卤味",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典1",
+  "verified": false,
+  "_unknown": []
+}

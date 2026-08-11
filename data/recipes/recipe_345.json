@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 20,
   "difficulty": "简单",
-  "calories_kcal": 2219,
+  "calories_kcal": 2499,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "长土豆",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "四季豆",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "五花肉",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,55 +35,55 @@
   "seasonings": [
     {
       "name": "葱",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "根",
       "optional": false
     },
     {
       "name": "蒜",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "瓣",
       "optional": false
     },
     {
       "name": "干辣椒",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "八角",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "花椒",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "粒",
       "optional": false
     },
     {
       "name": "草果",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "汤勺",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "汤勺",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "茶匙",
       "optional": false
     }
@@ -147,9 +147,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 29.9,
-    "carbs_g": 117.4,
-    "fat_g": 66.3
+    "protein_g": 33.1,
+    "carbs_g": 141.4,
+    "fat_g": 67.9
   },
   "substitutions": [],
   "tags": [
@@ -158,7 +158,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "草果"
-  ]
+  "_unknown": []
 }

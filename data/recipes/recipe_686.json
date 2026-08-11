@@ -1,0 +1,127 @@
+{
+  "id": "recipe_686",
+  "title": "蒲菜炒瑶柱丝",
+  "description": "蒲菜脆嫩，搭配瑶柱丝、虾干和火腿，鲜香爽口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 520,
+  "appliances_needed": [
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "蒲菜",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "瑶柱丝",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾干",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒条",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜片",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "六月鲜酱油",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "美极鲜味汁",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "蒲菜洗净切段，瑶柱丝、虾干、火腿切丝，红椒切条，蒜切片。",
+      "timer_seconds": 0,
+      "tip": "蒲菜含水量大，切好后尽快烹饪。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "砂锅上火，倒入色拉油烧热，放入蒜片爆香，加入蒲菜、瑶柱丝、虾干、火腿丝和红椒条，大火快炒。",
+      "timer_seconds": 120,
+      "tip": "必须大火快炒，否则蒲菜出水变软。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味出锅",
+      "instruction": "关火后，加入六月鲜酱油、白糖、美极鲜味汁、生抽和盐，快速翻拌均匀即可出锅。",
+      "timer_seconds": 0,
+      "tip": "应关火后再调味，若边炒边调味，蒲菜容易出水。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.6,
+    "carbs_g": 11.2,
+    "fat_g": 17.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

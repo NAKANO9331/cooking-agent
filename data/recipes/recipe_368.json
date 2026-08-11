@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "熟猪肝",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
@@ -27,7 +27,7 @@
     },
     {
       "name": "熟玉米粒",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,19 +35,19 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "食用油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     }

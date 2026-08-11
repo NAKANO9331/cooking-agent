@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 816,
+  "calories_kcal": 1170,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "玉米粒",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "松仁",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青豆",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "胡萝卜",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,37 +41,37 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡粉",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "植物油",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "水淀粉",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -114,9 +114,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 5.7,
-    "carbs_g": 32.6,
-    "fat_g": 6.5
+    "protein_g": 7.5,
+    "carbs_g": 34.1,
+    "fat_g": 15.1
   },
   "substitutions": [],
   "tags": [
@@ -125,9 +125,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "松仁",
-    "味精",
-    "鸡粉"
-  ]
+  "_unknown": []
 }

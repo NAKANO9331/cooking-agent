@@ -1,0 +1,137 @@
+{
+  "id": "recipe_944",
+  "title": "雪花面包",
+  "description": "表面撒有酥脆雪花酥蓉的甜面包，口感香甜。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 943,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘",
+    "筛网"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "高筋面粉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白糖",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪油",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干酵母",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "猪油（熔化）",
+      "amount": "5.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "15.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作雪花酥蓉",
+      "instruction": "将熔化的热猪油1小勺、白糖1小勺、低筋面粉1大勺混合，用筛网拌匀，制成雪花酥蓉。",
+      "timer_seconds": 0,
+      "tip": "猪油可以用黄油代替，但颜色会不同。使用一般的筛网均可。"
+    },
+    {
+      "step_number": 2,
+      "title": "揉制面包面团",
+      "instruction": "根据手工面包制作流程，把面包体配料（高筋面粉、水、鸡蛋、白糖、猪油、干酵母、盐）揉成面团，揉至能拉出薄膜。",
+      "timer_seconds": 0,
+      "tip": "参照手工面包制作流程，揉至扩展阶段。"
+    },
+    {
+      "step_number": 3,
+      "title": "整形排入烤盘",
+      "instruction": "面团揉好以后，排入烤盘。在面团表面刷一层熔化的猪油。",
+      "timer_seconds": 0,
+      "tip": "刷油有助于酥蓉附着。"
+    },
+    {
+      "step_number": 4,
+      "title": "撒雪花酥蓉",
+      "instruction": "在面团表面撒上一层雪花酥蓉。",
+      "timer_seconds": 0,
+      "tip": "撒均匀。"
+    },
+    {
+      "step_number": 5,
+      "title": "发酵",
+      "instruction": "撒好雪花酥蓉的面团，放在温度为38℃、湿度80%的环境下发酵，至体积变为2倍大（28℃的温度下需要1个小时左右）。",
+      "timer_seconds": 3600,
+      "tip": "发酵至两倍大，注意温度和湿度。"
+    },
+    {
+      "step_number": 6,
+      "title": "烘烤",
+      "instruction": "将发酵好的面团放入预热好的烤箱中烘烤，直至表面金黄。",
+      "timer_seconds": 1200,
+      "tip": "烘烤时间约20分钟，具体根据烤箱调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 11.4,
+    "carbs_g": 76.8,
+    "fat_g": 11.8
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

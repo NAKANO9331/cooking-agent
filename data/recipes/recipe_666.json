@@ -1,0 +1,116 @@
+{
+  "id": "recipe_666",
+  "title": "春笋猪蹄咸肉煲",
+  "description": "猪蹄、五花肉、咸肉与春笋同煮，汤鲜味浓，肉质酥烂。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 90,
+  "difficulty": "中等",
+  "calories_kcal": 1191,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "春笋",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪蹄",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "五花肉",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "咸肉",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莴笋",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "百叶结",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡发木耳",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理猪蹄",
+      "instruction": "猪蹄洗净后剁成小块。",
+      "timer_seconds": 0,
+      "tip": "剁块大小均匀，便于炖煮。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "锅中加清水（水量高过原料2-3厘米），先下入猪蹄块，大火烧开撇去浮沫。",
+      "timer_seconds": 300,
+      "tip": "焯水去腥，捞出后冲洗干净。"
+    },
+    {
+      "step_number": 3,
+      "title": "炖煮",
+      "instruction": "将焯好的猪蹄、五花肉块、咸肉块、春笋块放入锅中，加入葱姜、黄酒和足量清水，大火烧开后转小火慢炖。",
+      "timer_seconds": 3600,
+      "tip": "小火慢炖使肉质酥烂，汤味浓郁。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入辅料",
+      "instruction": "炖至猪蹄软烂后，加入莴笋块、百叶结和泡发木耳，继续煮10分钟至熟透。",
+      "timer_seconds": 600,
+      "tip": "莴笋易熟，最后放入保持口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.4,
+    "carbs_g": 3.1,
+    "fat_g": 25.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

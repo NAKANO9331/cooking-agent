@@ -1,12 +1,12 @@
 {
   "id": "recipe_528",
   "title": "岐山臊子面",
-  "description": "酸辣香浓的陕西传统面食，臊子油汪、面条薄筋光、酸汤宽稀。",
+  "description": "酸辣香浓的陕西传统面食，臊子油汪、面条薄筋光、酸汤宽稀。（商用批量配方，热量为整锅参考）",
   "cuisine": "陕西面食",
   "prep_time_minutes": 60,
   "cook_time_minutes": 50,
   "difficulty": "中等",
-  "calories_kcal": 15622,
+  "calories_kcal": 9922,
   "appliances_needed": [
     "炒锅",
     "煮锅",
@@ -16,49 +16,49 @@
   "ingredients": [
     {
       "name": "五花肉",
-      "amount": "2500",
+      "amount": "1250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "面粉",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "食用碱",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "盐",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "清水",
-      "amount": "175",
+      "amount": "175.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蛋皮丝",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "韭菜段",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "木耳丁",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     }
@@ -66,115 +66,115 @@
   "seasonings": [
     {
       "name": "葱段",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "红干椒节",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "小茴香",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "八角",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香叶",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "肉蔻",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "粒",
       "optional": false
     },
     {
       "name": "草果",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "粒",
       "optional": false
     },
     {
       "name": "丁香",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "粒",
       "optional": false
     },
     {
       "name": "细辣椒面",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "岐山香醋",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "岐山香醋（酸汤）",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "黄豆酱油",
-      "amount": "250",
+      "amount": "100",
       "unit": "g",
       "optional": false
     },
     {
       "name": "清水（酸汤）",
-      "amount": "4000",
+      "amount": "2000.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "八角（酸汤）",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "颗",
       "optional": false
     },
     {
       "name": "桂皮（酸汤）",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "块",
       "optional": false
     },
     {
       "name": "盐（酸汤）",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精（酸汤）",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白胡椒粉（酸汤）",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     }
@@ -217,9 +217,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 33.3,
-    "carbs_g": 57.4,
-    "fat_g": 128.2
+    "protein_g": 24.6,
+    "carbs_g": 66.1,
+    "fat_g": 67.9
   },
   "substitutions": [],
   "tags": [
@@ -228,18 +228,6 @@
   ],
   "source": "ocr_DM中国百面",
   "verified": false,
-  "_unknown": [
-    "食用碱",
-    "蛋皮丝",
-    "葱段",
-    "姜片",
-    "红干椒节",
-    "小茴香",
-    "香叶",
-    "肉蔻",
-    "草果",
-    "丁香",
-    "细辣椒面",
-    "味精（酸汤）"
-  ]
+  "_unknown": [],
+  "_bulk": true
 }

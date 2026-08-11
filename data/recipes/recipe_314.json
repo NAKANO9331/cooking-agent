@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 785,
+  "calories_kcal": 907,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "藕",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "肉馅",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "面粉",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     }
@@ -41,19 +41,19 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     }
@@ -103,9 +103,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 27.8,
-    "carbs_g": 45.4,
-    "fat_g": 11.1
+    "protein_g": 26.2,
+    "carbs_g": 45.1,
+    "fat_g": 18.6
   },
   "substitutions": [],
   "tags": [
@@ -114,7 +114,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鸡精"
-  ]
+  "_unknown": []
 }

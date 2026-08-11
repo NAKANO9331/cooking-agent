@@ -1,0 +1,114 @@
+{
+  "id": "recipe_913",
+  "title": "蔓越莓饼干",
+  "description": "酸甜蔓越莓干搭配酥脆饼干，制作简单无需打发黄油",
+  "cuisine": "西式点心",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1471,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "烤盘",
+    "冰箱"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "115.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "全蛋液",
+      "amount": "15.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糖粉",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蔓越莓干",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "软化黄油",
+      "instruction": "黄油软化后，加入糖粉，搅拌均匀，不需要打发",
+      "timer_seconds": 0,
+      "tip": "黄油软化至手指能轻松按压出坑"
+    },
+    {
+      "step_number": 2,
+      "title": "加入蛋液",
+      "instruction": "加入1大勺鸡蛋液，搅拌均匀",
+      "timer_seconds": 0,
+      "tip": "蛋液分次加入更易混合"
+    },
+    {
+      "step_number": 3,
+      "title": "加入蔓越莓干",
+      "instruction": "倒入蔓越莓干，如果个头比较大，可先切碎",
+      "timer_seconds": 0,
+      "tip": "蔓越莓干切碎后分布更均匀"
+    },
+    {
+      "step_number": 4,
+      "title": "混合面粉",
+      "instruction": "倒入低筋面粉，搅拌均匀，成为面团",
+      "timer_seconds": 0,
+      "tip": "搅拌至无干粉即可"
+    },
+    {
+      "step_number": 5,
+      "title": "整形冷冻",
+      "instruction": "将面团整形成长方体，放入冰箱冷冻至硬，约需要1个小时",
+      "timer_seconds": 3600,
+      "tip": "冷冻定型后更容易切片"
+    },
+    {
+      "step_number": 6,
+      "title": "切片",
+      "instruction": "冻硬的长方形面团用刀切成厚约0.7cm的片",
+      "timer_seconds": 0,
+      "tip": "刀要锋利，切面才平整"
+    },
+    {
+      "step_number": 7,
+      "title": "烘烤",
+      "instruction": "切好的面片排入烤盘，放进预热好的烤箱烘烤",
+      "timer_seconds": 900,
+      "tip": "烤箱预热至165℃，烤约15分钟至边缘金黄"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.9,
+    "carbs_g": 43.5,
+    "fat_g": 19.3
+  },
+  "substitutions": [],
+  "tags": [
+    "西式点心",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,138 @@
+{
+  "id": "recipe_582",
+  "title": "凉拌绿豆凉粉",
+  "description": "酸辣开胃，口感爽滑，搭配多种调料和配菜，风味十足。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 2723,
+  "appliances_needed": [
+    "碗"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "绿豆凉粉",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "榨菜末",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜末",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱碎",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生碎",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "静观醋",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "7.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒面",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切凉粉",
+      "instruction": "凉粉改刀成筷子头粗的条，放入碗中。",
+      "timer_seconds": 0,
+      "tip": "条状更易入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "调汁",
+      "instruction": "将调料A（静观醋、香油、生抽、白糖、盐、花椒面、味精、红油）混匀。",
+      "timer_seconds": 0,
+      "tip": "充分搅拌使调料融合。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌制",
+      "instruction": "将调好的汁浇在凉粉上，再撒入调料B（蒜末、榨菜末、芹菜末、香葱碎、花生碎）。",
+      "timer_seconds": 0,
+      "tip": "食用前拌匀。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 68.9,
+    "carbs_g": 200.2,
+    "fat_g": 36.1
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

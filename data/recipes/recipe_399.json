@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 20,
   "difficulty": "中等",
-  "calories_kcal": 104,
+  "calories_kcal": 474,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,43 +15,43 @@
   "ingredients": [
     {
       "name": "平鱼",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "条",
       "category": "其他"
     },
     {
       "name": "笋丁",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菇丁",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青椒丁",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "五花肉丁",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱姜蒜片",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     }
@@ -65,49 +65,49 @@
     },
     {
       "name": "料酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "郫县豆瓣",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "清汤",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "水淀粉",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     }
@@ -171,9 +171,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.8,
-    "carbs_g": 11.2,
-    "fat_g": 0.1
+    "protein_g": 6.8,
+    "carbs_g": 13.9,
+    "fat_g": 16.4
   },
   "substitutions": [],
   "tags": [
@@ -182,14 +182,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "平鱼",
-    "笋丁",
-    "五花肉丁",
-    "葱姜蒜片",
-    "葱姜片",
-    "郫县豆瓣",
-    "鸡精",
-    "清汤"
-  ]
+  "_unknown": []
 }

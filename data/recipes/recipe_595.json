@@ -1,0 +1,79 @@
+{
+  "id": "recipe_595",
+  "title": "红油拌红薯片",
+  "description": "红薯片炸至金黄，拌入红油，香脆微辣",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 356,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "红薯",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理红薯",
+      "instruction": "红薯去皮，改刀成能透光的薄片，放入水中泡去多余的淀粉，捞起沥干水分。",
+      "timer_seconds": 0,
+      "tip": "薄片更易炸脆，泡水可防氧化并去除多余淀粉。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸制红薯片",
+      "instruction": "锅入宽油烧至六成热，将红薯片分次下锅，小火炸成金黄色时捞出沥油。",
+      "timer_seconds": 180,
+      "tip": "分次下锅避免粘连，小火慢炸确保熟透。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌制调味",
+      "instruction": "将炸好的红薯片放入盆中，加入盐4克、味精3克、红油10克拌匀即可装盘。",
+      "timer_seconds": 0,
+      "tip": "趁热拌匀更易入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.7,
+    "carbs_g": 30.6,
+    "fat_g": 5.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

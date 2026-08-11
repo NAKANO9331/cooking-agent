@@ -1,0 +1,134 @@
+{
+  "id": "recipe_631",
+  "title": "竹荪羊肚菌猪肝汤",
+  "description": "猪肝茸配竹荪羊肚菌的清汤，口感细腻，汤鲜味美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 686,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪肝",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "竹荪",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "羊肚菌",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清汤",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋清",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "水淀粉",
+      "amount": "4.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟鸡丝",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒面",
+      "amount": "7.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡发竹荪",
+      "instruction": "竹荪用温水浸泡10分钟至涨发，洗净备用。",
+      "timer_seconds": 600,
+      "tip": "温水泡发更易去除杂质。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作猪肝茸",
+      "instruction": "猪肝洗净，用刀背捶成细泥，加入姜片5克、清汤200克调匀，再加入盐5克、白胡椒面3克、料酒8克搅匀。",
+      "timer_seconds": 0,
+      "tip": "捶打猪肝时尽量细腻，口感更佳。"
+    },
+    {
+      "step_number": 3,
+      "title": "混合蛋清",
+      "instruction": "蛋清1个打散，加入制好的猪肝茸中，加水淀粉4克反复搅匀。",
+      "timer_seconds": 0,
+      "tip": "反复搅匀使蛋清与猪肝茸充分融合。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮汤调味",
+      "instruction": "锅入清汤，加盐5克、味精3克、白胡椒面4克烧开，倒入盛有猪肝茸的容器中，顶部撒熟鸡丝20克。",
+      "timer_seconds": 0,
+      "tip": "清汤烧开后再倒入，保持汤色清澈。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 40.8,
+    "carbs_g": 19.8,
+    "fat_g": 10.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,133 @@
+{
+  "id": "recipe_591",
+  "title": "辣子鸡",
+  "description": "麻辣干香，鸡块酥脆，佐酒佳品。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1898,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "土公鸡",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜水",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "菜籽油",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制鸡块",
+      "instruction": "鸡块冲尽血水，沥干后加盐8克、糖4克、味精和鸡粉各5克、葱姜水10克、料酒15克、酱油20克拌匀腌制30分钟，待鸡块入味后沥干。",
+      "timer_seconds": 1800,
+      "tip": "腌制时间要足，确保入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "爆香辅料",
+      "instruction": "炒锅炙净，下入菜籽油100克烧至五成热，下入干红辣椒段80克、花椒10克、青椒段30克、姜片5克爆香。",
+      "timer_seconds": 0,
+      "tip": "油温不宜过高，防止辣椒焦糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制鸡块",
+      "instruction": "倒入腌好的鸡块翻炒，炒至鸡块表面微干、颜色金黄。",
+      "timer_seconds": 300,
+      "tip": "中火翻炒，使鸡块均匀受热。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 46.5,
+    "carbs_g": 32.0,
+    "fat_g": 74.2
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

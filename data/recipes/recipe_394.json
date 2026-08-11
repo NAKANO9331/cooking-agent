@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 20,
   "difficulty": "中等",
-  "calories_kcal": 1921,
+  "calories_kcal": 1919,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "鲈鱼",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "条",
       "category": "其他"
     },
     {
       "name": "长条茄子",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     }
@@ -29,61 +29,61 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜片",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "大蒜瓣",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "葱段",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "豆瓣",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     }
@@ -140,9 +140,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 66.5,
-    "carbs_g": 119.9,
-    "fat_g": 24.8
+    "protein_g": 66.4,
+    "carbs_g": 120.8,
+    "fat_g": 24.4
   },
   "substitutions": [],
   "tags": [
@@ -151,8 +151,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "姜片",
-    "葱段"
-  ]
+  "_unknown": []
 }

@@ -1,0 +1,79 @@
+{
+  "id": "recipe_681",
+  "title": "醉虾",
+  "description": "活虾白酒腌制，鲜嫩酒香",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 543,
+  "appliances_needed": [
+    "盛器"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "活河虾",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白酒",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "秘制酱汁",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香菜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "青蒜末",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "清洗河虾",
+      "instruction": "将活河虾洗净后放入盛器中",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "倒入白酒，倒入秘制酱汁，加香菜末和青蒜末，拌匀腌制",
+      "timer_seconds": 300,
+      "tip": "腌制时间不宜过长，保持虾的鲜嫩"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 18.8,
+    "carbs_g": 3.3,
+    "fat_g": 0.8
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": [
+    "秘制酱汁"
+  ]
+}

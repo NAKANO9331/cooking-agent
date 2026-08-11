@@ -1,0 +1,112 @@
+{
+  "id": "recipe_629",
+  "title": "腌豇豆蒸鸡块",
+  "description": "鸡块与腌豇豆同蒸，酸香开胃，肉质软烂。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 198,
+  "appliances_needed": [
+    "蒸锅",
+    "深碗"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "公鸡",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腌豇豆",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理公鸡",
+      "instruction": "公鸡宰杀治净，去头、尾、内脏，冲去血水，入沸水烫至皮紧、定型，捞出晾凉，斩成块。",
+      "timer_seconds": 0,
+      "tip": "烫鸡时间不宜过长，皮紧即可。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制鸡块",
+      "instruction": "鸡块加盐、糖拌匀，每500克鸡块为一份，垫入碗底。",
+      "timer_seconds": 0,
+      "tip": "糖可提鲜，也可中和腌豇豆的酸味。"
+    },
+    {
+      "step_number": 3,
+      "title": "码入腌豇豆",
+      "instruction": "上面码入腌豇豆段150克，覆膜上锅蒸30-40分钟。",
+      "timer_seconds": 2100,
+      "tip": "蒸制时间根据鸡块大小调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "倒扣浇汤",
+      "instruction": "走菜时取下保鲜膜，将蒸熟的原料倒扣入另一白色深碗，沿碗边浇入热高汤400克（加盐4克、味精3克、白胡椒粉2克），撒葱花5克即可。",
+      "timer_seconds": 0,
+      "tip": "高汤要热，才能激发香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.3,
+    "carbs_g": 6.8,
+    "fat_g": 2.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "公鸡"
+  ]
+}

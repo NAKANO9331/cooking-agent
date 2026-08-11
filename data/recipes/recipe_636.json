@@ -1,0 +1,110 @@
+{
+  "id": "recipe_636",
+  "title": "煮干丝",
+  "description": "豆腐干细丝配鸡丝虾仁，鸡汤煨煮鲜香",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1006,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豆腐干",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡丝",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾仁",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡发的木耳",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿丝",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡汤",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切干丝",
+      "instruction": "豆腐干洗净切成细丝",
+      "timer_seconds": 0,
+      "tip": "丝要切得均匀细长"
+    },
+    {
+      "step_number": 2,
+      "title": "氽烫干丝",
+      "instruction": "将切好的干丝下入沸水中氽烫，捞出沥干",
+      "timer_seconds": 60,
+      "tip": "去除豆腥味，使干丝更爽滑"
+    },
+    {
+      "step_number": 3,
+      "title": "煮制",
+      "instruction": "锅入鸡汤，下入干丝、鸡丝、虾仁、木耳、火腿丝，煮约10分钟",
+      "timer_seconds": 600,
+      "tip": "鸡汤要没过食材"
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "加入盐和味精调味，煮至入味即可出锅",
+      "timer_seconds": 0,
+      "tip": "味精可依口味调整"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 53.2,
+    "carbs_g": 34.2,
+    "fat_g": 16.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,129 @@
+{
+  "id": "recipe_751",
+  "title": "霉蒂扣肉蒸水库鱼头",
+  "description": "咸柠檬与霉蒂扣肉搭配鱼头，风味独特，咸香开胃。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 1005,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "水库鱼头",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "霉蒂扣肉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干荷叶",
+      "amount": "1.0",
+      "unit": "张",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "咸柠檬碎",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芹菜蒂",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼头",
+      "instruction": "水库鱼头洗净，一切五块。",
+      "timer_seconds": 0,
+      "tip": "鱼头切块大小均匀，便于蒸制入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备调料",
+      "instruction": "将咸柠檬碎、生粉、芹菜蒂、蚝油、白糖、味精、鸡粉混合，抓匀成调味汁。",
+      "timer_seconds": 0,
+      "tip": "咸柠檬碎需提前用柠檬皮加盐水浸泡一晚。"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制鱼头",
+      "instruction": "将鱼头块放入调味汁中，抓匀腌制10分钟。",
+      "timer_seconds": 600,
+      "tip": "腌制时间不宜过长，以免过咸。"
+    },
+    {
+      "step_number": 4,
+      "title": "铺荷叶摆盘",
+      "instruction": "干荷叶铺入铜盘底部，将腌制好的鱼头块和霉蒂扣肉摆放在荷叶上。",
+      "timer_seconds": 0,
+      "tip": "荷叶需提前用温水泡软。"
+    },
+    {
+      "step_number": 5,
+      "title": "蒸制",
+      "instruction": "将铜盘放入蒸锅，大火蒸15分钟至鱼头熟透。",
+      "timer_seconds": 900,
+      "tip": "蒸制时间根据鱼头大小调整，确保熟透。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.2,
+    "carbs_g": 4.4,
+    "fat_g": 22.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

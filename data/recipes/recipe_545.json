@@ -6,7 +6,7 @@
   "prep_time_minutes": 30,
   "cook_time_minutes": 180,
   "difficulty": "中等",
-  "calories_kcal": 21,
+  "calories_kcal": 4357,
   "appliances_needed": [
     "炒锅",
     "汤锅"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "净水鸭",
-      "amount": "1800",
+      "amount": "1800.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "酸萝卜",
-      "amount": "900",
+      "amount": "900.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "清水",
-      "amount": "7000",
+      "amount": "700.0",
       "unit": "ml",
       "category": "其他"
     }
@@ -35,13 +35,13 @@
   "seasonings": [
     {
       "name": "老姜",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒粒",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     }
@@ -70,9 +70,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.1,
-    "carbs_g": 0.9,
-    "fat_g": 0.1
+    "protein_g": 46.7,
+    "carbs_g": 2.2,
+    "fat_g": 59.2
   },
   "substitutions": [],
   "tags": [
@@ -82,8 +82,6 @@
   "source": "ocr_DM经典川菜100款",
   "verified": false,
   "_unknown": [
-    "净水鸭",
-    "酸萝卜",
-    "老姜"
+    "酸萝卜"
   ]
 }

@@ -1,0 +1,172 @@
+{
+  "id": "recipe_938",
+  "title": "马苏里拉芝士蔬菜比萨",
+  "description": "以马苏里拉芝士和多种蔬菜丁为馅料的家庭比萨",
+  "cuisine": "西式",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 1483,
+  "appliances_needed": [
+    "烤箱",
+    "碗",
+    "打蛋器"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "130.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "马苏里拉芝士",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "100.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "番茄酱",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "橄榄油",
+      "amount": "30.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿肠",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "1.0",
+      "unit": "粒",
+      "category": "其他"
+    },
+    {
+      "name": "牛至叶",
+      "amount": "2.5",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "罗勒",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "泡打粉",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "小苏打",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "2.5",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备蔬菜",
+      "instruction": "选择个大肉厚的青椒，切成小丁；洋葱和火腿也切成同样大小的小丁；大蒜切末。",
+      "timer_seconds": 0,
+      "tip": "青椒丁大小均匀便于烤制"
+    },
+    {
+      "step_number": 2,
+      "title": "处理芝士",
+      "instruction": "将马苏里拉芝士刨成丝。",
+      "timer_seconds": 0,
+      "tip": "使用新鲜芝士口感更佳"
+    },
+    {
+      "step_number": 3,
+      "title": "混合馅料",
+      "instruction": "把青椒丁、洋葱丁、火腿丁、蒜末、马苏里拉芝士丝混合均匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "制作液体混合物",
+      "instruction": "在另一个碗里倒入牛奶、打散的鸡蛋、橄榄油，搅打均匀。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋需提前打散"
+    },
+    {
+      "step_number": 5,
+      "title": "混合面糊",
+      "instruction": "将第6步的混合物倒入液体混合物里，用刮刀翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "不要过度搅拌以免起筋"
+    },
+    {
+      "step_number": 6,
+      "title": "烘烤",
+      "instruction": "将面糊倒入烤盘，抹上番茄酱，放入预热好的烤箱中烤制。",
+      "timer_seconds": 1500,
+      "tip": "烤箱温度约180℃，烤至表面金黄"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 29.8,
+    "carbs_g": 69.5,
+    "fat_g": 37.3
+  },
+  "substitutions": [],
+  "tags": [
+    "西式",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

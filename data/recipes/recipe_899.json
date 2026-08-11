@@ -1,0 +1,88 @@
+{
+  "id": "recipe_899",
+  "title": "榨粉",
+  "description": "自制米粉团压榨成粉，配卤水浓汤食用",
+  "cuisine": "米粉",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 2007,
+  "appliances_needed": [
+    "搅拌机",
+    "榨粉器",
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "米粉团",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "米饭糊",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "卤水",
+      "amount": "50.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "浓汤",
+      "amount": "100.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "混合粉团",
+      "instruction": "将米粉团、米饭糊一同放入搅拌机，反复压5-6次，使其细腻均匀。",
+      "timer_seconds": 0,
+      "tip": "压好的粉团应像打发的鲜奶油一样细腻。"
+    },
+    {
+      "step_number": 2,
+      "title": "装粉榨粉",
+      "instruction": "将粉团装入榨粉器，用布包好四边并收紧，用力挤压榨粉器，使米粉落入沸水锅中。",
+      "timer_seconds": 0,
+      "tip": "布要收紧，防止粉团漏出。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮粉",
+      "instruction": "米粉在沸水中煮20秒，捞出盛入碗内。",
+      "timer_seconds": 20,
+      "tip": "煮的时间不宜过长，保持口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "在米粉中加入配料、卤水、浓汤，浇入煮粉原汤。",
+      "timer_seconds": 0,
+      "tip": "客人可依喜好自行添加调料。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 11.3,
+    "carbs_g": 110.4,
+    "fat_g": 1.7
+  },
+  "substitutions": [],
+  "tags": [
+    "米粉",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

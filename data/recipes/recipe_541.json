@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "简单",
-  "calories_kcal": 808,
+  "calories_kcal": 782,
   "appliances_needed": [
     "锅",
     "电锅",
@@ -17,37 +17,37 @@
   "ingredients": [
     {
       "name": "米粉",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "木耳丝",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "豆腐皮",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "生菜叶",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "片",
       "category": "其他"
     },
     {
       "name": "番茄碎",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "油酥花生米",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     }
@@ -55,7 +55,7 @@
   "seasonings": [
     {
       "name": "红酸汤",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "optional": false
     }
@@ -77,9 +77,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 38.8,
-    "carbs_g": 123.1,
-    "fat_g": 15.9
+    "protein_g": 33.3,
+    "carbs_g": 129.7,
+    "fat_g": 14.9
   },
   "substitutions": [],
   "tags": [
@@ -89,7 +89,6 @@
   "source": "ocr_DM中国百面",
   "verified": false,
   "_unknown": [
-    "番茄碎",
     "红酸汤"
   ]
 }

@@ -6,7 +6,7 @@
   "prep_time_minutes": 30,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 633,
+  "calories_kcal": 734,
   "appliances_needed": [
     "电锅",
     "漏勺",
@@ -16,31 +16,31 @@
   "ingredients": [
     {
       "name": "米粉",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "卤牛肉",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "片",
       "category": "其他"
     },
     {
       "name": "脆皮锅烧",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "片",
       "category": "其他"
     },
     {
       "name": "油酥花生",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菜叶",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     }
@@ -48,7 +48,7 @@
   "seasonings": [
     {
       "name": "卤水",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     }
@@ -77,9 +77,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 23.4,
-    "carbs_g": 113.3,
-    "fat_g": 7.4
+    "protein_g": 22.1,
+    "carbs_g": 119.7,
+    "fat_g": 18.5
   },
   "substitutions": [],
   "tags": [
@@ -88,8 +88,5 @@
   ],
   "source": "ocr_DM中国百面",
   "verified": false,
-  "_unknown": [
-    "脆皮锅烧",
-    "卤水"
-  ]
+  "_unknown": []
 }

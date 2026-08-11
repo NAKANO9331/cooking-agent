@@ -1,0 +1,92 @@
+{
+  "id": "recipe_766",
+  "title": "客家煎酿豆腐",
+  "description": "外焦里嫩，肉馅鲜香，半煎半煮的经典客家菜",
+  "cuisine": "客家菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 968,
+  "appliances_needed": [
+    "平底锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "客家盐水豆腐",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "五花肉馅",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "高汤",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜葱",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切豆腐",
+      "instruction": "将豆腐改成12厘米见方、4厘米厚的大方块，然后再划成小块",
+      "timer_seconds": 0,
+      "tip": "豆腐块大小均匀，便于煎制"
+    },
+    {
+      "step_number": 2,
+      "title": "酿肉馅",
+      "instruction": "将质地轻薄的铁勺盛满五花肉馅，用锋利的勺沿轻轻划开豆腐中间，将肉馅酿入豆腐中",
+      "timer_seconds": 0,
+      "tip": "动作轻柔，避免豆腐碎裂"
+    },
+    {
+      "step_number": 3,
+      "title": "煎豆腐",
+      "instruction": "平底锅内入油，将未酿馅一面朝下，半煎半煮5分钟",
+      "timer_seconds": 300,
+      "tip": "中小火煎至金黄"
+    },
+    {
+      "step_number": 4,
+      "title": "调味收汁",
+      "instruction": "倒入高汤，加入酱油，油水混合烧至六成热，大火收汁",
+      "timer_seconds": 120,
+      "tip": "收汁至浓稠，撒上鲜葱即可"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 22.2,
+    "carbs_g": 10.2,
+    "fat_g": 38.4
+  },
+  "substitutions": [],
+  "tags": [
+    "客家菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

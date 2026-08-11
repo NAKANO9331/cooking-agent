@@ -1,0 +1,152 @@
+{
+  "id": "recipe_719",
+  "title": "脆皮烧肉",
+  "description": "皮脆肉嫩，肥而不腻的经典烧腊",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 45,
+  "difficulty": "中等",
+  "calories_kcal": 7229,
+  "appliances_needed": [
+    "挂炉",
+    "烧腊钩",
+    "锡纸",
+    "大锅"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "带皮五花肉",
+      "amount": "1250.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白砂糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "沙嗲酱",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "粗盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浸煮",
+      "instruction": "带皮五花肉去净毛，放入开水中浸煮至半熟",
+      "timer_seconds": 600,
+      "tip": "浸煮时间约10分钟，去腥定型"
+    },
+    {
+      "step_number": 2,
+      "title": "松针",
+      "instruction": "五花肉带皮一面朝上，用松针或竹签在皮上扎孔",
+      "timer_seconds": 0,
+      "tip": "扎孔利于油脂渗出，皮更脆"
+    },
+    {
+      "step_number": 3,
+      "title": "擦皮",
+      "instruction": "猪皮一面撒上粗盐，用力擦拭，去除多余水分和油脂",
+      "timer_seconds": 0,
+      "tip": "擦皮使皮干燥，烤后更酥脆"
+    },
+    {
+      "step_number": 4,
+      "title": "受味",
+      "instruction": "猪肉一面向上，用刀划三刀，将腌料（生抽、白砂糖、沙嗲酱、香油、鸡粉、味精、老抽、白胡椒粉）均匀涂抹在肉面",
+      "timer_seconds": 0,
+      "tip": "划刀便于入味，腌料要涂匀"
+    },
+    {
+      "step_number": 5,
+      "title": "定形",
+      "instruction": "用锡纸封住肉面，露出猪皮",
+      "timer_seconds": 0,
+      "tip": "锡纸保护肉面，避免烤焦"
+    },
+    {
+      "step_number": 6,
+      "title": "风干",
+      "instruction": "用烧腊钩将五花肉钩起，挂起风干",
+      "timer_seconds": 3600,
+      "tip": "风干至少1小时，皮更干爽"
+    },
+    {
+      "step_number": 7,
+      "title": "烤制",
+      "instruction": "挂炉预热至280℃，挂入烧肉烤制",
+      "timer_seconds": 1800,
+      "tip": "高温快烤，皮起泡变脆"
+    },
+    {
+      "step_number": 8,
+      "title": "走菜",
+      "instruction": "烧肉晾凉后拆掉锡纸、叉，切块装盘",
+      "timer_seconds": 0,
+      "tip": "晾凉后切块，皮不易碎"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.8,
+    "carbs_g": 2.4,
+    "fat_g": 123.9
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

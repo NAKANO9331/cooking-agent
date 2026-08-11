@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 8,
   "difficulty": "中等",
-  "calories_kcal": 90,
+  "calories_kcal": 720,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "大海螺",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "只",
       "category": "其他"
     },
     {
       "name": "葱姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱丝",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青红椒丝",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,43 +41,43 @@
   "seasonings": [
     {
       "name": "料酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味极鲜",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒油",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     }
@@ -127,9 +127,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.6,
-    "carbs_g": 4.1,
-    "fat_g": 2.9
+    "protein_g": 49.4,
+    "carbs_g": 10.5,
+    "fat_g": 14.6
   },
   "substitutions": [],
   "tags": [
@@ -138,10 +138,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "大海螺",
-    "葱姜片",
-    "葱丝",
-    "味极鲜"
-  ]
+  "_unknown": []
 }

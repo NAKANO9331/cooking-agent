@@ -1,0 +1,96 @@
+{
+  "id": "recipe_820",
+  "title": "葱爆羊肉",
+  "description": "羊肉滑嫩，葱香浓郁，经典下饭菜",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 775,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "羊肉",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱白",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜片",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切葱",
+      "instruction": "葱白切成滚刀葱。",
+      "timer_seconds": 0,
+      "tip": "滚刀葱更易出香"
+    },
+    {
+      "step_number": 2,
+      "title": "爆炒",
+      "instruction": "热锅下底油烧热，下入羊肉快速翻炒至变色，加入姜片、蒜末、酱油、盐、香醋，最后放入葱白翻炒均匀，淋香油出锅。",
+      "timer_seconds": 120,
+      "tip": "大火快炒，葱白最后放保持脆嫩"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 34.0,
+    "carbs_g": 3.0,
+    "fat_g": 26.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,135 @@
+{
+  "id": "recipe_605",
+  "title": "家常脑花豆腐",
+  "description": "脑花嫩滑，肉末酥香，麻辣鲜香，下饭神器。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1596,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪脑花",
+      "amount": "4.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "猪五花肉碎",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "猪油",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣碎",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "永川豆豉",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒面",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理脑花",
+      "instruction": "猪脑花用温水浸泡，撕去脑膜和血筋，洗净备用。",
+      "timer_seconds": 0,
+      "tip": "撕去脑膜可去除腥味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香肉末",
+      "instruction": "锅入猪油60克烧至六成热，下入猪五花肉碎100克炒散至变色。",
+      "timer_seconds": 0,
+      "tip": "肉末炒散，煸出油脂更香。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制底料",
+      "instruction": "放入郫县豆瓣碎25克、姜末10克、永川豆豉8克炒香。",
+      "timer_seconds": 0,
+      "tip": "小火炒出红油。"
+    },
+    {
+      "step_number": 4,
+      "title": "烧制脑花",
+      "instruction": "倒入鲜汤100克，调入酱油10克、味精3克、白胡椒面4克，放入脑花，用勺子轻轻推匀，小火烧5分钟。",
+      "timer_seconds": 300,
+      "tip": "动作要轻，避免脑花破碎。"
+    },
+    {
+      "step_number": 5,
+      "title": "勾芡出锅",
+      "instruction": "淋入水淀粉勾芡推匀，起锅装入盘中，撒上葱花10克即可。",
+      "timer_seconds": 0,
+      "tip": "勾芡使汤汁浓稠，更好地包裹食材。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.6,
+    "carbs_g": 7.8,
+    "fat_g": 72.8
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

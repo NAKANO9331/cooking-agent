@@ -1,0 +1,135 @@
+{
+  "id": "recipe_741",
+  "title": "芥兰炒羊柳带子",
+  "description": "羊柳肉嫩滑，带子鲜美，搭配芥兰头，清爽营养。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 539,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "羊柳肉",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芥兰头",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "带子",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韩式寿司萝卜",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜蒜末",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "羊柳肉洗净，顶刀切薄片；带子洗净，横向一片为二；芥兰头、胡萝卜、韩式寿司萝卜切片备用。",
+      "timer_seconds": 0,
+      "tip": "羊柳肉顶刀切，口感更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制羊柳",
+      "instruction": "羊柳肉片加少许盐、生抽、生粉抓匀腌制。",
+      "timer_seconds": 300,
+      "tip": "腌制片刻，去腥增嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "滑炒羊柳",
+      "instruction": "热锅凉油，下入羊柳肉片滑炒至变色，盛出备用。",
+      "timer_seconds": 120,
+      "tip": "油温不宜过高，快速滑炒保持嫩滑。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒制辅料",
+      "instruction": "锅中留底油，爆香葱姜蒜末，加入芥兰头、胡萝卜、韩式寿司萝卜翻炒至断生。",
+      "timer_seconds": 180,
+      "tip": "大火快炒，保持蔬菜脆爽。"
+    },
+    {
+      "step_number": 5,
+      "title": "合炒调味",
+      "instruction": "加入带子和炒好的羊柳肉，调入蚝油、盐、生抽、味精、白糖，翻炒均匀即可出锅。",
+      "timer_seconds": 120,
+      "tip": "带子易熟，最后放入，避免过老。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.6,
+    "carbs_g": 7.8,
+    "fat_g": 14.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

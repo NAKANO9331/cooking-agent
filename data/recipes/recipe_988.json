@@ -1,0 +1,154 @@
+{
+  "id": "recipe_988",
+  "title": "卤猪肝",
+  "description": "猪肝卤制，去腥入味，浸泡越久越香。",
+  "cuisine": "卤味",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 2367,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "猪肝",
+      "amount": "800.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花椒",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白扣",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芝麻油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "猪肝预处理",
+      "instruction": "猪肝改刀冲水约1小时去掉血水，用花椒盐加水泡制一晚上（花椒100克、盐100克、水300克的比例）。",
+      "timer_seconds": 3600,
+      "tip": "冲水和泡制去腥去血水。"
+    },
+    {
+      "step_number": 2,
+      "title": "猪肝出水",
+      "instruction": "猪肝出水待用。",
+      "timer_seconds": 0,
+      "tip": "焯水去浮沫。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香料",
+      "instruction": "取空锅加入色拉油，下入葱姜蒜爆香，再加入干辣椒、花椒炒香，然后下入桂皮、八角、白扣。",
+      "timer_seconds": 0,
+      "tip": "小火炒香，避免炒糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "卤制猪肝",
+      "instruction": "烧开后捞出猪肝，打捞掉香料渣，再下入猪肝，大火烧制浓稠，下红油和芝麻油。",
+      "timer_seconds": 600,
+      "tip": "大火收汁，让味道渗入。"
+    },
+    {
+      "step_number": 5,
+      "title": "浸泡入味",
+      "instruction": "准备收汁后的卤汁连同猪肝放入容器内浸泡，泡制越久味道越浓郁。",
+      "timer_seconds": 3600,
+      "tip": "浸泡时间越长越入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.9,
+    "carbs_g": 17.7,
+    "fat_g": 17.6
+  },
+  "substitutions": [],
+  "tags": [
+    "卤味",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典2",
+  "verified": false,
+  "_unknown": []
+}

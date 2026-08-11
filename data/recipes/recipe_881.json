@@ -1,0 +1,134 @@
+{
+  "id": "recipe_881",
+  "title": "榆皮地瓜面面条",
+  "description": "三种面混合制作的面条，口感丰富，搭配香椿和花椒酱，风味独特。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 3361,
+  "appliances_needed": [
+    "煮锅",
+    "炒锅",
+    "擀面杖",
+    "蒸锅"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "白面",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "榆皮面",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "地瓜面",
+      "amount": "160.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香椿",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干花椒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和白色面团",
+      "instruction": "白面750克加凉水和好，揉匀备用。",
+      "timer_seconds": 0,
+      "tip": "和面时水要分次加入，揉至光滑。"
+    },
+    {
+      "step_number": 2,
+      "title": "和褐色面团",
+      "instruction": "榆皮面80克、地瓜面160克拌匀，用开水烫熟、和匀。",
+      "timer_seconds": 0,
+      "tip": "用开水烫面，使榆皮面和地瓜面产生粘性。"
+    },
+    {
+      "step_number": 3,
+      "title": "包馅",
+      "instruction": "白面做成窝窝状，将和好的褐色面包入其中。",
+      "timer_seconds": 0,
+      "tip": "白面包裹褐色面，形成双色面团。"
+    },
+    {
+      "step_number": 4,
+      "title": "擀面",
+      "instruction": "将包好的面剂用擀面杖擀成厚约0.2厘米的大片，再切成面条。",
+      "timer_seconds": 0,
+      "tip": "擀面时撒些干粉防粘。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮面",
+      "instruction": "锅加宽水烧开，抓入一把面，煮制至熟，捞出沥水。",
+      "timer_seconds": 180,
+      "tip": "煮面时用筷子轻轻拨动，防止粘连。"
+    },
+    {
+      "step_number": 6,
+      "title": "处理香椿",
+      "instruction": "香椿80克取嫩尖洗净，放入汤盆中，加盐腌制片刻。",
+      "timer_seconds": 300,
+      "tip": "香椿嫩尖更香，腌制后风味更佳。"
+    },
+    {
+      "step_number": 7,
+      "title": "制作花椒酱",
+      "instruction": "凉锅内放入香油，下入干花椒，开小火炸香，制成花椒油。",
+      "timer_seconds": 120,
+      "tip": "小火慢炸，避免花椒炸糊。"
+    },
+    {
+      "step_number": 8,
+      "title": "装盘",
+      "instruction": "面条上桌时配盐水香椿末和花椒酱，拌匀食用。",
+      "timer_seconds": 0,
+      "tip": "根据个人口味添加香椿和花椒酱。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.3,
+    "carbs_g": 163.6,
+    "fat_g": 7.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

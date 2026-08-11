@@ -1,0 +1,122 @@
+{
+  "id": "recipe_743",
+  "title": "盐焗猪肚",
+  "description": "用粗海盐焗制的猪肚，口感爽脆，咸香入味。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 297,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "冰鲜猪肚",
+      "amount": "250.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "粗海盐",
+      "amount": "500.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜",
+      "amount": "15.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "青红椒",
+      "amount": "5.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "3.0",
+      "unit": "克",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花雕酒",
+      "amount": "5.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "盐焗鸡粉",
+      "amount": "3.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2.0",
+      "unit": "克",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理猪肚",
+      "instruction": "猪肚先用盐内外搓洗，纳盆，倒入生粉和花雕酒抓匀，反复揉搓后冲洗干净，去除异味。",
+      "timer_seconds": 0,
+      "tip": "用盐和生粉搓洗能有效去除猪肚的黏液和异味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香配料",
+      "instruction": "锅下底油烧热，下葱、青红椒片爆香。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒盐",
+      "instruction": "另起锅上火，下入粗海盐，大火炒2-3分钟至盐变热、微黄。",
+      "timer_seconds": 180,
+      "tip": "炒盐可使盐温均匀，利于焗熟猪肚。"
+    },
+    {
+      "step_number": 4,
+      "title": "盐焗",
+      "instruction": "将炒热的粗海盐铺在砂锅底部，放上处理好的猪肚，再覆盖剩余的热盐，盖上锅盖，小火焗15分钟至猪肚熟透。",
+      "timer_seconds": 900,
+      "tip": "焗制时间根据猪肚大小调整，确保熟透且口感爽脆。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 19.5,
+    "carbs_g": 1.7,
+    "fat_g": 6.5
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

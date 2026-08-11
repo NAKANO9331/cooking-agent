@@ -1,0 +1,103 @@
+{
+  "id": "recipe_811",
+  "title": "芸豆拌脂渣",
+  "description": "青岛特色，芸豆清甜搭配脂渣香脆，蒜香开胃。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 743,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "老来少芸豆",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "脂渣",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜泥",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味达美酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "米醋",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理芸豆",
+      "instruction": "芸豆去丝，切成长5厘米的段。",
+      "timer_seconds": 0,
+      "tip": "去丝后口感更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸芸豆",
+      "instruction": "芸豆段放入蒸笼，旺火蒸熟。",
+      "timer_seconds": 600,
+      "tip": "不要蒸得太烂，否则一拌就碎。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌制",
+      "instruction": "蒸熟的芸豆加入脂渣、蒜泥、味达美酱油、香油、米醋、盐、味精，拌匀即可装盘。",
+      "timer_seconds": 0,
+      "tip": "脂渣最后放，保持酥脆口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.4,
+    "carbs_g": 10.4,
+    "fat_g": 32.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

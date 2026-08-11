@@ -1,0 +1,111 @@
+{
+  "id": "recipe_783",
+  "title": "糖醋鲤鱼",
+  "description": "酸甜可口的经典糖醋鲤鱼，外酥里嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1637,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "漏勺"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲤鱼",
+      "amount": "900.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "陈醋",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白砂糖",
+      "amount": "130.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清水",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鲤鱼",
+      "instruction": "将鲤鱼治净，放在案板上，按照“七上八下”的数目分别在鱼身改刀。",
+      "timer_seconds": 0,
+      "tip": "改刀要均匀，便于入味和造型。"
+    },
+    {
+      "step_number": 2,
+      "title": "拍粉挂糊",
+      "instruction": "拍粉挂糊后下锅，手指捏住头尾将鱼炸至定型。",
+      "timer_seconds": 180,
+      "tip": "油温控制在六成热，炸至金黄酥脆。"
+    },
+    {
+      "step_number": 3,
+      "title": "熬制糖醋汁",
+      "instruction": "将陈醋、白醋、白砂糖、盐、清水、蒜末混合，熬制糖醋汁，需频繁搅拌。",
+      "timer_seconds": 120,
+      "tip": "熬汁时一定要频繁搅拌，防止糊底。"
+    },
+    {
+      "step_number": 4,
+      "title": "浇汁",
+      "instruction": "将熬好的糖醋汁浇在炸好的鱼身上。",
+      "timer_seconds": 0,
+      "tip": "趁热浇汁，口感更佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 80.4,
+    "carbs_g": 82.9,
+    "fat_g": 18.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

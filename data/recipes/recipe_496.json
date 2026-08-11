@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "蒸熟小胡萝卜",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "根",
       "category": "其他"
     },
     {
       "name": "小米",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     }
@@ -29,7 +29,7 @@
   "seasonings": [
     {
       "name": "冰糖",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     }

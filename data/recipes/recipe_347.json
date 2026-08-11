@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 60,
   "difficulty": "中等",
-  "calories_kcal": 5565,
+  "calories_kcal": 6829,
   "appliances_needed": [
     "炒锅",
     "炖锅",
@@ -16,43 +16,43 @@
   "ingredients": [
     {
       "name": "五花肉",
-      "amount": "1000",
+      "amount": "1000.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "慈姑",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "红腐乳",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "块",
       "category": "其他"
     },
     {
       "name": "番茄沙司",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "茶匙",
       "category": "其他"
     },
     {
       "name": "柠檬",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "片",
       "category": "其他"
     },
     {
       "name": "香葱",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "片",
       "category": "其他"
     }
@@ -60,31 +60,31 @@
   "seasonings": [
     {
       "name": "大料",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "桂皮",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "块",
       "optional": false
     },
     {
       "name": "迷迭香",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "茶匙",
       "optional": false
     },
     {
       "name": "冰糖",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "色拉油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     }
@@ -120,9 +120,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 19.5,
-    "carbs_g": 10.0,
-    "fat_g": 107.2
+    "protein_g": 29.0,
+    "carbs_g": 52.4,
+    "fat_g": 113.3
   },
   "substitutions": [],
   "tags": [
@@ -131,12 +131,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "慈姑",
-    "红腐乳",
-    "番茄沙司",
-    "柠檬",
-    "大料",
-    "迷迭香"
-  ]
+  "_unknown": []
 }

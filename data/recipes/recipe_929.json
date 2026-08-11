@@ -1,0 +1,134 @@
+{
+  "id": "recipe_929",
+  "title": "北海道戚风蛋糕",
+  "description": "用纸杯制作的戚风蛋糕，搭配香草奶油馅，口感轻盈细腻。",
+  "cuisine": "西点",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 1025,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋盆",
+    "电动打蛋器",
+    "橡皮刮刀",
+    "裱花嘴"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "4.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖（加入蛋白）",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖（加入蛋黄）",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香草奶油馅",
+      "amount": "1.0",
+      "unit": "份",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "分离蛋白蛋黄",
+      "instruction": "将鸡蛋的蛋白和蛋黄分离，确保盛蛋白的容器无油无水。",
+      "timer_seconds": 0,
+      "tip": "蛋白中不能混入蛋黄，否则影响打发。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作蛋黄糊",
+      "instruction": "蛋黄加入细砂糖30g打匀，再加入牛奶30g和色拉油30g，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "充分乳化，使油和牛奶融合。"
+    },
+    {
+      "step_number": 3,
+      "title": "筛入面粉",
+      "instruction": "将低筋面粉35g筛入蛋黄液中，用橡皮刮刀拌成均匀的面糊。",
+      "timer_seconds": 0,
+      "tip": "不要过度搅拌，以免起筋。"
+    },
+    {
+      "step_number": 4,
+      "title": "打发蛋白",
+      "instruction": "蛋白分次加入细砂糖50g，打发至湿性发泡（提起打蛋器呈小弯钩状）。",
+      "timer_seconds": 0,
+      "tip": "分次加糖，打发更稳定。"
+    },
+    {
+      "step_number": 5,
+      "title": "混合蛋白和蛋黄糊",
+      "instruction": "先盛1/3蛋白到蛋黄面糊里，用橡皮刮刀从底部往上翻拌均匀，再倒入剩余蛋白翻拌。",
+      "timer_seconds": 0,
+      "tip": "采用翻拌手法，避免消泡。"
+    },
+    {
+      "step_number": 6,
+      "title": "装杯",
+      "instruction": "将面糊装入120ml方纸杯，五六成满即可。",
+      "timer_seconds": 0,
+      "tip": "不要装太满，烤制时会膨胀。"
+    },
+    {
+      "step_number": 7,
+      "title": "烘烤",
+      "instruction": "放入预热好的烤箱，以170℃烤约20分钟，至表面金黄。",
+      "timer_seconds": 1200,
+      "tip": "具体时间根据烤箱调整，可用牙签测试。"
+    },
+    {
+      "step_number": 8,
+      "title": "冷却和挤馅",
+      "instruction": "蛋糕冷却后，用小圆孔裱花嘴将香草奶油馅挤入蛋糕内部。",
+      "timer_seconds": 0,
+      "tip": "冷却后挤馅，防止馅料融化。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.2,
+    "carbs_g": 18.7,
+    "fat_g": 8.2
+  },
+  "substitutions": [],
+  "tags": [
+    "西点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

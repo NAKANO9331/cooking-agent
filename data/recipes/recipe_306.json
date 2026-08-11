@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 3,
   "difficulty": "简单",
-  "calories_kcal": 246,
+  "calories_kcal": 257,
   "appliances_needed": [
     "炒锅",
     "燃气灶",
@@ -16,7 +16,7 @@
   "ingredients": [
     {
       "name": "芦笋",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     }
@@ -24,31 +24,31 @@
   "seasonings": [
     {
       "name": "葱丝",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜丝",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花生油",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "ml",
       "optional": false
     }
@@ -98,8 +98,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 3.9,
-    "carbs_g": 5.1,
+    "protein_g": 4.2,
+    "carbs_g": 6.2,
     "fat_g": 10.2
   },
   "substitutions": [],
@@ -109,9 +109,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱丝",
-    "姜丝",
-    "鸡精"
-  ]
+  "_unknown": []
 }

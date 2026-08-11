@@ -1,0 +1,110 @@
+{
+  "id": "recipe_632",
+  "title": "豌豆香菇南瓜烩饭",
+  "description": "豌豆泥与香菇、南瓜搭配米饭，口感丰富，色泽诱人。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 1084,
+  "appliances_needed": [
+    "炒锅",
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豌豆汤",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清汤",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟米饭",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菇丁",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟南瓜粒",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西兰花",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "装米饭",
+      "instruction": "白米饭装入小碗压实，倒扣入砂锅。",
+      "timer_seconds": 0,
+      "tip": "压实米饭，倒扣后形状更美观。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制配料",
+      "instruction": "炒锅滑透，下入豌豆泥、清汤，放入香菇丁30克、熟南瓜粒20克、西兰花10克大火烧开。",
+      "timer_seconds": 0,
+      "tip": "炒锅滑透可防粘。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味熬煮",
+      "instruction": "调入盐5克、鸡精3克、白胡椒粉2克搅匀，中火熬3分钟。",
+      "timer_seconds": 180,
+      "tip": "中火熬煮使味道融合。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.4,
+    "carbs_g": 113.1,
+    "fat_g": 2.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 30,
   "difficulty": "简单",
-  "calories_kcal": 798,
+  "calories_kcal": 944,
   "appliances_needed": [
     "不粘锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "牛里脊肉片",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "海带（泡发的）",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "牛肉汤",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "ml",
       "category": "其他"
     },
     {
       "name": "蒜末",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,25 +41,25 @@
   "seasonings": [
     {
       "name": "鲜味酱油",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "勺",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "勺",
       "optional": false
     },
     {
       "name": "鱼露",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "勺",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     }
@@ -102,9 +102,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 51.5,
-    "carbs_g": 8.1,
-    "fat_g": 18.1
+    "protein_g": 63.6,
+    "carbs_g": 13.2,
+    "fat_g": 18.6
   },
   "substitutions": [],
   "tags": [
@@ -113,9 +113,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "牛里脊肉片",
-    "蒜末",
-    "鱼露"
-  ]
+  "_unknown": []
 }

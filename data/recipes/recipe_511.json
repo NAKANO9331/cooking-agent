@@ -16,25 +16,25 @@
   "ingredients": [
     {
       "name": "面粉",
-      "amount": "1500",
+      "amount": "1500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "盐",
-      "amount": "6",
+      "amount": "6.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "食用碱",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "清水",
-      "amount": "600",
+      "amount": "600.0",
       "unit": "g",
       "category": "其他"
     }
@@ -89,7 +89,5 @@
   ],
   "source": "ocr_DM中国百面",
   "verified": false,
-  "_unknown": [
-    "食用碱"
-  ]
+  "_unknown": []
 }

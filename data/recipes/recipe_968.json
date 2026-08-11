@@ -1,0 +1,151 @@
+{
+  "id": "recipe_968",
+  "title": "酥粒油酥饼",
+  "description": "层次分明、口感酥脆的油酥饼，搭配香甜酥粒。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1242,
+  "appliances_needed": [
+    "烤箱",
+    "擀面杖",
+    "碗",
+    "手"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "普通面粉",
+      "amount": "115.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "植物油",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "麦芽糖",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "快速干酵母",
+      "amount": "1.5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "玉米淀粉",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "普通面粉（酥粒用）",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油（酥粒用）",
+      "amount": "6.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作油皮面团",
+      "instruction": "将油皮面团的配料（普通面粉115g、植物油15g、麦芽糖25g、水50g、快速干酵母1.5g）混合在一起，揉成均匀光滑的面团。不要揉太长时间。",
+      "timer_seconds": 0,
+      "tip": "揉成光滑面团即可，过度揉搓会影响口感。"
+    },
+    {
+      "step_number": 2,
+      "title": "发酵油皮面团",
+      "instruction": "将油皮面团放在温暖的地方发酵1小时左右，直到体积变成2倍大。",
+      "timer_seconds": 3600,
+      "tip": "发酵时间视温度而定，体积变为2倍即可。"
+    },
+    {
+      "step_number": 3,
+      "title": "制作油酥面团",
+      "instruction": "将油酥面团的配料（玉米淀粉60g、黄油30g、盐4g）混合在一起，揉成面团。",
+      "timer_seconds": 0,
+      "tip": "黄油需提前软化，便于混合。"
+    },
+    {
+      "step_number": 4,
+      "title": "包裹油酥",
+      "instruction": "发酵好的油皮面团用手挤压排出气体，松弛片刻。将油皮面团用手掌压扁，把油酥面团放在油皮面团上，用油皮面团将油酥面团完整地包起来。",
+      "timer_seconds": 0,
+      "tip": "收口要捏紧，避免油酥漏出。"
+    },
+    {
+      "step_number": 5,
+      "title": "第一次擀叠",
+      "instruction": "包好的面团收口向下，用手掌压扁，用擀面杖擀成长方形。将长方形面片的两端沿着中心线对折过来，再沿着中心线再次对折（类似叠被子）。",
+      "timer_seconds": 0,
+      "tip": "擀制时用力均匀，保持厚薄一致。"
+    },
+    {
+      "step_number": 6,
+      "title": "松弛与重复擀叠",
+      "instruction": "将叠好的面片静置松弛20分钟，重新擀成长方形，重复对折步骤（第7~8步），再次松弛20分钟。",
+      "timer_seconds": 1200,
+      "tip": "松弛能让面团更易操作，防止回缩。"
+    },
+    {
+      "step_number": 7,
+      "title": "制作酥粒",
+      "instruction": "将熔化的黄油6g和普通面粉20g拌匀，用手搓成细粒状。",
+      "timer_seconds": 0,
+      "tip": "黄油需完全融化，搓成均匀细粒。"
+    },
+    {
+      "step_number": 8,
+      "title": "整形与烘烤",
+      "instruction": "将松弛好的面团擀成薄片，表面撒上酥粒，轻轻按压。切割成合适大小，放入预热好的烤箱中，以180℃烘烤20分钟至表面金黄。",
+      "timer_seconds": 1200,
+      "tip": "烘烤时间根据烤箱性能调整，注意观察上色情况。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.0,
+    "carbs_g": 42.9,
+    "fat_g": 13.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

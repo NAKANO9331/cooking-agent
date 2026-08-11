@@ -1,0 +1,166 @@
+{
+  "id": "recipe_651",
+  "title": "叫花鸡",
+  "description": "用酒坛泥包裹整鸡烤制，肉质酥烂，香气浓郁，带有荷叶清香。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 90,
+  "difficulty": "困难",
+  "calories_kcal": 1742,
+  "appliances_needed": [
+    "烤箱",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "母鸡",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪腿肉",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "荷叶",
+      "amount": "3.0",
+      "unit": "张",
+      "category": "其他"
+    },
+    {
+      "name": "猪网油",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "绍酒",
+      "amount": "75.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "粗盐",
+      "amount": "75.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "35.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟猪油",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜丝",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "五香粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "宰杀处理",
+      "instruction": "母鸡宰杀去毛，洗净后在左翅膀下划开一个长口，取出内脏，清洗干净。",
+      "timer_seconds": 0,
+      "tip": "开口不宜过大，便于后续填料和包扎。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制鸡肉",
+      "instruction": "将绍酒50克、酱油25克、白糖、五香粉、盐2克混合，均匀涂抹在鸡身内外，腌制30分钟。",
+      "timer_seconds": 1800,
+      "tip": "腌制时间越长越入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制填料",
+      "instruction": "将猪腿肉、小葱改刀成丝，炒锅滑透，下入猪油，放入葱丝、肉丝旺火煸透，烹入绍酒25克，加酱油10克、盐1克及味精炒熟盛出。",
+      "timer_seconds": 180,
+      "tip": "旺火快炒保持肉丝嫩滑。"
+    },
+    {
+      "step_number": 4,
+      "title": "填料包扎",
+      "instruction": "用筷子将炒熟的料从鸡身开口处填入鸡腹内。将鸡头紧贴胸部扳到两只鸡腿中间，将鸡腿折回，用猪网油（洗净）100克包裹鸡身，再包2张荷叶，然后包1张荷叶外层，用绳子扎紧。",
+      "timer_seconds": 0,
+      "tip": "包扎紧密防止泥巴渗入。"
+    },
+    {
+      "step_number": 5,
+      "title": "裹泥烤制",
+      "instruction": "将酒坛泥加粗盐和适量水调成泥糊，均匀涂抹在荷叶外层，厚度约2.5厘米，确保厚薄均匀。烤箱预热至220℃，将鸡盛入托盘，放进烤箱烤制约90分钟，至泥壳干裂、鸡肉熟透。",
+      "timer_seconds": 5400,
+      "tip": "泥巴厚度均匀，避免受热不均；烤好后敲开泥壳，剥去荷叶即可食用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.7,
+    "carbs_g": 6.3,
+    "fat_g": 40.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

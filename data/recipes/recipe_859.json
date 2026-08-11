@@ -1,0 +1,111 @@
+{
+  "id": "recipe_859",
+  "title": "紫苏平锅甲鱼",
+  "description": "紫苏叶垫底，甲鱼与香辣酱料同烧，香气浓郁，锅气十足。",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 2334,
+  "appliances_needed": [
+    "平锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "甲鱼",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "紫苏叶",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣妹子酱",
+      "amount": "400.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "阿香婆香辣酱",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鹅肝酱",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "十三香",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "垫底准备",
+      "instruction": "紫苏叶洗净，垫入平锅底。",
+      "timer_seconds": 0,
+      "tip": "紫苏叶可增香去腥，垫底防止粘锅。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制酱料",
+      "instruction": "锅入葱油500克烧至三成热，下辣妹子酱400克、阿香婆香辣酱200克、鹅肝酱100克、十三香10克，小火炒香。",
+      "timer_seconds": 180,
+      "tip": "油温三成热时下酱料，避免炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制甲鱼",
+      "instruction": "将甲鱼块放入锅中，与酱料翻炒均匀，加适量水，烧至入味。",
+      "timer_seconds": 600,
+      "tip": "烧制过程中可加盖焖煮，使甲鱼更入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "装锅",
+      "instruction": "将烧好的甲鱼连汤汁倒入垫有紫苏叶的平锅中，上桌即可。",
+      "timer_seconds": 0,
+      "tip": "平锅可小火加热，保持菜肴温度。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 35.0,
+    "carbs_g": 25.8,
+    "fat_g": 38.2
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

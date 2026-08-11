@@ -1,0 +1,105 @@
+{
+  "id": "recipe_870",
+  "title": "蛇肉煲",
+  "description": "以蛇肉为主料，配以多种酱料炒制的浓郁风味菜肴",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 6000,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "蛇",
+      "amount": "900.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆腐",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "李锦记豆瓣酱",
+      "amount": "1500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣妹子酱",
+      "amount": "750.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "海鲜酱",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理蛇肉",
+      "instruction": "将蛇宰杀治净，去皮后切成长约8厘米的段",
+      "timer_seconds": 0,
+      "tip": "蛇皮去除要彻底，确保肉质干净"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香酱料",
+      "instruction": "锅入色拉油150克，下入洋葱碎炒香，净锅滑透，留底油500克，下入李锦记豆瓣酱1500克、辣妹子酱750克、蚝油500克、海鲜酱500克，小火炒香",
+      "timer_seconds": 300,
+      "tip": "小火慢炒，避免酱料糊底"
+    },
+    {
+      "step_number": 3,
+      "title": "烹煮蛇肉",
+      "instruction": "将蛇肉段下入炒好的酱料中，加入适量水，大火烧沸后转小火炖煮至蛇肉熟透入味",
+      "timer_seconds": 1800,
+      "tip": "炖煮时间可根据蛇肉大小调整，确保熟透"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 73.9,
+    "carbs_g": 160.2,
+    "fat_g": 66.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": [
+    "蛇"
+  ]
+}

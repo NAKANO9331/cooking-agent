@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 78,
+  "calories_kcal": 384,
   "appliances_needed": [
     "蒸锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "海虹",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "菠菜",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜米",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,43 +35,43 @@
   "seasonings": [
     {
       "name": "橄榄油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "味极鲜",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     }
@@ -121,9 +121,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 2.9,
-    "carbs_g": 7.0,
-    "fat_g": 0.5
+    "protein_g": 19.2,
+    "carbs_g": 13.6,
+    "fat_g": 7.0
   },
   "substitutions": [],
   "tags": [
@@ -132,11 +132,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "海虹",
-    "蒜米",
-    "橄榄油",
-    "味极鲜",
-    "鸡精"
-  ]
+  "_unknown": []
 }

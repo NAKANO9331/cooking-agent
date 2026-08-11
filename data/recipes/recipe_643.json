@@ -1,0 +1,103 @@
+{
+  "id": "recipe_643",
+  "title": "平桥豆腐羹",
+  "description": "嫩豆腐配鸡汤，清淡鲜美，口感滑嫩",
+  "cuisine": "淮扬菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 367,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "嫩豆腐",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "笋",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡汤",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理豆腐",
+      "instruction": "将嫩豆腐整块下入冷水锅中，小火加热至微沸，捞出沥水。",
+      "timer_seconds": 300,
+      "tip": "冷水下锅可保持豆腐完整"
+    },
+    {
+      "step_number": 2,
+      "title": "煮制",
+      "instruction": "锅入鸡汤烧沸，下入豆腐、笋片、姜片，煮至入味。",
+      "timer_seconds": 600,
+      "tip": "小火慢煮，保持豆腐嫩滑"
+    },
+    {
+      "step_number": 3,
+      "title": "调味出锅",
+      "instruction": "加入盐、味精调味，淋香油，撒香菜末即可。",
+      "timer_seconds": 60,
+      "tip": "出锅前调味，保持清香"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.2,
+    "carbs_g": 9.7,
+    "fat_g": 8.6
+  },
+  "substitutions": [],
+  "tags": [
+    "淮扬菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

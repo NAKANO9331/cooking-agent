@@ -1,0 +1,151 @@
+{
+  "id": "recipe_918",
+  "title": "巧克力坚果饼干",
+  "description": "酥松的黄油饼干，搭配核桃、杏仁和巧克力豆，口感丰富。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1679,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "烤盘",
+    "烤盘纸"
+  ],
+  "servings": 26,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "核桃仁",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大杏仁",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "巧克力豆",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "红糖",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "细砂糖",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小苏打",
+      "amount": "0.625",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香草精",
+      "amount": "1.25",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备黄油糊",
+      "instruction": "黄油室温软化后，加入红糖、细砂糖和盐，用打蛋器搅打均匀。",
+      "timer_seconds": 0,
+      "tip": "黄油需提前软化至室温，以便打发。"
+    },
+    {
+      "step_number": 2,
+      "title": "分次加入蛋液",
+      "instruction": "分2次加入打散的鸡蛋液，每次加入后用打蛋器搅打至鸡蛋和黄油完全融合。",
+      "timer_seconds": 0,
+      "tip": "每次加入蛋液后要充分搅打，避免油水分离。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入香草精",
+      "instruction": "加入香草精，并用打蛋器搅打均匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "混合粉类",
+      "instruction": "将低筋面粉和小苏打混合过筛，倒入打发好的黄油糊中，用刮刀翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "面粉过筛可使饼干口感更细腻。"
+    },
+    {
+      "step_number": 5,
+      "title": "加入干果",
+      "instruction": "将切碎的核桃仁、大杏仁和巧克力豆倒入饼干面糊中，翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "干果可提前切碎，大小均匀。"
+    },
+    {
+      "step_number": 6,
+      "title": "整形",
+      "instruction": "用手抓起一小块面糊，拍在垫了烤盘纸的烤盘上，轻轻压扁。",
+      "timer_seconds": 0,
+      "tip": "面糊之间留出间距，防止烘烤时粘连。"
+    },
+    {
+      "step_number": 7,
+      "title": "烘烤",
+      "instruction": "将烤盘放进预热好的烤箱，上下火，190℃烘烤。",
+      "timer_seconds": 900,
+      "tip": "烘烤时间约15分钟，至表面金黄。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.0,
+    "carbs_g": 6.0,
+    "fat_g": 4.0
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,86 @@
+{
+  "id": "recipe_812",
+  "title": "八宝酿豆腐",
+  "description": "豆腐块酿入八宝料，围肉块蒸制而成，口感丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 1361,
+  "appliances_needed": [
+    "蒸笼",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "卤水豆腐",
+      "amount": "2.0",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "肉块",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八宝料",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切豆腐",
+      "instruction": "取两块10厘米见方的豆腐，一块放入盘中间，另一块沿对角线切成四个三角形，围摆在方块四周。",
+      "timer_seconds": 0,
+      "tip": "选质地略韧的卤水豆腐，太嫩易散。"
+    },
+    {
+      "step_number": 2,
+      "title": "酿八宝料",
+      "instruction": "在方块豆腐上挖坑，酿入八宝料。",
+      "timer_seconds": 0,
+      "tip": "坑深适中，防止料溢出。"
+    },
+    {
+      "step_number": 3,
+      "title": "盖盖子",
+      "instruction": "用切下的豆腐块或豆腐皮盖上酿好的豆腐。",
+      "timer_seconds": 0,
+      "tip": "确保密封，防止蒸时散开。"
+    },
+    {
+      "step_number": 4,
+      "title": "围肉块",
+      "instruction": "在豆腐四周挡上肉块。",
+      "timer_seconds": 0,
+      "tip": "肉块可固定豆腐，增加香味。"
+    },
+    {
+      "step_number": 5,
+      "title": "蒸制",
+      "instruction": "将摆好的豆腐放入蒸笼，旺火蒸透。",
+      "timer_seconds": 1800,
+      "tip": "蒸约30分钟，至豆腐入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.9,
+    "carbs_g": 39.5,
+    "fat_g": 10.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

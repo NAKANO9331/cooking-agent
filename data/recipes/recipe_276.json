@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 10,
   "difficulty": "简单",
-  "calories_kcal": 760,
+  "calories_kcal": 808,
   "appliances_needed": [
     "煮锅",
     "燃气灶"
@@ -27,31 +27,31 @@
     },
     {
       "name": "清酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "category": "其他"
     },
     {
       "name": "盐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "生菜叶",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "片",
       "category": "其他"
     },
     {
       "name": "熟鸡蛋",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "熟虾仁",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "个",
       "category": "其他"
     },
@@ -63,13 +63,13 @@
     },
     {
       "name": "奶酪片",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "片",
       "category": "其他"
     },
     {
       "name": "圆火腿",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "片",
       "category": "其他"
     },
@@ -83,7 +83,7 @@
   "seasonings": [
     {
       "name": "沙拉酱",
-      "amount": "45",
+      "amount": "45.0",
       "unit": "ml",
       "optional": false
     }
@@ -126,9 +126,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 88.0,
-    "carbs_g": 18.2,
-    "fat_g": 36.4
+    "protein_g": 90.9,
+    "carbs_g": 21.6,
+    "fat_g": 38.9
   },
   "substitutions": [],
   "tags": [
@@ -137,8 +137,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "清酒",
-    "奶酪片"
-  ]
+  "_unknown": []
 }

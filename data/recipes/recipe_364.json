@@ -6,7 +6,7 @@
   "prep_time_minutes": 130,
   "cook_time_minutes": 90,
   "difficulty": "中等",
-  "calories_kcal": 86,
+  "calories_kcal": 1770,
   "appliances_needed": [
     "蒸锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "肋排",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "糯米",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "白菜叶",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "张",
       "category": "其他"
     }
@@ -35,55 +35,55 @@
   "seasonings": [
     {
       "name": "葱花",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     }
@@ -126,9 +126,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.2,
-    "carbs_g": 1.7,
-    "fat_g": 1.2
+    "protein_g": 25.1,
+    "carbs_g": 24.2,
+    "fat_g": 27.1
   },
   "substitutions": [],
   "tags": [
@@ -137,11 +137,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "肋排",
-    "糯米",
-    "葱花",
-    "姜片",
-    "鸡精"
-  ]
+  "_unknown": []
 }

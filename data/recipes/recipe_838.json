@@ -1,0 +1,96 @@
+{
+  "id": "recipe_838",
+  "title": "青壳小龙虾",
+  "description": "青壳小龙虾清洗干净，摘掉头和虾线后烧制",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 868,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "青壳小龙虾",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "4.0",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "蒜",
+      "amount": "3.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "2.0",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理小龙虾",
+      "instruction": "青壳小龙虾清洗干净，摘掉头和虾线",
+      "timer_seconds": 0,
+      "tip": "摘头去虾线更干净"
+    },
+    {
+      "step_number": 2,
+      "title": "烧制",
+      "instruction": "锅中放油，下姜蒜爆香，放入小龙虾翻炒，加入生抽、料酒、白糖和适量水，小火烧制15分钟",
+      "timer_seconds": 900,
+      "tip": "小火慢烧入味"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.9,
+    "carbs_g": 24.8,
+    "fat_g": 1.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

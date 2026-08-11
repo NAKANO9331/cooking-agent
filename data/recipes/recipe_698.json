@@ -1,0 +1,127 @@
+{
+  "id": "recipe_698",
+  "title": "砂锅红烧肉南瓜",
+  "description": "绿皮南瓜与红烧肉同烧，搭配自制味汁，咸甜适口，香气扑鼻。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 344,
+  "appliances_needed": [
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "绿皮南瓜",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "红烧肉",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜子",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "高汤",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "特制味汁",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "美极鲜味汁",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "东古一品鲜酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制味汁",
+      "instruction": "取高汤100克、美极鲜味汁20克、老抽10克、东古一品鲜酱油10克、糖5克、鸡精3克、味精2克调成自制味汁备用。",
+      "timer_seconds": 0,
+      "tip": "味汁可提前调好，方便使用。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理南瓜",
+      "instruction": "南瓜对半切开，去瓤，切成适当大小的块。",
+      "timer_seconds": 0,
+      "tip": "南瓜块不宜过大，便于入味和成熟。"
+    },
+    {
+      "step_number": 3,
+      "title": "砂锅烧制",
+      "instruction": "砂锅底部放入大蒜子、洋葱，再放入红烧肉和南瓜块，倒入剩余高汤和调好的味汁，大火烧开后转小火焖煮至南瓜软烂，汤汁浓稠即可。",
+      "timer_seconds": 1200,
+      "tip": "小火焖煮，使南瓜充分吸收汤汁味道。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.7,
+    "carbs_g": 15.1,
+    "fat_g": 9.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

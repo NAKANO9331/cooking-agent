@@ -1,0 +1,110 @@
+{
+  "id": "recipe_804",
+  "title": "蒜苔烧鲮鱼",
+  "description": "鲮鱼切厚片与蒜苔同烧，蒜香浓郁，鱼肉鲜嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 682,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "新鲜鲮鱼",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苔",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜片",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "鲮鱼宰杀治净，斜刀切成1.5厘米厚的大片；蒜苔切成寸段。",
+      "timer_seconds": 0,
+      "tip": "鱼片切得均匀，成熟度一致。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎鱼",
+      "instruction": "锅中放底油烧热，放入蒜片、姜片爆香，下入鲮鱼片两面稍煎。",
+      "timer_seconds": 120,
+      "tip": "煎鱼时不要频繁翻动，以免鱼片破碎。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味烧制",
+      "instruction": "加入料酒、生抽、老抽和适量清水（约200毫升），放入蒜苔段，大火烧开后转中小火烧5分钟。",
+      "timer_seconds": 300,
+      "tip": "水量不要太多，烧至汤汁浓稠即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁出锅",
+      "instruction": "待汤汁收浓，撒上葱花，出锅装盘。",
+      "timer_seconds": 60,
+      "tip": "收汁时注意火候，避免糊锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 55.5,
+    "carbs_g": 10.9,
+    "fat_g": 7.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 3,
   "difficulty": "简单",
-  "calories_kcal": 242,
+  "calories_kcal": 727,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "紫甘蓝",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,25 +23,25 @@
   "seasonings": [
     {
       "name": "蒜米",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "猪油",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "干红辣椒",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     }
@@ -77,9 +77,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 1.8,
-    "carbs_g": 6.0,
-    "fat_g": 10.2
+    "protein_g": 14.0,
+    "carbs_g": 49.0,
+    "fat_g": 19.8
   },
   "substitutions": [],
   "tags": [
@@ -88,8 +88,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "蒜米",
-    "干红辣椒"
-  ]
+  "_unknown": []
 }

@@ -1,0 +1,122 @@
+{
+  "id": "recipe_641",
+  "title": "白果烧回鱼",
+  "description": "回鱼切块油炸后，与蒜子、白果同烧，咸鲜微甜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1711,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "回鱼",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜子",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白果",
+      "amount": "5.0",
+      "unit": "颗",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "清汤",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜末",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼块",
+      "instruction": "回鱼宰杀治净，去掉头尾，鱼身净重约500克，切成小方块后飞水。",
+      "timer_seconds": 0,
+      "tip": "飞水去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "油炸鱼块",
+      "instruction": "锅入宽油烧至三成热，下入鱼块，炸至表面微黄捞出。",
+      "timer_seconds": 120,
+      "tip": "油温不宜过高，避免外焦里生。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香调料",
+      "instruction": "锅入底油烧至四成热，下蒜子、葱姜末、白果炒香。",
+      "timer_seconds": 30,
+      "tip": "小火炒香，避免焦糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "烧制调味",
+      "instruction": "放入炸好的鱼块，加入清汤、老抽、生抽、白糖、味精、白胡椒粉，大火烧开转小火烧至汤汁浓稠。",
+      "timer_seconds": 600,
+      "tip": "小火慢烧，入味更足。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 54.5,
+    "carbs_g": 69.0,
+    "fat_g": 38.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

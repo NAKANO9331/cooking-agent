@@ -1,0 +1,126 @@
+{
+  "id": "recipe_640",
+  "title": "清汤鱼圆",
+  "description": "以白鲢鱼为原料，刮茸打制，口感细腻的鱼圆汤菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 115,
+  "appliances_needed": [
+    "砧板",
+    "菜刀",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "白鲢鱼",
+      "amount": "1.0",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "火腿片",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菜心",
+      "amount": "4.0",
+      "unit": "棵",
+      "category": "其他"
+    },
+    {
+      "name": "香菇",
+      "amount": "1.0",
+      "unit": "朵",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "清水",
+      "amount": "1000.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜汁水",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼肉",
+      "instruction": "鲢鱼宰杀治净后斩去鱼头，将鱼身一片二，取出鱼肉，鱼皮朝下放到砧板上，钉住鱼尾。",
+      "timer_seconds": 0,
+      "tip": "鱼身一片二，便于后续刮取鱼茸。"
+    },
+    {
+      "step_number": 2,
+      "title": "刮取鱼茸",
+      "instruction": "取一张新鲜的猪肉皮铺到砧板上，将鱼尾钉在猪皮上，从尾部向前一层层刮下鱼茸，刀口要放平，刀刃与砧板平行。",
+      "timer_seconds": 0,
+      "tip": "猪皮可防止鱼茸沾上木屑，刮取要细腻。"
+    },
+    {
+      "step_number": 3,
+      "title": "剁制鱼茸",
+      "instruction": "将刮下的鱼茸放在猪皮上，用刀背轻轻剁制，力度要轻，不能将鱼茸剁碎，剁至细腻透彻。",
+      "timer_seconds": 0,
+      "tip": "剁制透彻，鱼茸更细腻。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制鱼茸",
+      "instruction": "取剁好的鱼茸500克，加入清水500克、盐、姜汁水，顺一个方向搅打，尽可能多地打入空气，待鱼茸黏稠时，再倒入清水500克及姜汁水，继续搅打上劲。",
+      "timer_seconds": 0,
+      "tip": "水、盐比例要适当，搅打上劲是鱼圆弹性的关键。"
+    },
+    {
+      "step_number": 5,
+      "title": "挤鱼圆",
+      "instruction": "锅入冷水1500克，将打好的鱼茸挤成鱼圆，下入冷水中。",
+      "timer_seconds": 0,
+      "tip": "冷水下锅，鱼圆更易定型。"
+    },
+    {
+      "step_number": 6,
+      "title": "煮制调味",
+      "instruction": "锅内原汤撇去浮沫，烧沸后下入菜心、火腿片、香菇，煮至鱼圆浮起，加味精调味即可。",
+      "timer_seconds": 300,
+      "tip": "撇去浮沫，汤更清澈。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.5,
+    "carbs_g": 0.5,
+    "fat_g": 2.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

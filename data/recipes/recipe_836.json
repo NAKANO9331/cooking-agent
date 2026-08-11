@@ -1,0 +1,98 @@
+{
+  "id": "recipe_836",
+  "title": "酸包菜炒粉皮",
+  "description": "酸包菜酸爽开胃，搭配红薯粉皮软糯，是湖南家常下饭菜。",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 2701,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "酸包菜",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红薯粉皮",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红椒",
+      "amount": "10.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡发粉皮",
+      "instruction": "红薯粉皮入清水中泡软。",
+      "timer_seconds": 600,
+      "tip": "泡至无硬芯"
+    },
+    {
+      "step_number": 2,
+      "title": "处理酸包菜",
+      "instruction": "酸包菜切碎，挤干水分。",
+      "timer_seconds": 0,
+      "tip": "挤干水分避免过酸"
+    },
+    {
+      "step_number": 3,
+      "title": "炒干酸包菜",
+      "instruction": "净锅炙热，下入酸包菜碎小火炒干水分后盛出待用。",
+      "timer_seconds": 180,
+      "tip": "小火慢炒出香味"
+    },
+    {
+      "step_number": 4,
+      "title": "合炒",
+      "instruction": "锅中加油，下干红椒爆香，放入泡好的粉皮和炒干的酸包菜，加盐、酱油翻炒均匀。",
+      "timer_seconds": 180,
+      "tip": "大火快炒"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 42.1,
+    "carbs_g": 150.1,
+    "fat_g": 38.9
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

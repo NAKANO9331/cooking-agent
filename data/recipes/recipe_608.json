@@ -1,0 +1,143 @@
+{
+  "id": "recipe_608",
+  "title": "红烧甲鱼米凉粉",
+  "description": "甲鱼软糯，米凉粉吸满汤汁，麻辣鲜香。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 45,
+  "difficulty": "困难",
+  "calories_kcal": 727,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "野生甲鱼",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "米凉粉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青花椒粒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "郫县豆瓣酱",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "辣妹子",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "高汤",
+      "amount": "1200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "7.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒸鱼豉油",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理甲鱼",
+      "instruction": "甲鱼从脖子处开口放血，去内脏，洗净后斩块。",
+      "timer_seconds": 0,
+      "tip": "甲鱼宰杀后需彻底清洗，去除黄油和杂质。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香底料",
+      "instruction": "炒锅炙净，下入生甲鱼块煸炒至变色，盛出。另起锅入底油烧至五成热，下入青花椒粒爆香，下入郫县豆瓣酱、辣妹子炒出红油。",
+      "timer_seconds": 180,
+      "tip": "炒豆瓣酱时用小火，避免糊锅。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制甲鱼",
+      "instruction": "倒入高汤1200克烧开，放入煸好的甲鱼块，调入盐、白糖、酱油、蒸鱼豉油、味精、鸡粉，小火慢烧至甲鱼软糯。",
+      "timer_seconds": 1800,
+      "tip": "烧制时间根据甲鱼大小调整，以肉质软糯为准。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入米凉粉",
+      "instruction": "将米凉粉切块放入锅中，继续烧5分钟，使米凉粉吸满汤汁。",
+      "timer_seconds": 300,
+      "tip": "米凉粉易碎，轻推避免弄散。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁装盘",
+      "instruction": "大火收汁至浓稠，出锅装盘，撒上葱花或香菜点缀。",
+      "timer_seconds": 120,
+      "tip": "收汁时注意翻动，防止粘底。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.4,
+    "carbs_g": 36.6,
+    "fat_g": 12.3
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "辣妹子"
+  ]
+}

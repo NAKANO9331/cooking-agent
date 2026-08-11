@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "简单",
-  "calories_kcal": 696,
+  "calories_kcal": 674,
   "appliances_needed": [
     "炒锅",
     "燃气灶",
@@ -16,25 +16,25 @@
   "ingredients": [
     {
       "name": "猪里脊",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青椒",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜粒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "豆豉",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -42,43 +42,43 @@
   "seasonings": [
     {
       "name": "蚝油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "水淀粉",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花生油",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "ml",
       "optional": false
     }
@@ -128,8 +128,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 18.3,
-    "carbs_g": 9.6,
+    "protein_g": 18.6,
+    "carbs_g": 7.4,
     "fat_g": 13.6
   },
   "substitutions": [],
@@ -139,8 +139,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "蒜粒",
-    "味精"
-  ]
+  "_unknown": []
 }

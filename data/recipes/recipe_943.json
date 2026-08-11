@@ -1,0 +1,165 @@
+{
+  "id": "recipe_943",
+  "title": "提拉米苏",
+  "description": "经典意大利甜点，使用马斯卡彭芝士和咖啡酒。",
+  "cuisine": "西点",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 0,
+  "difficulty": "中等",
+  "calories_kcal": 2129,
+  "appliances_needed": [
+    "打蛋器",
+    "锅",
+    "蛋糕圆模"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "马斯卡彭芝士",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "动物性淡奶油",
+      "amount": "150.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "75.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "蛋黄",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "意大利浓缩咖啡",
+      "amount": "40.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "朗姆酒",
+      "amount": "15.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "吉利丁片",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "手指饼干",
+      "amount": "1.0",
+      "unit": "份",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "细砂糖",
+      "amount": "75.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "可可粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "打发蛋黄",
+      "instruction": "蛋黄用打蛋器打发到浓稠的状态。",
+      "timer_seconds": 0,
+      "tip": "蛋黄颜色变浅，体积膨胀。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮糖水",
+      "instruction": "水、细砂糖一起倒入锅里加热煮成糖水，直到沸腾，然后缓缓倒入蛋黄糊中，同时继续打发。",
+      "timer_seconds": 120,
+      "tip": "糖水要缓缓倒入，避免烫熟蛋黄。"
+    },
+    {
+      "step_number": 3,
+      "title": "冷却蛋黄糊",
+      "instruction": "把冷却后的蛋黄糊倒在大碗里备用。如果蛋黄糊温度还高，需冷却至室温。",
+      "timer_seconds": 0,
+      "tip": "温度过高会融化芝士。"
+    },
+    {
+      "step_number": 4,
+      "title": "搅拌芝士",
+      "instruction": "另取一碗，装入马斯卡彭芝士，用打蛋器搅打到顺滑。",
+      "timer_seconds": 0,
+      "tip": "马斯卡彭芝士不要过度打发，以免油水分离。"
+    },
+    {
+      "step_number": 5,
+      "title": "混合芝士糊",
+      "instruction": "马斯卡彭芝士打好以后，和蛋黄糊混合翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "翻拌均匀即可。"
+    },
+    {
+      "step_number": 6,
+      "title": "泡软吉利丁",
+      "instruction": "吉利丁片成小片，用冷水泡软。",
+      "timer_seconds": 300,
+      "tip": "泡软后沥干水分使用。"
+    },
+    {
+      "step_number": 7,
+      "title": "打发淡奶油",
+      "instruction": "150ml动物性淡奶油用打蛋器打发到软性发泡（刚刚出现纹路）。",
+      "timer_seconds": 0,
+      "tip": "软性发泡即可，不要打过头。"
+    },
+    {
+      "step_number": 8,
+      "title": "组装",
+      "instruction": "意大利浓缩咖啡和朗姆酒混合成咖啡酒，取一片手指饼干快速蘸一下咖啡酒，铺在蛋糕圆模底部。",
+      "timer_seconds": 0,
+      "tip": "手指饼干蘸咖啡酒要快，否则会太软。"
+    },
+    {
+      "step_number": 9,
+      "title": "重复铺层",
+      "instruction": "重复这个过程，直到蛋糕圆模底部铺满手指饼干，并倒入芝士糊，放入冰箱冷藏5~6个小时或者过夜。",
+      "timer_seconds": 21600,
+      "tip": "冷藏时间越长，口感越稳定。"
+    },
+    {
+      "step_number": 10,
+      "title": "脱模装饰",
+      "instruction": "等芝士糊凝固以后，脱模，表面撒上可可粉。",
+      "timer_seconds": 0,
+      "tip": "撒可可粉前确保蛋糕表面干燥。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.7,
+    "carbs_g": 16.0,
+    "fat_g": 23.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

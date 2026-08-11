@@ -1,0 +1,84 @@
+{
+  "id": "recipe_828",
+  "title": "啤酒腊牛肉",
+  "description": "腊牛肉吸收啤酒香味，熏香中带有淡淡酒香，辅料丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1122,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "腊牛肉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "菜籽油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "啤酒",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切肉",
+      "instruction": "将腊牛肉切成厚约3毫米的片。",
+      "timer_seconds": 0,
+      "tip": "切得均匀，口感更好。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅入菜籽油烧至五成热，下入腊牛肉片翻炒，加入啤酒和辅料，调入盐、味精、鸡精，炒匀至熟。",
+      "timer_seconds": 300,
+      "tip": "五成热油温约150℃，避免油温过高导致牛肉变硬。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 15.7,
+    "carbs_g": 3.4,
+    "fat_g": 53.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

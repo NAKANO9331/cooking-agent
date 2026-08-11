@@ -1,0 +1,160 @@
+{
+  "id": "recipe_961",
+  "title": "草莓杏仁酥粒派",
+  "description": "酥脆派皮搭配新鲜草莓馅，顶部撒上杏仁酥粒，口感丰富。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 35,
+  "difficulty": "中等",
+  "calories_kcal": 1390,
+  "appliances_needed": [
+    "烤箱",
+    "派盘",
+    "碗",
+    "搅拌器"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "33.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "新鲜草莓",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖（草莓馅）",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "40.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "黄油（草莓馅）",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高筋面粉",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "高筋面粉（酥粒）",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油（酥粒）",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "美国大杏仁（切碎）",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖（酥粒）",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作派皮",
+      "instruction": "将低筋面粉、黄油、细砂糖和水混合，揉成面团，冷藏松弛30分钟。",
+      "timer_seconds": 1800,
+      "tip": "冷藏使面团更易擀开。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作草莓馅",
+      "instruction": "将新鲜草莓洗净去蒂，切小块；鸡蛋、细砂糖、牛奶、黄油、高筋面粉和盐混合均匀，加入草莓块。",
+      "timer_seconds": 0,
+      "tip": "草莓可保留部分颗粒增加口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "制作杏仁酥粒",
+      "instruction": "将高筋面粉、黄油、切碎的美国大杏仁和细砂糖混合，用手搓成粗粒状。",
+      "timer_seconds": 0,
+      "tip": "黄油需冷硬，搓出的酥粒更酥脆。"
+    },
+    {
+      "step_number": 4,
+      "title": "组装派",
+      "instruction": "将派皮擀开，铺入派盘，倒入草莓馅，撒上杏仁酥粒。",
+      "timer_seconds": 0,
+      "tip": "派皮边缘可捏出花纹。"
+    },
+    {
+      "step_number": 5,
+      "title": "烘烤",
+      "instruction": "放入预热好的烤箱，以180℃烤约35分钟，至表面金黄。",
+      "timer_seconds": 2100,
+      "tip": "烘烤时间根据烤箱调整，观察上色。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.6,
+    "carbs_g": 24.2,
+    "fat_g": 12.6
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

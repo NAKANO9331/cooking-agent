@@ -1,0 +1,121 @@
+{
+  "id": "recipe_730",
+  "title": "酸梅咸柠檬蒸花鲢鱼头",
+  "description": "用酸梅和咸柠檬蒸制花鲢鱼头，风味独特。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 918,
+  "appliances_needed": [
+    "蒸箱"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "花鲢鱼头",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酸梅",
+      "amount": "2.0",
+      "unit": "颗",
+      "category": "其他"
+    },
+    {
+      "name": "咸柠檬",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱丝",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红椒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理辅料",
+      "instruction": "酸梅2颗，咸柠檬切细丝。",
+      "timer_seconds": 0,
+      "tip": "咸柠檬大致做法：青柠檬洗净擦干，用盐腌制。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理鱼头",
+      "instruction": "花鲢鱼头洗净，去除鱼鳃和黑膜。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "腌制",
+      "instruction": "将酸梅和咸柠檬丝均匀地抹在鱼头上，加入姜片、盐、白糖、胡椒粉。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "将鱼头放入蒸箱，猛火蒸15分钟。",
+      "timer_seconds": 900,
+      "tip": "蒸好后取出，撒上葱丝，淋上香油。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 58.3,
+    "carbs_g": 32.5,
+    "fat_g": 11.0
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

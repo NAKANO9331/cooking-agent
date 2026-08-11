@@ -1,0 +1,135 @@
+{
+  "id": "recipe_732",
+  "title": "黄椒酱烧鳝藕",
+  "description": "黄鳝与莲藕搭配，佐以自制黄椒酱，鲜辣开胃。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 357,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "黄鳝",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莲藕",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱段",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒片",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红黄彩椒片",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "自制黄椒酱",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理黄鳝",
+      "instruction": "黄鳝宰杀，用刀从头至尾剖开，去除内脏和脊骨后冲洗干净。",
+      "timer_seconds": 0,
+      "tip": "去除脊骨时注意安全，保持鱼肉完整。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理莲藕",
+      "instruction": "莲藕去皮洗净，切成薄片或条状。",
+      "timer_seconds": 0,
+      "tip": "切好的莲藕可泡在清水中防止氧化变黑。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "锅中热油，放入姜末、自制黄椒酱炒香，加入黄鳝段翻炒至变色。",
+      "timer_seconds": 120,
+      "tip": "黄椒酱炒香后风味更佳。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味焖煮",
+      "instruction": "加入莲藕片、青椒片、红黄彩椒片，调入盐、味精、鸡粉、白糖，加少量水焖煮至食材熟透。",
+      "timer_seconds": 300,
+      "tip": "焖煮时间不宜过长，保持莲藕脆爽口感。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁出锅",
+      "instruction": "大火收汁，撒上香葱段，翻炒均匀即可出锅。",
+      "timer_seconds": 60,
+      "tip": "收汁时注意观察，避免糊锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.6,
+    "carbs_g": 21.2,
+    "fat_g": 1.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

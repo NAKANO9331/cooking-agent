@@ -1,0 +1,128 @@
+{
+  "id": "recipe_764",
+  "title": "隔水蒸鸡",
+  "description": "鸡肉垫辅料隔水蒸制，吸油增香，肉质嫩滑",
+  "cuisine": "客家菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 692,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "三黄鸡",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄花菜",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄豆",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬菇丝",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜片",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红枣丝",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "枸杞",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鸡肉",
+      "instruction": "三黄鸡宰杀治净，改刀成2厘米见方的块",
+      "timer_seconds": 0,
+      "tip": "鸡块大小均匀，便于蒸熟"
+    },
+    {
+      "step_number": 2,
+      "title": "泡发辅料",
+      "instruction": "黄花菜、黄豆、冬菇丝提前泡发，沥干水分，铺在蒸盘底部",
+      "timer_seconds": 0,
+      "tip": "辅料充分泡发，口感更佳"
+    },
+    {
+      "step_number": 3,
+      "title": "码放鸡肉",
+      "instruction": "将鸡块放在垫底辅料上，撒上蒜片、红枣丝、枸杞、盐、鸡粉，淋上生粉和葱",
+      "timer_seconds": 0,
+      "tip": "调料均匀撒布，入味更佳"
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "蒸锅水烧开，放入蒸盘，隔水蒸约25分钟至鸡肉熟透",
+      "timer_seconds": 1500,
+      "tip": "蒸制时间根据鸡块大小调整，确保熟透"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.7,
+    "carbs_g": 10.2,
+    "fat_g": 11.1
+  },
+  "substitutions": [],
+  "tags": [
+    "客家菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

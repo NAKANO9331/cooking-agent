@@ -1,0 +1,150 @@
+{
+  "id": "recipe_959",
+  "title": "香酥奶酪派",
+  "description": "酥脆派皮搭配浓郁奶酪馅，口感细腻，奶香十足。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 35,
+  "difficulty": "中等",
+  "calories_kcal": 1712,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "派盘",
+    "橡皮刮刀"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "33.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "动物性淡奶油",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "奶油奶酪",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "柠檬汁",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作派皮",
+      "instruction": "将低筋面粉、黄油、细砂糖和水混合，揉成光滑面团，冷藏松弛30分钟。",
+      "timer_seconds": 1800,
+      "tip": "黄油需保持低温，避免过度揉捏。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作乳酪馅",
+      "instruction": "将奶油奶酪打发至顺滑，加入细砂糖继续搅打均匀。",
+      "timer_seconds": 0,
+      "tip": "奶油奶酪需提前室温软化。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入鸡蛋",
+      "instruction": "在打发好的奶酪糊里加入鸡蛋，继续搅打均匀。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋需分次加入，每次搅打均匀后再加下一次。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入淡奶油和牛奶",
+      "instruction": "倒入动物性淡奶油和牛奶，继续用打蛋器搅打均匀。",
+      "timer_seconds": 0,
+      "tip": "液体材料需室温，避免油水分离。"
+    },
+    {
+      "step_number": 5,
+      "title": "加入柠檬汁和面粉",
+      "instruction": "倒入柠檬汁，筛入低筋面粉，用橡皮刮刀翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "翻拌时注意不要过度，以免起筋。"
+    },
+    {
+      "step_number": 6,
+      "title": "准备派盘",
+      "instruction": "将派皮擀开，放入派盘，用叉子在底部叉一些小孔，防止烘烤时鼓起。",
+      "timer_seconds": 0,
+      "tip": "叉孔要均匀，确保透气。"
+    },
+    {
+      "step_number": 7,
+      "title": "烘烤",
+      "instruction": "将乳酪馅倒入派皮至九成满，放入预热好的烤箱，180℃烤35分钟。",
+      "timer_seconds": 2100,
+      "tip": "烘烤至表面金黄，馅料凝固即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.5,
+    "carbs_g": 27.1,
+    "fat_g": 15.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

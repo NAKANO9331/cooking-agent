@@ -1,0 +1,109 @@
+{
+  "id": "recipe_638",
+  "title": "红烧鳝段",
+  "description": "鳝鱼腹部肉先炸后烧，汤汁浓郁，配豆腐皮同食",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 2671,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "鳝鱼腹部肉",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆腐皮",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "高汤",
+      "amount": "1000.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜蒜末",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱丝",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鳝鱼",
+      "instruction": "鳝鱼腹部肉改刀成长约6厘米的段，入五成热油中浸炸至定型。",
+      "timer_seconds": 120,
+      "tip": "油温不宜过高，炸至表面微黄即可。"
+    },
+    {
+      "step_number": 2,
+      "title": "烧制",
+      "instruction": "锅入底油烧至四成热，下葱姜蒜末爆香，倒入高汤，放入炸好的鳝鱼段和豆腐皮，调入盐、味精、胡椒粉，烧沸后转小火烧制。",
+      "timer_seconds": 600,
+      "tip": "豆腐皮易熟，可稍后放入。"
+    },
+    {
+      "step_number": 3,
+      "title": "收汁出锅",
+      "instruction": "烧至汤汁浓稠，淋香油，撒葱丝，出锅即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 36.4,
+    "carbs_g": 15.2,
+    "fat_g": 13.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

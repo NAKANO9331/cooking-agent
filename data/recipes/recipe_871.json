@@ -1,0 +1,53 @@
+{
+  "id": "recipe_871",
+  "title": "酱烧豆腐",
+  "description": "豆腐切长条，配以多种调料烧制的咸鲜菜肴",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 504,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切豆腐",
+      "instruction": "豆腐改刀成长约10厘米、宽约4厘米的条状",
+      "timer_seconds": 0,
+      "tip": "切时动作轻缓，避免豆腐碎裂"
+    },
+    {
+      "step_number": 2,
+      "title": "烧制豆腐",
+      "instruction": "锅中加入除豆腐外所有调料，大火烧沸后下入豆腐，煮至入味",
+      "timer_seconds": 600,
+      "tip": "大火烧沸后转中火，让豆腐充分吸收汤汁"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.3,
+    "carbs_g": 12.6,
+    "fat_g": 11.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,121 @@
+{
+  "id": "recipe_656",
+  "title": "白螺蛳",
+  "description": "用骨头汤和炸蒜子烧制的白螺蛳，鲜香入味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 1440,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 541,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "白螺蛳",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "骨头汤",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "炸蒜子",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿丝",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青蒜段",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒碎",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "黄酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "野山椒水",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "猪油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "养螺蛳",
+      "instruction": "白螺蛳用淘米水养1天，使其吐净泥沙。",
+      "timer_seconds": 86400,
+      "tip": "淘米水能有效帮助螺蛳吐沙。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅入猪油烧化，下炸蒜子、火腿丝、青蒜段、红椒碎炒香。",
+      "timer_seconds": 0,
+      "tip": "小火炒香，避免蒜子烧焦。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制",
+      "instruction": "放入养好的白螺蛳，加入骨头汤、黄酒、野山椒水、盐、鸡粉，烧开后转小火煮10分钟。",
+      "timer_seconds": 600,
+      "tip": "烧制时间不宜过长，以免螺蛳肉变老。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 27.9,
+    "carbs_g": 12.2,
+    "fat_g": 11.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

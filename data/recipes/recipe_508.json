@@ -1,12 +1,12 @@
 {
   "id": "recipe_508",
   "title": "老北京炸酱面",
-  "description": "老北京传统面食，讲究菜码丰富，炸酱香浓，面条筋道。",
+  "description": "老北京传统面食，讲究菜码丰富，炸酱香浓，面条筋道。（商用批量配方，热量为整锅参考）",
   "cuisine": "华北菜",
   "prep_time_minutes": 60,
   "cook_time_minutes": 30,
   "difficulty": "中等",
-  "calories_kcal": 8047,
+  "calories_kcal": 8463,
   "appliances_needed": [
     "炒锅",
     "煮锅",
@@ -16,97 +16,97 @@
   "ingredients": [
     {
       "name": "高筋面粉",
-      "amount": "1500",
+      "amount": "1500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "清水",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "食盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "玉米粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "五花肉",
-      "amount": "350",
+      "amount": "350.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青豆",
-      "amount": "45",
+      "amount": "45.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "黄豆",
-      "amount": "45",
+      "amount": "45.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "红心萝卜",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "掐菜",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "黄瓜",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "芹菜",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香椿苗",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "腊八蒜",
-      "amount": "35",
+      "amount": "35.0",
       "unit": "g",
       "category": "其他"
     }
@@ -114,43 +114,37 @@
   "seasonings": [
     {
       "name": "六必居干黄酱",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "清水",
-      "amount": "75",
+      "amount": "75.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱伴侣甜面酱",
-      "amount": "100",
-      "unit": "g",
-      "optional": false
-    },
-    {
-      "name": "底油",
-      "amount": "250",
+      "amount": "100.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "八角",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "颗",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     }
@@ -214,9 +208,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 63.1,
-    "carbs_g": 298.3,
-    "fat_g": 56.9
+    "protein_g": 71.3,
+    "carbs_g": 316.5,
+    "fat_g": 57.7
   },
   "substitutions": [],
   "tags": [
@@ -225,13 +219,6 @@
   ],
   "source": "ocr_DM中国百面",
   "verified": false,
-  "_unknown": [
-    "红心萝卜",
-    "掐菜",
-    "香椿苗",
-    "腊八蒜",
-    "六必居干黄酱",
-    "底油",
-    "味精"
-  ]
+  "_unknown": [],
+  "_bulk": true
 }

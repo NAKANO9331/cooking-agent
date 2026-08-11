@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 10,
   "difficulty": "简单",
-  "calories_kcal": 2174,
+  "calories_kcal": 2338,
   "appliances_needed": [
     "铁锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "青毛豆",
-      "amount": "750",
+      "amount": "750.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,13 +23,13 @@
   "seasonings": [
     {
       "name": "花雕酒",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "冰糖",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "颗",
       "optional": false
     }
@@ -65,8 +65,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 49.1,
-    "carbs_g": 188.3,
+    "protein_g": 51.1,
+    "carbs_g": 189.6,
     "fat_g": 18.8
   },
   "substitutions": [],
@@ -76,7 +76,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "花雕酒"
-  ]
+  "_unknown": []
 }

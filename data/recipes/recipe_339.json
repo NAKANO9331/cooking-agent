@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 1213,
+  "calories_kcal": 1215,
   "appliances_needed": [
     "炒锅",
     "燃气灶",
@@ -16,55 +16,55 @@
   "ingredients": [
     {
       "name": "猪里脊",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "郫县豆瓣酱",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "熟芝麻",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "圆白菜",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "湿淀粉",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "干红辣椒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "花椒",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜末",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱花",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -72,19 +72,19 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "色拉油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     }
@@ -134,9 +134,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 32.3,
-    "carbs_g": 15.7,
-    "fat_g": 24.1
+    "protein_g": 33.0,
+    "carbs_g": 15.1,
+    "fat_g": 24.5
   },
   "substitutions": [],
   "tags": [
@@ -145,9 +145,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "干红辣椒",
-    "蒜末",
-    "葱花"
-  ]
+  "_unknown": []
 }

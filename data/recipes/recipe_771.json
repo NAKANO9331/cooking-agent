@@ -1,0 +1,133 @@
+{
+  "id": "recipe_771",
+  "title": "羊肚耳山药炒鱼皮饺",
+  "description": "鱼皮饺与多种清脆辅料快炒，口感丰富，清爽鲜美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 573,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鱼皮饺",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "发好的羊肚耳",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "山药片",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "荷兰豆",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡好的木耳",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香梗段",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红椒片",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜片",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼皮饺",
+      "instruction": "鱼皮饺提前下入清水锅中汆熟，捞出沥干水分待用。",
+      "timer_seconds": 180,
+      "tip": "汆水时间不宜过长，以免鱼皮饺软烂。"
+    },
+    {
+      "step_number": 2,
+      "title": "飞水辅料",
+      "instruction": "羊肚耳、荷兰豆、山药片、木耳一同飞水，捞出沥干。",
+      "timer_seconds": 60,
+      "tip": "飞水可保持辅料色泽和爽脆口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香炒制",
+      "instruction": "锅入底油烧至四成热，下蒜片、姜片爆香，将所有辅料一同下入锅中翻炒，加入盐、味精、鸡粉、白糖调味，最后放入鱼皮饺、香梗段、红椒片快速翻炒均匀即可。",
+      "timer_seconds": 120,
+      "tip": "全程大火快炒，锁住水分。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.6,
+    "carbs_g": 38.1,
+    "fat_g": 10.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

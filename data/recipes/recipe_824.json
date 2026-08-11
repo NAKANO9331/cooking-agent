@@ -1,0 +1,119 @@
+{
+  "id": "recipe_824",
+  "title": "香干炒腊肉",
+  "description": "香干垫底，腊肉围边，干香微辣",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 2169,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "吊炉"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "香干",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊肉",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红椒节",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "80.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切香干",
+      "instruction": "香干切厚约8毫米的条",
+      "timer_seconds": 0,
+      "tip": "厚度均匀便于入味"
+    },
+    {
+      "step_number": 2,
+      "title": "煸香干",
+      "instruction": "锅入色拉油30克烧至五成热，下干红椒节煸香，下香干炒匀，调入酱油5克、味精3克和盐",
+      "timer_seconds": 120,
+      "tip": "五成热油温约150℃"
+    },
+    {
+      "step_number": 3,
+      "title": "装盘",
+      "instruction": "将炒好的香干入吊炉中垫底",
+      "timer_seconds": 0,
+      "tip": "吊炉可保温"
+    },
+    {
+      "step_number": 4,
+      "title": "炒腊肉",
+      "instruction": "另起锅入油50克烧至五成热，下入腊肉，小火煸炒",
+      "timer_seconds": 180,
+      "tip": "小火逼出腊肉油脂"
+    },
+    {
+      "step_number": 5,
+      "title": "焖制",
+      "instruction": "调入剩余调料加少许清水，焖10秒钟",
+      "timer_seconds": 10,
+      "tip": "快速焖制使入味"
+    },
+    {
+      "step_number": 6,
+      "title": "摆盘",
+      "instruction": "在香干上摆入一圈腊肉",
+      "timer_seconds": 0,
+      "tip": "围边美观"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 37.0,
+    "carbs_g": 22.1,
+    "fat_g": 94.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

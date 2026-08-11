@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 10,
   "difficulty": "简单",
-  "calories_kcal": 725,
+  "calories_kcal": 930,
   "appliances_needed": [
     "砂锅",
     "电锅",
@@ -17,37 +17,37 @@
   "ingredients": [
     {
       "name": "米粉",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "酸笋",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "猪里脊肉片",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鱿鱼段",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鲜虾",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "只",
       "category": "其他"
     },
     {
       "name": "卤鹑蛋",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     }
@@ -55,19 +55,19 @@
   "seasonings": [
     {
       "name": "清汤",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     }
@@ -96,9 +96,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 44.5,
-    "carbs_g": 113.3,
-    "fat_g": 8.1
+    "protein_g": 57.3,
+    "carbs_g": 126.9,
+    "fat_g": 21.1
   },
   "substitutions": [],
   "tags": [
@@ -107,9 +107,5 @@
   ],
   "source": "ocr_DM中国百面",
   "verified": false,
-  "_unknown": [
-    "酸笋",
-    "卤鹑蛋",
-    "清汤"
-  ]
+  "_unknown": []
 }

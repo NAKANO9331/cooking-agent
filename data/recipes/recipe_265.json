@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 15,
   "difficulty": "简单",
-  "calories_kcal": 953,
+  "calories_kcal": 1023,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "猪耳朵",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,31 +23,31 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -83,9 +83,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 47.8,
-    "carbs_g": 8.1,
-    "fat_g": 27.5
+    "protein_g": 37.8,
+    "carbs_g": 15.6,
+    "fat_g": 32.5
   },
   "substitutions": [],
   "tags": [

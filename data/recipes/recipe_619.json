@@ -1,0 +1,199 @@
+{
+  "id": "recipe_619",
+  "title": "青椒汁黄腊丁",
+  "description": "热石锅与青椒汁的完美结合，鱼肉鲜嫩，椒香四溢。（商用批量配方，热量为整锅参考）",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 19749,
+  "appliances_needed": [
+    "炒锅",
+    "热石锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "黄腊丁",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "土豆粉",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒汁",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒圈",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜花椒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菜籽油",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青小米辣",
+      "amount": "1250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香芹",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪骨头汤",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "财神蚝油",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "美极鲜",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青芥辣",
+      "amount": "3.0",
+      "unit": "支",
+      "category": "其他"
+    },
+    {
+      "name": "黄咖喱膏",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡精",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作青椒汁",
+      "instruction": "锅入菜籽油2000克，放入青小米辣2500克、葱250克、姜1000克、芹菜750克、香芹750克，小火熬制。",
+      "timer_seconds": 1800,
+      "tip": "小火慢熬，提取蔬菜的清香。"
+    },
+    {
+      "step_number": 2,
+      "title": "熬制汤底",
+      "instruction": "放入猪骨头汤25斤，熬制半小时。",
+      "timer_seconds": 1800,
+      "tip": "让汤汁浓郁。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味",
+      "instruction": "加入财神蚝油400克、美极鲜400克、青芥辣3支、黄咖喱膏1瓶（400克）及鸡精、味精、盐各50克，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "青芥辣和咖喱膏是独特风味来源。"
+    },
+    {
+      "step_number": 4,
+      "title": "处理鱼",
+      "instruction": "黄腊丁宰杀治净，加葱、姜、料酒腌制去腥。",
+      "timer_seconds": 600,
+      "tip": "去腥入味。"
+    },
+    {
+      "step_number": 5,
+      "title": "准备石锅",
+      "instruction": "将石锅烧至300℃。",
+      "timer_seconds": 0,
+      "tip": "石锅要烧热，才能保持沸腾。"
+    },
+    {
+      "step_number": 6,
+      "title": "煮制",
+      "instruction": "将土豆粉250克铺在热石锅底部，放入腌好的黄腊丁，倒入烧沸的青椒汁1500克。",
+      "timer_seconds": 300,
+      "tip": "利用石锅的热度将鱼煮熟。"
+    },
+    {
+      "step_number": 7,
+      "title": "点缀",
+      "instruction": "撒上青椒圈30克、鲜花椒10克即可走菜。",
+      "timer_seconds": 0,
+      "tip": "增加清香和麻味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 109.9,
+    "carbs_g": 606.2,
+    "fat_g": 424.0
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

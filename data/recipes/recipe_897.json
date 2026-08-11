@@ -1,0 +1,205 @@
+{
+  "id": "recipe_897",
+  "title": "奥灶面（红汤/白汤）",
+  "description": "江南传统名面，红汤鲜香浓郁，白汤醇厚，配龙须面与浇头。（商用批量配方，热量为整锅参考）",
+  "cuisine": "江南菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 540,
+  "difficulty": "困难",
+  "calories_kcal": 71254,
+  "appliances_needed": [
+    "不锈钢桶",
+    "炒锅",
+    "燃气灶",
+    "煮面锅",
+    "保温箱"
+  ],
+  "servings": 20,
+  "ingredients": [
+    {
+      "name": "草鱼头（或鲢鱼头）",
+      "amount": "20.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "黄鳝骨",
+      "amount": "5.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "肉皮",
+      "amount": "15.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "活螺蛳",
+      "amount": "5.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "红枣",
+      "amount": "2.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "鸡骨架",
+      "amount": "10.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "筒骨",
+      "amount": "7.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "老鸡",
+      "amount": "2.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "老鸭",
+      "amount": "2.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "龙须面",
+      "amount": "100.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "青蒜碎",
+      "amount": "6.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "白灼虾仁（或熏鱼、卤鸭）",
+      "amount": "30.0",
+      "unit": "克",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "苏州酱油",
+      "amount": "12.0",
+      "unit": "斤",
+      "optional": false
+    },
+    {
+      "name": "黄酒",
+      "amount": "10.0",
+      "unit": "斤",
+      "optional": false
+    },
+    {
+      "name": "姜块",
+      "amount": "3.0",
+      "unit": "斤",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "2.5",
+      "unit": "斤",
+      "optional": false
+    },
+    {
+      "name": "香料包（红汤）",
+      "amount": "1.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "香料包（白汤）",
+      "amount": "1.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "250.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "500.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "3.0",
+      "unit": "克",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "熬制红汤",
+      "instruction": "草鱼头、黄鳝骨洗净，下五成热菜油中拉一下；肉皮永水洗净；活螺蛳提前包入纱布；红枣洗净。所有原料放入不锈钢桶，加苏州酱油12斤、黄酒9斤、姜块2斤、葱段2斤、香料包1个，冲入清水80斤，大火烧开转小火熬成红汤。",
+      "timer_seconds": 7200,
+      "tip": "螺蛳包纱布可防碎渣影响汤色。"
+    },
+    {
+      "step_number": 2,
+      "title": "熬制白汤",
+      "instruction": "鸡骨架、筒骨、老鸡、老鸭分别焯水洗净，放入不锈钢桶，加黄酒1斤、姜块1斤、葱段0.5斤、香料包1个，冲入清水60斤，大火烧开改小火熬煮9小时，约得汤50斤。",
+      "timer_seconds": 32400,
+      "tip": "小火慢熬，汤色浓白。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味汤底",
+      "instruction": "红汤加70斤水、白汤加50斤水重新烧开，加盐250克、白糖500克调味。",
+      "timer_seconds": 600,
+      "tip": "江浙口味偏甜，糖量可调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮面",
+      "instruction": "龙须面100克下入清水锅中煮熟，捞出沥干。",
+      "timer_seconds": 180,
+      "tip": "煮面时打开上方水龙头，使面条爽滑不粘。"
+    },
+    {
+      "step_number": 5,
+      "title": "装碗",
+      "instruction": "面碗提前放入90℃保温箱加热，取出后放入青蒜碎6克、味精5克、白胡椒粉3克，放入煮好的面条，浇入8两汤底400克，表面盖浇头（白灼虾仁30克或熏鱼、卤鸭）。",
+      "timer_seconds": 0,
+      "tip": "奥灶面讲究‘三烫’：面烫、汤烫、碗烫。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 312.9,
+    "carbs_g": 118.0,
+    "fat_g": 187.8
+  },
+  "substitutions": [],
+  "tags": [
+    "江南菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

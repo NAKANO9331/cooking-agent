@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 110,
+  "calories_kcal": 141,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "鱿鱼",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "条",
       "category": "其他"
     }
@@ -35,25 +35,25 @@
     },
     {
       "name": "红朝天椒",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "根",
       "optional": false
     },
     {
       "name": "姜蒜",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "郫县豆瓣",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "ml",
       "optional": false
     },
@@ -65,7 +65,7 @@
     },
     {
       "name": "水淀粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     }
@@ -122,9 +122,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.1,
-    "carbs_g": 13.0,
-    "fat_g": 0.0
+    "protein_g": 2.9,
+    "carbs_g": 13.2,
+    "fat_g": 0.9
   },
   "substitutions": [],
   "tags": [
@@ -133,10 +133,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "红朝天椒",
-    "姜蒜",
-    "郫县豆瓣",
-    "鸡精"
-  ]
+  "_unknown": []
 }

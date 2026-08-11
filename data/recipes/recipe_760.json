@@ -1,0 +1,161 @@
+{
+  "id": "recipe_760",
+  "title": "顺德蒸鱼头",
+  "description": "以胖头鱼为主料，搭配白贝、花蟹、明虾等海鲜的蒸制菜品",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 2098,
+  "appliances_needed": [
+    "蒸箱",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "胖头鱼",
+      "amount": "1.0",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "白贝",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花蟹",
+      "amount": "5.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "明虾",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "烧肉",
+      "amount": "120.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊肉",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "头菜丝",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "老姜",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菜心",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青蒜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱丝",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "自制酱汁",
+      "amount": "100.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "30.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼头",
+      "instruction": "胖头鱼宰杀治净，沿脊骨片开两侧鱼肉，冲洗干净后用毛巾吸干表面水分。",
+      "timer_seconds": 0,
+      "tip": "鱼头要处理干净，去除血水"
+    },
+    {
+      "step_number": 2,
+      "title": "处理海鲜",
+      "instruction": "白贝放清水中吐净泥沙，花蟹宰杀治净拆下蟹壳，明虾洗净入沸水中快速烫至变色。",
+      "timer_seconds": 60,
+      "tip": "白贝吐沙需提前2小时"
+    },
+    {
+      "step_number": 3,
+      "title": "准备配料",
+      "instruction": "烧肉、腊肉分别切片，头菜丝、老姜洗净，老姜去皮。",
+      "timer_seconds": 0,
+      "tip": "头菜丝选用德四基村所产为佳"
+    },
+    {
+      "step_number": 4,
+      "title": "摆盘",
+      "instruction": "取订制的直径约40厘米的不锈钢圆盘，摆入垫有白贝的盘中，鱼身内外均匀地撒盐，在鱼身两侧摆入虾蟹，上方摆头菜丝、烧肉片、腊肉片、姜片。",
+      "timer_seconds": 0,
+      "tip": "摆盘要均匀，便于蒸制"
+    },
+    {
+      "step_number": 5,
+      "title": "蒸制",
+      "instruction": "将摆好的鱼盘放入蒸箱，蒸10-13分钟至熟。",
+      "timer_seconds": 780,
+      "tip": "根据鱼头大小调整时间"
+    },
+    {
+      "step_number": 6,
+      "title": "点缀浇汁",
+      "instruction": "取出蒸好的鱼，点缀菜心、青蒜、洋葱丝，浇入自制酱汁（财神蚝油、酱油、鲍鱼汁调制）。",
+      "timer_seconds": 0,
+      "tip": "酱汁可提前调制"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 39.8,
+    "carbs_g": 15.2,
+    "fat_g": 14.9
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 1035,
+  "calories_kcal": 1594,
   "appliances_needed": [
     "蒸锅",
     "炒锅",
@@ -16,49 +16,49 @@
   "ingredients": [
     {
       "name": "内酯豆腐",
-      "amount": "700",
+      "amount": "700.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蟹味菇",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "白玉菇",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "泡发木耳",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "小葱",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "根",
       "category": "其他"
     },
     {
       "name": "面鱼",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葡萄",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     }
@@ -66,31 +66,31 @@
   "seasonings": [
     {
       "name": "生抽",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "淀粉",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "食用油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     }
@@ -154,9 +154,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 34.2,
-    "carbs_g": 39.4,
-    "fat_g": 24.6
+    "protein_g": 38.0,
+    "carbs_g": 112.2,
+    "fat_g": 20.2
   },
   "substitutions": [],
   "tags": [
@@ -165,9 +165,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "蟹味菇",
-    "白玉菇",
-    "面鱼"
-  ]
+  "_unknown": []
 }

@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 391,
+  "calories_kcal": 2219,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "猪前蹄",
-      "amount": "700",
+      "amount": "700.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "美人椒",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "杭椒",
-      "amount": "70",
+      "amount": "70.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香芹",
-      "amount": "45",
+      "amount": "45.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,73 +41,73 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡粉",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "色拉油",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "柱侯酱",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "水淀粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     }
@@ -157,9 +157,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.6,
-    "carbs_g": 16.9,
-    "fat_g": 14.1
+    "protein_g": 80.2,
+    "carbs_g": 14.1,
+    "fat_g": 77.8
   },
   "substitutions": [],
   "tags": [
@@ -168,13 +168,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "猪前蹄",
-    "美人椒",
-    "杭椒",
-    "香芹",
-    "味精",
-    "鸡粉",
-    "柱侯酱"
-  ]
+  "_unknown": []
 }

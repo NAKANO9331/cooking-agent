@@ -1,0 +1,102 @@
+{
+  "id": "recipe_905",
+  "title": "泡卷心菜",
+  "description": "用香料水和淘米水泡制的酸辣卷心菜。",
+  "cuisine": "桂菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 734,
+  "appliances_needed": [
+    "泡菜坛",
+    "锅"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "卷心菜",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "淘米水",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "清水",
+      "amount": "1000.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "1.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "2.0",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "60°三花米酒",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮香料水",
+      "instruction": "清水1000克、花椒20克、八角1个、香叶2片、桂皮5克一同烧开，小火煮10分钟。",
+      "timer_seconds": 600,
+      "tip": "煮出香料味。"
+    },
+    {
+      "step_number": 2,
+      "title": "泡制",
+      "instruction": "卷心菜1000克放入坛中，加入煮好的香料水、60°三花米酒150克、淘米水1000克、盐150克搅匀，加盖后在泡菜坛边沿倒水密封。",
+      "timer_seconds": 0,
+      "tip": "坛沿水需定期更换，防止细菌进入。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.0,
+    "carbs_g": 18.4,
+    "fat_g": 1.2
+  },
+  "substitutions": [],
+  "tags": [
+    "桂菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

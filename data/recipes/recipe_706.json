@@ -1,0 +1,141 @@
+{
+  "id": "recipe_706",
+  "title": "鳝鱼咸肉煲",
+  "description": "鳝鱼与咸肉搭配，汤鲜味美，营养丰富",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 1416,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "鳝鱼段",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄鱼羞",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "咸肉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "骨头汤",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "猪油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟菜籽油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理原料",
+      "instruction": "黄鱼羞改刀成3厘米长的段；咸肉洗净，改刀成长段备用",
+      "timer_seconds": 0,
+      "tip": "咸肉提前泡水去咸"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "鳝鱼段入沸水（水中加葱姜、黄酒）焯水去腥",
+      "timer_seconds": 120,
+      "tip": "焯水时间不宜过长"
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒",
+      "instruction": "锅入猪油烧至五成热，下咸肉段煸炒出油",
+      "timer_seconds": 180,
+      "tip": "煸至咸肉微黄"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮",
+      "instruction": "加入骨头汤、鳝鱼段、黄鱼羞，大火烧开转小火炖煮",
+      "timer_seconds": 900,
+      "tip": "炖至汤色奶白"
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "加入盐、味精、鸡精、白胡椒粉调味，出锅前淋熟菜籽油",
+      "timer_seconds": 0,
+      "tip": "咸肉有咸味，盐量酌减"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 35.0,
+    "carbs_g": 8.9,
+    "fat_g": 31.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

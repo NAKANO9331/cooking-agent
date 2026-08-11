@@ -1,0 +1,73 @@
+{
+  "id": "recipe_701",
+  "title": "清蒸青膏蟹",
+  "description": "膏蟹肥美，特制蒸蟹汁提鲜",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1713,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "青膏蟹",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "特制蒸蟹汁",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香葱丝",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理蟹",
+      "instruction": "青膏蟹洗净，每只一开二放入盛器中。",
+      "timer_seconds": 0,
+      "tip": "蟹开半便于蒸透。"
+    },
+    {
+      "step_number": 2,
+      "title": "浇汁蒸制",
+      "instruction": "浇上特制蒸蟹汁，上蒸锅大火蒸10-12分钟至熟。",
+      "timer_seconds": 720,
+      "tip": "蒸制时间视蟹大小调整。"
+    },
+    {
+      "step_number": 3,
+      "title": "点缀出锅",
+      "instruction": "取出撒上香葱丝即可。",
+      "timer_seconds": 0,
+      "tip": "香葱丝增色增香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 82.9,
+    "carbs_g": 28.4,
+    "fat_g": 13.8
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

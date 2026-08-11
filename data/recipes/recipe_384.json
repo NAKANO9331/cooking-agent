@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 20,
   "difficulty": "中等",
-  "calories_kcal": 557,
+  "calories_kcal": 495,
   "appliances_needed": [
     "汤锅",
     "不粘锅",
@@ -16,25 +16,25 @@
   "ingredients": [
     {
       "name": "鸡蛋",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "枚",
       "category": "其他"
     },
     {
       "name": "鸡胸肉",
-      "amount": "120",
+      "amount": "120.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "火腿",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "小黄瓜",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "根",
       "category": "其他"
     },
@@ -48,19 +48,19 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "水淀粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "沙拉酱",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     }
@@ -110,9 +110,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 17.1,
-    "carbs_g": 16.8,
-    "fat_g": 15.5
+    "protein_g": 17.4,
+    "carbs_g": 8.4,
+    "fat_g": 15.8
   },
   "substitutions": [],
   "tags": [
@@ -121,7 +121,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "柠檬"
-  ]
+  "_unknown": []
 }

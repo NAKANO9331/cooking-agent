@@ -1,0 +1,225 @@
+{
+  "id": "recipe_893",
+  "title": "牛肉猫耳朵",
+  "description": "爽滑筋道的猫耳朵面，配以浓郁牛肉汤底，风味十足。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 100,
+  "difficulty": "中等",
+  "calories_kcal": 7195,
+  "appliances_needed": [
+    "炒锅",
+    "煮锅",
+    "压面机",
+    "蒸锅"
+  ],
+  "servings": 5,
+  "ingredients": [
+    {
+      "name": "风筝牌特筋粉",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛肉块",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "香叶",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红辣椒段",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "郫县豆瓣酱",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡精",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "味精",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "老抽",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白芝麻碎",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜碎",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜碎",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "菜籽油",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "陈醋",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作猫耳朵面团",
+      "instruction": "将风筝牌特筋粉1000克放入盆中，加入清水400克、盐10克，用筷子顺同一方向搅拌成雪花状。",
+      "timer_seconds": 0,
+      "tip": "特筋粉筋度强，和面时水要分次加入，便于操作。"
+    },
+    {
+      "step_number": 2,
+      "title": "压制面片",
+      "instruction": "将和好的面团放入压面机，压成面片。",
+      "timer_seconds": 0,
+      "tip": "压面时多次折叠压制，可使面片更光滑。"
+    },
+    {
+      "step_number": 3,
+      "title": "切条搓棍",
+      "instruction": "案板撒上面粉，放上面片，切成宽1厘米的长条，再搓圆成棍状。",
+      "timer_seconds": 0,
+      "tip": "搓棍时用力均匀，保证粗细一致。"
+    },
+    {
+      "step_number": 4,
+      "title": "切剂子",
+      "instruction": "将面棍切成10克/个的剂子。",
+      "timer_seconds": 0,
+      "tip": "剂子大小均匀，成品更美观。"
+    },
+    {
+      "step_number": 5,
+      "title": "制作猫耳朵形状",
+      "instruction": "梳子表面撒上面粉，将剂子依次放在梳子上，向前捻压，推成猫耳朵形状。",
+      "timer_seconds": 0,
+      "tip": "用梳子可压出花纹，造型更逼真。"
+    },
+    {
+      "step_number": 6,
+      "title": "熬制牛肉汤底",
+      "instruction": "锅入菜籽油100克烧至四成热，放入1.5厘米见方的牛肉块2000克，加葱段、姜片各40克、八角2个、香叶5克中火煸干水分，转小火下入干红辣椒段30克、花椒20克炒香，再放入郫县豆瓣酱80克小火炒出红油。",
+      "timer_seconds": 0,
+      "tip": "煸干水分可去腥增香。"
+    },
+    {
+      "step_number": 7,
+      "title": "炖煮牛肉",
+      "instruction": "将牛肉拔回翻匀，倒入高汤5000克浸没，加鸡精、味精各60克、老抽40克，大火烧开转中火炖90分钟。",
+      "timer_seconds": 5400,
+      "tip": "炖煮时间要足，使牛肉软烂入味。"
+    },
+    {
+      "step_number": 8,
+      "title": "煮面",
+      "instruction": "取指耳面300克下入沸水中火煮5-6分钟，捞出沥干，盛入碗内。",
+      "timer_seconds": 360,
+      "tip": "煮至面浮起且无白芯即可。"
+    },
+    {
+      "step_number": 9,
+      "title": "装碗调味",
+      "instruction": "浇入烧热的牛肉原汤200克、牛肉5块，撒白芝麻碎5克，淋辣椒油8克、陈醋4克，点缀芹菜碎、香菜碎各5克即可上桌。",
+      "timer_seconds": 0,
+      "tip": "牛肉原汤要烧热，风味更佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 73.9,
+    "carbs_g": 190.5,
+    "fat_g": 39.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,115 @@
+{
+  "id": "recipe_949",
+  "title": "比萨酱",
+  "description": "用西红柿、洋葱和香料炒制的比萨专用酱料。",
+  "cuisine": "西式酱料",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 546,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "西红柿",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "4.0",
+      "unit": "瓣",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "6.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黑胡椒粉",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "牛至叶",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "罗勒",
+      "amount": "2.5",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "糖",
+      "amount": "15.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "西红柿洗净切成小丁；洋葱切成小丁；大蒜拍碎切成末。",
+      "timer_seconds": 0,
+      "tip": "西红柿去皮口感更好。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香洋葱大蒜",
+      "instruction": "锅烧热，放入黄油烧至熔化，放入洋葱和大蒜翻炒1分钟。",
+      "timer_seconds": 60,
+      "tip": "小火炒香。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒西红柿",
+      "instruction": "洋葱炒出香味后，放入西红柿丁，大火翻炒。",
+      "timer_seconds": 0,
+      "tip": "大火炒出汁水。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味收汁",
+      "instruction": "西红柿炒出汁水后，加入糖、黑胡椒粉、牛至叶和罗勒，炒至稍微干一点。",
+      "timer_seconds": 0,
+      "tip": "比萨酱要炒得稍微干一点，制作比萨才会更香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.2,
+    "carbs_g": 15.2,
+    "fat_g": 7.9
+  },
+  "substitutions": [],
+  "tags": [
+    "西式酱料",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

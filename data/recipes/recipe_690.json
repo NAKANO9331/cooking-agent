@@ -1,0 +1,110 @@
+{
+  "id": "recipe_690",
+  "title": "鲍汁炒鲜菱角",
+  "description": "鲜嫩菱角搭配鲍汁，咸鲜适口，佐酒下饭皆宜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 343,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜菱角",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜末",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲍汁",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理菱角",
+      "instruction": "将鲜菱角剥出菱肉，洗净备用。",
+      "timer_seconds": 0,
+      "tip": "剥菱角时可用刀背轻拍外壳，更易取出完整菱肉。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香调料",
+      "instruction": "锅中留底油，下入葱姜末爆香。",
+      "timer_seconds": 30,
+      "tip": "油温五成热时下锅，避免炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制菱角",
+      "instruction": "加入菱角肉翻炒，加入鲍汁、盐、味精、生抽调味，翻炒均匀。",
+      "timer_seconds": 180,
+      "tip": "菱角易熟，大火快炒保持脆嫩口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "出锅装盘",
+      "instruction": "撒上小葱圈和红椒末，翻炒均匀后出锅装盘。",
+      "timer_seconds": 30,
+      "tip": "红椒末主要起装饰作用，可最后点缀。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.6,
+    "carbs_g": 35.4,
+    "fat_g": 0.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

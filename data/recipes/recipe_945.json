@@ -1,0 +1,155 @@
+{
+  "id": "recipe_945",
+  "title": "椰蓉花形面包",
+  "description": "松软面包包裹香甜椰蓉馅，整形为花形，美观可口。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1099,
+  "appliances_needed": [
+    "烤箱",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "高筋面粉",
+      "amount": "140.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干酵母",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "奶粉",
+      "amount": "6.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "全蛋",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "椰蓉",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "细砂糖",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作椰蓉馅",
+      "instruction": "黄油软化后，加入细砂糖和打散的鸡蛋液拌匀，再倒入椰蓉，用手揉匀即成椰蓉馅。将椰蓉馅分成4份备用。",
+      "timer_seconds": 0,
+      "tip": "黄油需提前软化至室温。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作面包面团",
+      "instruction": "将所有面包面团配料（高筋面粉、水、干酵母、细砂糖、盐、奶粉、全蛋、黄油）混合，揉至能拉出薄膜的扩展阶段，在室温下发酵到2.5倍大（28℃下约1小时）。",
+      "timer_seconds": 3600,
+      "tip": "发酵温度和时间需根据环境调整。"
+    },
+    {
+      "step_number": 3,
+      "title": "分割面团",
+      "instruction": "取出发酵好的面团，排气后分割成4份，滚圆，盖上保鲜膜中间发酵15分钟。",
+      "timer_seconds": 900,
+      "tip": "中间发酵使面团松弛，便于整形。"
+    },
+    {
+      "step_number": 4,
+      "title": "包馅",
+      "instruction": "取一个中间发酵好的面团，按扁，包入1份椰蓉馅，收口向下。",
+      "timer_seconds": 0,
+      "tip": "收口要捏紧，防止烘烤时露馅。"
+    },
+    {
+      "step_number": 5,
+      "title": "整形",
+      "instruction": "将包好馅的面团用擀面杖擀成扁圆形，用剪刀在边缘剪出均匀的切口，然后将剪好的面团摆成花形。",
+      "timer_seconds": 0,
+      "tip": "剪口深度要均匀，造型更美观。"
+    },
+    {
+      "step_number": 6,
+      "title": "二次发酵",
+      "instruction": "将整形好的面团放在温度为38℃、湿度80%以上的环境中进行最后发酵，至面团明显变大。",
+      "timer_seconds": 1800,
+      "tip": "可在烤箱中放一碗热水创造湿度。"
+    },
+    {
+      "step_number": 7,
+      "title": "烘烤",
+      "instruction": "将发酵好的面团放入预热好的烤箱，以180℃烘烤约15分钟，至表面金黄。",
+      "timer_seconds": 900,
+      "tip": "烘烤时间和温度根据自家烤箱调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.2,
+    "carbs_g": 39.5,
+    "fat_g": 9.8
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

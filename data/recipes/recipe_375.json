@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 35,
   "difficulty": "中等",
-  "calories_kcal": 970,
+  "calories_kcal": 1919,
   "appliances_needed": [
     "炒锅",
     "砂锅",
@@ -16,25 +16,25 @@
   "ingredients": [
     {
       "name": "羊腿肉",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "土豆",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "胡萝卜",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青蒜",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     }
@@ -42,61 +42,61 @@
   "seasonings": [
     {
       "name": "生抽",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蚝油",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "冰糖",
-      "amount": "12",
+      "amount": "12.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "高汤",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "植物油",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "大蒜",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "桂皮",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "八角",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "颗",
       "optional": false
     }
@@ -160,9 +160,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 2.6,
-    "carbs_g": 22.6,
-    "fat_g": 15.4
+    "protein_g": 23.9,
+    "carbs_g": 25.2,
+    "fat_g": 31.0
   },
   "substitutions": [],
   "tags": [
@@ -171,9 +171,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "羊腿肉",
-    "青蒜",
-    "高汤"
-  ]
+  "_unknown": []
 }

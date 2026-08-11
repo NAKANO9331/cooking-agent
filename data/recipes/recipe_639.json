@@ -1,0 +1,119 @@
+{
+  "id": "recipe_639",
+  "title": "西湖醋鱼",
+  "description": "选用饿养草鱼，酸甜适口，勾厚芡是色泽乌亮的关键",
+  "cuisine": "浙菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "困难",
+  "calories_kcal": 1261,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "菜刀"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "西湖草鱼",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "米醋",
+      "amount": "70.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "草鱼宰杀治净，冲净血水后从尾部下刀，片成雌雄两片。用菜刀后跟部敲掉牙床。",
+      "timer_seconds": 0,
+      "tip": "鱼需饿养1-2天去除土腥味。"
+    },
+    {
+      "step_number": 2,
+      "title": "改刀",
+      "instruction": "在雄片上，从鱼鳃后4-5厘米处下刀，第3刀在雄片腹鳍后0.5厘米处。用刀尖在雌片上划一个弧形（月牙状）。",
+      "timer_seconds": 0,
+      "tip": "刀距均匀，便于成熟一致。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮鱼",
+      "instruction": "锅入清水烧沸，先下入雄片前半段，再依次下入其他部分，煮至鱼肉刚熟。",
+      "timer_seconds": 300,
+      "tip": "煮的时间不宜过长，保持鱼肉鲜嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "摆盘",
+      "instruction": "将煮好的鱼捞出，在盘中摆出造型。锅内留原汁250克备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调糖醋汁",
+      "instruction": "另起锅下煮鱼的汁水350克，再加清水200克烧沸，下入酱油100克、白糖、米醋搅匀，改小火，用湿淀粉勾厚芡。",
+      "timer_seconds": 180,
+      "tip": "糖醋汁要勾厚芡，否则色泽发乌。"
+    },
+    {
+      "step_number": 6,
+      "title": "浇汁",
+      "instruction": "将糖醋汁均匀浇在鱼身上，撒上姜末即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 65.8,
+    "carbs_g": 44.0,
+    "fat_g": 19.6
+  },
+  "substitutions": [],
+  "tags": [
+    "浙菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

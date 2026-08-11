@@ -1,0 +1,111 @@
+{
+  "id": "recipe_818",
+  "title": "芜爆羊散丹",
+  "description": "羊肚脆嫩，搭配香菜，爽口开胃",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 288,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "新鲜羊散丹",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜段",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜片",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理羊散丹",
+      "instruction": "将羊散丹洗净，连皮纵向切成梳子状的细条。",
+      "timer_seconds": 0,
+      "tip": "切梳子状便于入味和成熟"
+    },
+    {
+      "step_number": 2,
+      "title": "烫羊散丹",
+      "instruction": "将切好的羊散丹放入热水中烫至七成熟，捞出控水。注意水不能沸，散丹入水、出水要快。",
+      "timer_seconds": 30,
+      "tip": "水沸易老，烫至七成熟即可"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制",
+      "instruction": "将烫好的羊散丹加蒜片、香菜段、盐2克和胡椒粉抓匀。",
+      "timer_seconds": 0,
+      "tip": "抓匀使调料均匀附着"
+    },
+    {
+      "step_number": 4,
+      "title": "调碗汁",
+      "instruction": "将料酒、醋、盐2克放入一个小碗内调匀备用。",
+      "timer_seconds": 0,
+      "tip": "提前调汁便于快速出锅"
+    },
+    {
+      "step_number": 5,
+      "title": "爆炒",
+      "instruction": "热锅下底油烧热，下入羊散丹和碗汁快速爆炒，出锅即可。",
+      "timer_seconds": 60,
+      "tip": "大火快炒保持脆嫩"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.1,
+    "carbs_g": 2.9,
+    "fat_g": 2.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

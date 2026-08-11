@@ -1,0 +1,189 @@
+{
+  "id": "recipe_599",
+  "title": "炝炒腰花",
+  "description": "腰花打麦穗花刀，搭配脆嫩辅料，麻辣爽口",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 8,
+  "difficulty": "中等",
+  "calories_kcal": 1059,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪腰",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "罗汉笋",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "藕片",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡发的木耳",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "干辣椒段",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "大葱节",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜片",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "藤椒油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟菜籽油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理腰花",
+      "instruction": "猪腰从中间一片二，去除腰臊，洗净后在表面打麦穗花刀",
+      "timer_seconds": 0,
+      "tip": "麦穗花刀增加美观和入味"
+    },
+    {
+      "step_number": 2,
+      "title": "氽水辅料",
+      "instruction": "木耳、藕片、罗汉笋分别氽水，捞出控净水分待用",
+      "timer_seconds": 120,
+      "tip": "氽水保持脆嫩"
+    },
+    {
+      "step_number": 3,
+      "title": "调制味汁",
+      "instruction": "小碗中下老抽、香醋、盐、白糖、鸡精、味精、胡椒粉，再加少许水淀粉混合调匀制成味汁",
+      "timer_seconds": 0,
+      "tip": "提前调汁便于快炒"
+    },
+    {
+      "step_number": 4,
+      "title": "爆香调料",
+      "instruction": "锅下熟菜籽油烧至五成热，下入干辣椒段、花椒、大葱节、姜片、蒜片爆出香味",
+      "timer_seconds": 60,
+      "tip": "爆香出麻辣味"
+    },
+    {
+      "step_number": 5,
+      "title": "炒制",
+      "instruction": "下氽过水的辅料翻匀，将腰花倒入，大火快炒，淋入味汁炒匀，最后淋香油和藤椒油",
+      "timer_seconds": 120,
+      "tip": "大火快炒保持腰花嫩滑"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 30.9,
+    "carbs_g": 31.2,
+    "fat_g": 30.5
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

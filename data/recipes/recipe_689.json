@@ -1,0 +1,104 @@
+{
+  "id": "recipe_689",
+  "title": "迷迭香马蹄菱角炒秋葵",
+  "description": "猪油增香，迷迭香带来独特风味，马蹄菱角脆甜，秋葵滑嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 529,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "沸水锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "嫩藕",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "马蹄",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菱角肉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "秋葵",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鲜迷迭香",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "猪油",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "预处理食材",
+      "instruction": "马蹄去皮洗净，从中间一切两半；嫩藕、菱角肉、秋葵洗净，切成适当大小。",
+      "timer_seconds": 0,
+      "tip": "马蹄去皮后立即浸泡水中防氧化。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "将所有原料下入沸水锅中焯水，捞出沥干。",
+      "timer_seconds": 60,
+      "tip": "焯水时间不宜过长，保持脆感。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "锅入猪油25克烧热，下入原料，加盐、味精调味，翻炒均匀即可。",
+      "timer_seconds": 120,
+      "tip": "猪油增加香气，翻炒至入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.4,
+    "carbs_g": 33.4,
+    "fat_g": 13.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

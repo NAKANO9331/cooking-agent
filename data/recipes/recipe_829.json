@@ -1,0 +1,122 @@
+{
+  "id": "recipe_829",
+  "title": "浏阳蒸火焙鱼",
+  "description": "浏阳蒸菜代表，火焙鱼煸香后加高汤收汁，香辣入味。",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1726,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "蒸锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "火焙鱼",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒圈",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干黄椒",
+      "amount": "4.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香叶",
+      "amount": "2.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "飞水",
+      "instruction": "火焙鱼飞水，捞出沥干。",
+      "timer_seconds": 60,
+      "tip": "飞水去腥，时间不宜过长。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸香",
+      "instruction": "净锅滑透，下火焙鱼煸香，下青椒圈、干黄椒和香叶炒出香辣味。",
+      "timer_seconds": 180,
+      "tip": "煸至鱼身微黄，香味更浓。"
+    },
+    {
+      "step_number": 3,
+      "title": "收汁",
+      "instruction": "添高汤300克，调入盐、味精、鸡精、生抽、老抽、蚝油，大火收至锅内只余少许汤汁，装盘。",
+      "timer_seconds": 300,
+      "tip": "大火收汁，汤汁浓稠后更入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 96.8,
+    "carbs_g": 87.0,
+    "fat_g": 26.0
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

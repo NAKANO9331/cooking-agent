@@ -1,0 +1,148 @@
+{
+  "id": "recipe_665",
+  "title": "香椿酱炸墨鱼条",
+  "description": "墨鱼条裹脆浆炸制，配以香椿酱煸香，外酥里嫩，风味独特。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1327,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "粉碎机"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "墨鱼",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香椿芽",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜叶",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "法香",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "薄荷叶",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "50.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香椿酱",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "面粉",
+      "amount": "70.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "脆皮粉",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水",
+      "amount": "100.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作香椿酱",
+      "instruction": "将香椿芽、香菜叶、法香、薄荷叶、大蒜放入粉碎机，加入色拉油打成酱状。",
+      "timer_seconds": 0,
+      "tip": "打酱时油量可调整，以能转动为准。"
+    },
+    {
+      "step_number": 2,
+      "title": "切墨鱼",
+      "instruction": "墨鱼切成0.5厘米宽、5厘米长的条。",
+      "timer_seconds": 0,
+      "tip": "切条均匀，便于炸制。"
+    },
+    {
+      "step_number": 3,
+      "title": "调脆浆",
+      "instruction": "将生粉、面粉、脆皮粉、盐加水调成糊状。",
+      "timer_seconds": 0,
+      "tip": "糊的稠度以能挂住墨鱼条为宜。"
+    },
+    {
+      "step_number": 4,
+      "title": "炸墨鱼条",
+      "instruction": "墨鱼条裹上脆浆，放入油锅中炸至金黄酥脆，捞出沥油。",
+      "timer_seconds": 180,
+      "tip": "油温不宜太高，以免外焦里生。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒香椿酱",
+      "instruction": "净锅倒入香椿酱煸香，下入炸好的墨鱼条翻炒均匀即可。",
+      "timer_seconds": 60,
+      "tip": "煸香时火候要小，避免酱料焦糊。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.9,
+    "carbs_g": 78.8,
+    "fat_g": 27.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

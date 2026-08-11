@@ -1,0 +1,117 @@
+{
+  "id": "recipe_644",
+  "title": "圈子烧草头",
+  "description": "卤圈子搭配草头，咸鲜微甜，色泽红亮",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 129,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "卤好的圈子",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草头",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "清水",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "烧圈子",
+      "instruction": "锅入清水烧开，调入老抽、料酒、白糖3克搅匀，倒入圈子，大火烧沸后改小火烧制",
+      "timer_seconds": 300,
+      "tip": "小火烧制使圈子入味"
+    },
+    {
+      "step_number": 2,
+      "title": "炒草头",
+      "instruction": "另起锅入底油烧热，下入洗净的草头，加盐、鸡精、味精、白糖2克调味，旺火快炒至断生",
+      "timer_seconds": 60,
+      "tip": "旺火快炒保持草头脆嫩"
+    },
+    {
+      "step_number": 3,
+      "title": "勾芡出锅",
+      "instruction": "将烧好的圈子用湿淀粉勾芡，盛出放在炒好的草头上即可",
+      "timer_seconds": 0,
+      "tip": "勾芡使汤汁浓稠"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.0,
+    "carbs_g": 10.7,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": [
+    "卤好的圈子"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "recipe_797",
+  "title": "山药滚刀块",
+  "description": "山药焯水后备用，适合后续烹饪",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 3,
+  "difficulty": "简单",
+  "calories_kcal": 228,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "山药",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理山药",
+      "instruction": "山药洗净去皮，切成滚刀块",
+      "timer_seconds": 0,
+      "tip": "去皮时戴手套防痒"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "将山药块放入沸水中氽烫，捞出沥干水分",
+      "timer_seconds": 60,
+      "tip": "焯水可去除黏液，缩短后续烹饪时间"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.8,
+    "carbs_g": 24.8,
+    "fat_g": 0.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,109 @@
+{
+  "id": "recipe_739",
+  "title": "九节虾炒七姐果",
+  "description": "九节虾与七姐果、芦笋、鸡枞菌同炒，鲜美爽口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 205,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "九节虾",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "七姐果",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芦笋",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡枞菌",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒片",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理虾",
+      "instruction": "九节虾去除虾头，剥去虾壳，保留虾尾。",
+      "timer_seconds": 0,
+      "tip": "去除虾线更卫生。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备配料",
+      "instruction": "芦笋切段，鸡枞菌洗净，红椒切片。",
+      "timer_seconds": 0,
+      "tip": "芦笋焯水可去涩味。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "热锅下油，先炒虾仁至变色，加入七姐果、芦笋、鸡枞菌、红椒片，加盐、蚝油、味精、鸡粉翻炒均匀。",
+      "timer_seconds": 180,
+      "tip": "虾仁不宜久炒，保持嫩滑。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.1,
+    "carbs_g": 12.8,
+    "fat_g": 0.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

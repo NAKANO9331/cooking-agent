@@ -1,0 +1,175 @@
+{
+  "id": "recipe_784",
+  "title": "糖醋丸子",
+  "description": "外酥里嫩，酸甜适口的经典丸子菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 5452,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "肥肉",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "瘦肉",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜水",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪油",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "玉米淀粉",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "开水",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红糖",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "绵白糖",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鼎丰白醋",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调肉馅",
+      "instruction": "取肥、瘦肉各250克放入绞肉机绞碎，加入葱姜水300克抓拌至与肉馅完全融合成稀糊。",
+      "timer_seconds": 0,
+      "tip": "沿同一方向搅拌上劲。"
+    },
+    {
+      "step_number": 2,
+      "title": "加猪油",
+      "instruction": "加入猪油20克捏匀。",
+      "timer_seconds": 0,
+      "tip": "猪油增加香味和口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "加淀粉",
+      "instruction": "加入玉米淀粉300克继续抓拌至没有颗粒。",
+      "timer_seconds": 0,
+      "tip": "淀粉要分次加入，避免结块。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "加入盐3-5克，最后加入盐拌匀。",
+      "timer_seconds": 0,
+      "tip": "盐量可根据口味调整。"
+    },
+    {
+      "step_number": 5,
+      "title": "加色拉油",
+      "instruction": "在调好的肉馅中加入30克色拉油并抓匀。",
+      "timer_seconds": 0,
+      "tip": "加油可使丸子更酥脆。"
+    },
+    {
+      "step_number": 6,
+      "title": "炸丸子",
+      "instruction": "将肉馅挤成丸子，入锅炸制。",
+      "timer_seconds": 300,
+      "tip": "油温六成热，炸至金黄捞出。"
+    },
+    {
+      "step_number": 7,
+      "title": "调碗芡",
+      "instruction": "大碗内加入开水500克，放入红糖300克、绵白糖250克、姜末50克搅匀，覆保鲜膜上笼旺火蒸至糖融化。",
+      "timer_seconds": 600,
+      "tip": "蒸制使糖充分融化。"
+    },
+    {
+      "step_number": 8,
+      "title": "调糖醋汁",
+      "instruction": "在蒸好的糖水中调入鼎丰白醋300克，加水淀粉调匀。",
+      "timer_seconds": 0,
+      "tip": "白醋最后放，保持酸味。"
+    },
+    {
+      "step_number": 9,
+      "title": "烹汁",
+      "instruction": "锅烧热，下入碗芡120克，淋入少许炸丸子的热油，放入炸好的丸子翻匀。",
+      "timer_seconds": 60,
+      "tip": "热油淋入使汁更亮。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.9,
+    "carbs_g": 206.8,
+    "fat_g": 49.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

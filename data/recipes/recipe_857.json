@@ -1,0 +1,73 @@
+{
+  "id": "recipe_857",
+  "title": "甲鱼块",
+  "description": "甲鱼切块，拉油后煸香，配红椒块",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1041,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "甲鱼",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "宰杀切块",
+      "instruction": "甲鱼宰杀治净，切块，红椒切块",
+      "timer_seconds": 0,
+      "tip": "甲鱼块大小适中"
+    },
+    {
+      "step_number": 2,
+      "title": "拉油",
+      "instruction": "甲鱼块入三成热油中拉油，捞出沥油",
+      "timer_seconds": 60,
+      "tip": "三成热油温约90℃，拉油时间不宜过长"
+    },
+    {
+      "step_number": 3,
+      "title": "煸香",
+      "instruction": "拉过油的甲鱼块入锅煸香，加入红椒块翻炒",
+      "timer_seconds": 180,
+      "tip": "煸炒至甲鱼块表面微黄，红椒断生"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.6,
+    "carbs_g": 1.9,
+    "fat_g": 26.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

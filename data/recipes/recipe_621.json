@@ -1,0 +1,158 @@
+{
+  "id": "recipe_621",
+  "title": "麻辣鳝鱼片",
+  "description": "麻辣鲜香，鳝鱼滑嫩，搭配蒜苔脆爽",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 3180,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "去骨鳝鱼片",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苔段",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生菜籽油",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜瓣",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干花椒粒",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜花椒粒",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "10.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "泡青小米辣段",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "野山椒段",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "泡姜粒",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜露",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "麻辣鲜露",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡汁",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "啤酒",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "藤椒油",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒香调料",
+      "instruction": "锅入生菜籽油80克烧至四成热，下入蒜瓣、干花椒粒、鲜花椒粒、干红辣椒、泡青小米辣段、野山椒段、泡姜粒爆香。",
+      "timer_seconds": 0,
+      "tip": "油温四成热时下料，避免炸糊"
+    },
+    {
+      "step_number": 2,
+      "title": "炒鳝鱼片",
+      "instruction": "放入去骨鳝鱼片，大火翻炒至变色。",
+      "timer_seconds": 0,
+      "tip": "大火快炒保持鳝鱼嫩滑"
+    },
+    {
+      "step_number": 3,
+      "title": "调味烧制",
+      "instruction": "加入鲜露、麻辣鲜露、鸡汁、啤酒，翻炒均匀，烧至入味。",
+      "timer_seconds": 120,
+      "tip": "啤酒去腥增香"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁出锅",
+      "instruction": "加入蒜苔段，淋入藤椒油、花椒油，翻炒均匀，出锅装盘。",
+      "timer_seconds": 0,
+      "tip": "蒜苔断生即可，保持脆感"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 88.6,
+    "carbs_g": 262.1,
+    "fat_g": 58.6
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

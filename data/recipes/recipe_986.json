@@ -1,0 +1,173 @@
+{
+  "id": "recipe_986",
+  "title": "新卤水调制与卤鸡架",
+  "description": "用大骨、鸡架、猪皮熬制新卤水，并卤制鸡架，附每次卤货的调料配比。（商用批量配方，热量为整锅参考）",
+  "cuisine": "卤菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 120,
+  "difficulty": "中等",
+  "calories_kcal": 32747,
+  "appliances_needed": [
+    "卤锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "大骨",
+      "amount": "6.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "鸡架",
+      "amount": "6.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "猪皮",
+      "amount": "2.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "200.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "白酒",
+      "amount": "200.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "40.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "香料包",
+      "amount": "1.0",
+      "unit": "包",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "100.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "沙糖",
+      "amount": "5.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "鸡架",
+      "amount": "10.0",
+      "unit": "斤",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "辣椒",
+      "amount": "6.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "3.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "35.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "7.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "8.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "8.0",
+      "unit": "克",
+      "optional": false
+    },
+    {
+      "name": "六味粉",
+      "amount": "3.0",
+      "unit": "克",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "熬制高汤",
+      "instruction": "将大骨、鸡架、猪皮、生姜、白酒放入40斤水中，大火烧开转小火熬制2小时，制成高汤。",
+      "timer_seconds": 7200,
+      "tip": "熬制过程中撇去浮沫。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒糖色",
+      "instruction": "将5斤沙糖炒成糖色，用卤汤冲入，调成枣红色。",
+      "timer_seconds": 300,
+      "tip": "糖色要炒至枣红色，注意火候。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制新卤水",
+      "instruction": "将香料包、生姜、糖色加入高汤中，煮5分钟，下入白酒150克，煮2分钟后关火，浸泡一晚。",
+      "timer_seconds": 420,
+      "tip": "香料包不用捞出，浸泡更入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "卤制鸡架",
+      "instruction": "将10斤鸡架放入新卤水中，中火加热，加入35克白糖，汤开后转小火，计时30分钟。",
+      "timer_seconds": 1800,
+      "tip": "根据鸡架重量调整糖量，公式：鸡架重量X35克。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "每次卤制1斤生货，按比例添加辣椒、花椒、糖、盐、味精、鸡精、六味粉、麦芽酚。",
+      "timer_seconds": 0,
+      "tip": "第一锅辣椒6克、花椒3克，第二锅减量，第三锅再减。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 195.1,
+    "carbs_g": 265.2,
+    "fat_g": 144.9
+  },
+  "substitutions": [],
+  "tags": [
+    "卤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典2",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

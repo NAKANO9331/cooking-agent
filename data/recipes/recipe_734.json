@@ -1,0 +1,59 @@
+{
+  "id": "recipe_734",
+  "title": "鸡汤粉丝沙虫",
+  "description": "用鸡汤和粉丝搭配沙虫的鲜美汤菜",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 520,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "活沙虫",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡发的粉丝",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "清洗沙虫",
+      "instruction": "先冲掉沙虫表面的粘液，然后用竹签处理干净。",
+      "timer_seconds": 0,
+      "tip": "粘液要冲洗干净，否则有腥味。"
+    },
+    {
+      "step_number": 2,
+      "title": "烫粉丝",
+      "instruction": "鸡汤烧沸，下泡发的粉丝，烫约2分钟。",
+      "timer_seconds": 120,
+      "tip": "粉丝烫软即可，不要久煮。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 18.7,
+    "carbs_g": 46.0,
+    "fat_g": 0.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

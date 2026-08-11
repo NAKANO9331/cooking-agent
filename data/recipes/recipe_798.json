@@ -1,0 +1,92 @@
+{
+  "id": "recipe_798",
+  "title": "琉璃空心丸子",
+  "description": "外脆内空，裹琉璃糖液，甜脆可口",
+  "cuisine": "甜品",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1313,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "精面粉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "开水",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋黄",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白糖",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "精面粉加开水75克，用擀面杖朝同一个方向搅打成厚糊（表面光滑）",
+      "timer_seconds": 0,
+      "tip": "开水烫面使面团更易成型"
+    },
+    {
+      "step_number": 2,
+      "title": "挤丸子初炸",
+      "instruction": "将和好的面团挤成小丸子，入油锅炸至定型（欠一点，不要炸太紧太硬）",
+      "timer_seconds": 120,
+      "tip": "油温五成热，约150℃"
+    },
+    {
+      "step_number": 3,
+      "title": "复炸吐面",
+      "instruction": "将丸子复炸至吐出面团，捞出吐出的面团，丸子成空心",
+      "timer_seconds": 90,
+      "tip": "复炸使内部面团膨胀吐出"
+    },
+    {
+      "step_number": 4,
+      "title": "炸至硬脆",
+      "instruction": "空心丸子复炸至硬脆",
+      "timer_seconds": 60,
+      "tip": "油温升高至六成热，炸至金黄"
+    },
+    {
+      "step_number": 5,
+      "title": "裹糖液",
+      "instruction": "将白糖熬至琉璃状态，裹上糖液后晾凉",
+      "timer_seconds": 120,
+      "tip": "糖液熬至浅黄色，快速裹匀"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.1,
+    "carbs_g": 65.5,
+    "fat_g": 4.1
+  },
+  "substitutions": [],
+  "tags": [
+    "甜品",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

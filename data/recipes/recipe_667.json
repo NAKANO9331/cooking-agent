@@ -1,0 +1,86 @@
+{
+  "id": "recipe_667",
+  "title": "松仁虾胶酿笋尖",
+  "description": "笋尖酿入松仁虾胶，蒸制后拍面包糠，口感鲜嫩酥香",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 370,
+  "appliances_needed": [
+    "蒸箱",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "笋尖",
+      "amount": "8.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "虾胶",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "炸松仁",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "面包糠",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理笋尖",
+      "instruction": "笋尖洗净去壳，挖出笋芯。将笋尖下入沸水中快速飞水，然后放入烧开的清水中浸泡备用",
+      "timer_seconds": 60,
+      "tip": "飞水时间不宜过长，保持笋尖脆嫩"
+    },
+    {
+      "step_number": 2,
+      "title": "调制馅料",
+      "instruction": "炸松仁拍碎，加入虾胶、盐搅拌均匀，酿入笋尖中备用",
+      "timer_seconds": 0,
+      "tip": "虾胶要搅拌上劲，口感更弹"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "将笋尖放入蒸箱中蒸约3分钟，取出后在酿虾胶的一端拍面包糠",
+      "timer_seconds": 180,
+      "tip": "蒸制时间不宜过长，以免虾胶变老"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.7,
+    "carbs_g": 19.9,
+    "fat_g": 6.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,129 @@
+{
+  "id": "recipe_808",
+  "title": "砂锅海肠",
+  "description": "海肠入砂锅，配辣椒丝和调料，淋热油焖制，鲜香浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 922,
+  "appliances_needed": [
+    "砂锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "海肠",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒丝",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒粒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理海肠",
+      "instruction": "海肠杀洗干净，斜刀切成4厘米长的段。",
+      "timer_seconds": 0,
+      "tip": "海肠要彻底清洗干净，去除内脏和杂质。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备辅料",
+      "instruction": "大葱切丝，香菜切段，干辣椒丝备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "入砂锅",
+      "instruction": "将海肠段、大葱丝、香菜段、干辣椒丝、花椒粒放入砂锅，加入生抽、盐、味精、鸡粉、白糖，拌匀。",
+      "timer_seconds": 0,
+      "tip": "所有调料和主辅料在砂锅中混合均匀。"
+    },
+    {
+      "step_number": 4,
+      "title": "淋热油焖制",
+      "instruction": "将葱油烧至冒烟，均匀淋在砂锅中的食材上，立即盖上盖子，焖制5分钟。",
+      "timer_seconds": 300,
+      "tip": "冲热油后一定要盖盖儿焖，利用热气将海肠焖熟，保持鲜嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 57.6,
+    "carbs_g": 22.6,
+    "fat_g": 16.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,118 @@
+{
+  "id": "recipe_709",
+  "title": "酱鸭",
+  "description": "以酱油、香料腌制风干的绍兴麻鸭，酱香浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "困难",
+  "calories_kcal": 1238,
+  "appliances_needed": [
+    "大缸",
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "绍兴麻鸭",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "酱油",
+      "amount": "1500.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "50.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "黄酒",
+      "amount": "15.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "白糖",
+      "amount": "10.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "5.0",
+      "unit": "克",
+      "category": "其他"
+    },
+    {
+      "name": "姜块",
+      "amount": "5.0",
+      "unit": "克",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "宰杀处理",
+      "instruction": "麻鸭空腹宰杀，用80℃左右的热水烫毛，去净内脏，洗净沥干。",
+      "timer_seconds": 0,
+      "tip": "热水温度不宜过高，以免破皮。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "将盐与火硝混合拌匀，先在鸭身表面和腹腔内各塞入5克，将鸭头扭向胸腔，放入缸内腌制。",
+      "timer_seconds": 0,
+      "tip": "火硝为化工原料，需严格控制用量，可用食用硝替代。"
+    },
+    {
+      "step_number": 3,
+      "title": "浸泡酱油",
+      "instruction": "将鸭重新放入缸内，倒入酱油（以浸没原料为宜），盖上竹算子，用大石压住，浸泡腌制。",
+      "timer_seconds": 0,
+      "tip": "浸泡时间约24小时，期间可翻动一次。"
+    },
+    {
+      "step_number": 4,
+      "title": "穿绳挂晾",
+      "instruction": "在鸭的鼻孔内穿入一根细麻绳，两端系紧，挂于通风处晾干表面水分。",
+      "timer_seconds": 0,
+      "tip": "晾干有助于后续酱制入味。"
+    },
+    {
+      "step_number": 5,
+      "title": "调制酱汁",
+      "instruction": "将腌鸭的酱油加清水（比例为1:1），加入黄酒、白糖、葱段、姜块，煮沸后放凉备用。",
+      "timer_seconds": 0,
+      "tip": "酱汁可重复使用，风味更佳。"
+    },
+    {
+      "step_number": 6,
+      "title": "蒸制走菜",
+      "instruction": "走菜时，将酱鸭放入大盘内，淋上酱汁，上蒸锅大火蒸30-40分钟至熟透，取出斩件即可。",
+      "timer_seconds": 2400,
+      "tip": "蒸制时间视鸭的大小调整，以筷子能轻松插入为准。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.7,
+    "carbs_g": 27.1,
+    "fat_g": 3.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

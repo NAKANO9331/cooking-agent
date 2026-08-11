@@ -6,7 +6,7 @@
   "prep_time_minutes": 30,
   "cook_time_minutes": 0,
   "difficulty": "简单",
-  "calories_kcal": 3400,
+  "calories_kcal": 5760,
   "appliances_needed": [
     "木桶",
     "温水盆"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "五花肉（或后臀肉）",
-      "amount": "25000",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,13 +23,13 @@
   "seasonings": [
     {
       "name": "甜面酱",
-      "amount": "2500",
+      "amount": "1250.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "排骨酱",
-      "amount": "1000",
+      "amount": "1000.0",
       "unit": "g",
       "optional": false
     }
@@ -65,9 +65,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 6.9,
-    "carbs_g": 33.9,
-    "fat_g": 0.8
+    "protein_g": 13.6,
+    "carbs_g": 17.8,
+    "fat_g": 17.9
   },
   "substitutions": [],
   "tags": [
@@ -76,8 +76,5 @@
   ],
   "source": "skel_ocr_DM经典川菜100款",
   "verified": false,
-  "_unknown": [
-    "五花肉（或后臀肉）",
-    "排骨酱"
-  ]
+  "_unknown": []
 }

@@ -1,0 +1,107 @@
+{
+  "id": "recipe_958",
+  "title": "樱桃千层酥皮派",
+  "description": "家庭手工制作的樱桃派，酥皮层次分明，樱桃馅酸甜可口。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 818,
+  "appliances_needed": [
+    "烤箱",
+    "擀面杖",
+    "烤盘"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "千层酥皮面团",
+      "amount": "1.0",
+      "unit": "份",
+      "category": "其他"
+    },
+    {
+      "name": "新鲜樱桃",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糖",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "玉米淀粉",
+      "amount": "45.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "全蛋液",
+      "amount": "1.0",
+      "unit": "个",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作樱桃馅",
+      "instruction": "将樱桃洗净去核，加入糖和玉米淀粉，轻轻拌匀。",
+      "timer_seconds": 0,
+      "tip": "樱桃去核后可用厨房纸巾吸干水分，防止馅料过湿。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备派底",
+      "instruction": "将千层酥皮擀成0.3cm厚，切出一个11cm×18cm的长方形。",
+      "timer_seconds": 0,
+      "tip": "擀皮时注意厚薄均匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "组装派底",
+      "instruction": "在长方形面片边缘刷一层全蛋液，将11cm长的长条粘在长方形面片上，再将16cm长的长条也粘上，形成派底。",
+      "timer_seconds": 0,
+      "tip": "长条宽度可根据派底厚度调整，粘合处压实。"
+    },
+    {
+      "step_number": 4,
+      "title": "填入馅料",
+      "instruction": "将樱桃馅填入派底中间。",
+      "timer_seconds": 0,
+      "tip": "馅料不要填太满，以免烘烤时溢出。"
+    },
+    {
+      "step_number": 5,
+      "title": "制作派顶",
+      "instruction": "将剩余千层酥皮擀成0.15cm厚的薄片，切出若干宽约1cm的长条，交叉编织成网格状覆盖在馅料上。",
+      "timer_seconds": 0,
+      "tip": "网格编织可增加美观度。"
+    },
+    {
+      "step_number": 6,
+      "title": "烘烤",
+      "instruction": "将派放入预热好的烤箱，以200℃烘烤约25分钟，至表面金黄。",
+      "timer_seconds": 1500,
+      "tip": "烘烤时间根据自家烤箱调整，注意观察上色情况。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.3,
+    "carbs_g": 28.6,
+    "fat_g": 1.4
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

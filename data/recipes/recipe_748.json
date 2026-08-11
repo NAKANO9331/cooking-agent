@@ -1,0 +1,123 @@
+{
+  "id": "recipe_748",
+  "title": "榄角蒸豆角",
+  "description": "咸香榄角搭配清甜豆角，蒸制后风味融合，口感丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 1039,
+  "appliances_needed": [
+    "炒锅",
+    "蒸箱"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豆角",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪上肉",
+      "amount": "125.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "榄角",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟白芝麻",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "豆角洗净，改刀成长约13厘米的段；猪上肉切成黄豆大小的粒，加适量生粉、姜片、葱段、盐2克拌匀腌制3-5分钟。",
+      "timer_seconds": 300,
+      "tip": "腌制猪肉时加入生粉可使肉质更嫩滑。"
+    },
+    {
+      "step_number": 2,
+      "title": "拉油",
+      "instruction": "豆角下入五成热油中拉油，捞出沥油备用。",
+      "timer_seconds": 0,
+      "tip": "拉油时间不宜过长，保持豆角翠绿。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌料",
+      "instruction": "将拉油后的豆角与腌制好的猪肉粒、榄角、蒜、花生油、盐、白糖、葱花混合拌匀，装入盆中。",
+      "timer_seconds": 0,
+      "tip": "榄角本身有咸味，盐量可适当调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "将拌好的食材整齐摆入盘中，表面浇入盆内剩余调料，入蒸箱蒸5分钟至熟。",
+      "timer_seconds": 300,
+      "tip": "蒸制时间不宜过长，以免豆角过软。"
+    },
+    {
+      "step_number": 5,
+      "title": "出锅",
+      "instruction": "取出蒸好的菜，撒上熟白芝麻即可上桌。",
+      "timer_seconds": 0,
+      "tip": "撒芝麻增加香气和口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.6,
+    "carbs_g": 19.1,
+    "fat_g": 44.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

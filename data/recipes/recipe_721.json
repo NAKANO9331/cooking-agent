@@ -1,0 +1,95 @@
+{
+  "id": "recipe_721",
+  "title": "荔枝木烧排骨",
+  "description": "广东名菜，排骨经腌制后以荔枝木炭烤制，带有淡淡果木清香。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 1520,
+  "appliances_needed": [
+    "挂炉",
+    "烧腊钩",
+    "锡纸"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "猪肋排",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "叉烧酱",
+      "amount": "80.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "叉烧盐",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "预处理排骨",
+      "instruction": "将肋排用冷水浸泡1小时，泡净血水后沥干水分。",
+      "timer_seconds": 3600,
+      "tip": "泡水可去腥并让肉质更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "将叉烧盐炒热后晾凉，均匀涂抹在肋排上，腌制4小时。",
+      "timer_seconds": 14400,
+      "tip": "腌制时间要足，入味更佳。"
+    },
+    {
+      "step_number": 3,
+      "title": "串肉",
+      "instruction": "用烧腊钩钩住肋排，最好用锡纸包住上端，防止烤焦。",
+      "timer_seconds": 0,
+      "tip": "锡纸可保护排骨上端不被烤糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "烤制",
+      "instruction": "将肋排放入预热至230℃的挂炉内，带肉一面朝火，烤制约25分钟。",
+      "timer_seconds": 1500,
+      "tip": "烤制时注意观察，避免烤焦。"
+    },
+    {
+      "step_number": 5,
+      "title": "上酱再烤",
+      "instruction": "取出排骨，均匀刷上叉烧酱，再次放入挂炉烤5分钟。",
+      "timer_seconds": 300,
+      "tip": "刷酱后烤制可增加色泽和风味。"
+    },
+    {
+      "step_number": 6,
+      "title": "走菜",
+      "instruction": "取出烤好的排骨，去掉锡纸，刮掉烧焦部分，斩件装盘即可。",
+      "timer_seconds": 0,
+      "tip": "刮掉焦黑部分，口感更佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.7,
+    "carbs_g": 11.7,
+    "fat_g": 26.5
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

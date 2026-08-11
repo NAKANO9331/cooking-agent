@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 5322,
+  "calories_kcal": 1859,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,37 +15,37 @@
   "ingredients": [
     {
       "name": "猪里脊肉",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "菠萝",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "彩椒",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "大蒜",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "瓣",
       "category": "其他"
     },
     {
       "name": "蛋液",
-      "amount": "70",
+      "amount": "70.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "面粉",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "category": "其他"
     }
@@ -53,7 +53,7 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
@@ -65,55 +65,55 @@
     },
     {
       "name": "料酒",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "淀粉",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "番茄酱",
-      "amount": "45",
+      "amount": "45.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白醋",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "水",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "水淀粉",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "油",
-      "amount": "500",
+      "amount": "100",
       "unit": "ml",
       "optional": false
     }
@@ -184,9 +184,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 20.7,
-    "carbs_g": 31.3,
-    "fat_g": 173.6
+    "protein_g": 24.0,
+    "carbs_g": 34.6,
+    "fat_g": 42.5
   },
   "substitutions": [],
   "tags": [
@@ -195,8 +195,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "菠萝",
-    "蛋液"
-  ]
+  "_unknown": []
 }

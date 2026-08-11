@@ -1,0 +1,90 @@
+{
+  "id": "recipe_877",
+  "title": "香葱芋头蒸肉片",
+  "description": "芋头片与肉片腌制后铺在香葱上蒸制，葱香浓郁，口感软糯。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1088,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "荔浦芋头",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉片",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "荔浦芋头去皮后切成厚约3毫米的片；猪肉片与所有调料抓拌均匀，腌制5分钟；香葱洗净，将葱叶对折备用。",
+      "timer_seconds": 300,
+      "tip": "芋头片切薄更易熟透，腌制时间不宜过长以免过咸。"
+    },
+    {
+      "step_number": 2,
+      "title": "摆盘蒸制",
+      "instruction": "将香葱垫在碗底，上面摆放肉片和芋头片，放入蒸锅，大火蒸约15分钟至芋头软糯。",
+      "timer_seconds": 900,
+      "tip": "蒸制时间根据芋头片厚度调整，可用筷子轻戳检查熟度。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.9,
+    "carbs_g": 35.1,
+    "fat_g": 37.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

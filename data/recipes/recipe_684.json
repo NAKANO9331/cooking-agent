@@ -1,0 +1,109 @@
+{
+  "id": "recipe_684",
+  "title": "卤鸭",
+  "description": "经典卤味，色泽红亮，肉质酥烂，卤汁浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 1508,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鸭子",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酱油",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白糖",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "料酒",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜块",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "鸭子宰杀治净，清水冲洗、沥干水分。姜块用刀面拍松、桂皮成小块备用。",
+      "timer_seconds": 0,
+      "tip": "鸭子洗净后可用厨房纸巾吸干水分，便于入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制卤汁",
+      "instruction": "锅入清水，下入白糖125克、酱油、绍酒、桂皮、葱段、姜块，大火烧开。",
+      "timer_seconds": 0,
+      "tip": "白糖先放一半，后续再放另一半。"
+    },
+    {
+      "step_number": 3,
+      "title": "卤制鸭子",
+      "instruction": "将处理好的鸭子放入烧开的卤汁中，转小火卤制约50分钟，期间翻动几次，使鸭肉均匀上色入味。",
+      "timer_seconds": 3000,
+      "tip": "卤制时间根据鸭子大小调整，用筷子能轻松扎透鸭腿即熟。"
+    },
+    {
+      "step_number": 4,
+      "title": "冷却斩件",
+      "instruction": "待卤鸭自然冷却后，斩成小块装盘，再浇一勺卤汁即可。",
+      "timer_seconds": 0,
+      "tip": "冷却后斩件不易碎，卤汁可过滤后保存，下次复用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.9,
+    "carbs_g": 72.3,
+    "fat_g": 5.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

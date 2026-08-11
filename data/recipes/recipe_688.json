@@ -1,0 +1,96 @@
+{
+  "id": "recipe_688",
+  "title": "菱角芦笋炒莲子",
+  "description": "清新爽脆的时令小炒，菱角、芦笋搭配莲子芡实，口感丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 611,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "菱角肉",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芦笋",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜莲子",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜芡实",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "红椒片",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清汤",
+      "amount": "30.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "预处理食材",
+      "instruction": "鲜莲子去芯；芦笋洗净，切成滚刀块；莲子、芡实、菱角肉和芦笋备用。",
+      "timer_seconds": 0,
+      "tip": "莲子去芯可避免苦味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅入底油烧至六成热，下入所有原料大火翻炒2分钟，倒入少许清汤，加盐、味精调味，炒匀即可。",
+      "timer_seconds": 120,
+      "tip": "大火快炒保持脆嫩口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.9,
+    "carbs_g": 61.9,
+    "fat_g": 0.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

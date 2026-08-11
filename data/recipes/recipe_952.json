@@ -1,0 +1,138 @@
+{
+  "id": "recipe_952",
+  "title": "奶香吐司",
+  "description": "奶香浓郁、组织细腻的经典吐司，适合早餐或下午茶",
+  "cuisine": "西式烘焙",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 1486,
+  "appliances_needed": [
+    "烤箱",
+    "吐司模（450g）",
+    "擀面杖"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "高筋面粉",
+      "amount": "270.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食盐",
+      "amount": "2.5",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "快速干酵母",
+      "amount": "7.5",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "奶粉",
+      "amount": "12.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "145.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "揉面",
+      "instruction": "根据手工面包制作流程，把除黄油外的所有配料揉成面团，再加入黄油揉至扩展阶段",
+      "timer_seconds": 0,
+      "tip": "面团能拉出薄膜即可"
+    },
+    {
+      "step_number": 2,
+      "title": "基础发酵",
+      "instruction": "将面团发酵至2倍大",
+      "timer_seconds": 3600,
+      "tip": "温度28℃，湿度75%"
+    },
+    {
+      "step_number": 3,
+      "title": "分割醒发",
+      "instruction": "排气后分割成2份，滚圆，醒发15分钟",
+      "timer_seconds": 900,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "擀卷",
+      "instruction": "取一个醒发好的面团，用擀面杖擀成长条状面片，从上而下卷起来，一定要卷紧",
+      "timer_seconds": 0,
+      "tip": "卷紧可避免内部空洞"
+    },
+    {
+      "step_number": 5,
+      "title": "入模",
+      "instruction": "将卷好的面团收口朝下放入吐司盒底部，用同样方法处理另一个面团",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "最终发酵",
+      "instruction": "把吐司盒放在温度38℃、湿度85%的条件下进行最终发酵，至模具8分满",
+      "timer_seconds": 3600,
+      "tip": "可用烤箱发酵功能加一碗热水"
+    },
+    {
+      "step_number": 7,
+      "title": "烘烤",
+      "instruction": "放入预热好的烤箱，180℃烘烤约40分钟",
+      "timer_seconds": 2400,
+      "tip": "表面上色后加盖锡纸防止烤焦"
+    },
+    {
+      "step_number": 8,
+      "title": "脱模冷却",
+      "instruction": "趁热脱模，把吐司放在冷却架上，冷却到温度和手温差不多时密封保存",
+      "timer_seconds": 0,
+      "tip": "完全冷却后切片更整齐"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 19.5,
+    "carbs_g": 124.2,
+    "fat_g": 16.8
+  },
+  "substitutions": [],
+  "tags": [
+    "西式烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,119 @@
+{
+  "id": "recipe_963",
+  "title": "樱桃塔",
+  "description": "酸甜樱桃馅搭配酥脆塔皮，经典法式风味。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 35,
+  "difficulty": "中等",
+  "calories_kcal": 1891,
+  "appliances_needed": [
+    "烤箱",
+    "塔盘",
+    "擀面杖",
+    "搅拌碗",
+    "锅"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "新鲜樱桃",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋黄",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "冷水",
+      "amount": "30.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "玉米淀粉",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "柠檬汁",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作樱桃馅",
+      "instruction": "樱桃洗净去核，加入25g糖腌制2小时以上，滤出汁液，加水至100g，加入玉米淀粉、盐、柠檬汁和剩余35g糖，加热至浓稠。",
+      "timer_seconds": 7200,
+      "tip": "腌制时间越长，樱桃风味越浓。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作塔皮",
+      "instruction": "面粉和糖过筛，加入软化黄油搓成粗粒，加入蛋黄、冷水、盐混合液，揉成面团，冷藏4小时以上。",
+      "timer_seconds": 14400,
+      "tip": "冷藏使面团更易擀开。"
+    },
+    {
+      "step_number": 3,
+      "title": "组装塔皮",
+      "instruction": "取出冷藏面团擀成薄片，盖在塔盘上，用擀面杖滚过塔盘去除多余部分。",
+      "timer_seconds": 0,
+      "tip": "塔皮底部用叉子扎孔防鼓起。"
+    },
+    {
+      "step_number": 4,
+      "title": "烘烤",
+      "instruction": "将樱桃馅倒入塔皮，放入预热好的烤箱，180℃烤35分钟。",
+      "timer_seconds": 2100,
+      "tip": "烤至塔皮金黄，馅料凝固。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.5,
+    "carbs_g": 35.4,
+    "fat_g": 16.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

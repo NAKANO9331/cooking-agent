@@ -1,0 +1,142 @@
+{
+  "id": "recipe_782",
+  "title": "爆炒鸡胗肚头",
+  "description": "脆嫩爽口的爆炒双脆，鸡胗与猪肚头搭配，口感丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1270,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "漏勺"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "新鲜鸡胗",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肚头",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "高汤",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜水",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱片",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜米",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "改刀腌制",
+      "instruction": "将鸡胗、猪肚头分别打上十字花刀，深度约2/3，然后加少许盐、料酒腌制。",
+      "timer_seconds": 0,
+      "tip": "花刀深度要均匀，保证受热一致。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水冒制",
+      "instruction": "将腌制好的原料入沸水冒一下，刀口翻花成形之际捞出。",
+      "timer_seconds": 30,
+      "tip": "焯水时间要短，保持脆嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "热油冲炸",
+      "instruction": "起油锅下入约200克油烧烈，倒入冒过的原料至发出“噗”一声响后迅速颠翻两下，起锅倒入漏勺中控油。",
+      "timer_seconds": 30,
+      "tip": "油温要高，快速操作。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制芡汁",
+      "instruction": "用高汤30克、葱姜水10克、黄酒5克、盐3克、葱片3克、姜片3克、蒜米2克、水淀粉10克调制而成。",
+      "timer_seconds": 0,
+      "tip": "芡汁要提前调好，便于快速出锅。"
+    },
+    {
+      "step_number": 5,
+      "title": "翻炒出锅",
+      "instruction": "将控油后的原料回锅，倒入调好的芡汁，快速翻炒均匀，出锅装盘。",
+      "timer_seconds": 30,
+      "tip": "动作要快，保持原料脆嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.2,
+    "carbs_g": 4.9,
+    "fat_g": 56.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

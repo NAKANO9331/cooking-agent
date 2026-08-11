@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 265,
+  "calories_kcal": 278,
   "appliances_needed": [
     "蒸锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "野生黑头鱼",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "条",
       "category": "其他"
     },
     {
       "name": "葱姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱姜丝",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菜段",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,25 +41,25 @@
   "seasonings": [
     {
       "name": "料酒",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒸鱼豉油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "食用油",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "ml",
       "optional": false
     }
@@ -102,9 +102,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.9,
-    "carbs_g": 1.8,
-    "fat_g": 12.5
+    "protein_g": 1.2,
+    "carbs_g": 3.3,
+    "fat_g": 12.6
   },
   "substitutions": [],
   "tags": [
@@ -113,9 +113,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "野生黑头鱼",
-    "葱姜片",
-    "葱姜丝"
-  ]
+  "_unknown": []
 }

@@ -1,0 +1,127 @@
+{
+  "id": "recipe_738",
+  "title": "凉拌黑腐竹羊肚耳",
+  "description": "黑腐竹搭配羊肚耳和彩椒，清爽凉拌或小炒。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 747,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "黑腐竹",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "发好的羊肚耳",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "发好的黑木耳",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红彩椒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄彩椒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花生油",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "素蚝油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备原料",
+      "instruction": "羊肚耳、黑木耳分别洗净；青椒、红黄彩椒分别切片。",
+      "timer_seconds": 0,
+      "tip": "确保所有原料沥干水分。"
+    },
+    {
+      "step_number": 2,
+      "title": "飞水",
+      "instruction": "所有原料一同飞水，捞出沥干。",
+      "timer_seconds": 60,
+      "tip": "飞水时间不宜过长，保持脆嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "热锅下花生油，下入飞过水的原料，加盐、素蚝油、鸡粉、味精、白糖翻炒均匀。",
+      "timer_seconds": 120,
+      "tip": "大火快炒，保持口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.2,
+    "carbs_g": 16.1,
+    "fat_g": 23.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

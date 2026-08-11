@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 20,
   "difficulty": "简单",
-  "calories_kcal": 216,
+  "calories_kcal": 722,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "净鸡",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,55 +23,55 @@
   "seasonings": [
     {
       "name": "大葱段",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "八角",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜片",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花生油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "老抽",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "淀粉",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     }
@@ -135,9 +135,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.5,
-    "carbs_g": 9.4,
-    "fat_g": 7.7
+    "protein_g": 29.5,
+    "carbs_g": 11.7,
+    "fat_g": 21.8
   },
   "substitutions": [],
   "tags": [
@@ -146,9 +146,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "净鸡",
-    "姜片",
-    "鸡精"
-  ]
+  "_unknown": []
 }

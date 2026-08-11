@@ -1,0 +1,97 @@
+{
+  "id": "recipe_814",
+  "title": "黄鸣春",
+  "description": "蛋皮包裹鸡丝等原料的传统菜肴，如今多用威化纸包裹炸制。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 272,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡脯肉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭黄",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黑木耳",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "绿豆芽",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "一品鲜酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备馅料",
+      "instruction": "鸡丝加入适量盐、味精腌制；韭黄切段，黑木耳切丝，绿豆芽洗净备用。",
+      "timer_seconds": 0,
+      "tip": "鸡丝腌制10分钟更入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "包裹成型",
+      "instruction": "将鸡丝、韭黄段、黑木耳丝、绿豆芽放入威化纸中，包成卷儿。",
+      "timer_seconds": 0,
+      "tip": "包裹时收口要压实，防止炸制时散开。"
+    },
+    {
+      "step_number": 3,
+      "title": "炸制",
+      "instruction": "锅中放油烧至五成热，放入包好的卷炸至金黄酥脆，捞出沥油即可。",
+      "timer_seconds": 180,
+      "tip": "油温不宜过高，以免外焦里生。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.2,
+    "carbs_g": 7.8,
+    "fat_g": 4.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

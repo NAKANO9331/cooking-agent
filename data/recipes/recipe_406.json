@@ -6,7 +6,7 @@
   "prep_time_minutes": 25,
   "cook_time_minutes": 25,
   "difficulty": "中等",
-  "calories_kcal": 184,
+  "calories_kcal": 661,
   "appliances_needed": [
     "蒸锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "带皮鱼肉",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     },
@@ -27,13 +27,13 @@
     },
     {
       "name": "葱花",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜片",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,55 +41,55 @@
   "seasonings": [
     {
       "name": "料酒",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒粉",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "红油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "熟猪油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "淀粉",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     }
@@ -125,9 +125,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.2,
-    "carbs_g": 3.6,
-    "fat_g": 5.1
+    "protein_g": 23.1,
+    "carbs_g": 5.6,
+    "fat_g": 10.8
   },
   "substitutions": [],
   "tags": [
@@ -136,11 +136,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "带皮鱼肉",
-    "葱花",
-    "姜片",
-    "味精",
-    "红油"
-  ]
+  "_unknown": []
 }

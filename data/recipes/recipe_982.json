@@ -1,0 +1,125 @@
+{
+  "id": "recipe_982",
+  "title": "花椒盐卤草鸡",
+  "description": "用花椒盐腌制后卤煮的草鸡，皮爽肉滑，咸香入味。（商用批量配方，热量为整锅参考）",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 720,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 262,
+  "appliances_needed": [
+    "不锈钢桶",
+    "锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "草鸡",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "纯净水",
+      "amount": "13.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "精盐",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味粉",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒盐",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作花椒盐",
+      "instruction": "将100克食盐和150克花椒放入锅中，小火炒香，制成花椒盐备用。",
+      "timer_seconds": 300,
+      "tip": "炒花椒盐时要用小火，避免炒糊。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制草鸡",
+      "instruction": "将新鲜草鸡用100克花椒盐均匀涂抹全身，腌制12小时。",
+      "timer_seconds": 43200,
+      "tip": "腌制时间要足够，才能入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "烫皮",
+      "instruction": "将腌制好的草鸡放入沸水中烫皮，然后捞出备用。",
+      "timer_seconds": 60,
+      "tip": "烫皮可以使鸡皮更紧致。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制卤水",
+      "instruction": "准备13斤清水放入不锈钢桶中，加入花椒、葱、姜烧开，然后加入50克盐、25克味粉和3克鸡粉调味。",
+      "timer_seconds": 600,
+      "tip": "调味可以根据个人口味调整。"
+    },
+    {
+      "step_number": 5,
+      "title": "卤煮草鸡",
+      "instruction": "将烫好皮的草鸡放入调好味的卤水中，煮20分钟，然后取出。",
+      "timer_seconds": 1200,
+      "tip": "煮的时间不宜过长，以免鸡肉过老。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.4,
+    "carbs_g": 3.5,
+    "fat_g": 2.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典1",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

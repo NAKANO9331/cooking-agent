@@ -6,7 +6,7 @@
   "prep_time_minutes": 35,
   "cook_time_minutes": 20,
   "difficulty": "中等",
-  "calories_kcal": 442,
+  "calories_kcal": 1200,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,37 +15,37 @@
   "ingredients": [
     {
       "name": "嫩鸡",
-      "amount": "450",
+      "amount": "450.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "干豆角",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青椒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "红椒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "姜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "瓣",
       "category": "其他"
     }
@@ -53,31 +53,31 @@
   "seasonings": [
     {
       "name": "生抽",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "植物油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     }
@@ -120,9 +120,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 2.7,
-    "carbs_g": 10.7,
-    "fat_g": 10.3
+    "protein_g": 31.8,
+    "carbs_g": 12.9,
+    "fat_g": 24.4
   },
   "substitutions": [],
   "tags": [
@@ -131,8 +131,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "嫩鸡",
-    "鸡精"
-  ]
+  "_unknown": []
 }

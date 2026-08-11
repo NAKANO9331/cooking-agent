@@ -1,0 +1,157 @@
+{
+  "id": "recipe_642",
+  "title": "松鼠桂鱼",
+  "description": "经典苏菜，刀工精细，酸甜适口，造型美观",
+  "cuisine": "苏菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "困难",
+  "calories_kcal": 1405,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "桂鱼",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾仁",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟松子",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜豌豆",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "番茄酱",
+      "amount": "70.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蛋黄",
+      "amount": "1.0",
+      "unit": "个",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "宰杀处理",
+      "instruction": "桂鱼宰杀去鳞，除去内脏后冲净血水。",
+      "timer_seconds": 0,
+      "tip": "确保鱼身干净无血污"
+    },
+    {
+      "step_number": 2,
+      "title": "斩下鱼头",
+      "instruction": "从胸鳍下方入刀，斩下鱼头，用刀轻拍几下鱼头，在鱼嘴中放一物撑开。",
+      "timer_seconds": 0,
+      "tip": "拍鱼头便于造型"
+    },
+    {
+      "step_number": 3,
+      "title": "片下鱼肉",
+      "instruction": "从鱼身脊背处入刀，贴脊骨片下两侧鱼肉，片好后断中间的脊骨。",
+      "timer_seconds": 0,
+      "tip": "沿脊骨小心片取，保持鱼肉完整"
+    },
+    {
+      "step_number": 4,
+      "title": "去除胸刺",
+      "instruction": "片去鱼肉上的胸刺。",
+      "timer_seconds": 0,
+      "tip": "去除胸刺使鱼肉更平整"
+    },
+    {
+      "step_number": 5,
+      "title": "打花刀",
+      "instruction": "鱼皮朝下，先顺头尾方向打一字刀，旋转90°后再打斜刀，形成十字花刀。",
+      "timer_seconds": 0,
+      "tip": "刀距均匀，深度适中，不切断鱼皮"
+    },
+    {
+      "step_number": 6,
+      "title": "腌制鱼肉",
+      "instruction": "改好刀的鱼肉加盐、绍酒、蛋黄抓匀，腌制片刻。",
+      "timer_seconds": 300,
+      "tip": "腌制使鱼肉入味并增加粘性"
+    },
+    {
+      "step_number": 7,
+      "title": "捏合边缘",
+      "instruction": "用手将两片鱼肉的边缘捏合在一起。",
+      "timer_seconds": 0,
+      "tip": "捏合后便于炸制时定型"
+    },
+    {
+      "step_number": 8,
+      "title": "炸制",
+      "instruction": "锅入宽油烧至七成热，提起鱼尾将鱼肉下锅炸至金黄酥脆，捞出沥油。",
+      "timer_seconds": 180,
+      "tip": "油温七成热，炸至表面金黄"
+    },
+    {
+      "step_number": 9,
+      "title": "炒制酱汁",
+      "instruction": "锅留底油烧至四成热，下入番茄酱、白糖、白醋、料酒、盐炒匀，加入虾仁、熟松子、鲜豌豆翻炒，浇在炸好的鱼上。",
+      "timer_seconds": 120,
+      "tip": "酱汁浓稠后浇在鱼身上"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 86.3,
+    "carbs_g": 21.5,
+    "fat_g": 30.3
+  },
+  "substitutions": [],
+  "tags": [
+    "苏菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

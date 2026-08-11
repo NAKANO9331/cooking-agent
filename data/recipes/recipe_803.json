@@ -1,0 +1,115 @@
+{
+  "id": "recipe_803",
+  "title": "温拌海螺",
+  "description": "海螺肉片温拌，搭配蒜茸和青红椒粒，酸辣鲜香，清爽开胃。",
+  "cuisine": "鲁菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 350,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "大海螺",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "芥菜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜茸",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "青椒粒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红椒粒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味达美",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老陈醋",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理海螺",
+      "instruction": "大海螺取肉，片成薄片，螺肉片厚薄均匀。",
+      "timer_seconds": 0,
+      "tip": "螺肉片薄易熟，口感更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备配料",
+      "instruction": "芥菜洗净切段，青红椒切粒备用。",
+      "timer_seconds": 0,
+      "tip": "配料切细，便于入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌制",
+      "instruction": "将螺肉片、芥菜段放入盆中，加入蒜茸、青红椒粒、味达美、老陈醋、味精、白糖，冲入七成热花生油，快速拌匀即可装盘。",
+      "timer_seconds": 0,
+      "tip": "热油激发香味，快速拌匀保持口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.3,
+    "carbs_g": 6.2,
+    "fat_g": 8.3
+  },
+  "substitutions": [],
+  "tags": [
+    "鲁菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

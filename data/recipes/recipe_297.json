@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 56,
+  "calories_kcal": 333,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,31 +15,31 @@
   "ingredients": [
     {
       "name": "竹蛏",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "黄瓜丝",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "即食海蜇皮",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜米",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     }
@@ -47,43 +47,43 @@
   "seasonings": [
     {
       "name": "料酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "味极鲜",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "香醋",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "橄榄油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     }
@@ -126,9 +126,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.8,
-    "carbs_g": 4.9,
-    "fat_g": 0.3
+    "protein_g": 15.9,
+    "carbs_g": 12.4,
+    "fat_g": 5.8
   },
   "substitutions": [],
   "tags": [
@@ -137,12 +137,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "竹蛏",
-    "即食海蜇皮",
-    "蒜米",
-    "葱姜片",
-    "味极鲜",
-    "橄榄油"
-  ]
+  "_unknown": []
 }

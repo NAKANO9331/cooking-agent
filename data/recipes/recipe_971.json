@@ -1,0 +1,130 @@
+{
+  "id": "recipe_971",
+  "title": "泡芙",
+  "description": "经典泡芙，外皮酥脆，内馅香滑。",
+  "cuisine": "西点",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 1312,
+  "appliances_needed": [
+    "锅",
+    "烤箱",
+    "烤盘",
+    "木勺",
+    "筷子",
+    "裱花袋"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "160.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "3.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "糖",
+      "amount": "5.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "混合液体",
+      "instruction": "将水、盐、糖、黄油（或色拉油）一起放入锅里。",
+      "timer_seconds": 0,
+      "tip": "使用色拉油时，用量为70g。"
+    },
+    {
+      "step_number": 2,
+      "title": "烫面",
+      "instruction": "用木勺快速搅拌，使面粉和水完全混合在一起。制作的量少可以直接把四根筷子握在一起来搅。",
+      "timer_seconds": 0,
+      "tip": "快速搅拌防止结块。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒干水分",
+      "instruction": "一直搅拌到面粉全部和水融合在一起，不粘锅。",
+      "timer_seconds": 120,
+      "tip": "面糊应呈现不粘锅的状态。"
+    },
+    {
+      "step_number": 4,
+      "title": "冷却面糊",
+      "instruction": "用筷子把面糊搅散，使面糊散热。等面糊冷却。",
+      "timer_seconds": 300,
+      "tip": "冷却至不烫手即可。"
+    },
+    {
+      "step_number": 5,
+      "title": "加入鸡蛋",
+      "instruction": "分次加入鸡蛋，每次都要搅拌均匀。配方里的鸡蛋不一定需要全部加入，根据面糊状态调整。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋要分次加入，避免一次加入过多。"
+    },
+    {
+      "step_number": 6,
+      "title": "检查面糊状态",
+      "instruction": "用筷子挑起面糊，面糊呈倒三角形状，尖角到底部的程度约为4厘米左右，并且不会滑落。",
+      "timer_seconds": 0,
+      "tip": "这是泡芙面糊成功的标志。"
+    },
+    {
+      "step_number": 7,
+      "title": "挤入烤盘",
+      "instruction": "将面糊装入裱花袋，在烤盘上挤出圆形或长条形。也可以用菊花形的裱花嘴把面糊挤在烤盘上。",
+      "timer_seconds": 0,
+      "tip": "注意间距，防止烘烤时粘连。"
+    },
+    {
+      "step_number": 8,
+      "title": "烘烤",
+      "instruction": "将烤盘放入预热好的烤箱，以200℃烘烤约20-25分钟，直到泡芙膨胀并呈金黄色。",
+      "timer_seconds": 1500,
+      "tip": "烘烤过程中不要打开烤箱门，以免泡芙塌陷。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.9,
+    "carbs_g": 20.7,
+    "fat_g": 23.3
+  },
+  "substitutions": [],
+  "tags": [
+    "西点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

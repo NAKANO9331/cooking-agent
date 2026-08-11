@@ -1,0 +1,122 @@
+{
+  "id": "recipe_772",
+  "title": "豉油皇炒牛河",
+  "description": "经典粤式炒河粉，牛肉嫩滑，河粉干香入味。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 515,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜河粉",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛里脊",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "绿豆芽",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱丝",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜丝",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱丝",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制牛肉",
+      "instruction": "将牛里脊切成2毫米厚的片，放入碗中，调入生抽5克、水淀粉抓匀腌制。",
+      "timer_seconds": 600,
+      "tip": "腌制时间充足可使牛肉更嫩滑。"
+    },
+    {
+      "step_number": 2,
+      "title": "滑炒牛肉",
+      "instruction": "锅洗净后擦干水，烧红后滑锅，倒入适量油，下牛肉片快速滑炒至变色，盛出备用。",
+      "timer_seconds": 60,
+      "tip": "滑锅防粘，牛肉变色即可盛出，避免过老。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒河粉",
+      "instruction": "锅中留底油，下洋葱丝、姜丝爆香，放入河粉，用筷子抖散，大火翻炒，调入剩余生抽、老抽、白糖炒匀上色。",
+      "timer_seconds": 120,
+      "tip": "炒河粉时油要比平时炒菜多放，防止粘连。"
+    },
+    {
+      "step_number": 4,
+      "title": "合炒出锅",
+      "instruction": "加入绿豆芽、葱丝和炒好的牛肉，快速翻炒均匀，使所有食材裹上酱汁即可出锅。",
+      "timer_seconds": 60,
+      "tip": "最后大火快炒，保持豆芽爽脆。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.7,
+    "carbs_g": 47.9,
+    "fat_g": 0.7
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 534,
+  "calories_kcal": 555,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "土豆",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "干辣椒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱花",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,25 +41,25 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花生油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "辣椒面",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -102,9 +102,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 3.9,
-    "carbs_g": 28.7,
-    "fat_g": 15.9
+    "protein_g": 4.4,
+    "carbs_g": 30.6,
+    "fat_g": 16.2
   },
   "substitutions": [],
   "tags": [
@@ -113,9 +113,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱花",
-    "鸡精",
-    "辣椒面"
-  ]
+  "_unknown": []
 }

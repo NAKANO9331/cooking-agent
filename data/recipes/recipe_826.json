@@ -1,0 +1,98 @@
+{
+  "id": "recipe_826",
+  "title": "武冈香干",
+  "description": "豆香味浓，口感醇厚的家常炒香干",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 464,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "武冈香干",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "武冈香干切成薄片，青椒洗净去蒂去籽，切成圈备用。",
+      "timer_seconds": 0,
+      "tip": "香干切薄片更易入味"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒香干",
+      "instruction": "锅中倒入食用油，油热后下入香干片，中火煸炒至表面微黄。",
+      "timer_seconds": 120,
+      "tip": "煸炒出豆香味"
+    },
+    {
+      "step_number": 3,
+      "title": "加入青椒",
+      "instruction": "下入青椒圈，翻炒出椒香。",
+      "timer_seconds": 60,
+      "tip": "大火快炒保持青椒脆嫩"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "加入盐、生抽、蚝油，翻炒均匀即可出锅。",
+      "timer_seconds": 30,
+      "tip": "调味料快速炒匀"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.4,
+    "carbs_g": 16.6,
+    "fat_g": 11.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

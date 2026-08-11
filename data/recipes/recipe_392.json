@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 4759,
+  "calories_kcal": 1463,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "鲜鱼",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青豆",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "水发木耳",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,55 +35,55 @@
   "seasonings": [
     {
       "name": "鸡蛋清",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "葱丝",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜丝",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "水淀粉",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鲜汤",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "色拉油",
-      "amount": "500",
+      "amount": "100",
       "unit": "ml",
       "optional": false
     }
@@ -126,9 +126,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 7.0,
-    "carbs_g": 11.9,
-    "fat_g": 255.8
+    "protein_g": 33.0,
+    "carbs_g": 10.2,
+    "fat_g": 61.0
   },
   "substitutions": [],
   "tags": [
@@ -137,10 +137,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鲜鱼",
-    "葱丝",
-    "姜丝",
-    "鲜汤"
-  ]
+  "_unknown": []
 }

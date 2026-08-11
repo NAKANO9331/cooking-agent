@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 4525,
+  "calories_kcal": 2748,
   "appliances_needed": [
     "炒锅",
     "汤锅",
@@ -16,13 +16,13 @@
   "ingredients": [
     {
       "name": "海鳗",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡骨",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     },
@@ -34,31 +34,31 @@
     },
     {
       "name": "鲜冬菇",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "朵",
       "category": "其他"
     },
     {
       "name": "胡萝卜",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "独活",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "西芹",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "三叶芹",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -66,43 +66,43 @@
   "seasonings": [
     {
       "name": "植物油",
-      "amount": "500",
+      "amount": "100",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "鸡汤",
-      "amount": "800",
+      "amount": "800.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "白酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "黑胡椒粉",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     }
@@ -145,9 +145,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.7,
-    "carbs_g": 3.0,
-    "fat_g": 249.8
+    "protein_g": 78.3,
+    "carbs_g": 31.6,
+    "fat_g": 98.2
   },
   "substitutions": [],
   "tags": [
@@ -156,15 +156,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "海鳗",
-    "鸡骨",
-    "鲜冬菇",
-    "独活",
-    "西芹",
-    "三叶芹",
-    "鸡汤",
-    "白酒",
-    "黑胡椒粉"
-  ]
+  "_unknown": []
 }

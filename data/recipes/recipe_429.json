@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "鲜虾",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "块",
       "category": "其他"
     },
     {
       "name": "香葱",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "根",
       "category": "其他"
     }
@@ -35,7 +35,7 @@
   "seasonings": [
     {
       "name": "料酒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "小匙",
       "optional": false
     }

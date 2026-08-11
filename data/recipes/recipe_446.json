@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 5981,
+  "calories_kcal": 2246,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "鱿鱼",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "条",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "黄金面包糠",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     }
@@ -47,13 +47,13 @@
     },
     {
       "name": "面粉",
-      "amount": "120",
+      "amount": "120.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "油",
-      "amount": "600",
+      "amount": "100",
       "unit": "毫升",
       "optional": false
     }
@@ -103,9 +103,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 13.5,
-    "carbs_g": 45.9,
-    "fat_g": 305.0
+    "protein_g": 22.5,
+    "carbs_g": 120.8,
+    "fat_g": 60.2
   },
   "substitutions": [],
   "tags": [
@@ -114,7 +114,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "黄金面包糠"
-  ]
+  "_unknown": []
 }

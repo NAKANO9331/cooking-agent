@@ -1,0 +1,134 @@
+{
+  "id": "recipe_886",
+  "title": "担担面（彭大师版）",
+  "description": "经典川味担担面，细韭叶面配香脆臊子，麻辣酸香。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 183,
+  "appliances_needed": [
+    "炒锅",
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "细韭叶面（鲜水面）",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青笋叶",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜汤",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "精牛肉臊子",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐酥花生碎",
+      "amount": "6.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱碎",
+      "amount": "4.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白芝麻",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "窝油（复制酱油）",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芽菜末",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "猪油",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芝麻酱",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调底料",
+      "instruction": "将窝油、芽菜末各6克，猪油、红油各4克，芝麻酱3克，保宁醋2克放入碗中，加鲜汤20克调匀。",
+      "timer_seconds": 0,
+      "tip": "底料需充分搅拌，使调料融合。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮面条",
+      "instruction": "锅入清水烧开，下入青笋叶10克煮上两三秒，捞起放入调好底料的碗中，再下入韭叶面50克煮熟，捞入碗中。",
+      "timer_seconds": 120,
+      "tip": "面条煮至无硬心即可，不宜过软。"
+    },
+    {
+      "step_number": 3,
+      "title": "浇头",
+      "instruction": "在面上放上精牛肉臊子10克、盐酥花生碎6克、香葱碎4克、白芝麻3克即可。",
+      "timer_seconds": 0,
+      "tip": "盐酥花生碎更脆更浓香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.6,
+    "carbs_g": 7.4,
+    "fat_g": 14.5
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

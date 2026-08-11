@@ -1,0 +1,135 @@
+{
+  "id": "recipe_941",
+  "title": "浓香巧克力重乳酪蛋糕",
+  "description": "经典重乳酪蛋糕，搭配消化饼干底和浓香巧克力表层，口感醇厚。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 2714,
+  "appliances_needed": [
+    "烤箱",
+    "电动打蛋器",
+    "擀面杖",
+    "保鲜袋",
+    "6寸蛋糕模",
+    "锅"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "消化饼干",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油（蛋糕底用）",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "奶油奶酪",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "黑巧克力",
+      "amount": "70.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "动物性淡奶油",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄油（表层用）",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作蛋糕底",
+      "instruction": "将消化饼干放入保鲜袋，扎紧袋口，用擀面杖压成碎末。将50g黄油隔水加热熔化成液态，倒入饼干碎末中，用手抓匀。",
+      "timer_seconds": 0,
+      "tip": "饼干碎越细，蛋糕底越紧实。"
+    },
+    {
+      "step_number": 2,
+      "title": "铺底",
+      "instruction": "将抓匀的饼干混合物倒入6寸蛋糕模，均匀铺在底部，用勺子压实，放入冰箱冷藏备用。",
+      "timer_seconds": 0,
+      "tip": "压实后冷藏，蛋糕底更稳固。"
+    },
+    {
+      "step_number": 3,
+      "title": "制作奶酪糊",
+      "instruction": "将奶油奶酪放入大碗，隔热水软化，用电动打蛋器搅打至顺滑。加入细砂糖，继续搅打均匀。",
+      "timer_seconds": 0,
+      "tip": "隔热水软化奶酪，更容易搅打细腻。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入鸡蛋",
+      "instruction": "将2个鸡蛋依次打入奶酪糊中，每加入一个都要用电动打蛋器充分搅打均匀，直到奶酪糊呈细腻浓稠状。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋要逐个加入，避免一次加入导致油水分离。"
+    },
+    {
+      "step_number": 5,
+      "title": "水浴烘烤",
+      "instruction": "将奶酪糊倒入铺好饼干底的蛋糕模中，轻轻震出气泡。将蛋糕模放入烤盘，在烤盘内注入热水（水浴法）。放入预热至160℃的烤箱中层，上下火烤约1小时。",
+      "timer_seconds": 3600,
+      "tip": "水浴法能让蛋糕口感更湿润，避免表面开裂。"
+    },
+    {
+      "step_number": 6,
+      "title": "制作巧克力表层",
+      "instruction": "将70g黑巧克力、60g动物性淡奶油和10g黄油隔水加热，搅拌至完全融化，成为顺滑的巧克力液。",
+      "timer_seconds": 0,
+      "tip": "巧克力液温度不宜过高，以免油水分离。"
+    },
+    {
+      "step_number": 7,
+      "title": "淋面与冷藏",
+      "instruction": "蛋糕烤好后取出，稍晾凉，将巧克力液均匀淋在蛋糕表面。放入冰箱冷藏4小时以上或过夜，脱模后即可食用。",
+      "timer_seconds": 14400,
+      "tip": "冷藏后风味更佳，切块时刀用热水烫一下更整齐。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 11.4,
+    "carbs_g": 22.1,
+    "fat_g": 22.6
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,88 @@
+{
+  "id": "recipe_991",
+  "title": "香肠",
+  "description": "以猪精肉、肥肉和鸡肉混合灌制的传统香肠",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 90,
+  "difficulty": "中等",
+  "calories_kcal": 7680,
+  "appliances_needed": [
+    "绞肉机",
+    "灌肠机",
+    "烟熏炉",
+    "燃气灶"
+  ],
+  "servings": 20,
+  "ingredients": [
+    {
+      "name": "猪精肉",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肥肉",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡肉",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "绞肉",
+      "instruction": "将肥肉用0.6麓子绞碎，猪精肉用1.2麓子绞碎。",
+      "timer_seconds": 0,
+      "tip": "不同粗细的绞肉可以增加口感层次。"
+    },
+    {
+      "step_number": 2,
+      "title": "混合辅料",
+      "instruction": "将绞碎的肉与辅料混合，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "确保辅料与肉充分混合。"
+    },
+    {
+      "step_number": 3,
+      "title": "脱水",
+      "instruction": "将混合好的肉馅脱水大约1个小时。",
+      "timer_seconds": 3600,
+      "tip": "脱水有助于香肠口感更紧实。"
+    },
+    {
+      "step_number": 4,
+      "title": "灌肠",
+      "instruction": "将脱水后的肉馅灌入肠衣中，注意灌紧实。",
+      "timer_seconds": 0,
+      "tip": "灌肠时避免空气进入。"
+    },
+    {
+      "step_number": 5,
+      "title": "烟熏",
+      "instruction": "将灌好的香肠放入烟熏炉中，炉温调至65至70度，烟熏至炉盖的6个出烟孔全都冒大烟为止。",
+      "timer_seconds": 5400,
+      "tip": "烟熏时间根据香肠大小和炉温调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.4,
+    "carbs_g": 0.9,
+    "fat_g": 32.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典2",
+  "verified": false,
+  "_unknown": []
+}

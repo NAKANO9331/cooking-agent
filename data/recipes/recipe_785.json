@@ -1,0 +1,142 @@
+{
+  "id": "recipe_785",
+  "title": "炒里脊丝",
+  "description": "济南特色炒里脊丝，滑嫩鲜香，搭配冬笋丝，清爽适口。",
+  "cuisine": "鲁菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 637,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "里脊丝",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬笋丝",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜油",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱末",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清汤",
+      "amount": "250.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蛋清",
+      "amount": "3.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "养里脊丝",
+      "instruction": "将里脊丝加入盐5克、蛋清3个，抓匀腌制上浆，静置养制。",
+      "timer_seconds": 0,
+      "tip": "上浆后让肉丝充分吸收蛋清，口感更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "滑散里脊丝",
+      "instruction": "锅中油烧至三成热，下入养好的里脊丝，离火滑散至变色，捞出控油。",
+      "timer_seconds": 0,
+      "tip": "油温不宜过高，避免肉丝变老。"
+    },
+    {
+      "step_number": 3,
+      "title": "焯冬笋丝",
+      "instruction": "冬笋丝80克入沸水焯透，捞出控水。",
+      "timer_seconds": 30,
+      "tip": "焯水去除冬笋涩味。"
+    },
+    {
+      "step_number": 4,
+      "title": "爆香调料",
+      "instruction": "锅下葱姜油30克烧热，下蒜末、葱末共10克煸炒出香。",
+      "timer_seconds": 30,
+      "tip": "小火煸炒，防止焦糊。"
+    },
+    {
+      "step_number": 5,
+      "title": "烹制调味",
+      "instruction": "烹入料酒8克，添清汤250克，下里脊丝、冬笋丝，调盐4克、味精3克、鸡精2克，烧开。",
+      "timer_seconds": 120,
+      "tip": "汤汁烧开让味道融合。"
+    },
+    {
+      "step_number": 6,
+      "title": "出锅装盘",
+      "instruction": "起锅装盘，上桌时配适量发好的鱼翅（可选）。",
+      "timer_seconds": 0,
+      "tip": "鱼翅增加档次，也可省略。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 42.9,
+    "carbs_g": 10.3,
+    "fat_g": 11.5
+  },
+  "substitutions": [],
+  "tags": [
+    "鲁菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

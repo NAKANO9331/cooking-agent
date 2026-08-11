@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 60,
   "difficulty": "中等",
-  "calories_kcal": 391,
+  "calories_kcal": 690,
   "appliances_needed": [
     "汤锅",
     "燃气灶"
@@ -15,55 +15,55 @@
   "ingredients": [
     {
       "name": "猪前蹄",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "只",
       "category": "其他"
     },
     {
       "name": "丝瓜",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "豆腐",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菇",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "红枣",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "黄芪",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "枸杞子",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "当归",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -71,7 +71,7 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -114,9 +114,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 6.6,
-    "carbs_g": 13.1,
-    "fat_g": 2.6
+    "protein_g": 12.4,
+    "carbs_g": 15.1,
+    "fat_g": 7.1
   },
   "substitutions": [],
   "tags": [
@@ -125,9 +125,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "猪前蹄",
-    "黄芪",
-    "当归"
-  ]
+  "_unknown": []
 }

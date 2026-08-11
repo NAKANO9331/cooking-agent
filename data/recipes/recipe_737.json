@@ -1,0 +1,166 @@
+{
+  "id": "recipe_737",
+  "title": "黑蒜酱炒钱肉粒",
+  "description": "钱肉粒外焦里嫩，搭配板栗、杏鲍菇等，黑蒜酱风味独特，咸鲜回甜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 760,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "烤箱"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "钱肉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "板栗",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "杏鲍菇",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芦笋",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白果",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黑蒜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "黑蒜酱",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红黄彩椒粒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜片",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作黑蒜酱",
+      "instruction": "黑蒜500克入面火炉烤15-20分钟，取出后压成泥状备用。",
+      "timer_seconds": 1200,
+      "tip": "烤制时间根据黑蒜湿度调整，烤至软糯即可。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理食材",
+      "instruction": "钱肉改刀成厘米见方的小块，杏鲍菇切成厘米见方的小块，芦笋洗净切段。",
+      "timer_seconds": 0,
+      "tip": "食材切块大小均匀，便于成熟一致。"
+    },
+    {
+      "step_number": 3,
+      "title": "煎钱肉粒",
+      "instruction": "钱肉粒腌制入味后，下锅煎至表面金黄，盛出备用。",
+      "timer_seconds": 180,
+      "tip": "煎制时火候不宜过大，避免外焦里生。"
+    },
+    {
+      "step_number": 4,
+      "title": "爆香辅料",
+      "instruction": "锅中爆香蒜片、葱段、姜片，下入白果、板栗、芦笋段等辅料翻炒。",
+      "timer_seconds": 120,
+      "tip": "辅料炒至断生即可，保持脆嫩口感。"
+    },
+    {
+      "step_number": 5,
+      "title": "合炒调味",
+      "instruction": "下入钱肉粒、杏鲍菇，加黑蒜酱、蚝油、生抽、盐、味精、白糖，快速翻炒均匀，出锅前撒红黄彩椒粒。",
+      "timer_seconds": 120,
+      "tip": "黑蒜酱风味浓郁，翻炒要快，使酱料均匀裹附食材。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.9,
+    "carbs_g": 39.1,
+    "fat_g": 19.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

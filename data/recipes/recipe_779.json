@@ -1,0 +1,100 @@
+{
+  "id": "recipe_779",
+  "title": "糖醋杏鲍菇卷",
+  "description": "杏鲍菇卷成大肠状，炸后烧糖醋汁，酸甜可口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 437,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "微波炉"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "杏鲍菇",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白糖",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "番茄酱",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理杏鲍菇",
+      "instruction": "取整只杏鲍菇，切掉两头，修成圆柱形，横放片成片。",
+      "timer_seconds": 0,
+      "tip": "片要薄厚均匀，方便卷制。"
+    },
+    {
+      "step_number": 2,
+      "title": "卷制成型",
+      "instruction": "将杏鲍菇片卷成大肠状，用牙签别住备用。取14个卷。",
+      "timer_seconds": 0,
+      "tip": "卷紧实，防止炸时散开。"
+    },
+    {
+      "step_number": 3,
+      "title": "炸制",
+      "instruction": "将杏鲍菇卷入七成热油中炸至金黄色，捞出沥油。",
+      "timer_seconds": 120,
+      "tip": "油温控制在180℃左右，炸至表面金黄酥脆。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒糖色",
+      "instruction": "锅中入白糖60克炒成糖色，加清水约600克，调入番茄酱20克、白醋15克。",
+      "timer_seconds": 60,
+      "tip": "炒糖色用小火，避免焦苦。"
+    },
+    {
+      "step_number": 5,
+      "title": "烧制",
+      "instruction": "放入炸好的杏鲍菇卷，中火烧3-4分钟至汤汁浓稠，裹匀即可。",
+      "timer_seconds": 240,
+      "tip": "烧制时翻动，使每个卷均匀裹上糖醋汁。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.6,
+    "carbs_g": 53.1,
+    "fat_g": 0.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,98 @@
+{
+  "id": "recipe_717",
+  "title": "油酥饼",
+  "description": "外酥里嫩的油酥饼，层次分明，制作讲究。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 6802,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "中筋面粉",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "中筋面粉（油酥用）",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟猪油",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作水油面",
+      "instruction": "将中筋面粉500克加清水250克混合均匀，再加入色拉油100克揉成光滑面团。",
+      "timer_seconds": 0,
+      "tip": "揉面时注意水量，根据面粉吸水性适当调整。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作油酥面",
+      "instruction": "将中筋面粉500克与熟猪油250克混合，揉成油酥面团。",
+      "timer_seconds": 0,
+      "tip": "油酥面要揉匀，避免颗粒。"
+    },
+    {
+      "step_number": 3,
+      "title": "分割剂子",
+      "instruction": "将水油面和油酥面分别分割成每个重约25克的剂子，搁置备用。",
+      "timer_seconds": 0,
+      "tip": "剂子大小要均匀，便于后续操作。"
+    },
+    {
+      "step_number": 4,
+      "title": "包酥",
+      "instruction": "取水油面剂子1个按扁，包入油酥面剂子1个，包拢后再次按扁。",
+      "timer_seconds": 0,
+      "tip": "包酥时收口要捏紧，防止漏酥。"
+    },
+    {
+      "step_number": 5,
+      "title": "炸制",
+      "instruction": "锅入宽油，烧至150℃后离火，放入饼坯，以5-6个为宜，再次将锅置于中火上，旋转，防止原料粘连或沉底，炸至金黄酥脆。",
+      "timer_seconds": 300,
+      "tip": "油温控制在150℃左右，炸制时不断旋转锅，使受热均匀。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.0,
+    "carbs_g": 184.0,
+    "fat_g": 91.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,153 @@
+{
+  "id": "recipe_604",
+  "title": "红烧牛腩笋块",
+  "description": "牛腩软烂，笋块鲜美，汤汁浓郁的红烧菜肴。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 50,
+  "difficulty": "中等",
+  "calories_kcal": 3211,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "牛腩肉",
+      "amount": "800.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "笋块",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱段",
+      "amount": "125.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜块",
+      "amount": "125.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "郫县豆瓣碎",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "1000.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "牛腩肉改刀成大块，洗净后放入。笋块备用。",
+      "timer_seconds": 0,
+      "tip": "牛腩块不要切太小，以免烹饪后缩水。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香底料",
+      "instruction": "锅入底油烧至四成热，下入姜末、蒜末各10克爆香，放入郫县豆瓣碎15克小火炒出红油。",
+      "timer_seconds": 0,
+      "tip": "小火炒豆瓣酱，避免炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "熬制鲜汤",
+      "instruction": "倒入鲜汤2000克熬2分钟，待出味后打去渣滓。",
+      "timer_seconds": 120,
+      "tip": "打去渣滓可使汤汁更清爽。"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮牛肉",
+      "instruction": "放入牛肉，加花椒5克、干红辣椒8克、料酒15克，大火烧开转小火烧45分钟。",
+      "timer_seconds": 2700,
+      "tip": "小火慢炖，使牛肉软烂入味。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味收汁",
+      "instruction": "调入盐8克、味精5克、胡椒粉4克，放入笋块继续烧10分钟。",
+      "timer_seconds": 600,
+      "tip": "笋块最后放入，保持脆嫩口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 42.8,
+    "carbs_g": 16.6,
+    "fat_g": 63.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,158 @@
+{
+  "id": "recipe_967",
+  "title": "猪肉千层酥卷",
+  "description": "千层酥皮包裹猪肉馅，卷制烘烤，咸香酥脆。",
+  "cuisine": "西点",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 1129,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘",
+    "毛刷",
+    "炒锅"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "千层酥皮面团",
+      "amount": "0.5",
+      "unit": "份",
+      "category": "其他"
+    },
+    {
+      "name": "猪瘦肉馅",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白洋葱",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "2.0",
+      "unit": "瓣",
+      "category": "其他"
+    },
+    {
+      "name": "普通面粉",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "黑胡椒粉",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒粉",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备馅料",
+      "instruction": "洋葱切成碎末，大蒜捣成蓉。把黄油熔化，倒入肉馅、洋葱末、蒜蓉、面粉、料酒、黑胡椒粉、盐、辣椒粉，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "搅拌至肉馅上劲。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备酥皮",
+      "instruction": "按照千层酥皮的制作方法做好千层酥皮（分量减半），擀成0.3cm厚的薄片，切成2块同样大小的长方形。",
+      "timer_seconds": 0,
+      "tip": "酥皮需冷藏保持硬度。"
+    },
+    {
+      "step_number": 3,
+      "title": "叠擀酥皮",
+      "instruction": "将叠好的长方形面片再次擀薄，要擀得比叠起来之前还薄。",
+      "timer_seconds": 0,
+      "tip": "擀薄后层次更丰富。"
+    },
+    {
+      "step_number": 4,
+      "title": "切形",
+      "instruction": "将擀好的面片切成两个25cm×35cm的长方形（或切成你喜欢的尺寸）。",
+      "timer_seconds": 0,
+      "tip": "尺寸可调整，但需保证能卷起馅料。"
+    },
+    {
+      "step_number": 5,
+      "title": "铺馅",
+      "instruction": "取一个长方形面片，在表面铺上第1步做好的猪肉馅。",
+      "timer_seconds": 0,
+      "tip": "馅料铺均匀，边缘留白。"
+    },
+    {
+      "step_number": 6,
+      "title": "卷制",
+      "instruction": "沿着较长的一条边卷起来。",
+      "timer_seconds": 0,
+      "tip": "卷紧实，避免烘烤时散开。"
+    },
+    {
+      "step_number": 7,
+      "title": "封口",
+      "instruction": "卷到末尾时，用毛刷沾水在末尾的面片上刷一些水，然后压紧封口。",
+      "timer_seconds": 0,
+      "tip": "水帮助面片粘合。"
+    },
+    {
+      "step_number": 8,
+      "title": "刷蛋液烘烤",
+      "instruction": "用同样的方法做好另一个肉卷，并在两个肉卷表面刷一层全蛋液，放入预热好的烤箱，以180℃烘烤约25分钟至表面金黄。",
+      "timer_seconds": 1500,
+      "tip": "烘烤时间根据烤箱调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 15.3,
+    "carbs_g": 4.9,
+    "fat_g": 21.8
+  },
+  "substitutions": [],
+  "tags": [
+    "西点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

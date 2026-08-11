@@ -1,0 +1,118 @@
+{
+  "id": "recipe_915",
+  "title": "蛋白椰丝球",
+  "description": "用蛋白制作的椰丝球，比黄金椰丝球更简单，基本不会失败。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 677,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘"
+  ],
+  "servings": 30,
+  "ingredients": [
+    {
+      "name": "椰丝",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "椰丝（沾表面）",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "奶粉",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋白",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "混合干性材料",
+      "instruction": "椰丝、奶粉、低筋面粉、细砂糖混合均匀。",
+      "timer_seconds": 0,
+      "tip": "混合均匀避免结块。"
+    },
+    {
+      "step_number": 2,
+      "title": "打发蛋白",
+      "instruction": "蛋白用筷子打散，不需要用打蛋器，否则会产生过多泡沫。",
+      "timer_seconds": 0,
+      "tip": "只需打散至均匀即可。"
+    },
+    {
+      "step_number": 3,
+      "title": "混合材料",
+      "instruction": "把蛋白倒入第1步的混合物里。",
+      "timer_seconds": 0,
+      "tip": "倒入后立即搅拌。"
+    },
+    {
+      "step_number": 4,
+      "title": "揉成面团",
+      "instruction": "用手搅拌均匀，成为一个均匀的面团。",
+      "timer_seconds": 0,
+      "tip": "若太干可少量加水，太湿可加椰丝。"
+    },
+    {
+      "step_number": 5,
+      "title": "搓球",
+      "instruction": "取一小块面团，搓成直径约2.5cm的小球。",
+      "timer_seconds": 0,
+      "tip": "大小均匀，约30个。"
+    },
+    {
+      "step_number": 6,
+      "title": "裹椰丝",
+      "instruction": "把小球在椰丝里滚一下，让小球表面均匀沾上椰丝。",
+      "timer_seconds": 0,
+      "tip": "轻轻滚动，使表面均匀。"
+    },
+    {
+      "step_number": 7,
+      "title": "烘烤",
+      "instruction": "用这个方法把面团全部搓成小球（约30个），放入预热好的烤箱烘烤。",
+      "timer_seconds": 900,
+      "tip": "烤箱温度约180℃，烤至表面微黄。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 3.6,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

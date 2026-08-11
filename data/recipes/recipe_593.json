@@ -1,0 +1,159 @@
+{
+  "id": "recipe_593",
+  "title": "水煮肉片",
+  "description": "肉片滑嫩，麻辣鲜香，汤汁红亮。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1724,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "去皮猪后腿肉",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "油麦菜",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "郫县豆瓣",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "猪油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒面",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切肉片并兑料汁",
+      "instruction": "将后腿肉改刀成长5厘米、宽2.5厘米、厚0.3厘米的薄片；取一小碗，将酱油10克、白糖2克、胡椒面2克、姜末8克、味精4克、水淀粉5克、鲜汤20克兑成料汁。",
+      "timer_seconds": 0,
+      "tip": "肉片要切得薄而均匀，料汁提前兑好。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒辅料",
+      "instruction": "锅入猪油10克烧至六成热，下入芹菜段60克、油麦菜段100克煸炒至断生，盛出垫在碗底。",
+      "timer_seconds": 120,
+      "tip": "蔬菜不要炒太久，保持脆嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制汤汁",
+      "instruction": "另起锅滑透，加猪油10克烧至六成热，下入郫县豆瓣碎30克炒出红油，烹入料汁小火煮开。",
+      "timer_seconds": 120,
+      "tip": "小火煮出豆瓣的香味和红油。"
+    },
+    {
+      "step_number": 4,
+      "title": "汆烫肉片",
+      "instruction": "将肉片逐片下入汤汁中，煮至变色熟透，连汤带肉倒在蔬菜上。",
+      "timer_seconds": 180,
+      "tip": "肉片下锅后轻轻拨动，防止粘连。"
+    },
+    {
+      "step_number": 5,
+      "title": "泼油激香",
+      "instruction": "锅入底油烧至六成热，下入干辣椒段30克、花椒粒5克爆香，起锅淋在肉片上，撒香葱碎5克即可。",
+      "timer_seconds": 30,
+      "tip": "油温要高，才能激发出辣椒和花椒的香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 51.4,
+    "carbs_g": 20.4,
+    "fat_g": 65.6
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

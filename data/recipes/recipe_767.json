@@ -1,0 +1,87 @@
+{
+  "id": "recipe_767",
+  "title": "潮州卤水金钱肚",
+  "description": "用潮州卤水卤制的金钱肚，口感爽脆，卤香浓郁",
+  "cuisine": "潮州菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 25,
+  "difficulty": "简单",
+  "calories_kcal": 490,
+  "appliances_needed": [
+    "炒锅",
+    "微波炉",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "金钱肚",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肥肉片",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苗（或蒜苔）",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "潮州卤水",
+      "amount": "500.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理金钱肚",
+      "instruction": "金钱肚洗净，入沸水中煮至八成熟，捞出备用。",
+      "timer_seconds": 480,
+      "tip": "煮至八成熟即可，保持口感。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒肥肉和蒜苗",
+      "instruction": "炒锅烧热，下入肥肉片煸炒出油，加入蒜苗（或蒜苔）炒香。",
+      "timer_seconds": 120,
+      "tip": "肥肉片炒出油可增加卤水的香气。"
+    },
+    {
+      "step_number": 3,
+      "title": "卤制金钱肚",
+      "instruction": "将潮州卤水烧开，下入炒过的肥肉片和蒜苗，放入金钱肚，小火卤10分钟，关火后再浸15分钟，捞出晾凉备用。",
+      "timer_seconds": 1500,
+      "tip": "关火浸泡使金钱肚更入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "切片装盘",
+      "instruction": "走菜时取出一块金钱肚，斜刀切片装盘，淋少许卤水，入微波炉回热，取出上桌即成。",
+      "timer_seconds": 60,
+      "tip": "斜刀切片更美观，回热后口感更佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 41.0,
+    "carbs_g": 1.2,
+    "fat_g": 8.6
+  },
+  "substitutions": [],
+  "tags": [
+    "潮州菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

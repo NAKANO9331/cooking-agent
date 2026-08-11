@@ -1,0 +1,154 @@
+{
+  "id": "recipe_931",
+  "title": "椰香海绵蛋糕",
+  "description": "椰香浓郁、口感松软的海绵蛋糕，搭配椰蓉和果酱装饰。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 2321,
+  "appliances_needed": [
+    "烤箱",
+    "电动打蛋器",
+    "大碗",
+    "锅",
+    "橡皮刮刀",
+    "8寸烤盘",
+    "圆形切模"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "3.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "椰浆粉",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "20.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "椰蓉",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油（装饰用）",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糖粉",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "果酱",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "打发鸡蛋",
+      "instruction": "鸡蛋打入大碗，加入细砂糖。锅里倒热水，把盛鸡蛋的大碗放在热水里，用电动打蛋器将鸡蛋打发到非常浓稠的状态，提起打蛋器时滴落的蛋糊可以在表面划出纹路。",
+      "timer_seconds": 300,
+      "tip": "隔热水打发更容易，但注意水温不要过高，以免鸡蛋凝固。"
+    },
+    {
+      "step_number": 2,
+      "title": "混合椰浆",
+      "instruction": "将椰浆粉和水混合制成浓椰浆，倒入蛋糊中，用刮刀轻轻翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "如果没有椰浆粉，可以用35g椰浆代替。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入黄油",
+      "instruction": "将50g黄油熔化成液态，倒入打发好的鸡蛋里，继续用刮刀翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "黄油要放凉至温热再倒入，避免烫熟蛋糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "拌入面粉",
+      "instruction": "将低筋面粉过筛后倒入蛋糊中，用橡皮刮刀从底部往上翻拌，直到面粉和蛋糊彻底拌匀，不要打圈搅拌以免消泡。",
+      "timer_seconds": 0,
+      "tip": "翻拌动作要轻柔快速。"
+    },
+    {
+      "step_number": 5,
+      "title": "烘烤",
+      "instruction": "将面糊倒入铺了烘焙纸的8寸烤盘，放入预热好190℃的烤箱中层，烤约25分钟。",
+      "timer_seconds": 1500,
+      "tip": "烘烤时间根据自家烤箱调整，用牙签插入蛋糕中心，拔出无粘液即熟。"
+    },
+    {
+      "step_number": 6,
+      "title": "脱模冷却",
+      "instruction": "蛋糕从烤箱取出后立即脱模，撕开四周的烘焙纸，放在冷却架上冷却。",
+      "timer_seconds": 0,
+      "tip": "趁热脱模可防止蛋糕回缩。"
+    },
+    {
+      "step_number": 7,
+      "title": "切模",
+      "instruction": "用直径4.5cm的圆形切模在冷却的蛋糕上切出蛋糕片，大约可以切出16个。",
+      "timer_seconds": 0,
+      "tip": "切模前可沾少许水，更容易切。"
+    },
+    {
+      "step_number": 8,
+      "title": "装饰",
+      "instruction": "将100g黄油室温软化，加入35g糖粉打发至蓬松，涂抹在蛋糕片上，撒上椰蓉，点缀果酱。",
+      "timer_seconds": 0,
+      "tip": "黄油需提前软化，糖粉分次加入更易打发。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.6,
+    "carbs_g": 21.6,
+    "fat_g": 21.0
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

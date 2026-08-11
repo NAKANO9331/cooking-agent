@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 30,
   "difficulty": "简单",
-  "calories_kcal": 208,
+  "calories_kcal": 792,
   "appliances_needed": [
     "炒锅",
     "汤锅",
@@ -16,43 +16,43 @@
   "ingredients": [
     {
       "name": "龙骨",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "芋头",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "玉米",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "枸杞",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "大葱",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "category": "其他"
     }
@@ -60,19 +60,19 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花生油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     }
@@ -115,9 +115,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.9,
-    "carbs_g": 5.2,
-    "fat_g": 5.2
+    "protein_g": 17.4,
+    "carbs_g": 8.3,
+    "fat_g": 17.3
   },
   "substitutions": [],
   "tags": [
@@ -126,9 +126,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "龙骨",
-    "芋头",
-    "鸡精"
-  ]
+  "_unknown": []
 }

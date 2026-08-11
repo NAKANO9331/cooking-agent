@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 20,
   "difficulty": "简单",
-  "calories_kcal": 456,
+  "calories_kcal": 461,
   "appliances_needed": [
     "蒸锅",
     "燃气灶"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "蛤蜊",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     }
@@ -29,43 +29,43 @@
   "seasonings": [
     {
       "name": "葱丝",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "红尖椒丝",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花生油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     }
@@ -122,9 +122,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 17.1,
-    "carbs_g": 4.8,
-    "fat_g": 15.5
+    "protein_g": 17.2,
+    "carbs_g": 5.2,
+    "fat_g": 15.6
   },
   "substitutions": [],
   "tags": [
@@ -133,8 +133,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱丝",
-    "鸡精"
-  ]
+  "_unknown": []
 }

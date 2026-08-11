@@ -1,0 +1,117 @@
+{
+  "id": "recipe_789",
+  "title": "鸡茸虾仁",
+  "description": "以鸡茸为佐助料，搭配虾仁急火快炒，鲜味浓郁",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 2558,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "搅拌机"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "虾仁",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡牙子肉",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋清",
+      "amount": "15.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜水",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生粉",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "淀粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作鸡茸",
+      "instruction": "鸡牙子肉2000克改成大块，冲水去尽血沫后捞出沥干水分，放入搅拌机，倒入葱姜水1000克，调中速搅打，待鸡肉变为小粒，添入葱姜水1000克继续搅打，待鸡肉变为粗泥，再添入葱姜水1000克继续搅打至水与肉融合，挑出缠绕到竹签上的筋膜，倒入蛋清12个、生粉20克、盐10克，调高速档搅拌2分钟，待鸡茸呈粘稠的浆状",
+      "timer_seconds": 120,
+      "tip": "分次加水搅打，确保鸡茸细腻"
+    },
+    {
+      "step_number": 2,
+      "title": "调制蛋清糊",
+      "instruction": "3个蛋清入盆搅打至起泡，加入一两鸡肉泥（鸡牙子肉用刀背砸成的泥）搅均匀，撒入淀粉100克、适量清水调匀",
+      "timer_seconds": 0,
+      "tip": "蛋清打至起泡可增加蓬松感"
+    },
+    {
+      "step_number": 3,
+      "title": "处理虾仁",
+      "instruction": "虾仁100克开背去沙线，加入适量盐、味精、胡椒粉腌制入味",
+      "timer_seconds": 0,
+      "tip": "开背去沙线更干净"
+    },
+    {
+      "step_number": 4,
+      "title": "炒制",
+      "instruction": "锅中倒入鸡茸料子200克，急火推炒至凝固，放入虾仁一起急火快炒均匀，起锅装盘",
+      "timer_seconds": 0,
+      "tip": "急火快炒保持虾仁鲜嫩"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 176.1,
+    "carbs_g": 83.5,
+    "fat_g": 26.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

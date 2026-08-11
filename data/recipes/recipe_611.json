@@ -1,0 +1,172 @@
+{
+  "id": "recipe_611",
+  "title": "锅巴肉片",
+  "description": "肉片滑嫩，锅巴酥脆，酸甜微辣，口感爽脆",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1390,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪里脊肉片",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大米锅巴",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莴笋片",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水发木耳",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜汤",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪油",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡红椒段",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱段",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "12.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "码味",
+      "instruction": "里脊肉片加盐、料酒、水淀粉码味，腌制10分钟。",
+      "timer_seconds": 600,
+      "tip": "水淀粉锁住肉片水分，口感更嫩"
+    },
+    {
+      "step_number": 2,
+      "title": "兑料汁",
+      "instruction": "将鲜汤300克、盐5克、白糖10克、保宁醋20克、味精3克、酱油12克、水淀粉30克混合均匀，兑成料汁。",
+      "timer_seconds": 0,
+      "tip": "料汁提前调好，避免炒制时手忙脚乱"
+    },
+    {
+      "step_number": 3,
+      "title": "炸锅巴",
+      "instruction": "大米锅巴掰成小块，下入八成热油中炸至金黄酥脆，捞出沥油，装盘垫底。",
+      "timer_seconds": 120,
+      "tip": "油温要高，锅巴快速定型不吸油"
+    },
+    {
+      "step_number": 4,
+      "title": "炒辅料",
+      "instruction": "锅入猪油30克烧至七成热，下入姜片5克、泡红椒段8克、小葱段8克爆香，加入莴笋片和水发木耳大火翻匀。",
+      "timer_seconds": 60,
+      "tip": "大火快炒保持蔬菜脆嫩"
+    },
+    {
+      "step_number": 5,
+      "title": "烹汁勾芡",
+      "instruction": "将兑好的料汁再次搅匀，烹入锅中，大火烧开至汤汁浓稠，淋入热油。",
+      "timer_seconds": 30,
+      "tip": "料汁下锅前要搅匀，防止淀粉沉底"
+    },
+    {
+      "step_number": 6,
+      "title": "出锅浇汁",
+      "instruction": "将炒好的肉片和汤汁趁热浇在炸好的锅巴上，发出声响即可上桌。",
+      "timer_seconds": 0,
+      "tip": "锅巴要现炸现浇汁，保持酥脆口感"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.9,
+    "carbs_g": 91.9,
+    "fat_g": 24.0
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

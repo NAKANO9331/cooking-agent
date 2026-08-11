@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 300,
+  "calories_kcal": 724,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "鸭肠",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "椿芽",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     }
@@ -29,79 +29,73 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "芝麻酱",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "辣椒油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒜泥",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱丝",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "熟芝麻",
-      "amount": "5",
-      "unit": "g",
-      "optional": false
-    },
-    {
-      "name": "白矾",
-      "amount": "3",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -144,9 +138,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 2.5,
-    "carbs_g": 7.2,
-    "fat_g": 12.8
+    "protein_g": 20.0,
+    "carbs_g": 13.3,
+    "fat_g": 26.6
   },
   "substitutions": [],
   "tags": [
@@ -155,12 +149,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鸭肠",
-    "椿芽",
-    "味精",
-    "蒜泥",
-    "葱丝",
-    "白矾"
-  ]
+  "_unknown": []
 }

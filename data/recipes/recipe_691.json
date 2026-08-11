@@ -1,0 +1,105 @@
+{
+  "id": "recipe_691",
+  "title": "糯米糖藕",
+  "description": "软糯香甜，桂花香浓，经典江南甜菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 260,
+  "cook_time_minutes": 120,
+  "difficulty": "中等",
+  "calories_kcal": 1075,
+  "appliances_needed": [
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "莲藕",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糯米",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红枣",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "红糖",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖桂花",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "冰糖",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浸泡糯米",
+      "instruction": "糯米淘净后，用清水浸泡4小时，至米粒充分吸水。",
+      "timer_seconds": 14400,
+      "tip": "浸泡时间不足会影响糯米软糯口感。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理莲藕",
+      "instruction": "莲藕去皮，清水洗净，切下一端藕节作为盖子。",
+      "timer_seconds": 0,
+      "tip": "选择孔洞较大的莲藕，便于填米。"
+    },
+    {
+      "step_number": 3,
+      "title": "填糯米",
+      "instruction": "将泡好的糯米填入藕孔中，边填边用筷子压实，填满后盖上切下的藕节，用牙签固定。",
+      "timer_seconds": 300,
+      "tip": "糯米不要填太满，煮后糯米会膨胀。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮制",
+      "instruction": "取一只砂锅，放入酿好糯米的莲藕，加入红糖、红枣、冰糖和适量清水（没过莲藕），大火烧开后转小火慢煮。",
+      "timer_seconds": 7200,
+      "tip": "煮制时，应不时用筷子翻动莲藕，防止粘底。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁调味",
+      "instruction": "煮至莲藕软糯、汤汁浓稠，加入糖桂花，再煮片刻即可。",
+      "timer_seconds": 600,
+      "tip": "若一次吃不完，整条藕放入冰箱冷藏，食用时切片即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.1,
+    "carbs_g": 63.7,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,170 @@
+{
+  "id": "recipe_951",
+  "title": "比萨风味面包",
+  "description": "松软面包搭配自制比萨酱、火腿和甜玉米，风味浓郁",
+  "cuisine": "西式烘焙",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1134,
+  "appliances_needed": [
+    "烤箱",
+    "擀面杖",
+    "烤盘"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "高筋面粉",
+      "amount": "140.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋液",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "干酵母",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "奶粉",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "火腿丁",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "甜玉米粒",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "自制比萨酱",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "沙拉酱",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "揉面发酵",
+      "instruction": "将所有面包配料（高筋面粉、水、细砂糖、黄油、鸡蛋液、盐、干酵母、奶粉）揉成面团，发酵1小时至2.5倍大",
+      "timer_seconds": 3600,
+      "tip": "发酵温度约28℃，湿度75%"
+    },
+    {
+      "step_number": 2,
+      "title": "分割滚圆",
+      "instruction": "排气后分割成4份，滚圆",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "擀成椭圆",
+      "instruction": "用擀面杖从中间往两端擀成椭圆形扁片，擀薄一点",
+      "timer_seconds": 0,
+      "tip": "擀薄有助于卷起后层次分明"
+    },
+    {
+      "step_number": 4,
+      "title": "刷蛋液",
+      "instruction": "在面片表面刷一层鸡蛋液",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "涂比萨酱",
+      "instruction": "在面片表面涂上一层自制比萨酱，周围一圈不要涂",
+      "timer_seconds": 0,
+      "tip": "留边防止酱料溢出"
+    },
+    {
+      "step_number": 6,
+      "title": "撒火腿",
+      "instruction": "先撒上一层火腿丁",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "撒玉米粒",
+      "instruction": "再撒一层煮熟的甜玉米粒",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "挤沙拉酱",
+      "instruction": "在表面上挤上条纹状的沙拉酱",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 9,
+      "title": "烘烤",
+      "instruction": "放入预热好的烤箱，180℃烘烤约20分钟至表面金黄",
+      "timer_seconds": 1200,
+      "tip": "根据烤箱性能调整时间"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.9,
+    "carbs_g": 36.8,
+    "fat_g": 11.0
+  },
+  "substitutions": [],
+  "tags": [
+    "西式烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

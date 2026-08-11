@@ -1,0 +1,95 @@
+{
+  "id": "recipe_724",
+  "title": "樱花汁炒饭配煎鲍鱼",
+  "description": "大连鲍鱼煎香后配樱花汁炒饭，鲜味浓郁",
+  "cuisine": "日式",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 938,
+  "appliances_needed": [
+    "炒锅",
+    "煎锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "大连鲍鱼",
+      "amount": "2.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "日本樱城牌大米",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "和田樱花汁",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鲍汁",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鲍鱼",
+      "instruction": "大连鲍宰杀治净，去壳取肉，煎至两面金黄",
+      "timer_seconds": 300,
+      "tip": "煎鲍鱼时火候不宜过大，保持鲜嫩"
+    },
+    {
+      "step_number": 2,
+      "title": "煨鲍鱼",
+      "instruction": "将煎好的鲍鱼放入鲍汁中煨至入味",
+      "timer_seconds": 600,
+      "tip": "鲍汁煨制使鲍鱼充分吸收汤汁"
+    },
+    {
+      "step_number": 3,
+      "title": "炒饭",
+      "instruction": "米饭加和田樱花汁一同炒香",
+      "timer_seconds": 300,
+      "tip": "炒饭时火候适中，使樱花汁均匀裹在米粒上"
+    },
+    {
+      "step_number": 4,
+      "title": "装盘",
+      "instruction": "将炒好的米饭盛入小碗，摆上鲍鱼，撒上葱花即可",
+      "timer_seconds": 0,
+      "tip": "装盘时注意造型美观"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.1,
+    "carbs_g": 91.8,
+    "fat_g": 1.9
+  },
+  "substitutions": [],
+  "tags": [
+    "日式",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": [
+    "和田樱花汁"
+  ]
+}

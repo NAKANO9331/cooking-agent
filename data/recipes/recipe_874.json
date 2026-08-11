@@ -1,0 +1,98 @@
+{
+  "id": "recipe_874",
+  "title": "酱椒蒸鱼头",
+  "description": "鲜辣开胃的蒸鱼头，酱椒风味浓郁",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 255,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鱼头",
+      "amount": "1.0",
+      "unit": "个（约2斤）",
+      "category": "其他"
+    },
+    {
+      "name": "酱椒",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒸鱼豉油",
+      "amount": "70.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食用油",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼头",
+      "instruction": "鱼头去腮，从鱼嘴处下刀，将鱼头劈开但保持相连，洗净沥干。",
+      "timer_seconds": 0,
+      "tip": "从鱼嘴下刀更容易保持鱼头完整"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "在鱼头两侧均匀抹上蒸鱼豉油和盐，腌制10分钟。",
+      "timer_seconds": 600,
+      "tip": "腌制时间不宜过长，以免过咸"
+    },
+    {
+      "step_number": 3,
+      "title": "铺酱椒",
+      "instruction": "将酱椒均匀铺在鱼头顶端。",
+      "timer_seconds": 0,
+      "tip": "酱椒铺满鱼头表面，味道更均匀"
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "蒸锅上汽后，放入鱼头大火蒸15-20分钟至熟透。",
+      "timer_seconds": 1200,
+      "tip": "根据鱼头大小调整时间，用筷子能轻松插入即熟"
+    },
+    {
+      "step_number": 5,
+      "title": "淋油",
+      "instruction": "出锅后淋上热油激香。",
+      "timer_seconds": 0,
+      "tip": "热油能提升香气"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.6,
+    "carbs_g": 6.8,
+    "fat_g": 10.2
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,93 @@
+{
+  "id": "recipe_979",
+  "title": "脆皮芝麻鸡",
+  "description": "外皮酥脆，芝麻香浓",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 438,
+  "appliances_needed": [
+    "炒锅",
+    "烤箱或油炸锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鸡",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "白芝麻",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "20.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "20.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制",
+      "instruction": "用盐、酱油和料酒腌制鸡20分钟。",
+      "timer_seconds": 1200,
+      "tip": "腌制入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "裹芝麻",
+      "instruction": "将鸡表面均匀裹上白芝麻。",
+      "timer_seconds": 0,
+      "tip": "按压使芝麻粘牢。"
+    },
+    {
+      "step_number": 3,
+      "title": "烤制或油炸",
+      "instruction": "烤箱200度烤30分钟，或油炸至金黄酥脆。",
+      "timer_seconds": 1800,
+      "tip": "烤制更健康，油炸更香脆。"
+    },
+    {
+      "step_number": 4,
+      "title": "切件",
+      "instruction": "取出鸡，斩件装盘。",
+      "timer_seconds": 0,
+      "tip": "切件要均匀。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.5,
+    "carbs_g": 4.2,
+    "fat_g": 7.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典1",
+  "verified": false,
+  "_unknown": []
+}

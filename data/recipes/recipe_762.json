@@ -1,0 +1,165 @@
+{
+  "id": "recipe_762",
+  "title": "丝瓜鱼丝羹",
+  "description": "以胖头鱼为主料，搭配丝瓜等辅料，汤鲜味美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 209,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "胖头鱼",
+      "amount": "1.0",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "丝瓜",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡发的木耳",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬菇",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋皮",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "甜玉米粒",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红枣",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "陈皮碎",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "水淀粉",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼和辅料",
+      "instruction": "胖头鱼宰杀，去掉头尾、内脏后洗净。丝瓜、木耳、冬菇、蛋皮、胡萝卜、生姜、红枣分别切成细丝备用。",
+      "timer_seconds": 0,
+      "tip": "鱼骨和鱼肉分离，鱼骨用于熬汤。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香鱼骨",
+      "instruction": "锅中放油，下入姜片爆香，放入鱼骨翻炒均匀。",
+      "timer_seconds": 180,
+      "tip": "炒鱼骨可以增加汤的香味。"
+    },
+    {
+      "step_number": 3,
+      "title": "熬制汤底",
+      "instruction": "冲入适量热水，加入葱段、陈皮碎，大火煮开后转小火熬至汤色奶白，滤出汤底1800克。",
+      "timer_seconds": 900,
+      "tip": "熬汤时撇去浮沫，汤更清澈。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮羹",
+      "instruction": "汤底烧开，下入鱼丝、丝瓜丝、木耳丝、冬菇丝、蛋皮丝、玉米粒、胡萝卜丝、红枣丝，煮约3分钟。",
+      "timer_seconds": 180,
+      "tip": "辅料切丝要均匀，成熟度一致。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味勾芡",
+      "instruction": "加入盐、鸡粉、白糖调味，淋入水淀粉勾芡，搅拌均匀即可出锅。",
+      "timer_seconds": 60,
+      "tip": "水淀粉要分次淋入，边淋边搅，避免结块。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.4,
+    "carbs_g": 9.2,
+    "fat_g": 0.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

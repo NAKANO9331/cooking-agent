@@ -6,7 +6,7 @@
   "prep_time_minutes": 30,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 164,
+  "calories_kcal": 279,
   "appliances_needed": [
     "蒸锅",
     "烤箱"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "番茄",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "土豆",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     }
@@ -41,13 +41,13 @@
     },
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "马祖里拉奶酪",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     }
@@ -97,9 +97,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 1.7,
-    "carbs_g": 11.8,
-    "fat_g": 0.3
+    "protein_g": 4.5,
+    "carbs_g": 13.2,
+    "fat_g": 2.7
   },
   "substitutions": [],
   "tags": [
@@ -108,9 +108,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "原味炼乳",
-    "黑胡椒碎",
-    "马祖里拉奶酪"
-  ]
+  "_unknown": []
 }

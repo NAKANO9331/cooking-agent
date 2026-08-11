@@ -1,0 +1,139 @@
+{
+  "id": "recipe_628",
+  "title": "菌粉鲍鱼袋",
+  "description": "多种菌菇打粉包入鲍鱼袋，以清汤煮制，菌香四溢。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 586,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "于品牛肝菌",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡油菌",
+      "amount": "90.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "松茸",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "松露",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "茶树菇",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "羊肚菌杆",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虎掌菌",
+      "amount": "70.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋清",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清汤",
+      "amount": "2000.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "7.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作菌粉",
+      "instruction": "将所有菌菇（牛肝菌、鸡油菌、松茸、松露、茶树菇、羊肚菌杆、虎掌菌）洗净烘干，打成细粉，与姜末、蛋清、盐、味精、白胡椒粉、湿淀粉拌匀。",
+      "timer_seconds": 0,
+      "tip": "菌菇必须完全烘干，否则不易成粉。"
+    },
+    {
+      "step_number": 2,
+      "title": "包入鲍鱼袋",
+      "instruction": "将打好的菌粉包入鲍鱼袋中，每40斤清汤下入400克菌粉袋。",
+      "timer_seconds": 0,
+      "tip": "鲍鱼袋可用纱布或豆腐皮代替。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮制",
+      "instruction": "将菌粉袋放入清汤中，小火煮20分钟至入味。",
+      "timer_seconds": 1200,
+      "tip": "保持微沸状态，避免袋子破裂。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 11.4,
+    "carbs_g": 11.4,
+    "fat_g": 5.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

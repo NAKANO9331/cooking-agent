@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 133,
+  "calories_kcal": 321,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "蜇头",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
@@ -27,25 +27,25 @@
     },
     {
       "name": "木耳",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "大蒜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "瓣",
       "category": "其他"
     },
     {
       "name": "红椒末",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菜段",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     }
@@ -53,31 +53,31 @@
   "seasonings": [
     {
       "name": "陈醋",
-      "amount": "45",
+      "amount": "45.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味极鲜",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     }
@@ -127,9 +127,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 2.5,
-    "carbs_g": 10.4,
-    "fat_g": 1.9
+    "protein_g": 18.3,
+    "carbs_g": 18.9,
+    "fat_g": 2.6
   },
   "substitutions": [],
   "tags": [
@@ -138,8 +138,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "蜇头",
-    "味极鲜"
-  ]
+  "_unknown": []
 }

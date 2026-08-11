@@ -1,0 +1,120 @@
+{
+  "id": "recipe_912",
+  "title": "牛奶小方酥",
+  "description": "酥脆奶香的小方块饼干，适合出游携带",
+  "cuisine": "西式点心",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1115,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "擀面杖",
+    "烤盘"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "145.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "奶粉",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糖粉",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "熔化黄油",
+      "instruction": "将35g黄油切成小块，隔水加热熔化成液态",
+      "timer_seconds": 60,
+      "tip": "隔水加热避免黄油焦糊"
+    },
+    {
+      "step_number": 2,
+      "title": "混合液体",
+      "instruction": "在黄油中加入15g打散的鸡蛋，继续加入40g牛奶，用打蛋器搅拌均匀，成为混合液体",
+      "timer_seconds": 0,
+      "tip": "鸡蛋液需提前打散"
+    },
+    {
+      "step_number": 3,
+      "title": "加入糖粉和奶粉",
+      "instruction": "在混合液体里加入40g糖粉、15g奶粉，搅拌均匀",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "揉成面团",
+      "instruction": "把145g低筋面粉倒入混合液体里，用手揉成面团",
+      "timer_seconds": 0,
+      "tip": "揉至无干粉即可，不要过度揉搓"
+    },
+    {
+      "step_number": 5,
+      "title": "擀面片",
+      "instruction": "把面团放在案板上，擀成厚约0.3cm的长方形面片",
+      "timer_seconds": 0,
+      "tip": "案板撒少许面粉防粘"
+    },
+    {
+      "step_number": 6,
+      "title": "整形切块",
+      "instruction": "把面片不规整的四边裁去，成为规整的长方形，切成小方块",
+      "timer_seconds": 0,
+      "tip": "切块大小均匀，约2cm见方"
+    },
+    {
+      "step_number": 7,
+      "title": "烘烤",
+      "instruction": "把小方块排入烤盘，送入预热好的烤箱烘烤",
+      "timer_seconds": 900,
+      "tip": "烤箱预热至180℃，烤约15分钟至表面金黄"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.7,
+    "carbs_g": 38.8,
+    "fat_g": 10.7
+  },
+  "substitutions": [],
+  "tags": [
+    "西式点心",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

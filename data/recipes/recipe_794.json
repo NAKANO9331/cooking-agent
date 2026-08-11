@@ -1,0 +1,141 @@
+{
+  "id": "recipe_794",
+  "title": "红烧甲鱼",
+  "description": "甲鱼与五花肉同烧，汤汁浓郁，搭配美人椒和蒜子，鲜辣入味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 1016,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "野生甲鱼",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "五花肉片",
+      "amount": "120.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "美人椒",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "炸熟的蒜子",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒸鱼豉油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理甲鱼",
+      "instruction": "从甲鱼脖子处划开口子，放血，然后宰杀处理干净。",
+      "timer_seconds": 0,
+      "tip": "放血彻底可去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒",
+      "instruction": "锅中放油，下五花肉片煸炒至出油，加入甲鱼块翻炒。",
+      "timer_seconds": 300,
+      "tip": "煸炒出香味。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味烧制",
+      "instruction": "加入料酒、盐、白糖、酱油、蒸鱼豉油、味精、鸡粉和高汤，大火烧开转小火。",
+      "timer_seconds": 0,
+      "tip": "高汤量要足，便于收汁。"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁",
+      "instruction": "小火炖煮至汤汁还剩2斤半至3斤时停火。",
+      "timer_seconds": 1800,
+      "tip": "收汁至浓稠，味道更佳。"
+    },
+    {
+      "step_number": 5,
+      "title": "加配料",
+      "instruction": "美人椒拉油后加入锅中，与炸熟的蒜子一起翻匀即可。",
+      "timer_seconds": 120,
+      "tip": "美人椒拉油可增香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.9,
+    "carbs_g": 8.4,
+    "fat_g": 18.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,116 @@
+{
+  "id": "recipe_585",
+  "title": "五香酥蚕豆",
+  "description": "蚕豆酥脆，五香浓郁，是佐酒佳品。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 720,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1661,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 30,
+  "ingredients": [
+    {
+      "name": "干蚕豆",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "甜面酱",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酱油",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "辣椒粉",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒面",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "味精",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "五香粉",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡豆",
+      "instruction": "干蚕豆加冷水泡透，用刀划开芽部的外壳，再次放入冷水中，加白矾60克浸泡10小时。",
+      "timer_seconds": 36000,
+      "tip": "浸泡蚕豆时用冷水，以淹过蚕豆为宜。泡涨的干蚕豆必须去“嘴”，即破除芽部外壳。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸豆",
+      "instruction": "锅入宽油烧至八成热，分批下入蚕豆炸至金黄酥脆时捞出沥油。",
+      "timer_seconds": 300,
+      "tip": "油温要足够高，分批下锅避免粘连。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌酱",
+      "instruction": "炸好的蚕豆加甜面酱400克、酱油80克拌匀。",
+      "timer_seconds": 0,
+      "tip": "趁热拌酱，使蚕豆均匀裹上酱料。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "待蚕豆彻底冷却后，加入盐80克、辣椒粉50克、花椒面50克、味精20克、五香粉30克拌匀。",
+      "timer_seconds": 0,
+      "tip": "彻底冷却后再加干调料，防止结块。"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘",
+      "instruction": "走菜时取200克装盘即可上桌。",
+      "timer_seconds": 0,
+      "tip": "按份量装盘，剩余可密封保存。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.2,
+    "carbs_g": 10.5,
+    "fat_g": 0.6
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

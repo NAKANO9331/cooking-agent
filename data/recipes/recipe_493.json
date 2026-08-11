@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 20,
   "difficulty": "中等",
-  "calories_kcal": 1536,
+  "calories_kcal": 1541,
   "appliances_needed": [
     "平底锅",
     "燃气灶",
@@ -17,25 +17,25 @@
   "ingredients": [
     {
       "name": "面粉",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "猪五花绞肉",
-      "amount": "135",
+      "amount": "135.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "温水",
-      "amount": "130",
+      "amount": "130.0",
       "unit": "g",
       "category": "其他"
     }
@@ -43,55 +43,55 @@
   "seasonings": [
     {
       "name": "姜末",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "老抽",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "五香粉",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蚝油",
-      "amount": "22",
+      "amount": "22.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生粉",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -183,9 +183,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 18.8,
-    "carbs_g": 81.1,
-    "fat_g": 38.2
+    "protein_g": 18.9,
+    "carbs_g": 81.6,
+    "fat_g": 38.3
   },
   "substitutions": [],
   "tags": [
@@ -194,9 +194,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "温水",
-    "姜末",
-    "五香粉"
-  ]
+  "_unknown": []
 }

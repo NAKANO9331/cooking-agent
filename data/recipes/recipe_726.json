@@ -1,0 +1,73 @@
+{
+  "id": "recipe_726",
+  "title": "高汤煨活辽参",
+  "description": "活辽参飞水后入高汤煨制，鲜嫩入味",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 843,
+  "appliances_needed": [
+    "锅",
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "活辽参",
+      "amount": "6.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "干石",
+      "amount": "86.0",
+      "unit": "粒",
+      "category": "其他"
+    },
+    {
+      "name": "石清汤",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备石清汤",
+      "instruction": "选黄豆大小的干石86粒包入纱布扎紧口，放入砂锅内，倒入提前蒸好的石清汤1000克备用",
+      "timer_seconds": 0,
+      "tip": "石粒需包好防止散落"
+    },
+    {
+      "step_number": 2,
+      "title": "处理辽参",
+      "instruction": "发好的活辽参6只快速飞水回热捞出装盘",
+      "timer_seconds": 60,
+      "tip": "飞水时间不宜过长，保持口感"
+    },
+    {
+      "step_number": 3,
+      "title": "煨制",
+      "instruction": "将飞水后的辽参放入煲好的石清汤中煨5分钟至入味",
+      "timer_seconds": 300,
+      "tip": "煨制时间适中，使辽参充分吸收汤汁"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 19.6,
+    "carbs_g": 12.8,
+    "fat_g": 2.0
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

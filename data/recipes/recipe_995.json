@@ -1,0 +1,201 @@
+{
+  "id": "recipe_995",
+  "title": "卤牛腱子",
+  "description": "花椒盐腌制后卤制的牛腱，咸香入味，口感紧实。（商用批量配方，热量为整锅参考）",
+  "cuisine": "卤菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 120,
+  "difficulty": "中等",
+  "calories_kcal": 26405,
+  "appliances_needed": [
+    "汤桶",
+    "燃气灶",
+    "搅拌机",
+    "炒锅"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "小牛腱肉",
+      "amount": "25.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "二汤",
+      "amount": "70.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草果",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小茴香",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "砂仁",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐（花椒盐用）",
+      "amount": "1.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "白芷",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "甘草",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白寇",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肉蔻",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "陈皮",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "1.0",
+      "unit": "瓶",
+      "optional": false
+    },
+    {
+      "name": "柱候酱",
+      "amount": "2.0",
+      "unit": "瓶",
+      "optional": false
+    },
+    {
+      "name": "海鲜酱",
+      "amount": "2.0",
+      "unit": "瓶",
+      "optional": false
+    },
+    {
+      "name": "六月香豆瓣酱",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作花椒盐",
+      "instruction": "将花椒和盐放入炒锅炒香，冷却后放入搅拌机粉碎成粉，备用。",
+      "timer_seconds": 300,
+      "tip": "炒香时用小火，避免焦糊。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制牛腱",
+      "instruction": "牛腱肉冲水30分钟去血水，吸干水分，用竹签扎眼，均匀抹上花椒盐，腌制12小时入味。",
+      "timer_seconds": 43200,
+      "tip": "扎眼便于入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备卤汤",
+      "instruction": "汤桶中加入70斤二汤，大火烧开，转小火保持微沸。",
+      "timer_seconds": 0,
+      "tip": "二汤可用鸡骨或猪骨熬制。"
+    },
+    {
+      "step_number": 4,
+      "title": "处理香料",
+      "instruction": "将白芷、甘草、桂皮、白寇、肉蔻、陈皮、花椒、草果、小茴香、八角、砂仁混合，用温水泡10分钟，捞出沥干。",
+      "timer_seconds": 600,
+      "tip": "泡水可去苦涩味。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒酱",
+      "instruction": "起锅放少许油，炒香海鲜酱、柱候酱、豆瓣酱，然后倒入汤桶中，加入盐600克。",
+      "timer_seconds": 300,
+      "tip": "炒酱可激发酱香。"
+    },
+    {
+      "step_number": 6,
+      "title": "卤制",
+      "instruction": "将腌制好的牛肉取出，冲水4小时使咸淡均匀，放入汤中小火卤制2小时，关火浸泡至凉。",
+      "timer_seconds": 14400,
+      "tip": "卤好后浸泡更入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 331.3,
+    "carbs_g": 110.7,
+    "fat_g": 85.2
+  },
+  "substitutions": [],
+  "tags": [
+    "卤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典2",
+  "verified": false,
+  "_unknown": [
+    "白寇"
+  ],
+  "_bulk": true
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 7,
   "cook_time_minutes": 8,
   "difficulty": "简单",
-  "calories_kcal": 127,
+  "calories_kcal": 255,
   "appliances_needed": [
     "蒸锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "嫩豆腐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "块",
       "category": "其他"
     },
     {
       "name": "里脊肉",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "小香葱",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "根",
       "category": "其他"
     },
     {
       "name": "姜",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "片",
       "category": "其他"
     }
@@ -41,13 +41,13 @@
   "seasonings": [
     {
       "name": "生抽",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "牛肉粉",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -90,9 +90,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 5.7,
-    "carbs_g": 5.8,
-    "fat_g": 2.0
+    "protein_g": 14.6,
+    "carbs_g": 5.5,
+    "fat_g": 5.2
   },
   "substitutions": [],
   "tags": [
@@ -101,7 +101,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "里脊肉"
-  ]
+  "_unknown": []
 }

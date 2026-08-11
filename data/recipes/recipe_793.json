@@ -1,0 +1,128 @@
+{
+  "id": "recipe_793",
+  "title": "云片猴头",
+  "description": "猴头菇与冬笋片搭配，鲜香浓郁，汤汁收浓，口感滑嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 112,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猴头菇片",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬笋片",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味极鲜",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清汤",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "飞水",
+      "instruction": "将冬笋片30克放入沸水中焯水，捞出沥干备用。",
+      "timer_seconds": 60,
+      "tip": "飞水可去除冬笋的涩味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香调料",
+      "instruction": "锅中倒入葱姜油20克烧热，加入料酒4克、蚝油3克烹开，再加入味极鲜3克、老抽1克。",
+      "timer_seconds": 30,
+      "tip": "烹开调料能激发香味。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制",
+      "instruction": "加入清汤150克烧开，放入猴头菇片80克和焯好的冬笋片，调入白糖3克、鸡粉2克。",
+      "timer_seconds": 0,
+      "tip": "清汤烧开后再下料，保持汤鲜。"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁勾芡",
+      "instruction": "小火煮3分钟收汁，然后勾芡，淋入鸡油3克即可出锅装盘。",
+      "timer_seconds": 180,
+      "tip": "小火收汁使味道更浓郁，勾芡要薄。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.8,
+    "carbs_g": 6.2,
+    "fat_g": 2.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

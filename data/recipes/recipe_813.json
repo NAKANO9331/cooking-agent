@@ -1,0 +1,136 @@
+{
+  "id": "recipe_813",
+  "title": "阳关三叠（新版）",
+  "description": "多层油豆皮夹虾胶、海苔等，炸制后层次分明，鲜香浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 30,
+  "difficulty": "困难",
+  "calories_kcal": 2312,
+  "appliances_needed": [
+    "烤箱",
+    "蒸箱",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "油豆皮",
+      "amount": "2.0",
+      "unit": "张",
+      "category": "其他"
+    },
+    {
+      "name": "虾胶",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干贝丝",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜豌豆末",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜末",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿末",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "海米末",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "海苔",
+      "amount": "2.0",
+      "unit": "张",
+      "category": "其他"
+    },
+    {
+      "name": "面包糠",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "威化纸",
+      "amount": "1.0",
+      "unit": "包",
+      "category": "其他"
+    },
+    {
+      "name": "瘦火腿肉",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备辅料",
+      "instruction": "瘦火腿肉300克剁成末；海米泡软，沥干水分，剁成末。",
+      "timer_seconds": 0,
+      "tip": "海米提前泡软更易剁碎。"
+    },
+    {
+      "step_number": 2,
+      "title": "铺层",
+      "instruction": "砧板上铺一张油豆皮，抹上一层虾胶，盖上一片海苔，再抹上一层虾胶，重复铺至九层。",
+      "timer_seconds": 0,
+      "tip": "虾胶要抹均匀，确保层间粘合。"
+    },
+    {
+      "step_number": 3,
+      "title": "烤制",
+      "instruction": "将做好的生坯放入烤箱，烤20分钟至出香。",
+      "timer_seconds": 1200,
+      "tip": "烤箱预热至180°C。"
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "取出后入蒸箱旺火蒸10分钟至软。",
+      "timer_seconds": 600,
+      "tip": "蒸软后更易定型。"
+    },
+    {
+      "step_number": 5,
+      "title": "炸制",
+      "instruction": "将蒸好的坯裹上面包糠，入油锅炸至金黄。",
+      "timer_seconds": 180,
+      "tip": "油温控制在170°C，炸至表面酥脆。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 38.0,
+    "carbs_g": 10.8,
+    "fat_g": 20.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

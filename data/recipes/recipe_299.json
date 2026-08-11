@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 388,
+  "calories_kcal": 395,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "鲜鱿鱼",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "黄瓜",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     }
@@ -29,31 +29,31 @@
   "seasonings": [
     {
       "name": "酱油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "辣椒油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "芝麻酱",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     }
@@ -96,8 +96,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 27.4,
-    "carbs_g": 3.6,
+    "protein_g": 27.6,
+    "carbs_g": 4.0,
     "fat_g": 7.7
   },
   "substitutions": [],
@@ -107,7 +107,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "味精"
-  ]
+  "_unknown": []
 }

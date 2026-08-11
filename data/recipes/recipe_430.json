@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 640,
+  "calories_kcal": 688,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "小龙虾",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱姜蒜片",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "g",
       "category": "其他"
     }
@@ -29,25 +29,25 @@
   "seasonings": [
     {
       "name": "花椒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "小勺",
       "optional": false
     },
     {
       "name": "八角",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "辣椒酱",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "勺",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "勺",
       "optional": false
     },
@@ -59,13 +59,13 @@
     },
     {
       "name": "糖",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "水",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "毫升",
       "optional": false
     },
@@ -114,9 +114,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 39.1,
-    "carbs_g": 32.1,
-    "fat_g": 3.9
+    "protein_g": 40.0,
+    "carbs_g": 36.6,
+    "fat_g": 4.2
   },
   "substitutions": [],
   "tags": [
@@ -125,9 +125,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱姜蒜片",
-    "辣椒酱",
-    "鸡精"
-  ]
+  "_unknown": []
 }

@@ -1,0 +1,60 @@
+{
+  "id": "recipe_852",
+  "title": "焖乳鸽",
+  "description": "乳鸽切丁焖制，汤汁浓郁，肉质鲜嫩",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 2025,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "乳鸽",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "汤",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理乳鸽",
+      "instruction": "乳鸽宰杀治净，切成小丁待用。",
+      "timer_seconds": 0,
+      "tip": "切丁大小均匀，便于入味"
+    },
+    {
+      "step_number": 2,
+      "title": "焖制",
+      "instruction": "锅中加入汤50克，放入乳鸽丁，加盖焖1-2分钟，大火收干汤汁，调入剩余调料炒匀出锅。",
+      "timer_seconds": 120,
+      "tip": "焖制时间不宜过长，保持肉质嫩滑"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 83.0,
+    "carbs_g": 8.9,
+    "fat_g": 71.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

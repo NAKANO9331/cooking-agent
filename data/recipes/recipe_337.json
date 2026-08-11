@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 460,
+  "calories_kcal": 488,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,31 +15,31 @@
   "ingredients": [
     {
       "name": "猪肉",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菜（切段）",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香葱",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "红米椒（切碎）",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "生姜（切丝）",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "片",
       "category": "其他"
     }
@@ -47,13 +47,13 @@
   "seasonings": [
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
@@ -71,7 +71,7 @@
     },
     {
       "name": "淀粉",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -121,9 +121,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 7.3,
-    "carbs_g": 6.0,
-    "fat_g": 19.9
+    "protein_g": 8.0,
+    "carbs_g": 8.7,
+    "fat_g": 20.0
   },
   "substitutions": [],
   "tags": [
@@ -132,8 +132,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "红米椒（切碎）",
-    "鸡精"
-  ]
+  "_unknown": []
 }

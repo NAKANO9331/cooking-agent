@@ -1,0 +1,141 @@
+{
+  "id": "recipe_819",
+  "title": "芜爆鸭肠海蛰头",
+  "description": "鸭肠与海蛰头脆嫩爽口，搭配香菜和红椒，色彩鲜艳",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 658,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜鸭肠",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "海蛰头",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜丝",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜梗",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒丝",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜片",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鸭肠",
+      "instruction": "鲜鸭肠入食用碱水泡一下，捞出冲水1小时去碱味。",
+      "timer_seconds": 3600,
+      "tip": "冲水去碱味，保持口感"
+    },
+    {
+      "step_number": 2,
+      "title": "处理海蛰头",
+      "instruction": "海蛰头洗净，切成适当大小。",
+      "timer_seconds": 0,
+      "tip": "切块均匀便于成熟"
+    },
+    {
+      "step_number": 3,
+      "title": "冒制主料",
+      "instruction": "将鸭肠和海蛰头放入热水中冒制，时间不可过长，捞出控水。",
+      "timer_seconds": 30,
+      "tip": "冒制时间过长易老"
+    },
+    {
+      "step_number": 4,
+      "title": "爆炒",
+      "instruction": "热锅下油，爆香葱姜丝、蒜片，下入鸭肠、海蛰头、香菜梗、红椒丝，加入盐、味精、胡椒粉、料酒、醋快速翻炒。",
+      "timer_seconds": 60,
+      "tip": "大火快炒"
+    },
+    {
+      "step_number": 5,
+      "title": "勾芡出锅",
+      "instruction": "最后勾少许薄芡，淋香油，出锅即可。",
+      "timer_seconds": 30,
+      "tip": "勾芡防止出水"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 19.6,
+    "carbs_g": 6.1,
+    "fat_g": 25.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

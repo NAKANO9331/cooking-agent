@@ -1,0 +1,114 @@
+{
+  "id": "recipe_735",
+  "title": "彩椒银鳕鱼粒",
+  "description": "银鳕鱼搭配马蹄和彩椒的快炒菜肴",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 619,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "冰鲜银鳕鱼",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "袋装珍马蹄",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "甜蜜豆",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜百合",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花生油",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红黄彩椒粒",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜蒜末",
+      "amount": "9.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理银鳕鱼",
+      "instruction": "冰鲜银鳕鱼自然解冻，用毛巾吸干水分后切成厘米见方的小粒，加盐、胡椒粉腌制。",
+      "timer_seconds": 0,
+      "tip": "吸干水分可以防止炒的时候出水。"
+    },
+    {
+      "step_number": 2,
+      "title": "爆香炒制",
+      "instruction": "锅中下葱姜蒜末爆香，下入所有原料及红黄彩椒粒，快速翻炒均匀，加盐、白糖、酱油调味，猛火快炒。",
+      "timer_seconds": 0,
+      "tip": "猛火快炒可以保持食材的脆嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.9,
+    "carbs_g": 24.8,
+    "fat_g": 13.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

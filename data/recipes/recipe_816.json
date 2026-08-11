@@ -1,0 +1,111 @@
+{
+  "id": "recipe_816",
+  "title": "鸭肝酱",
+  "description": "利用烤鸭下脚料鸭肝制作而成的酱状菜肴，口感细腻。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 6105,
+  "appliances_needed": [
+    "汤桶",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "新鲜鸭肝",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪皮",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "老鸭",
+      "amount": "半只",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鸭肝",
+      "instruction": "选择肥大的新鲜鸭肝，用清水长时间冲水，直至颜色发白、血水去净。",
+      "timer_seconds": 3600,
+      "tip": "冲水时间要足够长，成品才又白又细。"
+    },
+    {
+      "step_number": 2,
+      "title": "熬制胶质汤",
+      "instruction": "将刮洗干净、氽过水的猪皮和老鸭放入汤桶，加入清水10斤，放入葱、姜片、花椒粒，中火烧开转小火煨1个小时至汤鲜味美。",
+      "timer_seconds": 3600,
+      "tip": "小火慢煨，使胶质充分溶出。"
+    },
+    {
+      "step_number": 3,
+      "title": "混合熬煮",
+      "instruction": "捞出老鸭和猪皮，将处理好的鸭肝放入汤中，调入适量盐，继续熬煮至鸭肝熟透。",
+      "timer_seconds": 1800,
+      "tip": "鸭肝不要煮太久，以免口感变老。"
+    },
+    {
+      "step_number": 4,
+      "title": "过滤定型",
+      "instruction": "将煮好的混合物过滤，取胶质液体倒入容器中，冷却凝固成鸭肝酱。",
+      "timer_seconds": 0,
+      "tip": "冷却后放入冰箱冷藏，定型效果更好。"
+    },
+    {
+      "step_number": 5,
+      "title": "切片装盘",
+      "instruction": "将凝固的鸭肝酱切成0.5厘米厚的片，取12片摆入盘中即可上桌。",
+      "timer_seconds": 0,
+      "tip": "切片时刀要锋利，保持切面平整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 117.3,
+    "carbs_g": 1.8,
+    "fat_g": 116.8
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

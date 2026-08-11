@@ -1,0 +1,115 @@
+{
+  "id": "recipe_637",
+  "title": "干贝菱白汤",
+  "description": "用菱白替代豆腐干，以浓汤和干贝提鲜的清爽汤菜",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 516,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "菱白",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "浓汤",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干贝丝",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "火腿丝",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱末",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "菜籽油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "猪油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理菱白",
+      "instruction": "菱白洗净，改刀成细丝，入沸水快速氽水，捞出沥干备用。",
+      "timer_seconds": 60,
+      "tip": "氽水时间要短，保持菱白脆嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "煨制",
+      "instruction": "锅入菜籽油、猪油烧热，下浓汤，调入盐、鸡精，放入菱白丝、干贝丝、火腿丝，小火煨制。",
+      "timer_seconds": 300,
+      "tip": "菱白丝已经飞水断生，煨制时间不宜过长，以免软烂。"
+    },
+    {
+      "step_number": 3,
+      "title": "出锅",
+      "instruction": "煨好后撒上葱末，出锅即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.0,
+    "carbs_g": 7.2,
+    "fat_g": 7.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

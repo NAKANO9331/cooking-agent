@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 25,
   "difficulty": "简单",
-  "calories_kcal": 646,
+  "calories_kcal": 653,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "鸡",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "熟玉米",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     }
@@ -29,31 +29,31 @@
   "seasonings": [
     {
       "name": "葱花",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜片",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花生油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     }
@@ -117,9 +117,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 31.1,
-    "carbs_g": 15.2,
-    "fat_g": 15.6
+    "protein_g": 31.3,
+    "carbs_g": 15.8,
+    "fat_g": 15.7
   },
   "substitutions": [],
   "tags": [
@@ -128,9 +128,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱花",
-    "姜片",
-    "鸡精"
-  ]
+  "_unknown": []
 }

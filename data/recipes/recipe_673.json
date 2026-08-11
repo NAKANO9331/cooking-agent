@@ -1,0 +1,103 @@
+{
+  "id": "recipe_673",
+  "title": "糟溜小黄鱼",
+  "description": "糟香浓郁，鱼肉鲜嫩，酱色诱人。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 548,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "小黄鱼",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "糟汁",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糟卤",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糟油",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼肉",
+      "instruction": "小黄鱼剔去主骨，片下两侧鱼肉，加盐、味精、糟卤腌制5分钟。",
+      "timer_seconds": 300,
+      "tip": "片鱼肉时保持刀口平整，便于入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "烧糟汁",
+      "instruction": "锅入糟汁烧沸，勾入少许水淀粉，调成薄芡。",
+      "timer_seconds": 60,
+      "tip": "水淀粉要少量多次加入，避免过稠。"
+    },
+    {
+      "step_number": 3,
+      "title": "烹制鱼肉",
+      "instruction": "将腌好的鱼肉放入糟汁中，小火煮2分钟至熟，淋入糟油，出锅装盘。",
+      "timer_seconds": 120,
+      "tip": "煮制时间不宜过长，保持鱼肉嫩滑。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 35.6,
+    "carbs_g": 4.9,
+    "fat_g": 5.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

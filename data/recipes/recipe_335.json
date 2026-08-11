@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 3,
   "difficulty": "简单",
-  "calories_kcal": 60,
+  "calories_kcal": 94,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "豆腐皮",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "张",
       "category": "其他"
     },
     {
       "name": "小虾皮",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "胡萝卜",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "青菜",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,19 +41,19 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜片",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "浓汤宝",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "块",
       "optional": false
     }
@@ -96,9 +96,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 2.2,
-    "carbs_g": 4.8,
-    "fat_g": 0.4
+    "protein_g": 3.3,
+    "carbs_g": 6.0,
+    "fat_g": 1.2
   },
   "substitutions": [],
   "tags": [
@@ -107,8 +107,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "姜片",
-    "浓汤宝"
-  ]
+  "_unknown": []
 }

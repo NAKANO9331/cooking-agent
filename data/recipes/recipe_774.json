@@ -1,0 +1,99 @@
+{
+  "id": "recipe_774",
+  "title": "生滚牛肚鱼片粥",
+  "description": "白粥底配牛肚鱼片，明火煮沸，原汁原味",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 563,
+  "appliances_needed": [
+    "砂锅",
+    "燃气灶",
+    "蒸锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "大米",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛肚",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芡实",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鱼片",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "豉油",
+      "amount": "10.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "姜丝",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "熬粥底",
+      "instruction": "大米淘净，用清水浸泡30分钟，批量熬成白粥底",
+      "timer_seconds": 1800,
+      "tip": "浸泡后更易熬稠"
+    },
+    {
+      "step_number": 2,
+      "title": "处理牛肚",
+      "instruction": "处理好的牛肚入锅，加水浸没，旺火煮沸",
+      "timer_seconds": 600,
+      "tip": "旺火煮沸去腥"
+    },
+    {
+      "step_number": 3,
+      "title": "煮粥",
+      "instruction": "砂锅里放入粥底750克中火烧开，下入牛肚100克、蒸好的芡实30克、浆好的鱼片30克再次烧沸",
+      "timer_seconds": 300,
+      "tip": "烧沸后立即关火，保持鲜嫩"
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "撒姜丝，淋豉油，上桌",
+      "timer_seconds": 0,
+      "tip": "姜丝去腥增香"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 15.1,
+    "carbs_g": 51.7,
+    "fat_g": 1.7
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

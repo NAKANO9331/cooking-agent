@@ -1,0 +1,104 @@
+{
+  "id": "recipe_805",
+  "title": "清蒸海鲈鱼",
+  "description": "传统鲁菜清蒸做法，鱼肉鲜嫩，配料丰富。",
+  "cuisine": "鲁菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 12,
+  "difficulty": "中等",
+  "calories_kcal": 138,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "新鲜海鲈鱼",
+      "amount": "1.0",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "肥肉片",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬笋片",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬菇片",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿片",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱丝",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒸鱼豉油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼身",
+      "instruction": "新鲜海鲈鱼宰杀治净，在鱼身两面划几刀，用少许盐和料酒抹匀码味。",
+      "timer_seconds": 0,
+      "tip": "码味10分钟更入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "铺配料",
+      "instruction": "将肥肉片、冬笋片、冬菇片、火腿片整齐地铺在鱼身上。",
+      "timer_seconds": 0,
+      "tip": "配料铺在鱼身上，增香提鲜。"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "蒸锅上汽后，放入鱼盘，大火蒸8-10分钟至鱼眼突出、鱼肉刚熟。",
+      "timer_seconds": 540,
+      "tip": "蒸制时间根据鱼的大小调整，不要过蒸。"
+    },
+    {
+      "step_number": 4,
+      "title": "淋油上桌",
+      "instruction": "取出鱼盘，倒掉盘中汤汁，淋上蒸鱼豉油，撒上葱丝，泼上15克热油即可上桌。",
+      "timer_seconds": 0,
+      "tip": "热油要烧至冒烟，激发出葱香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.5,
+    "carbs_g": 2.1,
+    "fat_g": 4.7
+  },
+  "substitutions": [],
+  "tags": [
+    "鲁菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

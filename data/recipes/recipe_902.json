@@ -1,0 +1,219 @@
+{
+  "id": "recipe_902",
+  "title": "米粉卤水",
+  "description": "以猪骨、牛骨和多种香料熬制的桂林米粉专用卤水。",
+  "cuisine": "桂菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 300,
+  "difficulty": "困难",
+  "calories_kcal": 6089,
+  "appliances_needed": [
+    "汤桶",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 20,
+  "ingredients": [
+    {
+      "name": "猪骨",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛骨",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "老姜",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干葱头",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "罗汉果",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小茴香",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草果",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "甘草",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香茅",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "砂仁",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香叶",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "陈皮",
+      "amount": "6.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "丁香",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "阳江豆豉",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂林白豆腐乳",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "清水",
+      "amount": "250.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "三花米酒",
+      "amount": "800.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "250.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "冰糖",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理骨头",
+      "instruction": "猪骨、牛骨各5000克洗净，放入汤桶，倒入清水50斤（约25千克）大火烧开转小火煮5小时。",
+      "timer_seconds": 18000,
+      "tip": "煮骨时撇去浮沫，保持汤清。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸香料",
+      "instruction": "锅入宽油烧至五成热，放入老姜500克、干葱头200克、干辣椒50克、罗汉果35克、小茴香25克、草果20克、桂皮20克、甘草20克、八角20克、香茅15克、砂仁15克、香叶10克、花椒10克、陈皮6克、丁香5克及阳江豆豉400克炸香，捞出裹入纱布成香料包。",
+      "timer_seconds": 300,
+      "tip": "油温五成热约150℃，炸至香料出香即可。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒豆腐乳",
+      "instruction": "锅留底油烧至五成热，下入桂林白豆腐乳150克小火翻炒2分钟，待香味逸出。",
+      "timer_seconds": 120,
+      "tip": "小火慢炒，避免豆腐乳焦糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "熬制卤水",
+      "instruction": "加三花米酒800克、酱油750克、鸡粉250克、冰糖200克、盐100克、味精100克小火熬开，出锅倒入汤桶，加入香料包和煮好的骨头汤，继续小火熬煮。",
+      "timer_seconds": 1800,
+      "tip": "熬好后捞出香料包，卤水可反复使用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 18.9,
+    "carbs_g": 40.4,
+    "fat_g": 8.4
+  },
+  "substitutions": [],
+  "tags": [
+    "桂菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

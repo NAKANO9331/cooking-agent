@@ -1,0 +1,123 @@
+{
+  "id": "recipe_851",
+  "title": "青椒斑鸠",
+  "description": "青尖椒、黄椒、小米辣调配色彩，辣椒清香与斑鸠干香融合，口感极佳。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 2839,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "铁锅盛器"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "斑鸠",
+      "amount": "1300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青尖椒",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄椒",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小米辣",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "山胡椒油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜子",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "宰杀处理",
+      "instruction": "斑鸠宰杀，去除头、爪及大骨，斩成小块。",
+      "timer_seconds": 0,
+      "tip": "去除大骨便于食用。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒去腥",
+      "instruction": "斑鸠块下锅煸香，炒出血水后盛出备用。",
+      "timer_seconds": 300,
+      "tip": "提前炒出血水可去腥增香。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒配菜",
+      "instruction": "下入青尖椒碎、小米辣、黄椒碎，与斑鸠块同炒，加盐、味精、料酒、生抽调味。",
+      "timer_seconds": 300,
+      "tip": "辣椒炒至断生即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "出锅",
+      "instruction": "淋山胡椒油，分装入铁锅盛器中。",
+      "timer_seconds": 0,
+      "tip": "山胡椒油提香，铁锅保温。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 54.7,
+    "carbs_g": 9.9,
+    "fat_g": 50.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

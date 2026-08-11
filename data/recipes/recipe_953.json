@@ -1,0 +1,94 @@
+{
+  "id": "recipe_953",
+  "title": "蒜蓉奶油烤面包块",
+  "description": "外酥内软的蒜香奶油烤面包块，适合作为小吃或配菜。",
+  "cuisine": "西式",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 810,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘",
+    "压蒜器",
+    "碗"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "奶香吐司",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "55.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖粉",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备蒜蓉奶油",
+      "instruction": "将大蒜压成泥，黄油软化后与蒜泥、盐、糖粉混合均匀。",
+      "timer_seconds": 0,
+      "tip": "黄油提前软化至室温，更容易搅拌。"
+    },
+    {
+      "step_number": 2,
+      "title": "切吐司",
+      "instruction": "将奶香吐司切成合适的长度，切去外侧四周的表皮，然后中间对半切开，再次对半切开，切成4个大小一致的面包块。",
+      "timer_seconds": 0,
+      "tip": "切去表皮可以让面包块更均匀地吸收蒜蓉奶油。"
+    },
+    {
+      "step_number": 3,
+      "title": "涂抹蒜蓉奶油",
+      "instruction": "取1个面包块，在其中一面抹上蒜蓉奶油。",
+      "timer_seconds": 0,
+      "tip": "涂抹均匀，确保每一面都覆盖到。"
+    },
+    {
+      "step_number": 4,
+      "title": "烘烤",
+      "instruction": "将抹了蒜蓉奶油的一面朝上，放在烤盘上，放入预热好的烤箱中烘烤。",
+      "timer_seconds": 600,
+      "tip": "烤箱预热至180℃，烤至表面金黄酥脆。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.0,
+    "carbs_g": 15.9,
+    "fat_g": 14.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西式",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

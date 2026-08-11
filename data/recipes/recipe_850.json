@@ -1,0 +1,91 @@
+{
+  "id": "recipe_850",
+  "title": "野鸡丁",
+  "description": "野鸡丁配蒜子小米辣，香辣干香，表皮火烧去毛更添风味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1372,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "野鸡",
+      "amount": "800.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜子",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小米辣",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "宰杀处理",
+      "instruction": "野鸡宰杀去内脏，拔毛后用火烧净表皮余毛，斩成1厘米见方的丁。",
+      "timer_seconds": 0,
+      "tip": "火烧余毛可去腥增香。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "鸡丁加盐、味精各5克和料酒抓匀，腌制10分钟。",
+      "timer_seconds": 600,
+      "tip": "腌制入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香",
+      "instruction": "锅留底油，下蒜子、小米辣节炒出香辣味，下鸡丁翻炒至熟。",
+      "timer_seconds": 300,
+      "tip": "大火快炒保持嫩滑。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 39.0,
+    "carbs_g": 3.8,
+    "fat_g": 18.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

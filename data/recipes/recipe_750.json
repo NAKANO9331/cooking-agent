@@ -1,0 +1,139 @@
+{
+  "id": "recipe_750",
+  "title": "豆豉蒜子炒大肠",
+  "description": "以阳江豆豉和蒜子爆香，搭配野山椒的微辣，口感爽脆的炒猪大肠。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1093,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪大肠",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜子",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "阳江豆豉",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "野山椒碎",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒圈",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "农家土榨花生油",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "致美斋生抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡饭老抽",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "清洗大肠",
+      "instruction": "猪大肠加盐、醋搓洗10分钟，入细流水下冲洗干净，然后下入沸水中烫一下，捞出沥干。",
+      "timer_seconds": 600,
+      "tip": "加盐和醋搓洗可去除异味，烫水时间不宜过长。"
+    },
+    {
+      "step_number": 2,
+      "title": "切配调料",
+      "instruction": "蒜子拍碎，豆豉略剁，野山椒切碎，葱切花，红椒切圈备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "锅中放花生油烧热，下蒜子、豆豉、野山椒碎爆香，放入大肠翻炒，加入生抽、蚝油、白糖、盐调味，淋入老抽上色，勾芡（生粉加水调匀），撒葱花和红椒圈即可。",
+      "timer_seconds": 300,
+      "tip": "大火快炒保持大肠爽脆。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 19.4,
+    "carbs_g": 9.1,
+    "fat_g": 48.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

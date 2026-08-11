@@ -1,0 +1,111 @@
+{
+  "id": "recipe_650",
+  "title": "豆腐皮蔬菜卷",
+  "description": "豆腐皮包裹胡萝卜和香菇，经酱汁调味后煎制，口感软嫩鲜香。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 181,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "豆腐皮",
+      "amount": "15.0",
+      "unit": "张",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菇",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "热水",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "香菇洗净、氽水，捞出控净水分后切碎；胡萝卜洗净，切成细丝。",
+      "timer_seconds": 0,
+      "tip": "香菇氽水可去除异味，控干水分避免馅料过湿。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制酱汁",
+      "instruction": "将酱油、白糖、味精与热水混合均匀，调成酱汁备用。",
+      "timer_seconds": 0,
+      "tip": "搅拌至糖和味精完全溶解。"
+    },
+    {
+      "step_number": 3,
+      "title": "软化豆腐皮",
+      "instruction": "取微湿的毛巾，将豆腐皮包入，待其软化后取出修齐周边，放入酱汁中浸泡片刻。",
+      "timer_seconds": 120,
+      "tip": "湿毛巾帮助豆腐皮变软，便于包裹。"
+    },
+    {
+      "step_number": 4,
+      "title": "包裹馅料",
+      "instruction": "将切好的香菇碎和胡萝卜丝均匀铺在豆腐皮上，卷成紧实的卷状。",
+      "timer_seconds": 0,
+      "tip": "卷紧防止煎制时散开。"
+    },
+    {
+      "step_number": 5,
+      "title": "煎制豆腐卷",
+      "instruction": "锅入底油（油稍多一些）烧至五成热，下入蒸好的豆腐卷，小火煎至两面金黄，熟透后取出切段装盘。",
+      "timer_seconds": 300,
+      "tip": "五成热油温约150℃，小火慢煎确保内部熟透。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.7,
+    "carbs_g": 9.5,
+    "fat_g": 1.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

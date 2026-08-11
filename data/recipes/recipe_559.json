@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 167,
+  "calories_kcal": 1028,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,37 +15,37 @@
   "ingredients": [
     {
       "name": "猪后腿二刀肉",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "莴笋丝",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "木耳丝",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱花",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜末",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜末",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     }
@@ -53,55 +53,55 @@
   "seasonings": [
     {
       "name": "糖",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "湿淀粉",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "熟菜籽油",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "水淀粉",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     }
@@ -144,9 +144,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.6,
-    "carbs_g": 17.2,
-    "fat_g": 1.1
+    "protein_g": 15.3,
+    "carbs_g": 18.6,
+    "fat_g": 41.9
   },
   "substitutions": [],
   "tags": [
@@ -155,12 +155,5 @@
   ],
   "source": "skel_ocr_DM经典川菜100款",
   "verified": false,
-  "_unknown": [
-    "猪后腿二刀肉",
-    "葱花",
-    "蒜末",
-    "姜末",
-    "味精",
-    "熟菜籽油"
-  ]
+  "_unknown": []
 }

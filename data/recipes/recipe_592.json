@@ -1,0 +1,134 @@
+{
+  "id": "recipe_592",
+  "title": "牛肉末炒粉丝",
+  "description": "牛肉末干香，粉丝吸满汤汁，口感爽滑。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 1775,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "瘦牛肉末",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "绿豆粉丝（泡涨）",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "郫县豆瓣",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜红辣椒",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "菜籽油",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煸炒牛肉末",
+      "instruction": "炒锅炙净，下入菜籽油100克烧至七成热，放入牛肉末，烹入料酒10克小火煸炒至酥香。",
+      "timer_seconds": 180,
+      "tip": "小火慢煸，将牛肉末的水分炒干。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒豆瓣酱",
+      "instruction": "下入郫县豆瓣碎5克炒出红油，放入姜末、蒜末各5克炒香。",
+      "timer_seconds": 60,
+      "tip": "炒出红油是颜色红亮的关键。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制粉丝",
+      "instruction": "掺入鲜汤150克，放入泡涨的绿豆粉丝200克、酱油15克，小火煮至汤汁将尽。",
+      "timer_seconds": 300,
+      "tip": "小火慢烧，让粉丝充分吸收汤汁。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "下入味精2克、香葱末25克、鲜红辣椒碎5克，推匀即可出锅。",
+      "timer_seconds": 0,
+      "tip": "最后加入香葱和辣椒，增加清香和辣味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 34.4,
+    "carbs_g": 67.5,
+    "fat_g": 54.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

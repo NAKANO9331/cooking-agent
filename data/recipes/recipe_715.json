@@ -1,0 +1,110 @@
+{
+  "id": "recipe_715",
+  "title": "笋干肉圆子",
+  "description": "笋干搭配肉圆，口感丰富，汤汁鲜美",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 3060,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "笋干",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪脸颊肉",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肉圆子",
+      "amount": "10.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜水",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "本地豆油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理笋干",
+      "instruction": "笋干洗净、泡透，取出擦干水分，切成长段。",
+      "timer_seconds": 0,
+      "tip": "泡透后口感更佳"
+    },
+    {
+      "step_number": 2,
+      "title": "制作肉馅",
+      "instruction": "肥四瘦六的猪脸颊肉粗绞一遍，加入葱姜水、盐、味精搅打上劲。",
+      "timer_seconds": 0,
+      "tip": "搅打上劲使肉馅更有弹性"
+    },
+    {
+      "step_number": 3,
+      "title": "团肉圆",
+      "instruction": "手打湿，蘸少许盐搓匀圆子，再蘸少许白胡椒粉。",
+      "timer_seconds": 0,
+      "tip": "手打湿防粘，盐和胡椒粉调味"
+    },
+    {
+      "step_number": 4,
+      "title": "煨制",
+      "instruction": "锅入高汤300克，放入笋干和肉圆子，淋少许本地豆油，煨至入味。",
+      "timer_seconds": 600,
+      "tip": "豆油增香，小火煨制"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 57.5,
+    "carbs_g": 22.1,
+    "fat_g": 49.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 448,
+  "calories_kcal": 456,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "菠菜",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "圣女果",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "胡萝卜丝",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "熟芝麻",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,7 +41,7 @@
   "seasonings": [
     {
       "name": "沙拉酱",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     }
@@ -85,7 +85,7 @@
   ],
   "nutrition_highlights": {
     "protein_g": 8.0,
-    "carbs_g": 15.8,
+    "carbs_g": 17.1,
     "fat_g": 15.3
   },
   "substitutions": [],

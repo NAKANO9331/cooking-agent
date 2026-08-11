@@ -6,7 +6,7 @@
   "prep_time_minutes": 40,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 640,
+  "calories_kcal": 1330,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,37 +15,37 @@
   "ingredients": [
     {
       "name": "嫩子鸡",
-      "amount": "350",
+      "amount": "350.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "干红椒",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香葱",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "白芝麻",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     }
@@ -53,49 +53,49 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "砂糖",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香醋",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "色拉油",
-      "amount": "45",
+      "amount": "45.0",
       "unit": "ml",
       "optional": false
     }
@@ -145,9 +145,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 2.3,
-    "carbs_g": 6.9,
-    "fat_g": 31.2
+    "protein_g": 38.2,
+    "carbs_g": 18.9,
+    "fat_g": 49.5
   },
   "substitutions": [],
   "tags": [
@@ -156,9 +156,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "嫩子鸡",
-    "砂糖",
-    "鸡精"
-  ]
+  "_unknown": []
 }

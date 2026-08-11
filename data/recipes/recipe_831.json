@@ -1,0 +1,84 @@
+{
+  "id": "recipe_831",
+  "title": "豆角炒肉末",
+  "description": "豆角飞水切丁，配猪油炒制，清爽下饭。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 379,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豆角",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉末",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "猪油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理豆角",
+      "instruction": "豆角飞水后切丁待用。",
+      "timer_seconds": 120,
+      "tip": "飞水可去除豆腥味，保持翠绿。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅滑透，下猪油烧至五成热，下入肉末炒散，再加入豆角丁和调料快速翻匀。",
+      "timer_seconds": 180,
+      "tip": "猪油增香，火候不宜过大。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 11.2,
+    "carbs_g": 4.4,
+    "fat_g": 14.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

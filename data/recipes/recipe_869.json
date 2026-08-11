@@ -1,0 +1,90 @@
+{
+  "id": "recipe_869",
+  "title": "煨鸭",
+  "description": "选用冰冻北京填鸭，大火烧沸后转小火煨制，肉质酥烂，汤汁浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 3889,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鸭子",
+      "amount": "1250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸭掌",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "翅尖",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜",
+      "amount": "5.0",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "3.0",
+      "unit": "粒",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "3.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "1.0",
+      "unit": "个",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鸭子",
+      "instruction": "鸭子去内脏，切去鸭掌和翅尖，清洗干净。",
+      "timer_seconds": 0,
+      "tip": "鸭掌和翅尖可留作他用。"
+    },
+    {
+      "step_number": 2,
+      "title": "煨制",
+      "instruction": "将处理好的鸭子放入锅中，加入满清水，大火烧沸，转小火煨1小时。",
+      "timer_seconds": 3600,
+      "tip": "煨制时保持小火，使肉质酥烂。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 68.2,
+    "carbs_g": 22.5,
+    "fat_g": 68.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

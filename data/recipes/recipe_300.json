@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 42,
+  "calories_kcal": 233,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "八带",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱姜片",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜丝和葱片",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,37 +35,37 @@
   "seasonings": [
     {
       "name": "料酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味极鲜",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香醋",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     }
@@ -115,9 +115,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.2,
-    "carbs_g": 0.5,
-    "fat_g": 1.5
+    "protein_g": 17.2,
+    "carbs_g": 6.0,
+    "fat_g": 2.2
   },
   "substitutions": [],
   "tags": [
@@ -126,11 +126,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "八带",
-    "葱姜片",
-    "姜丝和葱片",
-    "味极鲜",
-    "鸡精"
-  ]
+  "_unknown": []
 }

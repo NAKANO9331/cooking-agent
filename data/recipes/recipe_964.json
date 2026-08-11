@@ -1,0 +1,152 @@
+{
+  "id": "recipe_964",
+  "title": "椰子塔",
+  "description": "酥脆塔皮搭配香甜椰子馅的经典甜点",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 50,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 2093,
+  "appliances_needed": [
+    "烤箱",
+    "塔盘",
+    "擀面杖",
+    "筛网"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "130.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "45.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜牛奶",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "65.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "椰浆粉",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作椰子馅",
+      "instruction": "将鸡蛋打散，加入牛奶，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋充分打散避免结块"
+    },
+    {
+      "step_number": 2,
+      "title": "加入粉类",
+      "instruction": "加入椰浆粉和细砂糖，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "搅拌至无干粉"
+    },
+    {
+      "step_number": 3,
+      "title": "加入黄油",
+      "instruction": "倒入熔化的黄油，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "黄油需完全熔化"
+    },
+    {
+      "step_number": 4,
+      "title": "静置馅料",
+      "instruction": "静置30分钟以上，让馅料充分融合。",
+      "timer_seconds": 1800,
+      "tip": "静置后口感更细腻"
+    },
+    {
+      "step_number": 5,
+      "title": "制作塔皮",
+      "instruction": "把软化的黄油加细砂糖用筷子轻轻搅拌，筛入低筋面粉。",
+      "timer_seconds": 0,
+      "tip": "黄油需软化至室温"
+    },
+    {
+      "step_number": 6,
+      "title": "揉合面团",
+      "instruction": "用手捏合成面团后，静置松弛20分钟。",
+      "timer_seconds": 1200,
+      "tip": "不要过度揉捏"
+    },
+    {
+      "step_number": 7,
+      "title": "擀开塔皮",
+      "instruction": "案板上撒薄粉，把松弛好的面团擀成薄片。",
+      "timer_seconds": 0,
+      "tip": "厚度均匀约0.3cm"
+    },
+    {
+      "step_number": 8,
+      "title": "铺塔盘",
+      "instruction": "把薄片放在塔盘上，用擀面杖滚一圈，去除多余塔皮。",
+      "timer_seconds": 0,
+      "tip": "塔皮贴合塔盘底部和边缘"
+    },
+    {
+      "step_number": 9,
+      "title": "烘烤",
+      "instruction": "将椰子馅倒入塔皮中，放入预热好的烤箱，200℃烤约15分钟。",
+      "timer_seconds": 900,
+      "tip": "烤至表面金黄"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.2,
+    "carbs_g": 42.5,
+    "fat_g": 35.3
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

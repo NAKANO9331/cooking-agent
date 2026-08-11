@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "鸡蛋",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "个",
       "category": "其他"
     }
@@ -23,7 +23,7 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     }

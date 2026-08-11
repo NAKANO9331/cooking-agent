@@ -1,0 +1,123 @@
+{
+  "id": "recipe_752",
+  "title": "水蛇炒时蔬",
+  "description": "水蛇肉鲜嫩，搭配多种时蔬，清爽营养。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 10,
+  "difficulty": "困难",
+  "calories_kcal": 199,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "水蛇",
+      "amount": "1.0",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "甜蜜豆",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西芹段",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莘心",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白果",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "百合",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜片",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理水蛇",
+      "instruction": "水蛇宰杀治净，剥皮去骨，将蛇肉改刀成丝，每份大约需要300克。",
+      "timer_seconds": 0,
+      "tip": "蛇肉切丝时保持粗细均匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "飞水辅料",
+      "instruction": "将甜蜜豆、西芹段、莘心、白果、百合、胡萝卜片放入沸水中焯水，捞出沥干。",
+      "timer_seconds": 60,
+      "tip": "焯水时间不宜过长，保持蔬菜脆嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "热锅下油，爆香葱姜，下入蛇肉丝翻炒至变色，再加入飞过水的辅料，加盐、味精、鸡粉调味，翻炒均匀。",
+      "timer_seconds": 180,
+      "tip": "大火快炒，保持蛇肉嫩滑。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.3,
+    "carbs_g": 13.0,
+    "fat_g": 0.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": [
+    "莘心"
+  ]
+}

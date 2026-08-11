@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 12,
   "difficulty": "简单",
-  "calories_kcal": 442,
+  "calories_kcal": 450,
   "appliances_needed": [
     "蒸锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "鲈鱼",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,19 +23,19 @@
   "seasonings": [
     {
       "name": "植物油",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "大匙",
       "optional": false
     },
     {
       "name": "姜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
@@ -65,7 +65,7 @@
     },
     {
       "name": "凉开水",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "大匙",
       "optional": false
     }
@@ -116,7 +116,7 @@
   ],
   "nutrition_highlights": {
     "protein_g": 37.5,
-    "carbs_g": 1.4,
+    "carbs_g": 2.4,
     "fat_g": 7.3
   },
   "substitutions": [],
@@ -126,9 +126,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "细砂糖",
-    "鸡精",
-    "凉开水"
-  ]
+  "_unknown": []
 }

@@ -6,7 +6,7 @@
   "prep_time_minutes": 30,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 1931,
+  "calories_kcal": 3098,
   "appliances_needed": [
     "炙子",
     "燃气灶",
@@ -17,37 +17,37 @@
   "ingredients": [
     {
       "name": "肥牛片",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "手擀面",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "卷心菜丝",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "韭菜段",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜末",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "熟芝麻",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     }
@@ -55,109 +55,109 @@
   "seasonings": [
     {
       "name": "老北京甜面酱",
-      "amount": "1000",
+      "amount": "1000.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "土酱油",
-      "amount": "150",
+      "amount": "100",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "东古一品鲜酱油",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花雕酒",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "美极鲜味汁",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "柱侯酱",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "海鲜酱",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蚝油",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "老抽",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "米醋",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     }
@@ -200,9 +200,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 81.2,
-    "carbs_g": 329.4,
-    "fat_g": 29.1
+    "protein_g": 130.5,
+    "carbs_g": 450.5,
+    "fat_g": 76.1
   },
   "substitutions": [],
   "tags": [
@@ -211,17 +211,5 @@
   ],
   "source": "ocr_DM中国百面",
   "verified": false,
-  "_unknown": [
-    "肥牛片",
-    "手擀面",
-    "卷心菜丝",
-    "蒜末",
-    "花雕酒",
-    "美极鲜味汁",
-    "柱侯酱",
-    "海鲜酱",
-    "味精",
-    "鸡粉",
-    "料油"
-  ]
+  "_unknown": []
 }

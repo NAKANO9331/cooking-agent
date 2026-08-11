@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 20,
   "difficulty": "中等",
-  "calories_kcal": 422,
+  "calories_kcal": 457,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "小黄花",
-      "amount": "6",
+      "amount": "6.0",
       "unit": "条",
       "category": "其他"
     }
@@ -29,37 +29,37 @@
     },
     {
       "name": "料酒",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "葱姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "干淀粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱姜蒜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "醋",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
@@ -77,7 +77,7 @@
     },
     {
       "name": "油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     }
@@ -127,9 +127,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 1.1,
-    "carbs_g": 15.6,
-    "fat_g": 15.0
+    "protein_g": 2.1,
+    "carbs_g": 18.8,
+    "fat_g": 15.2
   },
   "substitutions": [],
   "tags": [
@@ -138,10 +138,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "小黄花",
-    "葱姜片",
-    "葱姜蒜片",
-    "鸡精"
-  ]
+  "_unknown": []
 }

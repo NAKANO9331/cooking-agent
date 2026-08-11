@@ -1,0 +1,178 @@
+{
+  "id": "recipe_584",
+  "title": "烧椒皮蛋折耳根",
+  "description": "烧椒糊香浓郁，皮蛋软糯，折耳根脆爽，酸辣开胃",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 649,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "火源"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "皮蛋",
+      "amount": "3.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "折耳根",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "二荆条青椒",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "去皮蒜瓣",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小米辣碎",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "复制酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋（烧椒汁）",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芝麻油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理皮蛋",
+      "instruction": "皮蛋去壳，每只切成六瓣，摆入盘中",
+      "timer_seconds": 0,
+      "tip": "切皮蛋时刀沾水可防粘"
+    },
+    {
+      "step_number": 2,
+      "title": "处理折耳根",
+      "instruction": "折耳根洗去根部的泥沙，摘好备用",
+      "timer_seconds": 0,
+      "tip": "去除老根，保留嫩茎"
+    },
+    {
+      "step_number": 3,
+      "title": "烧青椒",
+      "instruction": "青椒洗净，放在火上燎烧至表面起糊斑，然后切碎成烧椒碎",
+      "timer_seconds": 120,
+      "tip": "烧至表面焦糊，香味更浓"
+    },
+    {
+      "step_number": 4,
+      "title": "炒制烧椒汁",
+      "instruction": "炒锅炙净，下入姜末、蒜末干煸出香，关火后倒入烧椒碎，趁热放入盐8克、酱油15克、保宁醋20克、白糖6克、鸡精5克、鲜汤40克，翻匀",
+      "timer_seconds": 0,
+      "tip": "关火后趁热加调料，使香味充分释放"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘",
+      "instruction": "将烧椒汁盛入装有皮蛋的盘中，所有调料混匀，浇于盘中，使调料的香味充分溢出",
+      "timer_seconds": 0,
+      "tip": "浇汁均匀，成菜更有滋味"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.9,
+    "carbs_g": 14.9,
+    "fat_g": 12.2
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

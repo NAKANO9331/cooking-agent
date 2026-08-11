@@ -1,0 +1,136 @@
+{
+  "id": "recipe_969",
+  "title": "枣泥酥饼",
+  "description": "酥松的黄油面皮包裹香甜枣泥馅，烤至金黄，撒上白芝麻，一口一个的经典中式点心。",
+  "cuisine": "糕点",
+  "prep_time_minutes": 45,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 2240,
+  "appliances_needed": [
+    "烤箱",
+    "冰箱",
+    "案板",
+    "刀",
+    "烤盘",
+    "擀面杖"
+  ],
+  "servings": 32,
+  "ingredients": [
+    {
+      "name": "高筋面粉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糖粉",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "枣泥馅",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白芝麻",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作面团",
+      "instruction": "黄油软化后，倒入糖粉拌匀，再倒入高筋面粉。用手将黄油和面粉搓匀，呈粗玉米粉状态。",
+      "timer_seconds": 0,
+      "tip": "黄油需提前软化至室温，方便搓匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "揉成面团",
+      "instruction": "倒入打散的鸡蛋，揉成面团。",
+      "timer_seconds": 0,
+      "tip": "揉成团即可，不要过度揉捏。"
+    },
+    {
+      "step_number": 3,
+      "title": "冷藏面团",
+      "instruction": "将面团放入冰箱冷藏半小时左右，直到面团变得比较硬。",
+      "timer_seconds": 1800,
+      "tip": "冷藏使面团变硬，便于后续操作。"
+    },
+    {
+      "step_number": 4,
+      "title": "分割面团",
+      "instruction": "视案板大小，将面团分成2~3份。取1份面团，在案板上擀开。",
+      "timer_seconds": 0,
+      "tip": "案板可撒少许面粉防粘。"
+    },
+    {
+      "step_number": 5,
+      "title": "修整面片",
+      "instruction": "把长条擀开，用刀切去不规整的部分，修成规则的长方形面片。",
+      "timer_seconds": 0,
+      "tip": "修整成规则形状，便于包裹馅料。"
+    },
+    {
+      "step_number": 6,
+      "title": "包裹馅料",
+      "instruction": "用面片将枣泥馅包裹起来，成为一个长长的圆柱形。",
+      "timer_seconds": 0,
+      "tip": "包裹时注意收口捏紧，防止馅料露出。"
+    },
+    {
+      "step_number": 7,
+      "title": "刷蛋液撒芝麻",
+      "instruction": "在长条表面刷上一层鸡蛋液，再撒上一些白芝麻。",
+      "timer_seconds": 0,
+      "tip": "蛋液刷均匀，芝麻撒得均匀一些。"
+    },
+    {
+      "step_number": 8,
+      "title": "切割整形",
+      "instruction": "用刀把长条切成长度相等的小段。",
+      "timer_seconds": 0,
+      "tip": "切割时刀要锋利，动作干脆，防止变形。"
+    },
+    {
+      "step_number": 9,
+      "title": "烘烤",
+      "instruction": "把小段排放在烤盘上，烤盘放进预热好的烤箱，烤至表面金黄。",
+      "timer_seconds": 1200,
+      "tip": "烤箱预热至180℃，烤约20分钟，注意观察上色情况。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 10.6,
+    "fat_g": 2.7
+  },
+  "substitutions": [],
+  "tags": [
+    "糕点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

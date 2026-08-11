@@ -1,0 +1,87 @@
+{
+  "id": "recipe_974",
+  "title": "正宗客家盐焗鸡（鸡爪/鸡翅）",
+  "description": "咸香入味，皮脆肉嫩",
+  "cuisine": "客家菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 974,
+  "appliances_needed": [
+    "炒锅",
+    "烤箱或砂锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鸡爪或鸡翅",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "粗盐",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐焗鸡粉",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制",
+      "instruction": "将鸡爪/鸡翅用盐焗鸡粉和姜腌制20分钟。",
+      "timer_seconds": 1200,
+      "tip": "腌制入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "包裹",
+      "instruction": "用油纸包裹腌好的鸡爪/鸡翅。",
+      "timer_seconds": 0,
+      "tip": "包裹紧密防盐渗入。"
+    },
+    {
+      "step_number": 3,
+      "title": "盐焗",
+      "instruction": "将粗盐炒热，埋入包裹的鸡爪/鸡翅，小火焗30分钟。",
+      "timer_seconds": 1800,
+      "tip": "盐要完全覆盖。"
+    },
+    {
+      "step_number": 4,
+      "title": "取出",
+      "instruction": "取出鸡爪/鸡翅，剥去油纸即可食用。",
+      "timer_seconds": 0,
+      "tip": "小心烫手。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.8,
+    "carbs_g": 6.0,
+    "fat_g": 14.8
+  },
+  "substitutions": [],
+  "tags": [
+    "客家菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典1",
+  "verified": false,
+  "_unknown": []
+}

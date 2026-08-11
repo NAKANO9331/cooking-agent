@@ -1,0 +1,331 @@
+{
+  "id": "recipe_839",
+  "title": "香辣卤水",
+  "description": "以多种香料和辣椒熬制而成的复合香辣卤水，适合卤制肉类或虾尾。（商用批量配方，热量为整锅参考）",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 120,
+  "difficulty": "中等",
+  "calories_kcal": 8283,
+  "appliances_needed": [
+    "不锈钢汤桶",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "筒子骨",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香茅草",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香叶",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "山药干",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大红袍花椒",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "陈皮",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白蔻",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "甘草",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花旗参",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小茴香",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "丁香",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草果",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "南姜",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "沙姜",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "砂仁",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "罗汉果",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "蒜米",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜米",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "紫苏末",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小米辣碎",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜米",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟菜籽油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "龙牌酱油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "美极鲜味汁",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "80.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清水",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "熬制底汤",
+      "instruction": "筒子骨15斤拍破，冷水下锅焯去血沫，放入不锈钢汤桶，冲入清水60斤，大火烧开转小火熬制2小时成底汤。",
+      "timer_seconds": 7200,
+      "tip": "焯水时冷水下锅，去除血沫更彻底。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理香料",
+      "instruction": "将干辣椒、八角、桂皮、香茅草、香叶、山药干、花椒、陈皮、白蔻、杜仲、甘草、花旗参、小茴香、丁香、草果、南姜、沙姜、砂仁、鹿茸、罗汉果放入清水浸泡5分钟，捞出封入纱布包。",
+      "timer_seconds": 300,
+      "tip": "香料浸泡可去除苦涩味。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香调料",
+      "instruction": "锅入色拉油700克烧至五成热，下入蒜米300克、姜米150克煸出香味，调入胡椒粉80克、盐30克、味精鸡精各20克，冲入清水300克，大火烧开转小火熬10分钟，放入紫苏末50克搅匀。",
+      "timer_seconds": 600,
+      "tip": "小火熬制，避免糊锅。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入香料包",
+      "instruction": "将步骤2的香料包放入步骤1熬好的底汤中。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炸香料油",
+      "instruction": "锅入熟菜籽油500克烧至六成热，下入葱段、姜片各150克炸香，连油带料激入汤中。",
+      "timer_seconds": 0,
+      "tip": "激油可增加香味。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味煮制",
+      "instruction": "调入龙牌酱油400克、美极鲜味汁300克、盐200克、白糖150克、老抽100克、蚝油50克，保持小火继续煮90分钟。",
+      "timer_seconds": 5400,
+      "tip": "保持小火，让香料充分释放。"
+    },
+    {
+      "step_number": 7,
+      "title": "焖制",
+      "instruction": "关火下入味精300克、鸡粉200克搅匀，加盖焖15分钟即可。",
+      "timer_seconds": 900,
+      "tip": "焖制使味道更融合。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 33.7,
+    "carbs_g": 93.4,
+    "fat_g": 34.6
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

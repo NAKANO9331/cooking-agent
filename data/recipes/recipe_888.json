@@ -1,0 +1,147 @@
+{
+  "id": "recipe_888",
+  "title": "鳝鱼面",
+  "description": "以蔬香泡椒油和秘制老汤烹制的鳝鱼面，麻辣鲜香，鳝鱼滑嫩入味。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 304,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "鳝鱼段",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜面条",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豌豆尖",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苗段",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糊辣泡萝卜丁",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜碎",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜碎",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "面条鲜酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒粉",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调底料",
+      "instruction": "将面条鲜酱油5克、保宁醋4克、盐3克、糖2克、味精1克放入碗中，加洗净的豌豆尖30克。",
+      "timer_seconds": 0,
+      "tip": "豌豆尖最后烫熟，保持脆嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮面条",
+      "instruction": "锅入清水烧开，加1勺盐，下入鲜面条100克，水沸三次后捞出面条，面汤100克浇入碗中，将豌豆尖烫熟，再挑起面条盛入碗中，加蒜苗段40克拌匀。",
+      "timer_seconds": 180,
+      "tip": "鲜面条选碱水的，火柴棒粗细；一次最多下四碗，避免粘连。"
+    },
+    {
+      "step_number": 3,
+      "title": "烫鳝鱼",
+      "instruction": "老汤烧沸，打去表面浮沫，下入鳝鱼段100克小火“冒”30秒，捞出入碗，再浇老汤100克。",
+      "timer_seconds": 30,
+      "tip": "“冒”即小火浸烫，保持鳝鱼嫩滑。"
+    },
+    {
+      "step_number": 4,
+      "title": "加小料",
+      "instruction": "在碗中淋红油5克、撒花椒粉4克，加糊辣泡萝卜丁15克、香菜碎、芹菜碎各5克即可上桌。",
+      "timer_seconds": 0,
+      "tip": "糊辣泡萝卜丁增添酸辣脆爽口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.9,
+    "carbs_g": 36.2,
+    "fat_g": 7.5
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

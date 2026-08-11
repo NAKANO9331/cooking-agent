@@ -1,0 +1,146 @@
+{
+  "id": "recipe_934",
+  "title": "蜜豆麦芬",
+  "description": "松软香甜的蜜豆麦芬，加入柠檬汁增添清新风味。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "简单",
+  "calories_kcal": 1438,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "橡皮刮刀",
+    "面粉筛"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡打粉",
+      "amount": "2.5",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "0.625",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "50.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "柠檬汁",
+      "amount": "15.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "蜜豆",
+      "amount": "60.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "黄油",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "细砂糖",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备柠檬汁",
+      "instruction": "将柠檬切开，挤出汁备用。",
+      "timer_seconds": 0,
+      "tip": "新鲜柠檬汁风味更佳。"
+    },
+    {
+      "step_number": 2,
+      "title": "混合粉类",
+      "instruction": "将低筋面粉、泡打粉、盐混合，过筛后备用。",
+      "timer_seconds": 0,
+      "tip": "过筛可使粉类更蓬松，混合更均匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "打发黄油",
+      "instruction": "黄油软化后，加入细砂糖，用打蛋器打发至颜色发白、体积膨大。",
+      "timer_seconds": 0,
+      "tip": "黄油需提前软化至室温。"
+    },
+    {
+      "step_number": 4,
+      "title": "分次加入蛋液",
+      "instruction": "分3次加入打散的鸡蛋液，每一次都需要使鸡蛋液与黄油完全融合后再加下一次。",
+      "timer_seconds": 0,
+      "tip": "分次加入可防止油水分离。"
+    },
+    {
+      "step_number": 5,
+      "title": "加入液体",
+      "instruction": "加入牛奶和柠檬汁，不需要搅拌。",
+      "timer_seconds": 0,
+      "tip": "此步骤不搅拌，保持液体分层。"
+    },
+    {
+      "step_number": 6,
+      "title": "拌入粉类",
+      "instruction": "倒入第2步的低筋面粉混合物，用橡皮刮刀翻拌均匀，形成面糊。",
+      "timer_seconds": 0,
+      "tip": "翻拌至无干粉即可，不要过度搅拌。"
+    },
+    {
+      "step_number": 7,
+      "title": "加入蜜豆",
+      "instruction": "加入蜜豆，把蜜豆和面糊翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "轻轻翻拌，避免蜜豆破碎。"
+    },
+    {
+      "step_number": 8,
+      "title": "烘烤",
+      "instruction": "将拌好的面糊装入模具，约2/3满，放入预热好的烤箱中烘烤。",
+      "timer_seconds": 1500,
+      "tip": "具体温度和时间根据烤箱性能调整，通常为180度，25分钟。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.3,
+    "carbs_g": 29.3,
+    "fat_g": 11.1
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

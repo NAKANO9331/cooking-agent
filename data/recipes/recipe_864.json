@@ -1,0 +1,109 @@
+{
+  "id": "recipe_864",
+  "title": "韭菜炒猪血",
+  "description": "猪血飞水后与韭菜、红椒同炒，鲜嫩爽口。",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 360,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪血",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭菜",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肝",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "菜籽油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "猪血飞水后装入垫有韭菜段的盛器待用。",
+      "timer_seconds": 0,
+      "tip": "飞水去除腥味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅入菜籽油20克，下红椒、猪肝翻匀，加入盐3克、酱油5克大火翻炒。",
+      "timer_seconds": 0,
+      "tip": "大火快炒。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味出锅",
+      "instruction": "加入胡椒粉、味精和适量生抽调味，倒入装有猪血和韭菜的盛器中即可。",
+      "timer_seconds": 0,
+      "tip": "利用余温加热韭菜。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 15.3,
+    "carbs_g": 4.8,
+    "fat_g": 11.2
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

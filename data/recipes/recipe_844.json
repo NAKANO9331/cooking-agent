@@ -1,0 +1,97 @@
+{
+  "id": "recipe_844",
+  "title": "爆炒腰花",
+  "description": "猪腰拉油后快炒，口感脆嫩",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 8,
+  "difficulty": "中等",
+  "calories_kcal": 1390,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪腰",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食用油",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理猪腰",
+      "instruction": "猪腰撕去筋膜，片成两半，去掉腰臊洗净，切成花刀或片。",
+      "timer_seconds": 0,
+      "tip": "腰臊是腥味来源，必须去除干净"
+    },
+    {
+      "step_number": 2,
+      "title": "拉油",
+      "instruction": "锅入宽油烧至六成热，下入猪腰快速拉油至变色捞出。",
+      "timer_seconds": 30,
+      "tip": "拉油时间要短，保持嫩滑"
+    },
+    {
+      "step_number": 3,
+      "title": "爆炒调味",
+      "instruction": "锅中留底油，下姜葱爆香，加入猪腰、盐、生抽、料酒快速翻炒均匀。",
+      "timer_seconds": 120,
+      "tip": "大火快炒，避免腰花变老"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 38.8,
+    "carbs_g": 1.2,
+    "fat_g": 51.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

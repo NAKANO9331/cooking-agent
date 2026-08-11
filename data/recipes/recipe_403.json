@@ -6,7 +6,7 @@
   "prep_time_minutes": 25,
   "cook_time_minutes": 20,
   "difficulty": "简单",
-  "calories_kcal": 962,
+  "calories_kcal": 974,
   "appliances_needed": [
     "蒸锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "新鲜带鱼",
-      "amount": "750",
+      "amount": "750.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱段",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,13 +35,13 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     }
@@ -77,8 +77,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 44.3,
-    "carbs_g": 7.8,
+    "protein_g": 44.4,
+    "carbs_g": 8.7,
     "fat_g": 12.3
   },
   "substitutions": [],
@@ -88,8 +88,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱段",
-    "姜片"
-  ]
+  "_unknown": []
 }

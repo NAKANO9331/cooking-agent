@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 1501,
+  "calories_kcal": 1540,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,49 +15,49 @@
   "ingredients": [
     {
       "name": "猪里脊肉",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "湿淀粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "淀粉",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "清水",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "吉士粉",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "姜末",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜末",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱花",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -65,43 +65,43 @@
   "seasonings": [
     {
       "name": "保宁醋",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "黄酒",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白胡椒粉",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "油",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     }
@@ -158,9 +158,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 51.6,
-    "carbs_g": 68.6,
-    "fat_g": 29.9
+    "protein_g": 52.5,
+    "carbs_g": 69.8,
+    "fat_g": 30.4
   },
   "substitutions": [],
   "tags": [
@@ -169,11 +169,5 @@
   ],
   "source": "skel_ocr_DM经典川菜100款",
   "verified": false,
-  "_unknown": [
-    "吉士粉",
-    "姜末",
-    "蒜末",
-    "葱花",
-    "黄酒"
-  ]
+  "_unknown": []
 }

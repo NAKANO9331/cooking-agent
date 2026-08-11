@@ -1,0 +1,179 @@
+{
+  "id": "recipe_746",
+  "title": "锅仔牛腩鸡",
+  "description": "白切牛腩与煎鸡块同煮，配萝卜垫底，味道浓香。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 1088,
+  "appliances_needed": [
+    "平底锅",
+    "锅仔",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "白切牛腩",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "阉鸡",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白萝卜",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西芹段",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱段",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜子",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜块",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青红椒片",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "柱侯酱",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "海鲜酱",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "南乳",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "古越龙山花雕酒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制鸡块",
+      "instruction": "阉鸡洗净切成小块，加盐、生抽、花雕酒腌制。",
+      "timer_seconds": 0,
+      "tip": "腌制时间约10分钟，使鸡块入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎鸡块",
+      "instruction": "平底锅下油，将腌好的鸡块放入，煎至两面金黄。",
+      "timer_seconds": 300,
+      "tip": "用中火煎，避免外焦里生。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理牛腩",
+      "instruction": "白切牛腩改刀成小块。",
+      "timer_seconds": 0,
+      "tip": "牛腩块大小均匀，便于入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "垫底萝卜",
+      "instruction": "锅仔中下入煮好的白萝卜垫底。",
+      "timer_seconds": 0,
+      "tip": "萝卜可吸收汤汁，增加清甜味。"
+    },
+    {
+      "step_number": 5,
+      "title": "组合食材",
+      "instruction": "将煎好的鸡块、牛腩块、蒜子、姜块、青红椒片放入锅仔中，加入原汤100克，摆在西芹段和香葱段上。",
+      "timer_seconds": 0,
+      "tip": "原汤可用煮牛腩的汤，味道更浓郁。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味焖煮",
+      "instruction": "加入柱侯酱、海鲜酱、盐、生抽、蚝油、南乳、花雕酒、味精、白糖，小火烘香至食材熟透。",
+      "timer_seconds": 600,
+      "tip": "小火慢烘，使味道充分融合。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 38.4,
+    "carbs_g": 10.6,
+    "fat_g": 39.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

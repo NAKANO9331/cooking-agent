@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 155,
+  "calories_kcal": 407,
   "appliances_needed": [
     "汤锅",
     "燃气灶"
@@ -15,31 +15,31 @@
   "ingredients": [
     {
       "name": "文蛤",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "内酯豆腐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "块",
       "category": "其他"
     },
     {
       "name": "裙带菜",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "枸杞",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "粒",
       "category": "其他"
     },
     {
       "name": "姜片",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -47,19 +47,19 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     }
@@ -102,9 +102,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 4.8,
-    "carbs_g": 5.3,
-    "fat_g": 4.5
+    "protein_g": 21.6,
+    "carbs_g": 17.6,
+    "fat_g": 6.8
   },
   "substitutions": [],
   "tags": [
@@ -113,10 +113,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "文蛤",
-    "裙带菜",
-    "姜片",
-    "鸡精"
-  ]
+  "_unknown": []
 }

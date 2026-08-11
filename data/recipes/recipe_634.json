@@ -1,0 +1,91 @@
+{
+  "id": "recipe_634",
+  "title": "红糖腊肉炖莲藕",
+  "description": "腊肉咸香，莲藕粉糯，红糖提味，风味独特。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 960,
+  "cook_time_minutes": 90,
+  "difficulty": "中等",
+  "calories_kcal": 1753,
+  "appliances_needed": [
+    "炖锅",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "腊肉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莲藕",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红糖",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浸泡腊肉",
+      "instruction": "腊肉20斤改刀成大块，放入清水中浸泡15个小时去除部分咸味。",
+      "timer_seconds": 54000,
+      "tip": "浸泡时间较长，可提前一晚准备。"
+    },
+    {
+      "step_number": 2,
+      "title": "炖煮腊肉",
+      "instruction": "将腊肉放入锅中，倒入二汤浸没，再加红糖200克、葱段、姜片各80克，小火煮1小时。",
+      "timer_seconds": 3600,
+      "tip": "红糖可中和腊肉的咸味，增加风味。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入莲藕",
+      "instruction": "加入莲块6000克，继续炖煮至莲藕粉糯。",
+      "timer_seconds": 1800,
+      "tip": "莲藕炖至粉糯口感更佳。"
+    },
+    {
+      "step_number": 4,
+      "title": "走菜",
+      "instruction": "走菜时取腊肉块500克、莲藕300克、原汤1200克，大火烧开，关火盛入盆中。",
+      "timer_seconds": 300,
+      "tip": "原汤味道浓郁，无需额外调味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.7,
+    "carbs_g": 30.8,
+    "fat_g": 5.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

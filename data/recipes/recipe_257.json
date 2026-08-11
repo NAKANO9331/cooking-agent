@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "简单",
-  "calories_kcal": 968,
+  "calories_kcal": 997,
   "appliances_needed": [
     "煮锅",
     "炒锅"
@@ -15,31 +15,31 @@
   "ingredients": [
     {
       "name": "海带丝",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "红椒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "小红辣椒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "干辣椒",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "麻辣花生",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     }
@@ -53,31 +53,31 @@
     },
     {
       "name": "醋",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "辣椒酱",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     }
@@ -155,9 +155,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 23.5,
-    "carbs_g": 71.5,
-    "fat_g": 22.8
+    "protein_g": 24.1,
+    "carbs_g": 74.5,
+    "fat_g": 22.9
   },
   "substitutions": [],
   "tags": [
@@ -166,8 +166,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "小红辣椒",
-    "辣椒酱"
-  ]
+  "_unknown": []
 }

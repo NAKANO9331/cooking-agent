@@ -1,0 +1,142 @@
+{
+  "id": "recipe_652",
+  "title": "红烧笔杆鳝",
+  "description": "以鲜活笔杆鳝为主料，用香醋和猪油烹制的浓郁红烧风味菜肴。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1237,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鲜活笔杆鳝",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜片",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱节",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香醋",
+      "amount": "115.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "猪油",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "粗盐",
+      "amount": "75.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟猪油",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鳝鱼",
+      "instruction": "锅中加入清水2000克，放入香醋100克、粗盐和小葱节，烧沸后放入鲜活笔杆鳝，煮至鳝鱼变色熟透。",
+      "timer_seconds": 300,
+      "tip": "煮鳝鱼时加醋和盐有助于去腥和定型。"
+    },
+    {
+      "step_number": 2,
+      "title": "清洗鳝鱼",
+      "instruction": "将煮好的鳝鱼捞出，放入清水中冲洗干净，去除表面杂质和黏液。",
+      "timer_seconds": 0,
+      "tip": "冲洗时可用手轻轻搓洗，确保干净。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制调味",
+      "instruction": "锅中放入猪油，烧至七成热，加入姜片和蒜片爆香，放入鳝鱼翻炒，倒入香醋15克，再加入酱油、料酒和适量清水，烧开后转小火焖煮。",
+      "timer_seconds": 600,
+      "tip": "焖煮时间根据鳝鱼大小调整，确保入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁出锅",
+      "instruction": "待汤汁浓稠时，用水淀粉勾芡，淋入熟猪油，撒入味精和白胡椒粉，翻炒均匀后出锅装盘。",
+      "timer_seconds": 120,
+      "tip": "勾芡后快速翻炒，避免粘锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.2,
+    "carbs_g": 5.6,
+    "fat_g": 31.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": [
+    "鲜活笔杆鳝"
+  ]
+}

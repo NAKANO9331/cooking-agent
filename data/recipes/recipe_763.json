@@ -1,0 +1,116 @@
+{
+  "id": "recipe_763",
+  "title": "铁板鱼肠蛋",
+  "description": "鱼肠与鸡蛋搭配，铁板烹制，鲜香嫩滑",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 335,
+  "appliances_needed": [
+    "铁板",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鱼肠",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "3.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜丝",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "陈皮",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼肠",
+      "instruction": "鱼肠处理干净，沥干水分",
+      "timer_seconds": 0,
+      "tip": "鱼肠需彻底清洗，去除异味"
+    },
+    {
+      "step_number": 2,
+      "title": "准备蛋液",
+      "instruction": "将鸡蛋打入碗中，加入陈皮、葱末等配料，搅拌均匀",
+      "timer_seconds": 0,
+      "tip": "陈皮可提前泡软切丝"
+    },
+    {
+      "step_number": 3,
+      "title": "加热铁板",
+      "instruction": "铁板烧热，加入色拉油，放入切好的姜丝爆香",
+      "timer_seconds": 30,
+      "tip": "铁板需充分预热，油温升高后再下料"
+    },
+    {
+      "step_number": 4,
+      "title": "烹制",
+      "instruction": "将鱼肠倒入铁板，翻炒至变色，倒入蛋液，加入盐和胡椒粉，翻炒至蛋液凝固",
+      "timer_seconds": 120,
+      "tip": "火候不宜过大，避免蛋液过老"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.2,
+    "carbs_g": 5.0,
+    "fat_g": 10.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,91 @@
+{
+  "id": "recipe_827",
+  "title": "火焙鱼炒青椒",
+  "description": "火焙鱼酥香，青椒鲜辣，下饭佳品",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 671,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "火焙鱼",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炸火焙鱼",
+      "instruction": "火焙鱼洗净，沥干水分，入八成热油中浸炸15秒，捞出沥油。",
+      "timer_seconds": 15,
+      "tip": "油温要高，快速炸酥"
+    },
+    {
+      "step_number": 2,
+      "title": "炒青椒",
+      "instruction": "锅中留底油，下青椒圈炒出椒香。",
+      "timer_seconds": 60,
+      "tip": "大火快炒"
+    },
+    {
+      "step_number": 3,
+      "title": "调味合炒",
+      "instruction": "下入炸好的火焙鱼，加入盐、生抽、蚝油等剩余调料，翻炒均匀即可。",
+      "timer_seconds": 60,
+      "tip": "动作要快，保持火焙鱼酥脆"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 52.8,
+    "carbs_g": 3.8,
+    "fat_g": 10.9
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

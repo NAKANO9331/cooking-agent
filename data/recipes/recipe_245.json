@@ -6,7 +6,7 @@
   "prep_time_minutes": 3,
   "cook_time_minutes": 2,
   "difficulty": "简单",
-  "calories_kcal": 124,
+  "calories_kcal": 151,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "金针菇",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "黄花菜",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "黄瓜",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青红椒",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,37 +41,37 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "芥末油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "青芹丝",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香醋",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     }
@@ -100,9 +100,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 3.0,
-    "carbs_g": 7.4,
-    "fat_g": 2.9
+    "protein_g": 3.6,
+    "carbs_g": 8.4,
+    "fat_g": 3.6
   },
   "substitutions": [],
   "tags": [
@@ -111,8 +111,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "芥末油",
-    "青芹丝"
-  ]
+  "_unknown": []
 }

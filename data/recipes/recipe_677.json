@@ -1,0 +1,110 @@
+{
+  "id": "recipe_677",
+  "title": "蒜香鳝鱼煲",
+  "description": "鳝鱼腹部肉炸后入鸡汤煲制，蒜香浓郁，肉质酥嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 673,
+  "appliances_needed": [
+    "炒锅",
+    "煲仔",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鳝鱼腹部肉",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生粉",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡汤",
+      "amount": "1000.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香菜段",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱末",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炸鳝肉",
+      "instruction": "鳝肉表面拍一层生粉，下入六成热油中浸炸至金黄，捞出沥油。",
+      "timer_seconds": 180,
+      "tip": "油温控制在六成热，炸至表面酥脆。"
+    },
+    {
+      "step_number": 2,
+      "title": "爆香调料",
+      "instruction": "锅留底油烧至四成热，下入葱末、姜末、蒜末爆香。",
+      "timer_seconds": 60,
+      "tip": "小火爆香，避免蒜末焦糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "煲制",
+      "instruction": "倒入鸡汤1000克，下入炸好的鳝肉，加盐3克调味，大火烧开后转小火煲10分钟，至汤汁收至600克时，起锅倒入煲仔中，淋蒜油，撒香菜段即可。",
+      "timer_seconds": 600,
+      "tip": "小火慢煲，使鳝肉充分吸收汤汁。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 37.2,
+    "carbs_g": 19.0,
+    "fat_g": 11.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

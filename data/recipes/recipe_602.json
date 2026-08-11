@@ -1,0 +1,140 @@
+{
+  "id": "recipe_602",
+  "title": "草果花椒烧猪肚",
+  "description": "猪肚搭配草果花椒，蒜香浓郁，口感软糯",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 1569,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "猪肚",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜瓣",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜条",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青笋条",
+      "amount": "120.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "草果",
+      "amount": "2.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "800.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理猪肚",
+      "instruction": "猪肚洗净，加料酒、葱段、姜片（各60克）焯水去腥，捞出切条备用",
+      "timer_seconds": 300,
+      "tip": "猪肚要反复搓洗，去除黏液"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒蒜瓣",
+      "instruction": "蒜瓣下入三成热油小火炸至金黄，捞出备用",
+      "timer_seconds": 120,
+      "tip": "小火慢炸，避免蒜瓣焦糊"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制主料",
+      "instruction": "炒锅留余油，下入胡萝卜条、青笋条、草果、花椒炒香，放入肚条翻炒，加入鲜汤800克、盐8克、鸡粉5克，大火烧开转小火焖煮",
+      "timer_seconds": 1800,
+      "tip": "焖煮时间可根据猪肚软烂程度调整"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁出锅",
+      "instruction": "待猪肚软烂，放入炸好的蒜瓣，勾薄芡，淋鸡油5克即可出锅",
+      "timer_seconds": 120,
+      "tip": "勾芡要薄，使汤汁挂匀"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 27.9,
+    "carbs_g": 36.4,
+    "fat_g": 12.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

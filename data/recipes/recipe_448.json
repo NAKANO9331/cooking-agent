@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 164,
+  "calories_kcal": 243,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "菜心",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "枸杞",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -29,25 +29,25 @@
   "seasonings": [
     {
       "name": "香葱末",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花生油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "毫升",
       "optional": false
     }
@@ -97,9 +97,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.8,
-    "carbs_g": 3.5,
-    "fat_g": 7.6
+    "protein_g": 3.9,
+    "carbs_g": 9.8,
+    "fat_g": 8.1
   },
   "substitutions": [],
   "tags": [
@@ -108,8 +108,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "菜心",
-    "鸡精"
-  ]
+  "_unknown": []
 }

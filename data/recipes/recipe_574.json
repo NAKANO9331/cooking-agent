@@ -1,0 +1,61 @@
+{
+  "id": "recipe_574",
+  "title": "卤麻鸭",
+  "description": "香味浓郁、油润脆滑的卤鸭",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 90,
+  "difficulty": "中等",
+  "calories_kcal": 3600,
+  "appliances_needed": [
+    "炒锅",
+    "不锈钢桶",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "麻鸭",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "宰杀处理",
+      "instruction": "将麻鸭宰杀去毛、去内脏，清洗干净。",
+      "timer_seconds": 0,
+      "tip": "去除鸭屁股和多余油脂"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "将处理好的麻鸭放入沸水中焯烫3分钟，捞出沥干。",
+      "timer_seconds": 180,
+      "tip": "去除血沫和腥味"
+    },
+    {
+      "step_number": 3,
+      "title": "卤制",
+      "instruction": "将麻鸭放入烧开的辣卤水中，小火卤制约60分钟，关火浸泡30分钟。",
+      "timer_seconds": 3600,
+      "tip": "卤好后及时捞出，晾凉后切块食用"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 58.1,
+    "carbs_g": 0.8,
+    "fat_g": 73.9
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

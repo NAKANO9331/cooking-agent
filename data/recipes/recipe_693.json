@@ -1,0 +1,109 @@
+{
+  "id": "recipe_693",
+  "title": "虾酱菱白鸡脯",
+  "description": "菱白丝与鸡脯肉末搭配虾酱，咸鲜下饭。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 201,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "菱白丝",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡脯肉末",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青红椒丝",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "台湾虾酱",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "滑油菱白",
+      "instruction": "锅入宽油烧至三成热，下入菱白丝滑油，锁住原料的水分，捞出控油。",
+      "timer_seconds": 0,
+      "tip": "油温不宜过高，避免菱白变软。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒肉末",
+      "instruction": "锅留底油，下姜末煸香，再下鸡脯肉末炒散。",
+      "timer_seconds": 0,
+      "tip": "肉末炒散后更易入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味炒制",
+      "instruction": "加入菱白丝、青红椒丝、虾酱、盐、鸡精、味精、白糖，大火翻炒10秒钟即可出锅。",
+      "timer_seconds": 10,
+      "tip": "大火快炒，虾酱咸鲜味更突出。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.9,
+    "carbs_g": 15.8,
+    "fat_g": 2.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

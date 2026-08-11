@@ -1,0 +1,147 @@
+{
+  "id": "recipe_655",
+  "title": "辣炒螺蛳",
+  "description": "香辣鲜美，螺肉弹牙，佐酒佳品。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 626,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "螺蛳",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒圈",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒圈",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱段",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜片",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小米辣碎",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "30.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "养螺蛳",
+      "instruction": "螺蛳放入清水中，滴几滴香油，养1天，使其吐净泥沙，然后剪去尾部，洗净沥干。",
+      "timer_seconds": 86400,
+      "tip": "中途可换水2-3次，保证吐沙干净。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸香小料",
+      "instruction": "锅入底油烧至四成热，下入小葱段、姜片、蒜片、小米辣碎，小火煸出香味。",
+      "timer_seconds": 30,
+      "tip": "油温不宜过高，以免香料炒焦。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆炒螺蛳",
+      "instruction": "倒入处理好的螺蛳，转大火快速翻炒，烹入料酒去腥。",
+      "timer_seconds": 60,
+      "tip": "大火快炒，螺蛳肉才嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味焖煮",
+      "instruction": "加入酱油、盐、糖和少量清水（约50克），翻炒均匀，盖上锅盖焖煮片刻，使螺蛳入味。",
+      "timer_seconds": 180,
+      "tip": "焖煮时间不宜过长，否则螺肉会老。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁出锅",
+      "instruction": "加入青红椒圈，翻炒至断生，加入味精调味，大火收汁后即可出锅。",
+      "timer_seconds": 60,
+      "tip": "青红椒最后放，保持脆嫩口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.8,
+    "carbs_g": 10.5,
+    "fat_g": 16.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

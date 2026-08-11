@@ -1,0 +1,141 @@
+{
+  "id": "recipe_891",
+  "title": "小米辣牛肉臊子面",
+  "description": "牛肉臊子酥脆，小米辣鲜辣，搭配面条风味十足。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 4401,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "煮锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "牛肉末",
+      "amount": "1250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "老姜末",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小米辣碎",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "面条",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜段",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白酒",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "中坝口蘑酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芝麻酱",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制牛肉",
+      "instruction": "将牛肉末2500克放入盆中，加入老姜末100克、蒜末30克、白酒30克、酱油20克，拌匀后腌制20分钟。",
+      "timer_seconds": 1200,
+      "tip": "牛肉要加老姜、白酒等腌制片刻再下锅，可去腥增香。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制牛肉臊子",
+      "instruction": "锅中倒入色拉油200克，烧至四成热，下入小米辣碎150克翻炒，再加入腌制好的牛肉末，半炒半炸至酥脆，加盐8克翻匀调味，盛出备用。",
+      "timer_seconds": 600,
+      "tip": "炒牛肉末时，油要放得略多一点，半炒半炸至原料酥脆，这样成品才够香。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制面碗底料",
+      "instruction": "碗中调入中坝口蘑酱油5克、芝麻酱5克、盐2克、味精1克，捞入煮熟的面条100克。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "装碗完成",
+      "instruction": "取牛肉臊子50克、小米辣碎15克一同放入面碗中，表面再撒香菜段10克即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 118.2,
+    "carbs_g": 27.8,
+    "fat_g": 170.8
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

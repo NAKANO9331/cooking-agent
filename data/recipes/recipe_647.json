@@ -1,0 +1,97 @@
+{
+  "id": "recipe_647",
+  "title": "清炒虾仁",
+  "description": "虾仁滑嫩爽口，清淡鲜美",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 938,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "新鲜河虾",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋清",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "清油",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "7.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小苏打",
+      "amount": "1.5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理虾仁",
+      "instruction": "新鲜河虾剥壳、去虾线，放入加有小苏打的水中浸泡发制，然后冲洗干净。",
+      "timer_seconds": 300,
+      "tip": "现剥虾仁发制时注意控制时间"
+    },
+    {
+      "step_number": 2,
+      "title": "上浆",
+      "instruction": "虾仁沥干水分，加入盐、蛋清、淀粉抓匀上浆，盐的用量一定要给足。",
+      "timer_seconds": 0,
+      "tip": "盐给足可保证虾仁入味"
+    },
+    {
+      "step_number": 3,
+      "title": "滑炒",
+      "instruction": "锅中倒入清油烧至三成热，下入虾仁用炒勺迅速划散，滑炒至变色熟透即可出锅。",
+      "timer_seconds": 120,
+      "tip": "油温不宜过高，保持虾仁嫩滑"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 51.6,
+    "carbs_g": 15.4,
+    "fat_g": 22.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

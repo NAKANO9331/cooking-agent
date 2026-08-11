@@ -1,0 +1,136 @@
+{
+  "id": "recipe_921",
+  "title": "柠檬曲奇",
+  "description": "清新柠檬香气的酥脆曲奇",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1145,
+  "appliances_needed": [
+    "烤箱",
+    "电动打蛋器",
+    "橡皮刮刀",
+    "案板",
+    "油纸",
+    "冰箱"
+  ],
+  "servings": 20,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "65.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糖粉",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "新鲜柠檬汁",
+      "amount": "15.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "柠檬皮屑",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备柠檬",
+      "instruction": "新鲜柠檬挤汁，并将柠檬皮切成屑。",
+      "timer_seconds": 0,
+      "tip": "柠檬皮屑只取黄色部分，白色部分有苦味。"
+    },
+    {
+      "step_number": 2,
+      "title": "软化黄油",
+      "instruction": "黄油切成小块放在大碗里，软化至室温。",
+      "timer_seconds": 0,
+      "tip": "软化程度以手指能轻松按出坑为准。"
+    },
+    {
+      "step_number": 3,
+      "title": "混合黄油糖粉",
+      "instruction": "将糖粉加入软化的黄油中，轻轻搅拌使糖粉和黄油混合均匀，不需要打发。",
+      "timer_seconds": 0,
+      "tip": "此步骤只需混合均匀，无需打发。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入柠檬汁",
+      "instruction": "将15ml的柠檬汁倒入黄油里，继续轻轻搅拌，使柠檬汁和黄油混合均匀。",
+      "timer_seconds": 0,
+      "tip": "柠檬汁要分次加入，避免油水分离。"
+    },
+    {
+      "step_number": 5,
+      "title": "筛入面粉",
+      "instruction": "将低筋面粉筛入搅拌好的黄油里。",
+      "timer_seconds": 0,
+      "tip": "过筛能去除结块，使面团更细腻。"
+    },
+    {
+      "step_number": 6,
+      "title": "加入柠檬皮屑",
+      "instruction": "再倒入一小勺柠檬皮屑，用橡皮刮刀充分拌匀，使面粉、柠檬皮屑和黄油混合均匀。",
+      "timer_seconds": 0,
+      "tip": "拌匀即可，不要过度搅拌。"
+    },
+    {
+      "step_number": 7,
+      "title": "整形",
+      "instruction": "把面团放在案板上，用手滚成一个直径约4厘米的圆柱形。",
+      "timer_seconds": 0,
+      "tip": "滚圆时力度均匀，使面团紧实。"
+    },
+    {
+      "step_number": 8,
+      "title": "冷冻",
+      "instruction": "把圆柱形面团放在油纸上，用油纸把面团卷起来，放进冰箱冷冻1个半小时以上，直到变硬。",
+      "timer_seconds": 5400,
+      "tip": "冷冻时间要足够，否则切片时容易变形。"
+    },
+    {
+      "step_number": 9,
+      "title": "切片烘烤",
+      "instruction": "取出冷冻好的面团，切成约0.5厘米厚的圆片，放在烤盘上，放入预热好的烤箱，以180℃烘烤约15分钟至边缘金黄。",
+      "timer_seconds": 900,
+      "tip": "切片厚度要均匀，烘烤时间根据自家烤箱调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.6,
+    "carbs_g": 6.2,
+    "fat_g": 3.3
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

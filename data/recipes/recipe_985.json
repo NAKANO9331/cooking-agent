@@ -1,0 +1,180 @@
+{
+  "id": "recipe_985",
+  "title": "香料盐腌卤鸭",
+  "description": "用淘米水浸泡和香料盐腌制，再经卤制，风味独特，肉质细嫩。（商用批量配方，热量为整锅参考）",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 780,
+  "cook_time_minutes": 30,
+  "difficulty": "困难",
+  "calories_kcal": 9346,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "粉碎机",
+    "大盆"
+  ],
+  "servings": 20,
+  "ingredients": [
+    {
+      "name": "光鸭",
+      "amount": "10.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "糯米",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "纯净水",
+      "amount": "1500.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西芹",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭菜",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清汤",
+      "amount": "100.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "八角",
+      "amount": "14.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "10.0",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "白芷",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "70.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鸭子",
+      "instruction": "将光鸭冲水，冲净血水。将糯米与纯净水混合，过滤出淘米水，糯米保留备用。用淘米水浸泡鸭子12小时。",
+      "timer_seconds": 43200,
+      "tip": "淘米水浸泡可以去腥增香。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制香料盐",
+      "instruction": "将八角、香叶、白芷、桂皮、花椒、盐一起放入锅中炒香，然后用粉碎机粉碎成粉末备用。",
+      "timer_seconds": 600,
+      "tip": "小火炒制，避免炒焦。"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制鸭子",
+      "instruction": "将泡好的鸭子取出，吸干水分。放入蒜末、西芹、洋葱、姜、韭菜，搅拌均匀，再加入炒好的香料盐，腌制6小时。",
+      "timer_seconds": 21600,
+      "tip": "腌制时间要足，确保入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制卤汤",
+      "instruction": "锅中加入清汤20斤、淘米水5斤（第二遍淘米水）、盐100克、味精300克、葱姜各200克、花椒50克、桂皮一块、八角6个，大火烧开，小火煮20分钟。",
+      "timer_seconds": 1200,
+      "tip": "卤汤煮好后自然冷却。"
+    },
+    {
+      "step_number": 5,
+      "title": "卤制与冷却",
+      "instruction": "将腌制好的鸭子放入冷却的卤汤中，浸泡卤制（根据鸭子大小调整时间），取出后自然冷却，改刀装盘即可。",
+      "timer_seconds": 3600,
+      "tip": "此配方也可用于制作光鸭、老鹅等。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.9,
+    "carbs_g": 68.6,
+    "fat_g": 14.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典2",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

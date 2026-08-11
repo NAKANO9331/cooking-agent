@@ -6,7 +6,7 @@
   "prep_time_minutes": 90,
   "cook_time_minutes": 0,
   "difficulty": "中等",
-  "calories_kcal": 1256,
+  "calories_kcal": 7863,
   "appliances_needed": [
     "盆",
     "棉线",
@@ -16,19 +16,19 @@
   "ingredients": [
     {
       "name": "去皮猪后臀瘦肉",
-      "amount": "3500",
+      "amount": "1750.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "肥肉",
-      "amount": "2000",
+      "amount": "1000.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "猪小肠",
-      "amount": "750",
+      "amount": "750.0",
       "unit": "g",
       "category": "其他"
     }
@@ -36,43 +36,43 @@
   "seasonings": [
     {
       "name": "辣椒粉",
-      "amount": "350",
+      "amount": "350.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白酒",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒粉",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "35",
+      "amount": "35.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "胡椒面",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     }
@@ -108,9 +108,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 5.4,
-    "carbs_g": 25.5,
-    "fat_g": 4.8
+    "protein_g": 23.1,
+    "carbs_g": 27.7,
+    "fat_g": 62.9
   },
   "substitutions": [],
   "tags": [
@@ -120,11 +120,6 @@
   "source": "skel_ocr_DM经典川菜100款",
   "verified": false,
   "_unknown": [
-    "去皮猪后臀瘦肉",
-    "肥肉",
-    "猪小肠",
-    "白酒",
-    "味精",
-    "胡椒面"
+    "去皮猪后臀瘦肉"
   ]
 }

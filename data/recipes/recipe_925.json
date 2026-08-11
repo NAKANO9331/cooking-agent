@@ -1,0 +1,159 @@
+{
+  "id": "recipe_925",
+  "title": "咖啡杏仁意式脆饼",
+  "description": "传统意式饼干，口感香脆，咖啡与杏仁风味浓郁。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 2652,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "大碗",
+    "烤盘"
+  ],
+  "servings": 25,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大杏仁",
+      "amount": "70.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋黄",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "全蛋液",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "120.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡打粉",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "速溶咖啡粉",
+      "amount": "3.6",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "热水",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备咖啡液",
+      "instruction": "将2小包速溶咖啡粉溶解在1小勺（5ml）热水中，备用。",
+      "timer_seconds": 0,
+      "tip": "确保咖啡粉完全溶解。"
+    },
+    {
+      "step_number": 2,
+      "title": "打发黄油",
+      "instruction": "黄油软化后，加入细砂糖，用打蛋器打发至颜色变浅、体积膨松。",
+      "timer_seconds": 0,
+      "tip": "黄油需充分软化。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入蛋黄和蛋液",
+      "instruction": "加入1个蛋黄，搅打均匀，再分2~3次加入全蛋液，每次搅打均匀。",
+      "timer_seconds": 0,
+      "tip": "少量多次加入，避免油水分离。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入咖啡液",
+      "instruction": "将准备好的咖啡液倒入黄油糊中，搅打均匀。",
+      "timer_seconds": 0,
+      "tip": null
+    },
+    {
+      "step_number": 5,
+      "title": "混合粉类",
+      "instruction": "将低筋面粉和泡打粉混合过筛，倒入黄油糊中。",
+      "timer_seconds": 0,
+      "tip": "过筛可使粉类更蓬松。"
+    },
+    {
+      "step_number": 6,
+      "title": "加入杏仁",
+      "instruction": "加入大杏仁，用手揉成均匀的面团。",
+      "timer_seconds": 0,
+      "tip": "不要过度揉捏。"
+    },
+    {
+      "step_number": 7,
+      "title": "整形",
+      "instruction": "将面团整形成长条形，放在烤盘上。",
+      "timer_seconds": 0,
+      "tip": null
+    },
+    {
+      "step_number": 8,
+      "title": "第一次烘烤",
+      "instruction": "将面团放入预热好的烤箱中，烘烤至表面微黄。",
+      "timer_seconds": 1200,
+      "tip": "烤箱预热至180℃，烤约20分钟。"
+    },
+    {
+      "step_number": 9,
+      "title": "切片",
+      "instruction": "取出略微放凉，横切成厚1cm左右的片状。",
+      "timer_seconds": 0,
+      "tip": "放凉后更容易切。"
+    },
+    {
+      "step_number": 10,
+      "title": "第二次烘烤",
+      "instruction": "将切好的片状面团放回烤箱，继续烘烤至酥脆。",
+      "timer_seconds": 600,
+      "tip": "约烤10分钟，中途翻面一次。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.2,
+    "carbs_g": 11.5,
+    "fat_g": 5.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

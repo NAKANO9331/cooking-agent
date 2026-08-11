@@ -1,0 +1,104 @@
+{
+  "id": "recipe_990",
+  "title": "血豆腐",
+  "description": "以鲜猪血、鸡蛋和调料混合蒸制而成的传统血豆腐",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 3537,
+  "appliances_needed": [
+    "搅拌机",
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "鲜猪血",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "650.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清蒸猪肉罐头",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡精",
+      "amount": "23.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用面碱",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "调料油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "23.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "混合原料",
+      "instruction": "将所有原料（鲜猪血、老汤、鸡蛋、清蒸猪肉罐头、鸡精、猪骨髓侵膏、胡椒粉、食用面碱、调料油、味精）放入搅拌机中，搅拌粉碎至均匀。",
+      "timer_seconds": 0,
+      "tip": "确保所有原料充分混合，无结块。"
+    },
+    {
+      "step_number": 2,
+      "title": "装容器",
+      "instruction": "将混合好的原料倒入容器内，备用。",
+      "timer_seconds": 0,
+      "tip": "容器需耐热，便于后续蒸制。"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "将装有原料的容器放入蒸锅中，大火蒸约30分钟，至凝固成型。",
+      "timer_seconds": 1800,
+      "tip": "蒸制时间可根据容器大小和厚度适当调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 40.5,
+    "carbs_g": 6.9,
+    "fat_g": 27.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典2",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,158 @@
+{
+  "id": "recipe_653",
+  "title": "蒜香黄鳝",
+  "description": "选用野生黄鳝，以蒜末和多种调料烹制的鲜香菜肴，表面撒白胡椒粉提味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 1067,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "野生黄鳝",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱节",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "老姜块",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱末",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜末",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒碎",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "黄酒",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清油",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理黄鳝",
+      "instruction": "活鳝鱼放入空锅中，盖上锅盖，开火加热至鳝鱼不动，取出后去除内脏，清洗干净，切成段。",
+      "timer_seconds": 120,
+      "tip": "加热处理可减少鳝鱼挣扎，便于操作。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水去腥",
+      "instruction": "锅中烧沸水，加入白醋、盐和料酒，放入鳝鱼段焯水，捞出沥干水分。",
+      "timer_seconds": 180,
+      "tip": "焯水时间不宜过长，保持鳝鱼鲜嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制调味",
+      "instruction": "另起锅加清油，烧至四成热，放入葱姜末、蒜末和红椒碎爆香，加入鳝鱼段翻炒，倒入黄酒、老抽、白糖和胡椒粉，翻炒均匀。",
+      "timer_seconds": 300,
+      "tip": "火候控制在中火，避免调料烧焦。"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁装盘",
+      "instruction": "加入香葱节和老姜块，翻炒至汤汁收浓，出锅装盘，表面撒上白胡椒粉和香葱末即可。",
+      "timer_seconds": 180,
+      "tip": "收汁时不断翻炒，使鳝鱼均匀裹上酱汁。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 37.8,
+    "carbs_g": 13.5,
+    "fat_g": 16.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

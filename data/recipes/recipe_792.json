@@ -1,0 +1,99 @@
+{
+  "id": "recipe_792",
+  "title": "海水豆腐酿肉",
+  "description": "豆腐挖洞酿入肉馅，煎后浇汁，鲜香浓郁",
+  "cuisine": "鲁菜",
+  "prep_time_minutes": 25,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1171,
+  "appliances_needed": [
+    "不粘锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "自制海水嫩豆腐",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "调好的五花肉馅",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "自调味汁",
+      "amount": "350.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切豆腐",
+      "instruction": "豆腐改成长方块，挖出一个小洞。",
+      "timer_seconds": 0,
+      "tip": "洞的大小要适中，便于酿馅"
+    },
+    {
+      "step_number": 2,
+      "title": "酿肉馅",
+      "instruction": "将调好的五花肉馅酿入豆腐洞中。",
+      "timer_seconds": 0,
+      "tip": "肉馅填实，避免煎时脱落"
+    },
+    {
+      "step_number": 3,
+      "title": "煎制",
+      "instruction": "不粘锅下入少许油，将豆腐煎至两面金黄。",
+      "timer_seconds": 180,
+      "tip": "用不粘锅可减少粘锅"
+    },
+    {
+      "step_number": 4,
+      "title": "调味汁",
+      "instruction": "取混合调料40克加二汤400克、鸡粉5克调匀，倒入锅中。",
+      "timer_seconds": 0,
+      "tip": "自调味汁需提前调好"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁",
+      "instruction": "小火炖至入味，撒上洋葱和香葱末即可。",
+      "timer_seconds": 300,
+      "tip": "汤汁收浓后口感更佳"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 15.3,
+    "carbs_g": 15.6,
+    "fat_g": 18.6
+  },
+  "substitutions": [],
+  "tags": [
+    "鲁菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

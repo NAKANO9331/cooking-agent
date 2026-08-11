@@ -1,0 +1,121 @@
+{
+  "id": "recipe_917",
+  "title": "果酱小饼干",
+  "description": "小巧可爱的果酱夹心饼干，口感酥松",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1354,
+  "appliances_needed": [
+    "烤箱",
+    "电动打蛋器",
+    "橡皮刮刀",
+    "烤盘",
+    "筷子"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "黄油",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糖粉",
+      "amount": "45.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "1.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "果酱",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "软化黄油",
+      "instruction": "黄油软化以后，加入糖粉和盐，用电动打蛋器充分打发",
+      "timer_seconds": 0,
+      "tip": "黄油室温软化至手指能轻松按压"
+    },
+    {
+      "step_number": 2,
+      "title": "加入鸡蛋",
+      "instruction": "分两次加入打散的鸡蛋，且充分搅拌均匀",
+      "timer_seconds": 0,
+      "tip": "每次搅拌均匀后再加下一次"
+    },
+    {
+      "step_number": 3,
+      "title": "拌入面粉",
+      "instruction": "倒入过筛后的低筋面粉，用橡皮刮刀慢慢地拌匀，成为比较稀的具有粘性的面糊",
+      "timer_seconds": 0,
+      "tip": "不要过度搅拌，以免起筋"
+    },
+    {
+      "step_number": 4,
+      "title": "制作小球",
+      "instruction": "挖一小块面糊（约7g），用2个小勺来回倒腾，使面糊成小球状",
+      "timer_seconds": 0,
+      "tip": "可用小勺辅助整形"
+    },
+    {
+      "step_number": 5,
+      "title": "摆盘",
+      "instruction": "把小球放到铺了锡纸或者油纸的烤盘上，用同样的方法做好所有的小球，排入烤盘",
+      "timer_seconds": 0,
+      "tip": "小球之间留出空隙，防止粘连"
+    },
+    {
+      "step_number": 6,
+      "title": "按压果酱",
+      "instruction": "拿一根筷子，先在水里（或全蛋液里）蘸一下，然后在小球顶部轻轻按压出凹洞，填入适量果酱",
+      "timer_seconds": 0,
+      "tip": "筷子蘸水防粘，果酱不要填太满"
+    },
+    {
+      "step_number": 7,
+      "title": "烘烤",
+      "instruction": "将烤盘放入预热好的烤箱，烘烤至表面金黄",
+      "timer_seconds": 900,
+      "tip": "烤箱预热180℃，烤约15分钟，注意观察上色"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.6,
+    "carbs_g": 34.5,
+    "fat_g": 20.4
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

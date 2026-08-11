@@ -1,0 +1,97 @@
+{
+  "id": "recipe_863",
+  "title": "小炒肥肠",
+  "description": "肥肠处理干净后与干黄椒、桂皮同炒，香辣下饭。",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 435,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "肥肠",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干黄椒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "3.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理肥肠",
+      "instruction": "肥肠用剪刀划开，摘去肥油，洗净后切块。",
+      "timer_seconds": 0,
+      "tip": "去除肥油减少腥味。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒肥肠",
+      "instruction": "锅入色拉油10克烧至五成热，下入姜片20克、干黄椒10克炒香，下肥肠炒出油。",
+      "timer_seconds": 0,
+      "tip": "炒出肥肠的油脂更香。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味出锅",
+      "instruction": "淋入酱油5克、料酒3克继续翻炒约1分钟即可出锅。",
+      "timer_seconds": 60,
+      "tip": "大火快炒保持口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.2,
+    "carbs_g": 4.8,
+    "fat_g": 19.7
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,130 @@
+{
+  "id": "recipe_635",
+  "title": "狮子头",
+  "description": "细切粗斩的猪肉丸子，口感松软鲜美",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 2988,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "去皮五花肉",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "马蹄末",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蟹肉",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清水",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理葱姜",
+      "instruction": "葱、姜洗净后拍松，用纱布包好挤出葱姜水备用",
+      "timer_seconds": 0,
+      "tip": "葱姜水能去腥增香"
+    },
+    {
+      "step_number": 2,
+      "title": "切肉",
+      "instruction": "五花肉改刀成石榴米大小（约5毫米见方），用刀背剁一下使肉质松散",
+      "timer_seconds": 0,
+      "tip": "细切粗斩，不要剁太碎"
+    },
+    {
+      "step_number": 3,
+      "title": "调馅",
+      "instruction": "将肉粒、马蹄末、蟹肉混合，加入葱姜水、料酒、胡椒粉和清水150克搅拌均匀，最后下盐，搅打上劲",
+      "timer_seconds": 0,
+      "tip": "先加液体调料后加盐，肉馅更嫩"
+    },
+    {
+      "step_number": 4,
+      "title": "成型",
+      "instruction": "将肉馅分成每个重约70克的圆形生坯",
+      "timer_seconds": 0,
+      "tip": "大小均匀便于成熟"
+    },
+    {
+      "step_number": 5,
+      "title": "煨制",
+      "instruction": "锅入清水烧沸，转小火保持微开状态，放入狮子头生坯，煨制约60分钟至熟透",
+      "timer_seconds": 3600,
+      "tip": "小火慢煨，保持汤面微开"
+    },
+    {
+      "step_number": 6,
+      "title": "装盘",
+      "instruction": "走菜时，取煨好的狮子头1个放入位盅，浇上原汤即可",
+      "timer_seconds": 0,
+      "tip": "可点缀青菜心"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.2,
+    "carbs_g": 5.9,
+    "fat_g": 74.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

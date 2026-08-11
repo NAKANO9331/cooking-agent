@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 1214,
+  "calories_kcal": 1479,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "花蛤",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "猪五花肉",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菜",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,43 +35,43 @@
   "seasonings": [
     {
       "name": "色拉油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "毫升",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "毫升",
       "optional": false
     },
     {
       "name": "葱姜丝",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "干红椒",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "毫升",
       "optional": false
     }
@@ -107,9 +107,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 10.2,
-    "carbs_g": 3.7,
-    "fat_g": 59.5
+    "protein_g": 30.8,
+    "carbs_g": 10.9,
+    "fat_g": 62.1
   },
   "substitutions": [],
   "tags": [
@@ -118,8 +118,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "花蛤",
-    "葱姜丝"
-  ]
+  "_unknown": []
 }

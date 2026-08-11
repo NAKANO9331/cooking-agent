@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 15,
   "difficulty": "简单",
-  "calories_kcal": 865,
+  "calories_kcal": 889,
   "appliances_needed": [
     "微波炉",
     "煮锅",
@@ -16,31 +16,31 @@
   "ingredients": [
     {
       "name": "土豆",
-      "amount": "350",
+      "amount": "350.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "三明治火腿",
-      "amount": "120",
+      "amount": "120.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "黄瓜",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "胡萝卜",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     }
@@ -48,13 +48,13 @@
   "seasonings": [
     {
       "name": "沙拉酱",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "大匙",
       "optional": false
     },
     {
       "name": "青芥辣",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "厘米",
       "optional": false
     },
@@ -117,9 +117,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 20.3,
-    "carbs_g": 35.6,
-    "fat_g": 22.9
+    "protein_g": 20.9,
+    "carbs_g": 36.2,
+    "fat_g": 23.7
   },
   "substitutions": [],
   "tags": [
@@ -128,7 +128,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "青芥辣"
-  ]
+  "_unknown": []
 }

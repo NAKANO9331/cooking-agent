@@ -1,0 +1,170 @@
+{
+  "id": "recipe_993",
+  "title": "油卤",
+  "description": "色泽红亮、香味浓郁的川式卤水，适合卤制各种肉类。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 270,
+  "difficulty": "中等",
+  "calories_kcal": 3221,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "干辣椒",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草果",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "丁香",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "砂仁",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小茴香",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "三奈",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草豆蔻",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "熟菜籽油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "精盐",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖色",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备香料",
+      "instruction": "干辣椒去蒂去籽剪成节，生姜洗净拍破，大葱择洗净后切段，草果拍破去籽。将八角、桂皮、草果、丁香、砂仁等大块香料用清水浸泡30分钟，去除苦涩味。",
+      "timer_seconds": 1800,
+      "tip": "浸泡香料可以去除部分苦涩味，使卤水更香醇。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸香料",
+      "instruction": "炒锅上小火，注入混合油1000克，烧至90度，将浸泡好的香料和小茴香、三奈、草豆蔻等一起下入锅中，浸炸约30分钟，使香料辛香成分慢慢溶出。",
+      "timer_seconds": 1800,
+      "tip": "炸香料时油温要低，才能让香味慢慢释放。"
+    },
+    {
+      "step_number": 3,
+      "title": "炸辣椒花椒",
+      "instruction": "净锅重上火，注入剩余的混合油烧至150度，先投入姜块、葱段爆香，随即下入干辣椒和花椒，改小火炸至油色红亮。",
+      "timer_seconds": 300,
+      "tip": "辣椒和花椒要分别炸制，油温可以稍高，但注意不要炸糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "熬制卤水",
+      "instruction": "将炸好的香料油和辣椒油混合，调入精盐、老抽、鸡精和糖色，改用小火保持锅中卤汁沸而不腾，熬制4小时，即成油卤。",
+      "timer_seconds": 14400,
+      "tip": "熬制时保持微沸状态，让各种味道充分融合。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.4,
+    "carbs_g": 26.7,
+    "fat_g": 22.9
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典2",
+  "verified": false,
+  "_unknown": []
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 297,
+  "calories_kcal": 290,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "豆角",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,37 +23,37 @@
   "seasonings": [
     {
       "name": "蒜",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "香醋",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "芝麻酱",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花生酱",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     }
@@ -89,9 +89,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 7.0,
-    "carbs_g": 14.6,
-    "fat_g": 7.7
+    "protein_g": 7.3,
+    "carbs_g": 12.8,
+    "fat_g": 8.2
   },
   "substitutions": [],
   "tags": [

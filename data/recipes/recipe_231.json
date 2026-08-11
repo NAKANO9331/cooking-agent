@@ -6,7 +6,7 @@
   "prep_time_minutes": 30,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 302,
+  "calories_kcal": 313,
   "appliances_needed": [
     "炒锅",
     "燃气灶",
@@ -16,19 +16,19 @@
   "ingredients": [
     {
       "name": "白菜",
-      "amount": "1000",
+      "amount": "1000.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "苹果",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鲜梨",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "category": "其他"
     }
@@ -36,49 +36,49 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱末",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒜末",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "牛肉汤",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "胡椒粉",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "辣椒酱",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "ml",
       "optional": false
     }
@@ -135,9 +135,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 5.0,
-    "carbs_g": 13.8,
-    "fat_g": 0.7
+    "protein_g": 4.8,
+    "carbs_g": 14.3,
+    "fat_g": 0.5
   },
   "substitutions": [],
   "tags": [
@@ -146,9 +146,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱末",
-    "蒜末",
-    "辣椒酱"
-  ]
+  "_unknown": []
 }

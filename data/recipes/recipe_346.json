@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 45,
   "difficulty": "中等",
-  "calories_kcal": 2083,
+  "calories_kcal": 3394,
   "appliances_needed": [
     "炒锅",
     "炖锅",
@@ -16,13 +16,13 @@
   "ingredients": [
     {
       "name": "五花肉",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鹌鹑蛋",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "个",
       "category": "其他"
     }
@@ -30,37 +30,37 @@
   "seasonings": [
     {
       "name": "姜",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "块",
       "optional": false
     },
     {
       "name": "葱",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "截",
       "optional": false
     },
     {
       "name": "八角",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "香叶",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "片",
       "optional": false
     },
     {
       "name": "红烧酱油",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "汤勺",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "茶匙",
       "optional": false
     }
@@ -110,9 +110,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 12.3,
-    "carbs_g": 38.6,
-    "fat_g": 53.7
+    "protein_g": 46.7,
+    "carbs_g": 45.9,
+    "fat_g": 83.6
   },
   "substitutions": [],
   "tags": [
@@ -121,8 +121,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鹌鹑蛋",
-    "香叶"
-  ]
+  "_unknown": []
 }

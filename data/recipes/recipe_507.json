@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 1008,
+  "calories_kcal": 1639,
   "appliances_needed": [
     "平底不粘锅",
     "燃气灶",
@@ -16,37 +16,37 @@
   "ingredients": [
     {
       "name": "绿豆粉浆",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "ml",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "油条或油饼",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "根",
       "category": "其他"
     },
     {
       "name": "生菜",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "火腿",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "小葱",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     }
@@ -54,13 +54,13 @@
   "seasonings": [
     {
       "name": "甜面酱",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "腐乳",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     }
@@ -103,9 +103,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 33.3,
-    "carbs_g": 67.6,
-    "fat_g": 12.3
+    "protein_g": 39.4,
+    "carbs_g": 108.6,
+    "fat_g": 26.9
   },
   "substitutions": [],
   "tags": [
@@ -114,8 +114,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "油条或油饼",
-    "腐乳"
-  ]
+  "_unknown": []
 }

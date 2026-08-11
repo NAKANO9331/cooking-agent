@@ -1,0 +1,158 @@
+{
+  "id": "recipe_928",
+  "title": "抹茶戚风蛋糕",
+  "description": "使用抹茶粉制作的鲜亮绿色戚风蛋糕，搭配蜜红豆和淡奶油，口感松软香甜。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 1041,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "圆形切模"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "抹茶粉",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "16.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜牛奶",
+      "amount": "16.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖（加入蛋白中）",
+      "amount": "24.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖（加入蛋黄中）",
+      "amount": "12.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "动物性淡奶油或植脂甜点奶油",
+      "amount": "100.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "蜜红豆",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖粉",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "混合粉类",
+      "instruction": "将低筋面粉和抹茶粉混合均匀，过筛备用。",
+      "timer_seconds": 0,
+      "tip": "过筛可使粉类更蓬松，避免结块。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作蛋糕面糊",
+      "instruction": "按照戚风蛋糕的制作方法（参见56页），将鸡蛋、色拉油、牛奶、细砂糖等材料混合，加入过筛的粉类，翻拌均匀制成蛋糕面糊。",
+      "timer_seconds": 0,
+      "tip": "翻拌时注意手法，避免消泡。"
+    },
+    {
+      "step_number": 3,
+      "title": "烘烤蛋糕",
+      "instruction": "将蛋糕面糊倒入8寸烤盘，放入预热好的烤箱烘烤至熟。",
+      "timer_seconds": 2400,
+      "tip": "具体温度和时间根据烤箱性能调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "脱模冷却",
+      "instruction": "蛋糕出炉后，撕去周围的烤盘纸，让蛋糕完全冷却。",
+      "timer_seconds": 0,
+      "tip": "冷却后再切，不易碎。"
+    },
+    {
+      "step_number": 5,
+      "title": "切割蛋糕片",
+      "instruction": "用直径6cm的圆形切模工具，在冷却后的蛋糕上切出圆片。",
+      "timer_seconds": 0,
+      "tip": "切模可以蘸少许水，切面更光滑。"
+    },
+    {
+      "step_number": 6,
+      "title": "打发淡奶油",
+      "instruction": "将动物性淡奶油打发到可以裱花的程度。",
+      "timer_seconds": 0,
+      "tip": "淡奶油需冷藏后打发，更容易成功。"
+    },
+    {
+      "step_number": 7,
+      "title": "组装蛋糕",
+      "instruction": "取一片切好的圆蛋糕片，用中号菊花型裱花嘴挤上一层淡奶油，撒上一些蜜红豆，再挤上一层淡奶油。",
+      "timer_seconds": 0,
+      "tip": "奶油要均匀覆盖蛋糕片。"
+    },
+    {
+      "step_number": 8,
+      "title": "盖上另一片蛋糕",
+      "instruction": "盖上另一片圆蛋糕片，在蛋糕片表面挤上一层淡奶油。",
+      "timer_seconds": 0,
+      "tip": "轻轻按压，使两层蛋糕贴合。"
+    },
+    {
+      "step_number": 9,
+      "title": "装饰",
+      "instruction": "在中间放上蜜红豆，并筛一些糖粉在表面做装饰。",
+      "timer_seconds": 0,
+      "tip": "糖粉过筛撒上，更均匀美观。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.3,
+    "carbs_g": 11.9,
+    "fat_g": 7.7
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 30,
   "cook_time_minutes": 70,
   "difficulty": "中等",
-  "calories_kcal": 7443,
+  "calories_kcal": 3793,
   "appliances_needed": [
     "炒锅",
     "炖锅",
@@ -16,25 +16,25 @@
   "ingredients": [
     {
       "name": "猪五花肉",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "荸荠",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青菜",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     }
@@ -42,61 +42,61 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "6",
+      "amount": "6.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "水淀粉",
-      "amount": "75",
+      "amount": "75.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "胡椒粉",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖色",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱姜丝",
-      "amount": "25",
+      "amount": "25.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒜末",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "植物油",
-      "amount": "500",
+      "amount": "100",
       "unit": "ml",
       "optional": false
     }
@@ -146,9 +146,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 14.2,
-    "carbs_g": 19.6,
-    "fat_g": 189.2
+    "protein_g": 14.8,
+    "carbs_g": 15.6,
+    "fat_g": 89.4
   },
   "substitutions": [],
   "tags": [
@@ -157,11 +157,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "荸荠",
-    "味精",
-    "糖色",
-    "葱姜丝",
-    "蒜末"
-  ]
+  "_unknown": []
 }

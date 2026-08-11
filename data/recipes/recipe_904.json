@@ -1,0 +1,90 @@
+{
+  "id": "recipe_904",
+  "title": "酸豇豆",
+  "description": "用白醋和米酒腌制的酸豇豆，酸味较重，切丁拌辣椒油。",
+  "cuisine": "桂菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 3733,
+  "appliances_needed": [
+    "泡菜坛"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "长豇豆",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "辣椒碎",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香油",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白醋",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "60°三花米酒",
+      "amount": "400.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "晾干",
+      "instruction": "长豇豆3000克洗净、摊开晾干水汽。",
+      "timer_seconds": 0,
+      "tip": "晾干可防止腌制时变质。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "加白醋500克、60°三花米酒400克、盐300克拌匀，装入泡菜坛密封。",
+      "timer_seconds": 0,
+      "tip": "腌制时间约一周。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌制",
+      "instruction": "腌好的酸豇豆切丁，加辣椒碎300克、香油200克拌匀。",
+      "timer_seconds": 0,
+      "tip": "酸豇豆酸味较重，可依口味调整辣椒用量。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.3,
+    "carbs_g": 35.5,
+    "fat_g": 24.1
+  },
+  "substitutions": [],
+  "tags": [
+    "桂菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

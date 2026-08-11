@@ -1,0 +1,152 @@
+{
+  "id": "recipe_950",
+  "title": "金枪鱼火腿比萨",
+  "description": "自制薄底比萨，搭配金枪鱼、火腿和浓郁芝士，家庭烘焙经典。",
+  "cuisine": "西餐",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1339,
+  "appliances_needed": [
+    "烤箱",
+    "大碗",
+    "擀面杖",
+    "烤盘"
+  ],
+  "servings": 5,
+  "ingredients": [
+    {
+      "name": "自发粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "温水",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "金枪鱼",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "马苏里拉芝士",
+      "amount": "90.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "橄榄油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "家庭自制比萨酱",
+      "amount": "75.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "沙拉酱",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "将自发粉倒入大碗，加入盐、橄榄油，再加入温水，揉成光滑面团。",
+      "timer_seconds": 0,
+      "tip": "温水有助于酵母活化。"
+    },
+    {
+      "step_number": 2,
+      "title": "发酵",
+      "instruction": "将面团盖上湿布，在温暖处发酵约1小时，至面团发酵到2倍大。",
+      "timer_seconds": 3600,
+      "tip": "发酵时间视室温而定。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备配料",
+      "instruction": "将火腿、青椒切成丁，马苏里拉芝士刨成丝。",
+      "timer_seconds": 0,
+      "tip": "芝士刨丝更易融化。"
+    },
+    {
+      "step_number": 4,
+      "title": "分割面团",
+      "instruction": "将发酵好的面团挤出空气，分成5份。取1份揉成圆球，用擀面杖擀成直径10cm的薄圆片。",
+      "timer_seconds": 0,
+      "tip": "案板上撒面粉防粘。"
+    },
+    {
+      "step_number": 5,
+      "title": "整形",
+      "instruction": "在烤盘上涂厚厚一层橄榄油，将圆面片放在烤盘上，用手掌将面饼整成中间薄四周厚的形状。",
+      "timer_seconds": 0,
+      "tip": "中间薄四周厚可防止酱料浸湿饼底。"
+    },
+    {
+      "step_number": 6,
+      "title": "涂抹酱料",
+      "instruction": "在每个圆面片上涂上一大勺家庭自制比萨酱，挤上数条沙拉酱。",
+      "timer_seconds": 0,
+      "tip": "沙拉酱可省略，但自制比萨酱风味更佳。"
+    },
+    {
+      "step_number": 7,
+      "title": "铺料",
+      "instruction": "依次撒上金枪鱼、火腿丁，再分三次撒上马苏里拉芝士（第一次约50g，第二次约20g，第三次约20g）。",
+      "timer_seconds": 0,
+      "tip": "分层撒芝士可使口感更丰富。"
+    },
+    {
+      "step_number": 8,
+      "title": "烘烤",
+      "instruction": "将烤盘放入预热好的烤箱，以200℃烘烤约10分钟，至芝士融化、饼底金黄。",
+      "timer_seconds": 600,
+      "tip": "烘烤时间根据烤箱性能调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.9,
+    "carbs_g": 19.1,
+    "fat_g": 13.8
+  },
+  "substitutions": [],
+  "tags": [
+    "西餐",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

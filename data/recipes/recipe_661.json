@@ -1,0 +1,78 @@
+{
+  "id": "recipe_661",
+  "title": "银鱼鱼茸春卷",
+  "description": "小银鱼与鱼茸搭配，韭黄提香，外皮酥脆",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 480,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "小银鱼",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鱼茸",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭黄末",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "春卷皮",
+      "amount": "8.0",
+      "unit": "张",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制馅料",
+      "instruction": "小银鱼洗净纳盆，加鱼茸、韭黄末拌匀成馅。",
+      "timer_seconds": 0,
+      "tip": "每份菜需要8个春卷。"
+    },
+    {
+      "step_number": 2,
+      "title": "包制",
+      "instruction": "用春卷皮包入馅料，制成春卷生坯。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炸制",
+      "instruction": "锅入宽油烧至五成热，下春卷炸至金黄酥脆。",
+      "timer_seconds": 180,
+      "tip": "油温控制在五成热，避免外焦里生。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.3,
+    "carbs_g": 8.4,
+    "fat_g": 2.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

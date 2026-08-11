@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "简单",
-  "calories_kcal": 1059,
+  "calories_kcal": 1403,
   "appliances_needed": [
     "搅拌机",
     "小锅",
@@ -18,55 +18,55 @@
   "ingredients": [
     {
       "name": "淡奶小吐司",
-      "amount": "6",
+      "amount": "6.0",
       "unit": "片",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "培根",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "片",
       "category": "其他"
     },
     {
       "name": "生菜",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "熟黑芝麻",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "白糖",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "糯米粉",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "酸奶",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "ml",
       "category": "其他"
     },
     {
       "name": "甜桃",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     }
@@ -74,19 +74,19 @@
   "seasonings": [
     {
       "name": "沙拉酱",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖桂花",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "食用油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     }
@@ -143,9 +143,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 16.8,
-    "carbs_g": 44.0,
-    "fat_g": 32.5
+    "protein_g": 20.4,
+    "carbs_g": 70.5,
+    "fat_g": 38.1
   },
   "substitutions": [],
   "tags": [
@@ -154,11 +154,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "淡奶小吐司",
-    "培根",
-    "糯米粉",
-    "甜桃",
-    "糖桂花"
-  ]
+  "_unknown": []
 }

@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 318,
+  "calories_kcal": 488,
   "appliances_needed": [
     "平底锅",
     "燃气灶"
@@ -15,43 +15,43 @@
   "ingredients": [
     {
       "name": "秋茄",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "根",
       "category": "其他"
     },
     {
       "name": "猪肉馅",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "小红辣椒",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "香葱",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "根",
       "category": "其他"
     },
     {
       "name": "香菜",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "棵",
       "category": "其他"
     },
     {
       "name": "姜",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "块",
       "category": "其他"
     },
     {
       "name": "蒜",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "瓣",
       "category": "其他"
     }
@@ -59,13 +59,13 @@
   "seasonings": [
     {
       "name": "料酒",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "豆瓣酱",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     }
@@ -108,9 +108,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 14.4,
-    "carbs_g": 14.8,
-    "fat_g": 5.5
+    "protein_g": 15.3,
+    "carbs_g": 23.4,
+    "fat_g": 10.9
   },
   "substitutions": [],
   "tags": [
@@ -119,8 +119,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "秋茄",
-    "小红辣椒"
-  ]
+  "_unknown": []
 }

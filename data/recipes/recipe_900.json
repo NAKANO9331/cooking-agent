@@ -1,0 +1,178 @@
+{
+  "id": "recipe_900",
+  "title": "卤猪蹄",
+  "description": "猪蹄经爆香、高压压制，入味软糯，配面食用",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 45,
+  "difficulty": "中等",
+  "calories_kcal": 4046,
+  "appliances_needed": [
+    "炒锅",
+    "高压锅",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "猪蹄",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "70.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜子",
+      "amount": "70.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "1500.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "菜籽油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣酱",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖色",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "龙牌酱油",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "美极鲜味汁",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干椒粉",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "18.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理猪蹄",
+      "instruction": "猪蹄5000克刮洗干净，剁成小块。",
+      "timer_seconds": 0,
+      "tip": "剁块大小均匀，便于入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "爆香调料",
+      "instruction": "锅入菜籽油250克烧至六成热，下干辣椒、大蒜子各70克、姜片40克爆香，加郫县豆瓣酱200克炒出红油。",
+      "timer_seconds": 120,
+      "tip": "炒出红油是关键，火候不宜过大。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制猪蹄",
+      "instruction": "倒入焯过水的猪蹄块，调入糖色150克、龙牌酱油100克、美极鲜味汁、干椒粉各60克、盐40克、蚝油、味精、鸡粉各30克、胡椒粉18克翻匀。",
+      "timer_seconds": 180,
+      "tip": "调料充分翻匀，使猪蹄上色。"
+    },
+    {
+      "step_number": 4,
+      "title": "高压压制",
+      "instruction": "倒入高压锅，冲入清水（高度没过原料8厘米），上汽后压1500克煮至入味。",
+      "timer_seconds": 1500,
+      "tip": "压制时间约25分钟，至猪蹄软糯。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁装盘",
+      "instruction": "淋入香油40克，点缀葱花30克即可。",
+      "timer_seconds": 0,
+      "tip": "香油增香，葱花提味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 18.3,
+    "carbs_g": 25.2,
+    "fat_g": 26.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,253 @@
+{
+  "id": "recipe_980",
+  "title": "熏制白切鸡",
+  "description": "选用清远麻鸡，经卤制后以茶叶、米饭熏制上色，皮爽肉滑，风味独特。（商用批量配方，热量为整锅参考）",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 35271,
+  "appliances_needed": [
+    "汤桶",
+    "炒锅",
+    "燃气灶",
+    "竹篦子"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "白条鸡",
+      "amount": "10.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "二汤",
+      "amount": "100.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生姜",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草果",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香叶",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白扣",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "山奈",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "甘草",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香茅草",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小茴香",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白芷",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟米饭",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "铁观音茶",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "1100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "510.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "冰糖",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "900.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "古越龙山花雕酒",
+      "amount": "400.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "海鲜酱",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "柱候酱",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "叉烧酱",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "AAA香料",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备鸡只",
+      "instruction": "将白条鸡清洗干净，放入沸水中焯烫至表皮收紧，捞出沥干备用。",
+      "timer_seconds": 300,
+      "tip": "焯水时间不宜过长，以免鸡皮破裂。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒糖色",
+      "instruction": "炒锅中加入400克色拉油，放入白糖300克，小火慢慢炒至糖融化并呈现金黄色，立即加入300克清水混合均匀，倒入汤桶中。",
+      "timer_seconds": 180,
+      "tip": "炒糖色时火候要小，避免炒焦发苦。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香料",
+      "instruction": "另起锅加入600克色拉油，放入白扣、干辣椒、八角、花椒、山奈、甘草、香茅草、小茴香、白芷、草果、香叶、桂皮、大葱、生姜，小火炒香。",
+      "timer_seconds": 300,
+      "tip": "香料炒香即可，不要炒糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制卤水",
+      "instruction": "在汤桶中放入100斤二汤，加入炒好的香料油、盐、花雕酒、味精、鸡精、冰糖、剩余白糖、海鲜酱、柱候酱、叉烧酱、AAA香料、纯香麦芽酚，大火烧开转小火煮30分钟，使香料味道充分融合。",
+      "timer_seconds": 1800,
+      "tip": "卤水煮好后可尝味，根据情况调整咸淡。"
+    },
+    {
+      "step_number": 5,
+      "title": "卤制鸡只",
+      "instruction": "将焯水后的白条鸡放入卤水中，保持小火微沸状态，浸煮约30分钟至熟透，捞出沥干卤水。",
+      "timer_seconds": 1800,
+      "tip": "浸煮时保持水面微沸，火候过大鸡皮易破。"
+    },
+    {
+      "step_number": 6,
+      "title": "熏制上色",
+      "instruction": "空锅放入白糖300克、小茴香40克、熟米饭100克、铁观音茶20克，大火加热至产生浓烟，放入竹篦子，将卤好的鸡放在竹篦上，盖上锅盖熏制3-5分钟至表面金黄上色。",
+      "timer_seconds": 300,
+      "tip": "熏制时间根据鸡的大小和上色程度调整，注意观察颜色。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 142.7,
+    "carbs_g": 264.2,
+    "fat_g": 189.5
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典1",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

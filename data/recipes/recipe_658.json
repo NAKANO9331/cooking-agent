@@ -1,0 +1,135 @@
+{
+  "id": "recipe_658",
+  "title": "红烧河豚鱼",
+  "description": "以河豚鱼和草头为主料，用啤酒和多种调料烧制的河豚鱼菜肴。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "困难",
+  "calories_kcal": 1780,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 7,
+  "ingredients": [
+    {
+      "name": "河豚鱼",
+      "amount": "7.0",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "草头",
+      "amount": "700.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "啤酒",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小葱",
+      "amount": "75.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "豆油",
+      "amount": "75.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "猪油",
+      "amount": "60.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花雕酒",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理河豚鱼",
+      "instruction": "活河豚鱼用剪刀剪掉眼睛。",
+      "timer_seconds": 0,
+      "tip": "处理河豚鱼需专业技巧，注意安全。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理草头",
+      "instruction": "草头洗净后切段，入油盐水焯烫后捞出备用。",
+      "timer_seconds": 60,
+      "tip": "焯水可去除草头的涩味。"
+    },
+    {
+      "step_number": 3,
+      "title": "滑锅",
+      "instruction": "锅滑透，下入豆油、猪油烧热。",
+      "timer_seconds": 0,
+      "tip": "滑锅可防止粘锅。"
+    },
+    {
+      "step_number": 4,
+      "title": "烧制",
+      "instruction": "放入处理好的河豚鱼，加入啤酒、花雕酒，添纯净水没过原料，再加入酱油、白糖、盐和姜片、小葱，大火烧开转中小火烧制。",
+      "timer_seconds": 1800,
+      "tip": "烧制时间约30分钟，至汤汁浓稠。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁装盘",
+      "instruction": "待汤汁收浓，将河豚鱼盛出，铺上焯好的草头即可。",
+      "timer_seconds": 0,
+      "tip": "草头垫底，吸收汤汁更美味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.0,
+    "carbs_g": 10.4,
+    "fat_g": 19.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,91 @@
+{
+  "id": "recipe_645",
+  "title": "糖醋仔排",
+  "description": "酸甜适口，肉质鲜嫩，色泽红亮",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 1220,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "仔排",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "米醋",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "镇江香醋",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理仔排",
+      "instruction": "仔排洗净后剁成长约3厘米的段",
+      "timer_seconds": 0,
+      "tip": "剁成均匀小段便于入味"
+    },
+    {
+      "step_number": 2,
+      "title": "炒糖色",
+      "instruction": "锅入底油烧热，下白糖炒至糖色，放入仔排段翻炒上色",
+      "timer_seconds": 120,
+      "tip": "炒糖色时火候要小，避免焦苦"
+    },
+    {
+      "step_number": 3,
+      "title": "调味烧制",
+      "instruction": "加入米醋、镇江香醋、白醋、老抽和适量清水，大火烧沸后改小火烧至排骨熟透，大火收汁",
+      "timer_seconds": 1500,
+      "tip": "小火慢烧使排骨入味，最后大火收汁"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 37.9,
+    "carbs_g": 22.7,
+    "fat_g": 40.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

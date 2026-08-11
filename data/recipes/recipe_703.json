@@ -1,0 +1,124 @@
+{
+  "id": "recipe_703",
+  "title": "油豆皮蒸鲈鱼",
+  "description": "鲜嫩鲈鱼包裹在豆香浓郁的油豆皮中，搭配蚕豆瓣和炸土豆丝，口感丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 727,
+  "appliances_needed": [
+    "蒸锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲈鱼",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "新鲜油豆皮",
+      "amount": "2.0",
+      "unit": "张",
+      "category": "其他"
+    },
+    {
+      "name": "蚕豆瓣",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "土豆丝",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡汤",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒸鱼豉油",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鲈鱼",
+      "instruction": "鲈鱼宰杀治净，去中骨，将两侧的肉整块片下。",
+      "timer_seconds": 0,
+      "tip": "片鱼时保持鱼肉完整，便于包裹。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备辅料",
+      "instruction": "蚕豆瓣飞水，土豆丝炸至蓬松备用。",
+      "timer_seconds": 60,
+      "tip": "蚕豆瓣飞水后立即过凉，保持翠绿。"
+    },
+    {
+      "step_number": 3,
+      "title": "包裹鲈鱼",
+      "instruction": "油豆皮洗净，吸干水分，分别包入一块鲈鱼，折好后装盘。",
+      "timer_seconds": 0,
+      "tip": "选择色泽淡黄、通透的薄腐皮，豆香更浓。"
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "将装盘的鲈鱼放入蒸锅，大火蒸约8分钟至熟。",
+      "timer_seconds": 480,
+      "tip": "蒸制时间根据鱼块大小调整，确保熟透。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味装盘",
+      "instruction": "鲈鱼蒸好后取出，撒匀蚕豆瓣，淋上鸡汤、蒸鱼豉油、盐、料酒、味精调成的汁，点缀炸土豆丝即可。",
+      "timer_seconds": 0,
+      "tip": "调味汁可提前调好，蒸鱼后趁热淋上。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 59.2,
+    "carbs_g": 6.0,
+    "fat_g": 11.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

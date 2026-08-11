@@ -1,0 +1,122 @@
+{
+  "id": "recipe_695",
+  "title": "咸肉烧茨菇",
+  "description": "茨菇软糯，咸肉咸香，汤汁浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 1145,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "茨菇",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡好的咸肉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理茨菇",
+      "instruction": "茨菇去皮洗净，入六成热油中炸至表面微黄。",
+      "timer_seconds": 180,
+      "tip": "炸制可去除茨菇的涩味，并增加口感。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香配料",
+      "instruction": "锅入底油烧至四成热，下入姜末、葱末炒香。",
+      "timer_seconds": 30,
+      "tip": "油温不宜过高，以免炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制",
+      "instruction": "放入炸好的茨菇和咸肉，加入高汤、糖、盐、生抽，大火烧开转小火烧至入味。",
+      "timer_seconds": 600,
+      "tip": "咸肉本身有咸味，盐的用量要适当减少。"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁装盘",
+      "instruction": "待汤汁收浓，淋入香油，撒上葱花即可出锅。",
+      "timer_seconds": 120,
+      "tip": "收汁时注意搅拌，防止粘锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.6,
+    "carbs_g": 56.6,
+    "fat_g": 29.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

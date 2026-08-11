@@ -1,0 +1,228 @@
+{
+  "id": "recipe_896",
+  "title": "清汤肥肠粉",
+  "description": "清爽版肥肠粉，汤底鲜美，搭配豌豆和酥黄豆，口感丰富。（商用批量配方，热量为整锅参考）",
+  "cuisine": "川菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 120,
+  "difficulty": "困难",
+  "calories_kcal": 13548,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅",
+    "高压锅"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "鲫鱼",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪棒骨",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡架",
+      "amount": "1250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸭架",
+      "amount": "1800.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肥肠",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红薯淀粉",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干豌豆",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜青红椒圈",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酥黄豆",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱碎",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "榨菜碎",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "粑豌豆",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "1030.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老姜",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白米醋",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "1500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糟汁",
+      "amount": "300.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白芝麻",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油辣椒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "熬制骨汤",
+      "instruction": "鲫鱼宰杀治净，冲去血水。猪棒骨敲破，与鸡架、鸭架分别入锅焯水。将处理好的原料放入沸水70斤中，大火烧开撇去浮沫，放入葱段150克、老姜100克，淋白米醋150克，继续大火冲2小时至汤色浓白。",
+      "timer_seconds": 7200,
+      "tip": "大火冲汤是汤色浓白的关键。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理肥肠",
+      "instruction": "肥肠20斤放入盆中，加盐1000克拌匀，不断揉搓40分钟。然后将肥肠内壁外翻，摘去油脂，放入盆中加香醋1500克继续搓洗。将洗好的肥肠放入锅中，加糟汁300克大火烧沸，转小火煮至软糯。",
+      "timer_seconds": 2400,
+      "tip": "搓盐和醋洗能有效去除肥肠异味。"
+    },
+    {
+      "step_number": 3,
+      "title": "制作红薯粉",
+      "instruction": "红薯淀粉3000克放入盆中，倒入40℃温水2000克拌匀成稠米汤状，再冲入沸水4000克制成粉芡。另取盆放入干红薯淀粉3000克、明矾20克搅匀，分四五次加入晾好的粉芡2000克，不断揉揣至盆中原料变为表面光滑、状如稀泥的粉团。",
+      "timer_seconds": 0,
+      "tip": "揣芡要均匀，使粉团光滑有弹性。"
+    },
+    {
+      "step_number": 4,
+      "title": "制作粑豌豆",
+      "instruction": "取温水涨发的干豌豆2000克放入高压锅，加高汤6000克、盐30克，上汽后压30分钟至豌豆软烂。",
+      "timer_seconds": 1800,
+      "tip": "豌豆要压至软烂起沙。"
+    },
+    {
+      "step_number": 5,
+      "title": "调制碗底",
+      "instruction": "碗底调入白胡椒粉、白芝麻各2克、盐3克、生抽、油辣椒各3克、红油4克，浇豌豆汤50克。",
+      "timer_seconds": 0,
+      "tip": "碗底调料是味道的基础。"
+    },
+    {
+      "step_number": 6,
+      "title": "冒粉装碗",
+      "instruction": "按照传统红汤肥肠粉的方法将肥肠、粉条冒熟，在调料碗中淋入骨汤，倒入粉条，撒鲜青红椒圈各15克、酥黄豆、香葱碎、榨菜碎各5克即可走菜。食用时拌匀。",
+      "timer_seconds": 0,
+      "tip": "冒粉时间不宜过长，保持粉条爽滑。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 90.1,
+    "carbs_g": 102.0,
+    "fat_g": 62.8
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

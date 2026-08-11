@@ -1,0 +1,130 @@
+{
+  "id": "recipe_744",
+  "title": "黄虾酱炒蛏子皇配秋葵",
+  "description": "鲜嫩蛏子与秋葵搭配黄虾酱，咸鲜开胃，盛于热石上保温增香。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 198,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "汤锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "蛏子皇",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "秋葵",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "北极贝",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "黄虾酱",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "虾皮",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理蛏子",
+      "instruction": "蛏子皇放入清水中吐净泥沙，捞出沥干。锅中烧沸水，下入蛏子皇焯水至壳微张，捞出沥干备用。",
+      "timer_seconds": 60,
+      "tip": "焯水时间不宜过长，以免肉质变老。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香配料",
+      "instruction": "炒锅烧热，加入少许油，下入葱姜末、虾皮炒香，再加入黄虾酱小火炒出香味。",
+      "timer_seconds": 30,
+      "tip": "黄虾酱需小火慢炒，避免焦糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入主料",
+      "instruction": "将秋葵切段，与焯好的蛏子皇、北极贝一同下锅，大火快速翻炒均匀。",
+      "timer_seconds": 120,
+      "tip": "北极贝易熟，最后放入，翻炒几下即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味勾芡",
+      "instruction": "加入盐、味精、鸡精、白胡椒粉调味，淋入少许水淀粉勾薄芡，翻炒均匀。",
+      "timer_seconds": 30,
+      "tip": "芡汁不宜过厚，薄薄一层即可。"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘",
+      "instruction": "将蛏子壳摆放在烧热石板上，盛入炒好的菜肴，趁热上桌。",
+      "timer_seconds": 0,
+      "tip": "热石需提前烧热，上桌时注意防烫。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 15.8,
+    "carbs_g": 8.6,
+    "fat_g": 0.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

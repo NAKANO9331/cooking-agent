@@ -1,0 +1,157 @@
+{
+  "id": "recipe_947",
+  "title": "肉松芝士面包卷",
+  "description": "松软面包卷包裹肉松，表面覆盖芝士片并挤上沙拉酱，咸甜交织。",
+  "cuisine": "烘焙",
+  "prep_time_minutes": 120,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1073,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘",
+    "擀面杖"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "高筋面粉",
+      "amount": "140.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋液",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "干酵母",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "奶粉",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "肉松",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芝士片",
+      "amount": "4.0",
+      "unit": "片",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "沙拉酱",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "揉面发酵",
+      "instruction": "将面包体配料（高筋面粉、水、细砂糖、黄油、鸡蛋液、盐、干酵母、奶粉）揉成面团，在28℃下发酵1小时，至2.5倍大。",
+      "timer_seconds": 3600,
+      "tip": "发酵温度不宜过高，以免影响口感。"
+    },
+    {
+      "step_number": 2,
+      "title": "排气分割",
+      "instruction": "将发酵好的面团排气，分割成4等份，中间发酵15分钟。",
+      "timer_seconds": 900,
+      "tip": "分割后滚圆，盖上湿布防止表面干燥。"
+    },
+    {
+      "step_number": 3,
+      "title": "擀面整形",
+      "instruction": "取一个中间发酵好的面团，压平后用擀面杖擀成椭圆形。",
+      "timer_seconds": 0,
+      "tip": "擀面时用力均匀，排出气泡。"
+    },
+    {
+      "step_number": 4,
+      "title": "铺肉松卷起",
+      "instruction": "在椭圆形面团上端放肉松（量根据喜好而定），卷的时候将两边稍微往里收，卷成两头尖的长橄榄形。",
+      "timer_seconds": 0,
+      "tip": "收口处捏紧，防止烘烤时散开。"
+    },
+    {
+      "step_number": 5,
+      "title": "最后发酵",
+      "instruction": "将整形好的面团放入烤盘，在38℃下进行最后发酵，约30分钟。",
+      "timer_seconds": 1800,
+      "tip": "可在烤箱内放一碗热水增加湿度。"
+    },
+    {
+      "step_number": 6,
+      "title": "覆盖芝士片",
+      "instruction": "在发酵好的面团上覆盖1片芝士片。",
+      "timer_seconds": 0,
+      "tip": "芝士片可提前从冰箱取出回温。"
+    },
+    {
+      "step_number": 7,
+      "title": "挤沙拉酱",
+      "instruction": "在表面挤上细条的沙拉酱（一定要细，否则烘烤时容易流下）。",
+      "timer_seconds": 0,
+      "tip": "使用裱花袋剪小口，挤出细线条。"
+    },
+    {
+      "step_number": 8,
+      "title": "烘烤",
+      "instruction": "烤箱预热至180℃，将烤盘放入中层，烤焙15分钟至表面金黄。",
+      "timer_seconds": 900,
+      "tip": "烘烤时间根据烤箱性能调整，注意观察上色情况。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.4,
+    "carbs_g": 35.2,
+    "fat_g": 10.0
+  },
+  "substitutions": [],
+  "tags": [
+    "烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

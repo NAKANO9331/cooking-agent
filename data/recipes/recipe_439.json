@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 215,
+  "calories_kcal": 423,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "香螺",
-      "amount": "400",
+      "amount": "400.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,37 +23,37 @@
   "seasonings": [
     {
       "name": "葱姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "豆瓣酱",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "水",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "水淀粉",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "小香葱",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     }
@@ -110,9 +110,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 1.1,
-    "carbs_g": 8.0,
-    "fat_g": 8.0
+    "protein_g": 23.1,
+    "carbs_g": 7.8,
+    "fat_g": 9.2
   },
   "substitutions": [],
   "tags": [
@@ -121,8 +121,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "香螺",
-    "葱姜片"
-  ]
+  "_unknown": []
 }

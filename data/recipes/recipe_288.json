@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 119,
+  "calories_kcal": 156,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "鲜笋",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "虾仁",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     }
@@ -29,13 +29,13 @@
   "seasonings": [
     {
       "name": "花椒",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "粒",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     }
@@ -71,9 +71,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 9.7,
-    "carbs_g": 4.8,
-    "fat_g": 0.8
+    "protein_g": 12.1,
+    "carbs_g": 7.0,
+    "fat_g": 1.1
   },
   "substitutions": [],
   "tags": [
@@ -82,7 +82,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鲜笋"
-  ]
+  "_unknown": []
 }

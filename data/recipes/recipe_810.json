@@ -1,0 +1,91 @@
+{
+  "id": "recipe_810",
+  "title": "辣炒红岛蛤",
+  "description": "红岛蛤配葱姜辣椒爆炒，鲜辣开胃。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 330,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "红岛蛤",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱段",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒段",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "红岛蛤洗净，香菜切段，葱切段，姜切片，干辣椒段备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "爆炒",
+      "instruction": "锅下底油烧热，放入葱段、姜片、干辣椒段爆香，下入红岛蛤大火翻炒，烹入料酒，翻炒均匀至蛤蜊开口。",
+      "timer_seconds": 180,
+      "tip": "翻炒均匀之后即可出锅，避免蛤肉变老。"
+    },
+    {
+      "step_number": 3,
+      "title": "出锅",
+      "instruction": "撒上香菜段，快速翻炒均匀即可出锅。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 25.7,
+    "carbs_g": 8.6,
+    "fat_g": 3.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

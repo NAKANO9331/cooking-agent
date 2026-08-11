@@ -1,0 +1,94 @@
+{
+  "id": "recipe_981",
+  "title": "特制姜油鸡",
+  "description": "以特制姜油调味，搭配精细斩件的白切鸡，口感香嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 4808,
+  "appliances_needed": [
+    "炒锅",
+    "砧板",
+    "菜刀"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "鸡",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "花生油",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芝麻油",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作特制姜油",
+      "instruction": "将500克花生油倒入锅中烧开，烧至185度（以出现青烟为准），然后倒入原料中，加入芝麻油约20克，充分搅拌均匀即成特制姜油。",
+      "timer_seconds": 300,
+      "tip": "油温需达到185度，确保姜油香味充分释放。"
+    },
+    {
+      "step_number": 2,
+      "title": "斩件鸡身",
+      "instruction": "将制作好的鸡沥干水分，放在砧板上，砍下鸡脖子、鸡翼和鸡腿。",
+      "timer_seconds": 0,
+      "tip": "鸡需沥干水分，便于斩件。"
+    },
+    {
+      "step_number": 3,
+      "title": "分割鸡身",
+      "instruction": "从鸡身的侧部下刀将鸡身一分为二，小心剥下鸡肚子部位那一块鸡肉的骨头，将上一步砍下来鸡的背部那一块肉再一分。",
+      "timer_seconds": 0,
+      "tip": "剥骨时保持鸡肉完整。"
+    },
+    {
+      "step_number": 4,
+      "title": "摆盘鸡头鸡脖",
+      "instruction": "将鸡头砍下，放在盘首，将鸡脖子砍段，放在鸡头的后面（碟子中央），将鸡背部那2块肉斩块后按原样摆好入碟，摆在鸡头后面。",
+      "timer_seconds": 0,
+      "tip": "按原样摆盘，保持美观。"
+    },
+    {
+      "step_number": 5,
+      "title": "摆盘鸡翼鸡腿",
+      "instruction": "将鸡翼斩件，按原形摆在碟头的两端，保持对称；将鸡腿斩件，按照原形摆在碟尾的两端，保持对称。",
+      "timer_seconds": 0,
+      "tip": "对称摆盘提升视觉效果。"
+    },
+    {
+      "step_number": 6,
+      "title": "装饰上桌",
+      "instruction": "稍微装饰，摆上蘸酱，即可上桌。",
+      "timer_seconds": 0,
+      "tip": "蘸酱可选用特制姜油或沙姜酱。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.8,
+    "carbs_g": 0.6,
+    "fat_g": 131.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典1",
+  "verified": false,
+  "_unknown": []
+}

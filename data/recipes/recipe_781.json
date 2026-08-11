@@ -1,0 +1,110 @@
+{
+  "id": "recipe_781",
+  "title": "香菇麦穗花",
+  "description": "香菇帽打麦穗花刀，卷起别牙签，配味汁而成",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 106,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜香菇",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜片",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苗",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "老陈醋",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理香菇",
+      "instruction": "香菇洗净去茎留帽，氽水至无硬心（捏起来似橡皮）",
+      "timer_seconds": 300,
+      "tip": "氽水时间不宜过长，保持弹性"
+    },
+    {
+      "step_number": 2,
+      "title": "打花刀",
+      "instruction": "在香菇反面打上麦穗花刀",
+      "timer_seconds": 0,
+      "tip": "刀工要均匀"
+    },
+    {
+      "step_number": 3,
+      "title": "卷制",
+      "instruction": "将麦穗花刀一面朝外卷起，别上牙签固定",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "调味",
+      "instruction": "将老陈醋10克、老抽6克、鸡粉4克、盐3克提前调匀成味汁，与香菇卷、木耳、蒜片、蒜苗一同烹饪",
+      "timer_seconds": 300,
+      "tip": "味汁提前调好更入味"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.9,
+    "carbs_g": 10.6,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

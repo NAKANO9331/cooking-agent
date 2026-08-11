@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 954,
+  "calories_kcal": 1946,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,43 +15,43 @@
   "ingredients": [
     {
       "name": "牛柳肉",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "白菜叶",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "芹菜段",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜苗段",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱姜水",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蛋清",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "色拉油",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "category": "其他"
     }
@@ -59,73 +59,73 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "郫县豆瓣碎",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜末",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱末",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "高汤",
-      "amount": "800",
+      "amount": "800.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "6",
+      "amount": "6.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒碎",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "干辣椒",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "混合油（菜籽油和芝麻香油1:1）",
-      "amount": "120",
+      "amount": "120.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香葱碎",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "猪油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "熟菜籽油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     }
@@ -168,9 +168,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 13.6,
-    "carbs_g": 22.2,
-    "fat_g": 40.0
+    "protein_g": 81.5,
+    "carbs_g": 38.0,
+    "fat_g": 56.7
   },
   "substitutions": [],
   "tags": [
@@ -179,14 +179,5 @@
   ],
   "source": "skel_ocr_DM经典川菜100款",
   "verified": false,
-  "_unknown": [
-    "牛柳肉",
-    "葱姜水",
-    "蛋清",
-    "郫县豆瓣碎",
-    "姜末",
-    "葱末",
-    "高汤",
-    "熟菜籽油"
-  ]
+  "_unknown": []
 }

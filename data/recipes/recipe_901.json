@@ -1,0 +1,91 @@
+{
+  "id": "recipe_901",
+  "title": "猪蹄卤面",
+  "description": "碱水面配卤猪蹄原汤，浇上卤汁，物美价廉",
+  "cuisine": "主食",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 292,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "碱水面",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菜心",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "卤豆干",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "猪蹄原汤",
+      "amount": "50.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "清水",
+      "amount": "200.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "伍氏虾蹄（卤汁）",
+      "amount": "30.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮面",
+      "instruction": "将碱水面放入兑有少许猪蹄原汤的宽水中煮熟，捞出放碗内。",
+      "timer_seconds": 180,
+      "tip": "宽水煮面，防止粘连。"
+    },
+    {
+      "step_number": 2,
+      "title": "烫菜",
+      "instruction": "菜心10克入卤水烫熟，码在面上。",
+      "timer_seconds": 30,
+      "tip": "菜心烫至断生即可。"
+    },
+    {
+      "step_number": 3,
+      "title": "浇汁",
+      "instruction": "取卤猪蹄的汤少许加清水兑匀烧开，浇入伍氏虾蹄，放入卤好的豆干15克即可。",
+      "timer_seconds": 60,
+      "tip": "卤汁浇匀，豆干增加口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.1,
+    "carbs_g": 25.7,
+    "fat_g": 10.1
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

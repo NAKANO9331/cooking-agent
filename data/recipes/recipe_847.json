@@ -1,0 +1,196 @@
+{
+  "id": "recipe_847",
+  "title": "香辣寸骨",
+  "description": "寸骨炸制后与香料同煮，麻辣鲜香，回味悠长。（商用批量配方，热量为整锅参考）",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 8091,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "寸骨",
+      "amount": "6.0",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "熟菜籽油",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "200.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "180.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "龙牌酱油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣妹子酱",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "7.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜青花椒",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "草果",
+      "amount": "5.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "孜然",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白蔻",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "公丁香",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "母丁香",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粒",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理寸骨",
+      "instruction": "将寸骨洗净，用刀背拍松，加入料酒、盐腌制20分钟。",
+      "timer_seconds": 1200,
+      "tip": "拍松利于入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸寸骨",
+      "instruction": "锅中倒入熟菜籽油，烧至七成热，下寸骨炸至金黄捞出控油。",
+      "timer_seconds": 300,
+      "tip": "注意火候，油温升高后转中火，避免外焦里生。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香料",
+      "instruction": "锅中留底油，下姜、葱、蒜、干辣椒爆香，加入八角、桂皮、鲜青花椒、草果、香叶、孜然、白蔻、公丁香、母丁香、胡椒粒炒香。",
+      "timer_seconds": 120,
+      "tip": "香料炒香但不要炒糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮制",
+      "instruction": "倒入炸好的寸骨，调入料酒、味精、龙牌酱油、辣妹子酱、盐，加入适量水，改小火煮半小时。",
+      "timer_seconds": 1800,
+      "tip": "小火慢煮，让香料味渗入肉中。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁",
+      "instruction": "开大火收汁，待汤汁浓稠后出锅，点缀葱花即可。",
+      "timer_seconds": 300,
+      "tip": "收汁时不断翻动，防止粘锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.2,
+    "carbs_g": 58.6,
+    "fat_g": 103.6
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

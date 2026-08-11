@@ -1,0 +1,99 @@
+{
+  "id": "recipe_687",
+  "title": "鸡丝莼菜汤",
+  "description": "莼菜滑嫩，鸡丝火腿鲜美，清汤爽口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 294,
+  "appliances_needed": [
+    "锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜莼菜",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟鸡脯肉",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟火腿",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "清汤",
+      "amount": "350.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟鸡油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切丝",
+      "instruction": "熟鸡脯肉、熟火腿均切成6.5厘米长的细丝。",
+      "timer_seconds": 0,
+      "tip": "丝要切得均匀，口感更好。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯莼菜",
+      "instruction": "锅内加水500克烧开，放入莼菜，再次烧沸后立即捞出，保留焯菜原汁。",
+      "timer_seconds": 30,
+      "tip": "莼菜不能久煮，否则失去滑嫩口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮汤",
+      "instruction": "锅内加清汤、焯莼菜的原汁150克，放入鸡丝和火腿丝，加盐调味，烧沸后加入莼菜，淋入熟鸡油和味精即可。",
+      "timer_seconds": 180,
+      "tip": "清汤可用鸡汤或高汤，味道更鲜。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.1,
+    "carbs_g": 9.4,
+    "fat_g": 6.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": [
+    "熟鸡油"
+  ]
+}

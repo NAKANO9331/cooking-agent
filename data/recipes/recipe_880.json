@@ -1,0 +1,134 @@
+{
+  "id": "recipe_880",
+  "title": "酸菜煎苦瓜",
+  "description": "苦瓜清热，搭配酸菜和干椒，咸鲜微辣",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 437,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "苦瓜",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酸菜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红椒圈",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "猪油",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "东古一品鲜酱油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理苦瓜",
+      "instruction": "苦瓜洗净，切斜刀片，剔去籽。",
+      "timer_seconds": 0,
+      "tip": "斜刀片更易入味"
+    },
+    {
+      "step_number": 2,
+      "title": "煎苦瓜",
+      "instruction": "锅炙透，下猪油烧至五成热，放入苦瓜片煎至两面微黄。",
+      "timer_seconds": 120,
+      "tip": "煎至表面微焦即可"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香配料",
+      "instruction": "下入干红椒圈、蒜末煸香，加酸菜碎炒香。",
+      "timer_seconds": 60,
+      "tip": "小火煸香，避免焦糊"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "快速调入生抽、东古一品鲜酱油、干辣椒粉、味精、盐、鸡粉翻炒1分钟，淋花椒油走菜即可。",
+      "timer_seconds": 60,
+      "tip": "大火快炒，保持苦瓜脆嫩"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.7,
+    "carbs_g": 15.5,
+    "fat_g": 16.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

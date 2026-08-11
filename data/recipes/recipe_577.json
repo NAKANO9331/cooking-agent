@@ -1,0 +1,169 @@
+{
+  "id": "recipe_577",
+  "title": "红油鸡块",
+  "description": "红油味凉菜，鸡肉细嫩多汁，麻辣鲜香",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 1168,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "土鸡",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生米",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜汁",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "复制酱油",
+      "amount": "9.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油辣椒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜泥",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒面",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟白芝麻",
+      "amount": "7.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油辣椒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调料汁",
+      "instruction": "将姜汁8克、花椒油、保宁醋、盐各5克、复制酱油9克、红油15克、油辣椒、蒜泥各10克、白糖、味精各3克、花椒面、鸡精各5克、熟白芝麻7克、鲜汤40克调匀成料汁。",
+      "timer_seconds": 0,
+      "tip": "料汁需充分搅拌使调料融合"
+    },
+    {
+      "step_number": 2,
+      "title": "垫底装盘",
+      "instruction": "取黄瓜片100克垫入盘中，上面码入土鸡块400克。",
+      "timer_seconds": 0,
+      "tip": "鸡块可提前煮熟，保持细嫩"
+    },
+    {
+      "step_number": 3,
+      "title": "淋汁点缀",
+      "instruction": "淋入料汁，加油辣椒5克，撒花生米、香菜各8克即可走菜。",
+      "timer_seconds": 0,
+      "tip": "花生米可提前炒香增加口感"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.2,
+    "carbs_g": 6.4,
+    "fat_g": 20.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

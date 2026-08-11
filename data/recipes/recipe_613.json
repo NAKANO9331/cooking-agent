@@ -1,0 +1,198 @@
+{
+  "id": "recipe_613",
+  "title": "水煮鱼片",
+  "description": "麻辣鲜香，鱼片滑嫩，配菜爽脆的经典川菜。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 2381,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "漏勺"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "草鱼",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄豆芽",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒段",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青花椒粒",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜水",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老白干酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "米酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蛋清",
+      "amount": "1.0",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红椒段",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清水",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "900.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼片",
+      "instruction": "将草鱼片成大片，加入葱姜水20克、60°老白干酒5克、米酒10克、胡椒粉2克、味精5克、鸡精10克，翻拌至料汁深入鱼肉中。",
+      "timer_seconds": 0,
+      "tip": "最好选用四五斤重的大草鱼，肉质更佳。"
+    },
+    {
+      "step_number": 2,
+      "title": "鱼片上浆",
+      "instruction": "加入蛋清1个、湿淀粉50克，继续搅打1分钟，至蛋清和淀粉均匀包裹鱼片，浆制30分钟。",
+      "timer_seconds": 1800,
+      "tip": "鱼片必须浆制30分钟，否则口感不嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制底料",
+      "instruction": "锅入底油烧至六成热，加入干红椒段5克、花椒2克爆香，倒入黄豆芽，加清水20克、盐3克、鸡精、味精各2克大火炝炒至断生，盛出垫入盘底。",
+      "timer_seconds": 120,
+      "tip": "大火快炒保持黄豆芽爽脆。"
+    },
+    {
+      "step_number": 4,
+      "title": "氽烫鱼片",
+      "instruction": "漏勺放入烧沸的高汤里，把鱼片顺入汤中氽熟，捞出铺在黄豆芽上。",
+      "timer_seconds": 60,
+      "tip": "高汤保持微沸状态，鱼片更嫩。"
+    },
+    {
+      "step_number": 5,
+      "title": "激香出锅",
+      "instruction": "在鱼片上撒上干辣椒段和青花椒粒，将烧到八成热的红油900克浇在上面激香即可。",
+      "timer_seconds": 0,
+      "tip": "红油要烧至八成热，才能激出香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 34.4,
+    "carbs_g": 32.2,
+    "fat_g": 39.6
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "老白干酒"
+  ]
+}

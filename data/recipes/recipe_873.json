@@ -1,0 +1,227 @@
+{
+  "id": "recipe_873",
+  "title": "魔芋焖洋鸭",
+  "description": "香辣浓郁的焖鸭，搭配魔芋条，口感丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 6150,
+  "appliances_needed": [
+    "炒锅",
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "洋鸭",
+      "amount": "800.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "魔芋条",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苗",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "90.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干黄椒",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "陈皮",
+      "amount": "85.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香叶",
+      "amount": "85.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肉蔻",
+      "amount": "70.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肉桂",
+      "amount": "70.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白芷",
+      "amount": "120.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "藿香叶",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "孜然粒",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "160.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "秘制香料粉",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣酱",
+      "amount": "90.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "火锅底料",
+      "amount": "65.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黑胡椒",
+      "amount": "35.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小茴香",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "青花椒",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "啤酒",
+      "amount": "1200.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备鸭块",
+      "instruction": "将洋鸭宰杀治净，斩成块，取800克鸭块备用。",
+      "timer_seconds": 0,
+      "tip": "鸭块大小均匀，便于烹饪。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒鸭块",
+      "instruction": "锅入猪油烧至五成热，下干黄椒150克、姜片90克煸香，放入鸭块翻炒3-5分钟。",
+      "timer_seconds": 300,
+      "tip": "煸炒至鸭块表面微黄，出油。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入香料和调料",
+      "instruction": "加入八角、桂皮各100克，陈皮、香叶、茅草各85克，肉蔻、肉桂各70克，白芷120克，调入生抽160克、秘制香料粉150克、蚝油50克、郫县豆瓣酱90克、火锅底料65克、黑胡椒35克、小茴香、青花椒各20克、盐、味精各20克。",
+      "timer_seconds": 0,
+      "tip": "香料可提前用纱布包好，方便捞出。"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮",
+      "instruction": "倒入啤酒1200克，加入适量清水（高度没过原料半指），上汽后转小火炖煮。",
+      "timer_seconds": 1800,
+      "tip": "炖煮时间约30分钟，至鸭肉熟软。"
+    },
+    {
+      "step_number": 5,
+      "title": "砂锅焖制",
+      "instruction": "取砂锅，垫入100克魔芋条，将炖好的鸭块和原汤300克倒入砂锅，大火烧开。",
+      "timer_seconds": 0,
+      "tip": "魔芋条提前焯水可去除碱味。"
+    },
+    {
+      "step_number": 6,
+      "title": "出锅",
+      "instruction": "撒上蒜苗10克，上桌即可。",
+      "timer_seconds": 0,
+      "tip": "蒜苗最后放，保持清香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 62.6,
+    "carbs_g": 175.4,
+    "fat_g": 64.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

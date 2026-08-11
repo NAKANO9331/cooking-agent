@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 15,
   "difficulty": "中等",
-  "calories_kcal": 597,
+  "calories_kcal": 1337,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "南豆腐",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "牛肉碎",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青蒜苗",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,79 +35,79 @@
   "seasonings": [
     {
       "name": "熟菜籽油",
-      "amount": "75",
+      "amount": "75.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "豆豉碎",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "干红辣椒面",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱姜蒜末",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "6",
+      "amount": "6.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "老抽",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白胡椒粉",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "高汤",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "红油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "花椒面",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     }
@@ -143,9 +143,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 31.2,
-    "carbs_g": 16.8,
-    "fat_g": 11.7
+    "protein_g": 28.5,
+    "carbs_g": 18.8,
+    "fat_g": 52.6
   },
   "substitutions": [],
   "tags": [
@@ -154,11 +154,5 @@
   ],
   "source": "skel_ocr_DM经典川菜100款",
   "verified": false,
-  "_unknown": [
-    "熟菜籽油",
-    "干红辣椒面",
-    "葱姜蒜末",
-    "高汤",
-    "红油"
-  ]
+  "_unknown": []
 }

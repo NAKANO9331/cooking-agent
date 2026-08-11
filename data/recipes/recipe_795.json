@@ -1,0 +1,115 @@
+{
+  "id": "recipe_795",
+  "title": "烩乌鱼蛋",
+  "description": "酸辣鲜香的经典烩菜，乌鱼蛋片滑嫩爽口",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 263,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "水发乌鱼蛋片",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜末",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "焯水",
+      "instruction": "锅内加清水烧开，放入乌鱼蛋片快速焯水，捞出沥干备用",
+      "timer_seconds": 60,
+      "tip": "焯水时间要短，保持乌鱼蛋片嫩滑"
+    },
+    {
+      "step_number": 2,
+      "title": "调制汤底",
+      "instruction": "锅中加入高汤烧开，放入焯好的乌鱼蛋片，加入盐、料酒、味精调味",
+      "timer_seconds": 120,
+      "tip": "高汤烧开后再下主料，避免久煮"
+    },
+    {
+      "step_number": 3,
+      "title": "勾芡调味",
+      "instruction": "用水淀粉勾芡，加入醋和白胡椒粉，淋入香油，撒上香菜末即可",
+      "timer_seconds": 60,
+      "tip": "醋和胡椒粉最后放，保持酸辣风味"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.9,
+    "carbs_g": 10.2,
+    "fat_g": 6.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

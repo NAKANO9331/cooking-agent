@@ -6,19 +6,19 @@
   "prep_time_minutes": 3,
   "cook_time_minutes": 2,
   "difficulty": "简单",
-  "calories_kcal": 287,
+  "calories_kcal": 288,
   "appliances_needed": [],
   "servings": 2,
   "ingredients": [
     {
       "name": "桃花虾",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "小香葱",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "根",
       "category": "其他"
     }
@@ -26,13 +26,13 @@
   "seasonings": [
     {
       "name": "香醋",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "ml",
       "optional": false
     }
@@ -55,7 +55,7 @@
   ],
   "nutrition_highlights": {
     "protein_g": 20.1,
-    "carbs_g": 8.3,
+    "carbs_g": 8.6,
     "fat_g": 3.5
   },
   "substitutions": [],

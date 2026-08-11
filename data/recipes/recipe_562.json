@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 20,
   "difficulty": "中等",
-  "calories_kcal": 14260,
+  "calories_kcal": 4793,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "郫县豆瓣碎",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "红泡椒碎",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "泡姜粒",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "洋葱碎",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,49 +41,49 @@
   "seasonings": [
     {
       "name": "菜籽油",
-      "amount": "1000",
+      "amount": "100",
       "unit": "g",
       "optional": false
     },
     {
       "name": "猪油",
-      "amount": "500",
+      "amount": "100",
       "unit": "g",
       "optional": false
     },
     {
       "name": "红油",
-      "amount": "500",
+      "amount": "100",
       "unit": "g",
       "optional": false
     },
     {
       "name": "高汤",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "保宁醋",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "optional": false
     }
@@ -112,9 +112,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.7,
-    "carbs_g": 18.3,
-    "fat_g": 149.9
+    "protein_g": 10.2,
+    "carbs_g": 31.0,
+    "fat_g": 34.5
   },
   "substitutions": [],
   "tags": [
@@ -123,12 +123,5 @@
   ],
   "source": "skel_ocr_DM经典川菜100款",
   "verified": false,
-  "_unknown": [
-    "郫县豆瓣碎",
-    "泡姜粒",
-    "红油",
-    "高汤",
-    "鸡精",
-    "味精"
-  ]
+  "_unknown": []
 }

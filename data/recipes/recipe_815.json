@@ -1,0 +1,90 @@
+{
+  "id": "recipe_815",
+  "title": "黑椒鸭脯",
+  "description": "以炉鸭为主料，搭配香芹和干葱，用黑椒酱调味，风味浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 128,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "炉鸭",
+      "amount": "半只",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "香芹",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小干葱",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒸鱼豉油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "成品黑椒酱",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "烧汁",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "二汤",
+      "amount": "200.0",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备配料",
+      "instruction": "香芹切段，干葱拍松备用。",
+      "timer_seconds": 0,
+      "tip": "干葱拍松更易出味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅中放油，下干葱爆香，加入炉鸭块翻炒，再加入香芹段、蒸鱼豉油、黑椒酱、烧汁和二汤，小火焖煮至入味。",
+      "timer_seconds": 600,
+      "tip": "焖煮时注意翻动，防止粘锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.3,
+    "carbs_g": 8.5,
+    "fat_g": 1.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

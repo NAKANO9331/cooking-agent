@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 1321,
+  "calories_kcal": 865,
   "appliances_needed": [
     "蒸锅",
     "炒锅",
@@ -16,19 +16,19 @@
   "ingredients": [
     {
       "name": "鱼头",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "剁椒",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "小米椒",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     }
@@ -36,25 +36,25 @@
   "seasonings": [
     {
       "name": "姜末",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "食用油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "葱姜片",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     },
@@ -66,13 +66,13 @@
     },
     {
       "name": "食用油",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "小香葱",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -122,9 +122,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 10.4,
-    "carbs_g": 82.4,
-    "fat_g": 31.0
+    "protein_g": 10.3,
+    "carbs_g": 24.9,
+    "fat_g": 32.9
   },
   "substitutions": [],
   "tags": [
@@ -133,9 +133,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鱼头",
-    "姜末",
-    "葱姜片"
-  ]
+  "_unknown": []
 }

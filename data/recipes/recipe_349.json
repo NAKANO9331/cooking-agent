@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "简单",
-  "calories_kcal": 1537,
+  "calories_kcal": 1541,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "五花肉",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青蒜",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "棵",
       "category": "其他"
     }
@@ -29,19 +29,19 @@
   "seasonings": [
     {
       "name": "郫县豆瓣",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "汤勺",
       "optional": false
     },
     {
       "name": "豆豉",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "茶匙",
       "optional": false
     }
@@ -77,8 +77,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 14.6,
-    "carbs_g": 1.0,
+    "protein_g": 14.8,
+    "carbs_g": 1.2,
     "fat_g": 76.0
   },
   "substitutions": [],
@@ -88,8 +88,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "青蒜",
-    "郫县豆瓣"
-  ]
+  "_unknown": []
 }

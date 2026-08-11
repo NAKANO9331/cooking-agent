@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 10,
   "difficulty": "困难",
-  "calories_kcal": 609,
+  "calories_kcal": 1444,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,31 +15,31 @@
   "ingredients": [
     {
       "name": "鸡脯肉",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "嫩豌豆苗",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "猪肥膘",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "火腿末",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     }
@@ -47,25 +47,25 @@
   "seasonings": [
     {
       "name": "高汤",
-      "amount": "1000",
+      "amount": "1000.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "湿淀粉",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "熟猪油",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -129,9 +129,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 12.3,
-    "carbs_g": 30.7,
-    "fat_g": 15.2
+    "protein_g": 49.0,
+    "carbs_g": 34.9,
+    "fat_g": 41.6
   },
   "substitutions": [],
   "tags": [
@@ -140,9 +140,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鸡脯肉",
-    "猪肥膘",
-    "高汤"
-  ]
+  "_unknown": []
 }

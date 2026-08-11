@@ -6,7 +6,7 @@
   "prep_time_minutes": 30,
   "cook_time_minutes": 50,
   "difficulty": "中等",
-  "calories_kcal": 5431,
+  "calories_kcal": 5745,
   "appliances_needed": [
     "煮锅",
     "炒锅",
@@ -17,13 +17,13 @@
   "ingredients": [
     {
       "name": "猪五花肉",
-      "amount": "1000",
+      "amount": "1000.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "梅菜",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     }
@@ -31,61 +31,61 @@
   "seasonings": [
     {
       "name": "姜",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "片",
       "optional": false
     },
     {
       "name": "蒜头",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "粒",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "川椒酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "深色酱油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "浅色酱油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "豆豉",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "红腐乳",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "块",
       "optional": false
     },
     {
       "name": "生粉",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     }
@@ -149,9 +149,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 16.7,
-    "carbs_g": 12.6,
-    "fat_g": 84.5
+    "protein_g": 22.2,
+    "carbs_g": 17.5,
+    "fat_g": 86.1
   },
   "substitutions": [],
   "tags": [
@@ -160,9 +160,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "蒜头",
-    "川椒酒",
-    "红腐乳"
-  ]
+  "_unknown": []
 }

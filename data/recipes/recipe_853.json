@@ -1,0 +1,60 @@
+{
+  "id": "recipe_853",
+  "title": "炒茄子片",
+  "description": "茄子薄片过油后炒制，口感软糯，调味丰富",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 8,
+  "difficulty": "简单",
+  "calories_kcal": 69,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "茄子",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切茄子",
+      "instruction": "茄子切厚约2毫米的薄片。",
+      "timer_seconds": 0,
+      "tip": "薄片均匀，便于快速成熟"
+    },
+    {
+      "step_number": 2,
+      "title": "过油",
+      "instruction": "锅中油烧至七成热，放入茄子片过油。",
+      "timer_seconds": 60,
+      "tip": "油温不宜过高，避免炸焦"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "捞出茄子片，调入剩余调料炒匀出锅。",
+      "timer_seconds": 120,
+      "tip": "快速翻炒，使调料均匀裹上"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.6,
+    "carbs_g": 7.3,
+    "fat_g": 0.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

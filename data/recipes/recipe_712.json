@@ -1,0 +1,238 @@
+{
+  "id": "recipe_712",
+  "title": "千岛湖鱼头锅",
+  "description": "鲜香浓郁的鱼头锅，搭配多种辅料，汤鲜味美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 1502,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "千岛湖鱼头",
+      "amount": "半片",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "魔芋结",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟火腿",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜菇",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鱼圆",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菜心",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "河虾",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛤蜊",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小青蟹",
+      "amount": "1.0",
+      "unit": "只",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "高汤",
+      "amount": "1500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "啤酒",
+      "amount": "600.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "猪油",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "绍酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄灯笼辣椒酱",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜苗碎",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红椒丁",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱节",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "美极鲜味汁",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜蒜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "鱼头洗净，河虾、蛤蜊、小青蟹等辅料处理干净，魔芋结、熟火腿、鲜菇、鱼圆、菜心备好。",
+      "timer_seconds": 0,
+      "tip": "鱼头可提前用葱姜水浸泡去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "将鱼头下入沸水中稍烫，捞出沥水。",
+      "timer_seconds": 60,
+      "tip": "焯水时间不宜过长，以去除浮沫和腥味。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制底料",
+      "instruction": "锅入猪油烧至五成热，下姜蒜末略煸，加入黄灯笼辣椒酱炒香。",
+      "timer_seconds": 30,
+      "tip": "猪油增香，辣椒酱可根据口味调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮鱼头",
+      "instruction": "放入鱼头，加入高汤、啤酒、鱼汤、葱段、姜片、盐、鸡精、绍酒、白胡椒粉、美极鲜味汁、糖，大火烧开转小火炖煮。",
+      "timer_seconds": 900,
+      "tip": "小火慢炖使鱼头入味，汤汁浓郁。"
+    },
+    {
+      "step_number": 5,
+      "title": "加入辅料",
+      "instruction": "将魔芋结、熟火腿、鲜菇、鱼圆、河虾、蛤蜊、小青蟹、菜心等辅料依次放入锅中，继续煮至熟透。",
+      "timer_seconds": 300,
+      "tip": "根据食材易熟程度分次加入，保持口感。"
+    },
+    {
+      "step_number": 6,
+      "title": "出锅装盘",
+      "instruction": "将鱼头捞出垫入盘底，其余配料和汤汁浇在上面，撒上蒜苗碎、红椒丁、葱节即可。",
+      "timer_seconds": 0,
+      "tip": "摆盘美观，激发香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.2,
+    "carbs_g": 21.2,
+    "fat_g": 16.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

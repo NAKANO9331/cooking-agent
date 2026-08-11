@@ -1,0 +1,140 @@
+{
+  "id": "recipe_603",
+  "title": "魔芋烧麻鸭",
+  "description": "麻鸭搭配魔芋，麻辣鲜香，鸭肉酥烂",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 50,
+  "difficulty": "中等",
+  "calories_kcal": 2274,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "麻鸭块",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "魔芋豆腐块",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香芹段",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苗段",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "茶叶",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣",
+      "amount": "25.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理魔芋",
+      "instruction": "魔芋豆腐块入沸水，加茶叶5克氽烫去碱味，捞出沥干",
+      "timer_seconds": 180,
+      "tip": "加茶叶可去除魔芋的涩味"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒鸭块",
+      "instruction": "锅入混合油75克（猪油、色拉油各半）烧至四成热，下入花椒5克爆香，放入麻鸭块煸炒至表皮微黄",
+      "timer_seconds": 300,
+      "tip": "鸭块要煸干水分，更香"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制豆瓣",
+      "instruction": "炒锅炙净，再入混合油75克烧至四成热，下入郫县豆瓣25克煸炒出红油，掺鲜汤500克煮开，滤去渣滓",
+      "timer_seconds": 180,
+      "tip": "豆瓣要炒出红油，汤味更浓"
+    },
+    {
+      "step_number": 4,
+      "title": "烧制鸭块",
+      "instruction": "加入鸭块、料酒10克、盐5克、酱油8克，小火焖烧至鸭肉酥烂，放入魔芋块、香芹段、蒜苗段，调入味精5克、水淀粉6克勾芡收汁",
+      "timer_seconds": 1800,
+      "tip": "焖烧时间要足，使鸭肉入味"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 38.5,
+    "carbs_g": 8.8,
+    "fat_g": 41.8
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 303,
+  "calories_kcal": 219,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "虾仁",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "秋葵",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱姜片",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,7 +35,7 @@
   "seasonings": [
     {
       "name": "料酒",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "勺",
       "optional": false
     },
@@ -59,7 +59,7 @@
     },
     {
       "name": "水淀粉",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "勺",
       "optional": false
     },
@@ -129,9 +129,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 16.0,
-    "carbs_g": 22.2,
-    "fat_g": 0.7
+    "protein_g": 15.8,
+    "carbs_g": 11.2,
+    "fat_g": 0.8
   },
   "substitutions": [],
   "tags": [
@@ -140,7 +140,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "葱姜片"
-  ]
+  "_unknown": []
 }

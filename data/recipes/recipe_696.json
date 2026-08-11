@@ -1,0 +1,128 @@
+{
+  "id": "recipe_696",
+  "title": "香菜茨菇羹",
+  "description": "茨菇粒搭配香菜，口感清爽，汤羹鲜美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 547,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "茨菇",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋清",
+      "amount": "1.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "猪油",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "茨菇去皮洗净，切成小粒；香菜洗净切碎。",
+      "timer_seconds": 300,
+      "tip": "茨菇粒切得小一些，更容易煮熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香",
+      "instruction": "净锅下入猪油烧至五成热，下葱姜末炒香。",
+      "timer_seconds": 30,
+      "tip": "猪油能增加菜肴的香味。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮制",
+      "instruction": "加入高汤和茨菇粒，煮至茨菇粒熟透。",
+      "timer_seconds": 600,
+      "tip": "煮制时间根据茨菇粒大小调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味勾芡",
+      "instruction": "调入盐、味精、鸡精，淋入鸡蛋清搅匀，撒入香菜，淋香油即可。",
+      "timer_seconds": 60,
+      "tip": "鸡蛋清要慢慢淋入，边淋边搅拌，形成蛋花。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.3,
+    "carbs_g": 6.4,
+    "fat_g": 3.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

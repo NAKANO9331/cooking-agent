@@ -1,0 +1,100 @@
+{
+  "id": "recipe_807",
+  "title": "笔管鱼炖白菜",
+  "description": "鲜笔管鱼与白菜同炖，搭配自制酱料，鲜味浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 394,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜笔管鱼",
+      "amount": "230.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大白菜叶",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜段",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "自制笔管鱼酱",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理笔管鱼",
+      "instruction": "鲜笔管鱼抽出软骨，切成两段。",
+      "timer_seconds": 0,
+      "tip": "抽软骨时注意保持笔管鱼完整。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅下底油烧热，放入笔管鱼段翻炒，加入自制笔管鱼酱、老抽、葱油炒匀。",
+      "timer_seconds": 0,
+      "tip": "火候不宜过大，避免酱料糊锅。"
+    },
+    {
+      "step_number": 3,
+      "title": "炖煮",
+      "instruction": "加入大白菜叶，翻炒均匀后加适量水，小火炖煮至白菜软烂。",
+      "timer_seconds": 600,
+      "tip": "炖煮时间可根据白菜品种调整。"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁出锅",
+      "instruction": "待汤汁收浓，撒上香菜段，翻炒均匀即可出锅。",
+      "timer_seconds": 0,
+      "tip": "香菜最后放，保持清香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.6,
+    "carbs_g": 9.5,
+    "fat_g": 7.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": [
+    "自制笔管鱼酱"
+  ]
+}

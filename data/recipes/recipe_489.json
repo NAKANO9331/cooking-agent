@@ -6,7 +6,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 10,
   "difficulty": "简单",
-  "calories_kcal": 982,
+  "calories_kcal": 986,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "蛤蜊肉",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "娃娃菜",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "棵",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "小香葱末",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,37 +41,37 @@
   "seasonings": [
     {
       "name": "牛奶",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "蛤蜊原汤",
-      "amount": "600",
+      "amount": "600.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "食用油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "ml",
       "optional": false
     }
@@ -107,8 +107,8 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 48.3,
-    "carbs_g": 14.1,
+    "protein_g": 48.4,
+    "carbs_g": 14.3,
     "fat_g": 26.6
   },
   "substitutions": [],
@@ -118,7 +118,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鸡精"
-  ]
+  "_unknown": []
 }

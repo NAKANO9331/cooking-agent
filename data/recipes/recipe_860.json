@@ -1,0 +1,109 @@
+{
+  "id": "recipe_860",
+  "title": "泉水雄鱼",
+  "description": "以泉水冲煮的鲜嫩雄鱼，简单调味突出鱼鲜",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 1059,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "雄鱼",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泉水",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食盐",
+      "amount": "180.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "15.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "12.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "鲜鱼宰杀洗净，剖开后去掉内脏，在背部打一字花刀。",
+      "timer_seconds": 0,
+      "tip": "打花刀便于入味和成熟"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "鱼身均匀抹一层食盐腌入味。",
+      "timer_seconds": 600,
+      "tip": "腌制10分钟去腥增底味"
+    },
+    {
+      "step_number": 3,
+      "title": "冲煮",
+      "instruction": "将鱼放入锅中，冲入泉水1500克，大火冲煮至熟。",
+      "timer_seconds": 600,
+      "tip": "大火冲煮保持鱼肉鲜嫩"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 38.7,
+    "carbs_g": 14.4,
+    "fat_g": 5.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,209 @@
+{
+  "id": "recipe_994",
+  "title": "葱油焖鲫鱼",
+  "description": "以葱油和多种调料焖制的鲫鱼，肉质鲜嫩，酱香浓郁。（商用批量配方，热量为整锅参考）",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 13898,
+  "appliances_needed": [
+    "不锈钢汤桶",
+    "燃气灶",
+    "冷冻冰箱"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "鲫鱼",
+      "amount": "6.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "黄油老鸡",
+      "amount": "1.0",
+      "unit": "斤",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "3.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "香叶",
+      "amount": "8.0",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "草果",
+      "amount": "3.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小茴香",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "五香粉",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "丁香",
+      "amount": "3.0",
+      "unit": "粒",
+      "category": "其他"
+    },
+    {
+      "name": "白扣",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "水",
+      "amount": "1000.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "600.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味粉",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "东古一品鲜",
+      "amount": "1.0",
+      "unit": "瓶",
+      "optional": false
+    },
+    {
+      "name": "葱油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "160.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "米醋",
+      "amount": "1300.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味达美",
+      "amount": "80.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鲫鱼",
+      "instruction": "鲫鱼去内脏，清洗干净，放入冷冻冰箱冻制10小时（排酸）。",
+      "timer_seconds": 0,
+      "tip": "冷冻排酸可使鱼肉更紧实。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备汤桶底料",
+      "instruction": "黄油老鸡剁成小块，放入不锈钢汤桶底部，加入葱姜蒜各150克、八角、香叶，铺平。",
+      "timer_seconds": 0,
+      "tip": "老鸡垫底可增鲜。"
+    },
+    {
+      "step_number": 3,
+      "title": "摆放鲫鱼",
+      "instruction": "在汤桶中放置一个竹篦子，将排酸后的鲫鱼放在竹篦上，再放入葱姜蒜各200克。",
+      "timer_seconds": 0,
+      "tip": "竹篦防止鱼肉粘底。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制汤汁",
+      "instruction": "将水、料酒、糖、味粉、东古一品鲜、葱油、老抽、米醋、味达美、香油、鸡粉混合均匀，倒入汤桶中。",
+      "timer_seconds": 0,
+      "tip": "汤汁需没过鱼身。"
+    },
+    {
+      "step_number": 5,
+      "title": "焖煮",
+      "instruction": "大火烧开后转小火焖煮约60分钟，至鱼肉入味酥软。",
+      "timer_seconds": 3600,
+      "tip": "中途可轻轻晃动汤桶防粘。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 106.1,
+    "carbs_g": 153.4,
+    "fat_g": 134.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_熟食卤菜宝典2",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

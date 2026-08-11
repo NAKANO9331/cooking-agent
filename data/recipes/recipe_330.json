@@ -6,7 +6,7 @@
   "prep_time_minutes": 35,
   "cook_time_minutes": 20,
   "difficulty": "中等",
-  "calories_kcal": 288,
+  "calories_kcal": 1066,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "豆腐",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "猪绞肉",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "葱姜末",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "香菇",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "朵",
       "category": "其他"
     },
@@ -45,13 +45,13 @@
     },
     {
       "name": "淀粉",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蛋清",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     }
@@ -59,37 +59,37 @@
   "seasonings": [
     {
       "name": "五香粉",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "胡椒粉",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鲜味酱油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     }
@@ -139,9 +139,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 4.5,
-    "carbs_g": 6.3,
-    "fat_g": 3.1
+    "protein_g": 20.4,
+    "carbs_g": 7.3,
+    "fat_g": 16.6
   },
   "substitutions": [],
   "tags": [
@@ -150,11 +150,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "猪绞肉",
-    "葱姜末",
-    "蛋清",
-    "五香粉",
-    "鸡精"
-  ]
+  "_unknown": []
 }

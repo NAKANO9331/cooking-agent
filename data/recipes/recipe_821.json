@@ -1,0 +1,135 @@
+{
+  "id": "recipe_821",
+  "title": "抓炒里脊",
+  "description": "小酸甜口，外焦里嫩，与糖醋里脊、锅包肉同属一个味型",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 656,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪里脊",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜片",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱丝",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜丝",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清水",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "米醋",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切里脊",
+      "instruction": "将猪里脊切成0.3厘米厚的片，加适量盐、味精、胡椒粉、葱姜腌制入味",
+      "timer_seconds": 0,
+      "tip": "切片厚度均匀，保证炸制时成熟一致"
+    },
+    {
+      "step_number": 2,
+      "title": "调糊",
+      "instruction": "调制水粉糊，注意不能太浓稠，否则炸好的里脊口感太硬",
+      "timer_seconds": 0,
+      "tip": "水粉糊稀稠适中，以能挂住肉片为宜"
+    },
+    {
+      "step_number": 3,
+      "title": "炸里脊",
+      "instruction": "将里脊片挂糊后，入油锅炸至硬脆，捞出沥油",
+      "timer_seconds": 180,
+      "tip": "油温控制在六成热，炸至金黄酥脆"
+    },
+    {
+      "step_number": 4,
+      "title": "调汁",
+      "instruction": "将清水40克、盐2克、白糖5克、米醋6克混合调匀，比例要准确",
+      "timer_seconds": 0,
+      "tip": "40克水熬好后正好裹匀400克里脊"
+    },
+    {
+      "step_number": 5,
+      "title": "炒制",
+      "instruction": "锅中留底油，爆香蒜片、葱丝、姜丝，倒入调好的汁，下入炸好的里脊快速翻炒均匀，使汁裹匀即可出锅",
+      "timer_seconds": 60,
+      "tip": "动作要快，保持外焦里嫩"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 40.8,
+    "carbs_g": 5.5,
+    "fat_g": 15.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

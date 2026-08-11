@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 436,
+  "calories_kcal": 542,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "鲜虾仁",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蛋清",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "牛奶",
-      "amount": "50",
+      "amount": "50.0",
       "unit": "ml",
       "category": "其他"
     },
     {
       "name": "火腿末",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,7 +41,7 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     },
@@ -53,19 +53,19 @@
     },
     {
       "name": "水淀粉",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "ml",
       "optional": false
     },
     {
       "name": "玉米淀粉",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "油",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "ml",
       "optional": false
     }
@@ -108,9 +108,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 11.7,
-    "carbs_g": 11.2,
-    "fat_g": 14.0
+    "protein_g": 25.6,
+    "carbs_g": 10.0,
+    "fat_g": 14.1
   },
   "substitutions": [],
   "tags": [
@@ -119,7 +119,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "蛋清"
-  ]
+  "_unknown": []
 }

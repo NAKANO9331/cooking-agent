@@ -6,7 +6,7 @@
   "prep_time_minutes": 20,
   "cook_time_minutes": 20,
   "difficulty": "中等",
-  "calories_kcal": 557,
+  "calories_kcal": 1233,
   "appliances_needed": [
     "平底锅",
     "砂锅",
@@ -16,31 +16,31 @@
   "ingredients": [
     {
       "name": "去骨鸡腿",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "只",
       "category": "其他"
     },
     {
       "name": "干豆角",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜子",
-      "amount": "6",
+      "amount": "6.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "香菇",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "个",
       "category": "其他"
     },
     {
       "name": "小干洋葱",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "个",
       "category": "其他"
     }
@@ -48,31 +48,31 @@
   "seasonings": [
     {
       "name": "大料",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "颗",
       "optional": false
     },
     {
       "name": "桂皮",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "块",
       "optional": false
     },
     {
       "name": "冰糖",
-      "amount": "40",
+      "amount": "40.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蚝油",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     }
@@ -122,9 +122,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 14.4,
-    "carbs_g": 42.3,
-    "fat_g": 7.2
+    "protein_g": 25.7,
+    "carbs_g": 114.8,
+    "fat_g": 8.3
   },
   "substitutions": [],
   "tags": [
@@ -133,8 +133,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "蒜子",
-    "大料"
-  ]
+  "_unknown": []
 }

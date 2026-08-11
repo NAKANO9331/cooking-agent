@@ -1,0 +1,115 @@
+{
+  "id": "recipe_854",
+  "title": "红烧回鱼",
+  "description": "回鱼先煎后烧，肉质鲜嫩，汤汁浓郁",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 2531,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "回鱼",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "菜籽油",
+      "amount": "75.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "7.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理回鱼",
+      "instruction": "将回鱼宰杀治净，切成长约2.5厘米的块，待用。",
+      "timer_seconds": 0,
+      "tip": "鱼块大小均匀，便于入味"
+    },
+    {
+      "step_number": 2,
+      "title": "煎鱼",
+      "instruction": "锅入菜籽油，加盐2克烧至五成热，放入鱼块煎至断生。",
+      "timer_seconds": 180,
+      "tip": "煎鱼时火候不宜过大，避免鱼皮破损"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制",
+      "instruction": "加入调味品和适量水，烧开后转小火焖煮至汤汁浓稠。",
+      "timer_seconds": 600,
+      "tip": "焖煮时间根据鱼块大小调整"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 33.3,
+    "carbs_g": 18.9,
+    "fat_g": 45.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

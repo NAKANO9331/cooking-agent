@@ -1,0 +1,128 @@
+{
+  "id": "recipe_942",
+  "title": "轻乳酪蛋糕",
+  "description": "口感细腻的轻乳酪蛋糕，制作方法与戚风蛋糕类似。",
+  "cuisine": "西点",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 1099,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "橡皮刮刀",
+    "蛋糕圆模"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "奶油奶酪",
+      "amount": "125.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "动物性淡奶油",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酸奶",
+      "amount": "75.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "低筋面粉",
+      "amount": "33.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "细砂糖",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备材料",
+      "instruction": "将奶油奶酪、淡奶油、酸奶从冰箱取出，恢复室温。",
+      "timer_seconds": 0,
+      "tip": "材料回温有助于混合均匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "制作奶酪糊",
+      "instruction": "向奶酪糊中加入2个蛋黄，并用打蛋器搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "蛋黄分次加入，避免油水分离。"
+    },
+    {
+      "step_number": 3,
+      "title": "筛入面粉",
+      "instruction": "把低筋面粉筛入奶酪糊里，用橡皮刮刀翻拌均匀。",
+      "timer_seconds": 0,
+      "tip": "切拌手法，避免起筋。"
+    },
+    {
+      "step_number": 4,
+      "title": "混合面糊",
+      "instruction": "一直拌到面粉和奶酪糊完全混合，将奶酪糊放入冰箱冷藏备用。",
+      "timer_seconds": 0,
+      "tip": "冷藏使面糊更浓稠，便于后续混合。"
+    },
+    {
+      "step_number": 5,
+      "title": "打发蛋白",
+      "instruction": "用打蛋器把蛋白打发，打发到比较浓稠的状态时，加入细砂糖。",
+      "timer_seconds": 0,
+      "tip": "糖分次加入，打发至湿性发泡。"
+    },
+    {
+      "step_number": 6,
+      "title": "继续打发",
+      "instruction": "打发好的蛋白，提起打蛋器以后，拉出弯弯的尖角。",
+      "timer_seconds": 0,
+      "tip": "湿性发泡状态。"
+    },
+    {
+      "step_number": 7,
+      "title": "混合蛋白霜",
+      "instruction": "将奶酪糊从冰箱拿出，用橡皮刮刀把蛋白和奶酪糊拌匀。",
+      "timer_seconds": 0,
+      "tip": "翻拌手法，快速轻柔，避免消泡。"
+    },
+    {
+      "step_number": 8,
+      "title": "烘烤",
+      "instruction": "将蛋糕糊倒入模具，采用水浴法，放入烤箱下层，上下火160℃，烘烤1个小时。",
+      "timer_seconds": 3600,
+      "tip": "水浴法可使蛋糕口感更湿润。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.7,
+    "carbs_g": 15.0,
+    "fat_g": 9.7
+  },
+  "substitutions": [],
+  "tags": [
+    "西点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

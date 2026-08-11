@@ -1,0 +1,84 @@
+{
+  "id": "recipe_676",
+  "title": "韭黄炒鳝丝",
+  "description": "黄鳝切丝与韭黄同炒，鲜嫩爽脆，胡椒提味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 266,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "黄鳝",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭黄段",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鳝丝",
+      "instruction": "黄鳝去皮去骨，改刀成丝后洗净，沥干水分。",
+      "timer_seconds": 0,
+      "tip": "鳝丝切得均匀，炒制时受热一致。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅入底油烧至五成热，下入韭黄段和鳝丝，加入料酒、味精、胡椒粉、盐，大火快炒至熟。",
+      "timer_seconds": 180,
+      "tip": "大火快炒，保持韭黄脆嫩和鳝丝滑嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.8,
+    "carbs_g": 4.5,
+    "fat_g": 1.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

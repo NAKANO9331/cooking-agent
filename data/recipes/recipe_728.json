@@ -1,0 +1,141 @@
+{
+  "id": "recipe_728",
+  "title": "豉油鸡",
+  "description": "豉香浓郁，色泽红亮的经典豉油鸡",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 40,
+  "difficulty": "中等",
+  "calories_kcal": 6014,
+  "appliances_needed": [
+    "不锈钢桶",
+    "燃气灶",
+    "冰水盆"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "光鸡",
+      "amount": "850.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "阳江豆豉",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冰糖",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草果",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "罗汉果",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "丁香",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "1500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "玫瑰露酒",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "选鸡",
+      "instruction": "选生长期为150-160天、未下蛋的鸡，宰杀处理干净。",
+      "timer_seconds": 0,
+      "tip": "未下蛋的鸡皮薄肉嫩，适合豉油鸡。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制豉油鸡水",
+      "instruction": "将水1000克、生抽1500克、阳江豆豉500克、冰糖500克、玫瑰露酒50克、葱姜各50克、盐30克、八角35克、草果30克、罗汉果25克、桂皮25克、丁香5克放入不锈钢桶，小火煮至冰糖融化，香味溢出。",
+      "timer_seconds": 1800,
+      "tip": "豉油鸡水需小火慢煮，使香料充分释放。"
+    },
+    {
+      "step_number": 3,
+      "title": "浸鸡",
+      "instruction": "豉油鸡水烧至冒虾眼泡，提着鸡头，将鸡放入豉油鸡水中浸烫，期间反复灌汤、控汤，使内外成熟一致。",
+      "timer_seconds": 900,
+      "tip": "虾眼泡状态保持水温适中，避免鸡皮破裂。"
+    },
+    {
+      "step_number": 4,
+      "title": "过凉",
+      "instruction": "取出浸熟的豉油鸡，放入冰镇的白切鸡水中过凉。",
+      "timer_seconds": 300,
+      "tip": "冰镇过凉使鸡皮紧致，口感更爽滑。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 94.2,
+    "carbs_g": 233.4,
+    "fat_g": 31.7
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

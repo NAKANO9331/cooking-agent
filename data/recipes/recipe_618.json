@@ -1,0 +1,187 @@
+{
+  "id": "recipe_618",
+  "title": "酸汤翘壳鱼",
+  "description": "酸辣开胃的川式江鲜，鱼肉嫩滑，酸汤浓郁。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 3300,
+  "appliances_needed": [
+    "炒锅",
+    "不锈钢桶",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "翘壳鱼",
+      "amount": "600.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酸汤",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄灯笼辣椒酱",
+      "amount": "1500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡野山椒末",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜瓣",
+      "amount": "10.0",
+      "unit": "瓣",
+      "category": "其他"
+    },
+    {
+      "name": "泡姜",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "土芹菜",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "二汤",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡野山椒水",
+      "amount": "1000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜片",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红泡椒碎",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡萝卜丁",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜段",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱段",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作酸汤",
+      "instruction": "锅入色拉油50克烧热，下入黄灯笼辣椒酱1500克、泡野山椒末50克、蒜瓣10瓣、泡姜50克、土芹菜100克，中火炒约5分钟。",
+      "timer_seconds": 300,
+      "tip": "炒制酸汤底料，激发出香味。"
+    },
+    {
+      "step_number": 2,
+      "title": "熬制酸汤",
+      "instruction": "不锈钢桶内加入二汤2000克、泡野山椒水1000克，将炒好的调料倒入桶中搅匀，大火烧开。",
+      "timer_seconds": 0,
+      "tip": "泡野山椒水是酸味的关键。"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制鱼块",
+      "instruction": "翘壳鱼块600克加盐、白胡椒、料酒抓匀腌制10分钟。",
+      "timer_seconds": 600,
+      "tip": "去腥入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒辅料",
+      "instruction": "锅入底油烧至四成热，下入姜片、蒜片各10克、红泡椒碎20克、泡萝卜丁15克、芹菜段100克煸炒出香。",
+      "timer_seconds": 120,
+      "tip": "小火煸炒，避免炒焦。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮鱼",
+      "instruction": "将煸炒好的辅料倒入酸汤桶中，放入腌制好的鱼块，煮至鱼肉熟透。",
+      "timer_seconds": 600,
+      "tip": "煮的时间不宜过长，保持鱼肉鲜嫩。"
+    },
+    {
+      "step_number": 6,
+      "title": "装盘",
+      "instruction": "将煮好的鱼和酸汤倒入盆中，撒上香葱段8克，浇入八成热油20克即可走菜。",
+      "timer_seconds": 0,
+      "tip": "浇热油激发出香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 48.7,
+    "carbs_g": 68.4,
+    "fat_g": 39.4
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "泡野山椒末"
+  ]
+}

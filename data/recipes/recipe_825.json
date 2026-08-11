@@ -1,0 +1,97 @@
+{
+  "id": "recipe_825",
+  "title": "猪血丸子",
+  "description": "湖南传统腊味，血豆腐与猪肉结合，风味独特",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 6474,
+  "appliances_needed": [
+    "蒸锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "血豆腐",
+      "amount": "50.0",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉末",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪血",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "辣椒粉",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊肉",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪脸",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作丸子",
+      "instruction": "将血豆腐50块洗净，滤去水分，揉成糊状，加入猪肉末750克、猪血750克、辣椒粉200克、盐150克，拌匀后分成丸子",
+      "timer_seconds": 0,
+      "tip": "充分搅拌使材料融合"
+    },
+    {
+      "step_number": 2,
+      "title": "处理腊味",
+      "instruction": "将腊猪脸洗净，切成1.5厘米宽、2毫米厚的片；腊肉切片",
+      "timer_seconds": 0,
+      "tip": "切片均匀便于烹饪"
+    },
+    {
+      "step_number": 3,
+      "title": "烹饪",
+      "instruction": "将猪血丸子洗净，与腊肉、腊猪脸一同放入锅中，加入剩余调料（20克、15克、200克、5克、4克、2克、10克、3克），中火翻炒约20分钟",
+      "timer_seconds": 1200,
+      "tip": "翻炒均匀，使味道渗透"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 112.7,
+    "carbs_g": 20.3,
+    "fat_g": 33.1
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

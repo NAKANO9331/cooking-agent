@@ -1,0 +1,84 @@
+{
+  "id": "recipe_770",
+  "title": "丝瓜鱼皮饺汤",
+  "description": "鱼皮饺搭配丝瓜和黑腐竹，汤清味鲜，鱼皮饺香滑爽口。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1099,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鱼皮饺",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黑腐竹",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "丝瓜",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "取出鱼皮饺150克自然解冻。黑腐竹用清水浸泡2小时，丝瓜去皮切滚刀块，焯水备用。",
+      "timer_seconds": 7200,
+      "tip": "黑腐竹需要提前泡发，丝瓜焯水可以保持翠绿。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮汤",
+      "instruction": "锅中加入适量清水烧开，放入鱼皮饺、黑腐竹和丝瓜，小火煮2-3分钟，调入盐、白糖和味精搅匀即成。",
+      "timer_seconds": 180,
+      "tip": "鱼皮饺易熟，煮至浮起即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 40.4,
+    "carbs_g": 44.1,
+    "fat_g": 23.9
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

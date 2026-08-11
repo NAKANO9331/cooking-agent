@@ -1,0 +1,149 @@
+{
+  "id": "recipe_778",
+  "title": "套肠（九转大肠）",
+  "description": "将大肠头套制后红烧，色泽红亮，口感软糯，甜咸适口。",
+  "cuisine": "鲁菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 90,
+  "difficulty": "困难",
+  "calories_kcal": 1332,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "高压锅"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "猪大肠头",
+      "amount": "500.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白糖",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "米醋",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "250.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "砂仁面",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "肉桂面",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理大肠",
+      "instruction": "将大肠头翻过来，刮掉内壁的油污，用盐和醋反复搓洗，去除异味。",
+      "timer_seconds": 0,
+      "tip": "清洗时可用面粉辅助去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "套肠",
+      "instruction": "取稍细的大肠塞入略粗的大肠中，套成双层，用牙签固定两端。",
+      "timer_seconds": 0,
+      "tip": "套肠时注意不要弄破肠壁。"
+    },
+    {
+      "step_number": 3,
+      "title": "焯水定型",
+      "instruction": "锅中加清水，放入葱、姜、盐和料酒，下入套好的大肠焯水，捞出沥干。",
+      "timer_seconds": 300,
+      "tip": "焯水可去除浮沫和腥味。"
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒上色",
+      "instruction": "锅中放油，下入大肠段400克煸炒一下，加入白糖炒至糖色，使大肠定型上色。",
+      "timer_seconds": 180,
+      "tip": "炒糖色时火候要小，避免发苦。"
+    },
+    {
+      "step_number": 5,
+      "title": "红烧焖煮",
+      "instruction": "加入高汤、米醋、酱油、盐、味精、胡椒粉、砂仁面和肉桂面，大火烧开转小火焖煮至大肠软烂。",
+      "timer_seconds": 3600,
+      "tip": "煮大肠时不要用高压锅，以免口感过烂。"
+    },
+    {
+      "step_number": 6,
+      "title": "收汁装盘",
+      "instruction": "待汤汁浓稠，大肠红亮，取出切段装盘，淋上原汁。",
+      "timer_seconds": 0,
+      "tip": "收汁时注意翻动，防止粘锅。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.3,
+    "carbs_g": 17.2,
+    "fat_g": 24.5
+  },
+  "substitutions": [],
+  "tags": [
+    "鲁菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

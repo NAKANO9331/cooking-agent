@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 25,
   "difficulty": "简单",
-  "calories_kcal": 1710,
+  "calories_kcal": 1777,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,19 +15,19 @@
   "ingredients": [
     {
       "name": "鸡腿",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "只",
       "category": "其他"
     },
     {
       "name": "土豆",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青蒜",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     }
@@ -35,43 +35,43 @@
   "seasonings": [
     {
       "name": "白砂糖",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蚝油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "蒜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "料酒",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "植物油",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     }
@@ -128,9 +128,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 63.2,
-    "carbs_g": 23.4,
-    "fat_g": 56.5
+    "protein_g": 63.4,
+    "carbs_g": 31.8,
+    "fat_g": 56.6
   },
   "substitutions": [],
   "tags": [
@@ -139,8 +139,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "青蒜",
-    "白砂糖"
-  ]
+  "_unknown": []
 }

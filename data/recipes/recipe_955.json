@@ -1,0 +1,101 @@
+{
+  "id": "recipe_955",
+  "title": "葡萄干丹麦面包",
+  "description": "使用丹麦面包面团制作，加入朗姆酒浸泡的葡萄干，口感酥脆香甜。",
+  "cuisine": "西式烘焙",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 15,
+  "difficulty": "困难",
+  "calories_kcal": 273,
+  "appliances_needed": [
+    "烤箱",
+    "烤盘",
+    "擀面杖"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "丹麦面包面团",
+      "amount": "1.0",
+      "unit": "份",
+      "category": "其他"
+    },
+    {
+      "name": "葡萄干",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "朗姆酒或白兰地",
+      "amount": "30.0",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "全蛋液",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备葡萄干",
+      "instruction": "将葡萄干用朗姆酒或白兰地浸泡30分钟，使其充分吸收酒香。",
+      "timer_seconds": 1800,
+      "tip": "浸泡时间越长风味越佳。"
+    },
+    {
+      "step_number": 2,
+      "title": "擀开面团",
+      "instruction": "将制作好的丹麦面包面团擀成厚约0.4厘米的长方形面皮。",
+      "timer_seconds": 0,
+      "tip": "操作时可在案板上撒少许面粉防粘。"
+    },
+    {
+      "step_number": 3,
+      "title": "铺葡萄干并卷起",
+      "instruction": "将浸泡好的葡萄干均匀铺在面皮上，然后将面皮卷起来。",
+      "timer_seconds": 0,
+      "tip": "卷紧一些，避免烘烤时散开。"
+    },
+    {
+      "step_number": 4,
+      "title": "切分",
+      "instruction": "将卷好的面团切成厚度约1厘米的小剂子。",
+      "timer_seconds": 0,
+      "tip": "使用锋利的刀，切口整齐。"
+    },
+    {
+      "step_number": 5,
+      "title": "二次发酵",
+      "instruction": "将小剂子切面朝上放入烤盘，在温度38℃、湿度85%的环境下发酵至2倍大（约40分钟至1小时）。",
+      "timer_seconds": 3000,
+      "tip": "发酵温度不宜过高，以免黄油融化。"
+    },
+    {
+      "step_number": 6,
+      "title": "烘烤",
+      "instruction": "在发酵好的面团表面刷一层全蛋液，放入预热好的烤箱，以180℃烘烤约15分钟，至表面金黄。",
+      "timer_seconds": 900,
+      "tip": "烘烤时间根据烤箱性能调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.0,
+    "carbs_g": 10.7,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西式烘焙",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

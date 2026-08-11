@@ -1,0 +1,160 @@
+{
+  "id": "recipe_939",
+  "title": "核桃布朗尼",
+  "description": "浓郁巧克力与核桃碎的经典布朗尼",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 25,
+  "difficulty": "简单",
+  "calories_kcal": 1839,
+  "appliances_needed": [
+    "烤箱",
+    "碗",
+    "打蛋器",
+    "橡皮刮刀"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "黑巧克力",
+      "amount": "70.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "85.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "70.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高筋面粉",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "核桃碎",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "0.5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香草精",
+      "amount": "数滴",
+      "unit": "滴",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备材料",
+      "instruction": "将材料准备齐全、称重，鸡蛋提前从冰箱拿出回温。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋回温有助于混合均匀"
+    },
+    {
+      "step_number": 2,
+      "title": "融化巧克力黄油",
+      "instruction": "将黄油和黑巧克力隔水加热融化，混合均匀。",
+      "timer_seconds": 0,
+      "tip": "温度不宜过高"
+    },
+    {
+      "step_number": 3,
+      "title": "冷却混合物",
+      "instruction": "把黄油和巧克力的混合物冷却到30℃左右。",
+      "timer_seconds": 0,
+      "tip": "冷却至手温即可"
+    },
+    {
+      "step_number": 4,
+      "title": "打散鸡蛋",
+      "instruction": "另取一个大碗，打入鸡蛋，用筷子打散。也可以使用打蛋器。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "混合糖盐",
+      "instruction": "在打散的鸡蛋里倒入细砂糖和盐，搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "加入香草精",
+      "instruction": "向第4步的混合物里滴入数滴香草精，搅拌均匀（没有可不加）。",
+      "timer_seconds": 0,
+      "tip": "香草精可提升风味"
+    },
+    {
+      "step_number": 7,
+      "title": "混合巧克力",
+      "instruction": "把第2步的巧克力黄油混合物倒入第5步的混合物中，并搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "筛入面粉",
+      "instruction": "筛入高筋面粉。",
+      "timer_seconds": 0,
+      "tip": "过筛使面粉更细腻"
+    },
+    {
+      "step_number": 9,
+      "title": "翻拌面糊",
+      "instruction": "用橡皮刮刀翻拌均匀，布朗尼面糊就基本完成了。",
+      "timer_seconds": 0,
+      "tip": "翻拌至无干粉即可"
+    },
+    {
+      "step_number": 10,
+      "title": "加入核桃碎",
+      "instruction": "在布朗尼面糊里倒入核桃碎，轻轻拌匀。",
+      "timer_seconds": 0,
+      "tip": "核桃碎可提前烤香"
+    },
+    {
+      "step_number": 11,
+      "title": "烘烤",
+      "instruction": "将面糊倒入模具，放入预热好的烤箱中烤制。",
+      "timer_seconds": 1500,
+      "tip": "烤箱温度约180℃，烤至表面凝固"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.8,
+    "carbs_g": 36.5,
+    "fat_g": 32.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

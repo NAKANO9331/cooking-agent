@@ -1,0 +1,103 @@
+{
+  "id": "recipe_718",
+  "title": "脆皮乳猪",
+  "description": "经典粤式烧腊，皮脆肉嫩，色泽金黄（商用批量配方，热量为整锅参考）",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "困难",
+  "calories_kcal": 9364,
+  "appliances_needed": [
+    "烤炉",
+    "大锅",
+    "烧腊钩",
+    "乳猪叉"
+  ],
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "乳猪",
+      "amount": "2250.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "麦芽糖",
+      "amount": "40.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "500.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白酒",
+      "amount": "50.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "开膛",
+      "instruction": "选重约4500-5000克的乳猪，开膛处理干净",
+      "timer_seconds": 0,
+      "tip": "乳猪大小要均匀，便于烤制"
+    },
+    {
+      "step_number": 2,
+      "title": "烫水",
+      "instruction": "将乳猪放入开水中，略烫2-3分钟",
+      "timer_seconds": 180,
+      "tip": "烫水使皮收紧，便于后续处理"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制",
+      "instruction": "待乳猪完全冷却后，挂在通风处腌制",
+      "timer_seconds": 0,
+      "tip": "冷却后再腌制，避免热气影响腌料吸收"
+    },
+    {
+      "step_number": 4,
+      "title": "上叉",
+      "instruction": "先用乳猪叉顺着小腿骨和第三根肋骨插入固定",
+      "timer_seconds": 0,
+      "tip": "上叉要牢固，防止烤制时脱落"
+    },
+    {
+      "step_number": 5,
+      "title": "上皮",
+      "instruction": "将乳猪皮朝上，均匀涂抹皮水（麦芽糖40克用开水溶化，加入白醋500克、白酒50克拌匀）",
+      "timer_seconds": 0,
+      "tip": "皮水要涂匀，确保烤后色泽均匀"
+    },
+    {
+      "step_number": 6,
+      "title": "风干",
+      "instruction": "上皮后挂起风干，使皮水充分附着",
+      "timer_seconds": 1800,
+      "tip": "风干时间约30分钟，皮更脆"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 38.4,
+    "carbs_g": 15.8,
+    "fat_g": 104.1
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

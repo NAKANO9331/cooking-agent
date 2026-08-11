@@ -1,0 +1,85 @@
+{
+  "id": "recipe_669",
+  "title": "荠菜蛤蜊炒年糕",
+  "description": "年糕软糯，蛤蜊鲜美，荠菜清香，简单快手",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 557,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "年糕",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛤蜊",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "荠菜",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理蛤蜊",
+      "instruction": "蛤蜊放清水中吐净泥沙，下入沸水中氽至开口，捞出沥水",
+      "timer_seconds": 120,
+      "tip": "蛤蜊开口即捞出，保持鲜嫩"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒年糕",
+      "instruction": "锅入底油烧至四成热，下入年糕煸炒10秒",
+      "timer_seconds": 10,
+      "tip": "年糕煸炒时间不宜过长，以免粘锅"
+    },
+    {
+      "step_number": 3,
+      "title": "合炒调味",
+      "instruction": "加入蛤蜊、荠菜，调入盐3克、鸡精3克，翻炒均匀即可出锅",
+      "timer_seconds": 60,
+      "tip": "荠菜最后放，保持翠绿"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 11.6,
+    "carbs_g": 55.3,
+    "fat_g": 1.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

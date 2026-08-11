@@ -1,0 +1,123 @@
+{
+  "id": "recipe_787",
+  "title": "干烧银鳕鱼",
+  "description": "将传统干烧鱼的主料换成银鳕鱼，肉质更加细嫩，档次更高。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1362,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 5,
+  "ingredients": [
+    {
+      "name": "银鳕鱼肉",
+      "amount": "750.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "五花肉丁",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬笋丁",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菇丁",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒段",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白糖",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清汤",
+      "amount": "500.0",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "鲳鱼杀洗干净，打上菱形花刀。银鳕鱼肉改成150克的块。",
+      "timer_seconds": 0,
+      "tip": "花刀便于入味"
+    },
+    {
+      "step_number": 2,
+      "title": "炸鱼",
+      "instruction": "锅内烧油，将鱼入锅炸至金黄色，捞出沥油。",
+      "timer_seconds": 180,
+      "tip": "油温六七成热时下锅"
+    },
+    {
+      "step_number": 3,
+      "title": "炒糖色",
+      "instruction": "锅内放白糖100克，小火炒成糖色。",
+      "timer_seconds": 120,
+      "tip": "小火慢炒，避免炒焦"
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒辅料",
+      "instruction": "加入五花肉丁30克、冬笋丁20克、香菇丁20克、干辣椒段10克快速煸炒均匀。",
+      "timer_seconds": 60,
+      "tip": "煸出香味"
+    },
+    {
+      "step_number": 5,
+      "title": "烧制",
+      "instruction": "加入清汤、胡椒粉烧开，下入5块银鳕鱼，中火烧3分钟，加盐调味，烧至入味。",
+      "timer_seconds": 180,
+      "tip": "中火烧制，注意翻面"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 33.2,
+    "carbs_g": 23.6,
+    "fat_g": 5.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

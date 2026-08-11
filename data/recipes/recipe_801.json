@@ -1,0 +1,118 @@
+{
+  "id": "recipe_801",
+  "title": "凉拌活海参",
+  "description": "鲜嫩爽口的活海参凉拌菜，搭配青芥辣提味",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 3,
+  "difficulty": "中等",
+  "calories_kcal": 70,
+  "appliances_needed": [
+    "锅",
+    "燃气灶",
+    "刀",
+    "砧板"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "活海参",
+      "amount": "3.0",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "香菜段",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱段",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青红椒丁",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红醋",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "青芥辣",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理海参",
+      "instruction": "把活海参的肚子剖开，去除内脏，清洗干净",
+      "timer_seconds": 0,
+      "tip": "剖开时注意保持海参完整"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制海参",
+      "instruction": "将海参切成片，加入少许盐腌制片刻",
+      "timer_seconds": 300,
+      "tip": "腌制时加入少许水，有助于去腥"
+    },
+    {
+      "step_number": 3,
+      "title": "烫制海参",
+      "instruction": "水2斤烧至80℃，小火保持此温度，下入海参条1斤反复搅动2-3分钟至微微收缩、变硬",
+      "timer_seconds": 180,
+      "tip": "温度控制在80℃，避免海参过熟"
+    },
+    {
+      "step_number": 4,
+      "title": "拌制调味",
+      "instruction": "将烫好的海参片与生抽、蚝油、红醋、青芥辣、白糖、香菜段、香葱段、青红椒丁拌匀即可装盘",
+      "timer_seconds": 0,
+      "tip": "调料拌匀后立即食用，口感最佳"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.0,
+    "carbs_g": 3.7,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

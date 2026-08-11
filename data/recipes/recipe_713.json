@@ -1,0 +1,85 @@
+{
+  "id": "recipe_713",
+  "title": "冰鲜松茸炖鸡汤",
+  "description": "以冰鲜松茸和鸡汤为主料的清炖汤品，鲜香浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 40,
+  "difficulty": "简单",
+  "calories_kcal": 483,
+  "appliances_needed": [
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "冰鲜松茸",
+      "amount": "6.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "白萝卜",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡汤",
+      "amount": "1000.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理松茸",
+      "instruction": "松茸自然解冻，沥干水分，备用。",
+      "timer_seconds": 0,
+      "tip": "解冻后轻轻挤干水分，避免炖汤时稀释鸡汤。"
+    },
+    {
+      "step_number": 2,
+      "title": "切配蔬菜",
+      "instruction": "白萝卜去皮，改刀成圆片；胡萝卜去皮，切成薄片。",
+      "timer_seconds": 0,
+      "tip": "萝卜片厚度约0.5厘米，便于均匀煮熟。"
+    },
+    {
+      "step_number": 3,
+      "title": "炖煮",
+      "instruction": "砂锅内倒入鸡汤，加盐调味，放入松茸、白萝卜片和胡萝卜片，大火烧开后转小火炖煮40分钟。",
+      "timer_seconds": 2400,
+      "tip": "小火慢炖使松茸鲜味充分融入汤中。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.8,
+    "carbs_g": 10.9,
+    "fat_g": 4.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

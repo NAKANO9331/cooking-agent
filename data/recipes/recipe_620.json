@@ -1,0 +1,190 @@
+{
+  "id": "recipe_620",
+  "title": "豆瓣烤鱼",
+  "description": "以白鲢鱼为主料，配以豆瓣和刀口辣椒，烤制而成的麻辣鲜香川味烤鱼。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 3014,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "烤箱"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "白鲢鱼",
+      "amount": "900.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱碎",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生粒",
+      "amount": "40.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱片",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青红椒圈",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白芝麻",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "老油",
+      "amount": "35.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "35.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣碎",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "刀口辣椒碎",
+      "amount": "250.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒面",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒油",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒粉",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "五香粉",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼身",
+      "instruction": "鲢鱼宰杀治净，冲去血水后用净布擦干，在鱼身两面划刀。",
+      "timer_seconds": 0,
+      "tip": "擦干鱼身可防止煎烤时溅油。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制调料",
+      "instruction": "锅入老油、色拉油各35克烧至三成热，下入姜末、蒜末各10克炒香，倒入郫县豆瓣碎30克小火煸出红油，倒入刀口辣椒碎250克、盐、味精各5克、白糖10克、花椒面8克、香葱碎20克翻匀，淋花椒油、香油各8克。",
+      "timer_seconds": 180,
+      "tip": "小火煸炒豆瓣，避免炒焦。"
+    },
+    {
+      "step_number": 3,
+      "title": "烤制鱼身",
+      "instruction": "将炒好的油汁及调料加入鱼中，放入200℃烤箱烤20分钟。",
+      "timer_seconds": 1200,
+      "tip": "烤箱预热至200℃。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒制配料",
+      "instruction": "另起锅入底油烧至五成热，下入姜片10克、蒜片30克、葱段50克、干红椒段20克、花椒8克爆香，下入花生粒40克、洋葱片30克、青红椒圈20克炒香，调入盐8克、辣椒粉20克、五香粉10克、油20克。",
+      "timer_seconds": 300,
+      "tip": "配料炒香即可，保持脆爽。"
+    },
+    {
+      "step_number": 5,
+      "title": "复烤装盘",
+      "instruction": "将炒好的配料铺在鱼上，入200℃烤箱继续烤20分钟，取出撒白芝麻15克即可。",
+      "timer_seconds": 1200,
+      "tip": "复烤使配料入味，撒芝麻增香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 55.3,
+    "carbs_g": 47.0,
+    "fat_g": 44.9
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

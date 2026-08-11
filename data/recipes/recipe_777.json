@@ -1,0 +1,122 @@
+{
+  "id": "recipe_777",
+  "title": "葱烧红蘑",
+  "description": "将葱烧海参手法移植到菌类，葱香浓郁，红蘑鲜美",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1056,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "野生红蘑",
+      "amount": "300.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱段",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生油",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花雕酒",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "100.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理红蘑",
+      "instruction": "野生红蘑解冻洗净，快速飞水备用。",
+      "timer_seconds": 60,
+      "tip": "飞水时间短，保持红蘑口感"
+    },
+    {
+      "step_number": 2,
+      "title": "炸葱段",
+      "instruction": "锅下花生油100克烧热，下大葱段小火炸至金黄色，撇出80克油、取出70克葱段备用。",
+      "timer_seconds": 300,
+      "tip": "小火慢炸，充分释放葱香味"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制红蘑",
+      "instruction": "锅中留底油，下红蘑，加入花雕酒5克、蚝油2克、盐2克、味精2克、白糖3克、老抽3克、高汤100克，大火烧开。",
+      "timer_seconds": 0,
+      "tip": "调味料要均匀，高汤增鲜"
+    },
+    {
+      "step_number": 4,
+      "title": "收汁装盘",
+      "instruction": "充分入味后勾芡，放入先前捞出的70克葱段略烧，起锅入盛器即可。",
+      "timer_seconds": 120,
+      "tip": "葱段最后放，保持脆嫩口感"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.2,
+    "carbs_g": 8.3,
+    "fat_g": 34.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典鲁菜100款",
+  "verified": false,
+  "_unknown": []
+}

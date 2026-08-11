@@ -1,0 +1,103 @@
+{
+  "id": "recipe_601",
+  "title": "干煸鱿鱼丝",
+  "description": "干香有嚼劲，搭配瘦肉和笋丝的经典干煸菜",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 340,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "干鱿鱼",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "瘦肉丝",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "笋丝",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红椒丝",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡发鱿鱼",
+      "instruction": "干鱿鱼加热水泡发，去头、去尾。",
+      "timer_seconds": 600,
+      "tip": "热水泡发更快，但注意不要泡太久"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒配料",
+      "instruction": "锅入底油烧至六成热，下入干辣椒丝，加入瘦肉丝、笋丝一起煸干水分。",
+      "timer_seconds": 180,
+      "tip": "煸干水分是干煸菜的关键"
+    },
+    {
+      "step_number": 3,
+      "title": "加入鱿鱼调味",
+      "instruction": "加入泡发好的鱿鱼，调入盐、酱油、味精、白糖，翻炒均匀至干香。",
+      "timer_seconds": 180,
+      "tip": "白糖提鲜，量不宜多"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.7,
+    "carbs_g": 5.5,
+    "fat_g": 5.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": []
+}

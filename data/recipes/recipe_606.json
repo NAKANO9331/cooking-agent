@@ -1,0 +1,191 @@
+{
+  "id": "recipe_606",
+  "title": "红烧肉烧冬笋豌豆苗",
+  "description": "红烧肉搭配冬笋和豌豆苗，咸鲜回甜，层次丰富。（商用批量配方，热量为整锅参考）",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 13454,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "带皮五花肉",
+      "amount": "2000.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬笋",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豌豆苗",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "120.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "120.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干辣椒",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "2.0",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "桂皮",
+      "amount": "12.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "陈皮",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白糖",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "二锅头",
+      "amount": "150.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "35.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "30.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "甜面酱",
+      "amount": "8.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "20.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "带皮三层五花肉改刀成块；冬笋改刀成条，洗净沥干；豌豆苗洗净；二荆条青椒去蒂去尾改刀。",
+      "timer_seconds": 0,
+      "tip": "五花肉切块大小均匀，便于烹饪。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒糖色",
+      "instruction": "锅入底油烧至四成热，下入白糖150克炒成糖色，放入肉块，加葱段、姜片各120克、干辣椒80克、八角2个、桂皮12克、陈皮10克大火爆炒2分钟。",
+      "timer_seconds": 120,
+      "tip": "炒糖色时注意火候，避免炒焦。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧制红烧肉",
+      "instruction": "烹入二锅头150克，大火将酒收干，加清水、生抽35克、盐30克、醋20克，大火烧开转小火炖煮至肉块软烂。",
+      "timer_seconds": 2400,
+      "tip": "炖煮时间根据肉块大小调整，以筷子能轻松插入为准。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒豌豆苗",
+      "instruction": "另起锅入底油烧至四成热，下入洗净的豌豆苗大火爆炒至熟，调入盐2克，关火盛入盘中垫底。",
+      "timer_seconds": 60,
+      "tip": "豌豆苗大火快炒，保持脆嫩。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁调味",
+      "instruction": "锅留底油，下入甜面酱8克炒香，调入高汤20克、酱油3克、白糖5克搅稠，淋香油3克翻匀出锅。",
+      "timer_seconds": 120,
+      "tip": "收汁至浓稠，使酱汁均匀包裹肉块。"
+    },
+    {
+      "step_number": 6,
+      "title": "回热装盘",
+      "instruction": "红烧肉12块加原汤200克入锅回热，盛入垫有豌豆苗的盘中，将冬笋条围边，淋上收好的酱汁即可。",
+      "timer_seconds": 300,
+      "tip": "回热时保持肉块完整，汤汁不要过多。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 47.5,
+    "carbs_g": 87.2,
+    "fat_g": 301.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [],
+  "_bulk": true
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 30,
   "cook_time_minutes": 0,
   "difficulty": "中等",
-  "calories_kcal": 1258,
+  "calories_kcal": 4513,
   "appliances_needed": [
     "火枪",
     "炒锅",
@@ -17,37 +17,37 @@
   "ingredients": [
     {
       "name": "带皮猪腿肉",
-      "amount": "50000",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "粗粒海盐",
-      "amount": "3500",
+      "amount": "1750.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "白酒",
-      "amount": "500",
+      "amount": "500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "白糖",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "五香粉",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "花椒粒",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     }
@@ -84,9 +84,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 0.1,
-    "carbs_g": 6.3,
-    "fat_g": 0.2
+    "protein_g": 2.2,
+    "carbs_g": 7.9,
+    "fat_g": 2.6
   },
   "substitutions": [],
   "tags": [
@@ -95,9 +95,5 @@
   ],
   "source": "skel_ocr_DM经典川菜100款",
   "verified": false,
-  "_unknown": [
-    "带皮猪腿肉",
-    "白酒",
-    "五香粉"
-  ]
+  "_unknown": []
 }

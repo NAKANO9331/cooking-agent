@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 5,
   "difficulty": "中等",
-  "calories_kcal": 5799,
+  "calories_kcal": 1304,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,7 +15,7 @@
   "ingredients": [
     {
       "name": "桃花虾",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "category": "其他"
     }
@@ -23,7 +23,7 @@
   "seasonings": [
     {
       "name": "淀粉",
-      "amount": "35",
+      "amount": "35.0",
       "unit": "g",
       "optional": false
     },
@@ -41,7 +41,7 @@
     },
     {
       "name": "食用油",
-      "amount": "600",
+      "amount": "100",
       "unit": "毫升",
       "optional": false
     }
@@ -79,7 +79,7 @@
   "nutrition_highlights": {
     "protein_g": 28.0,
     "carbs_g": 19.8,
-    "fat_g": 300.9
+    "fat_g": 51.1
   },
   "substitutions": [],
   "tags": [

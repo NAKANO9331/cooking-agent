@@ -6,7 +6,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 10,
   "difficulty": "中等",
-  "calories_kcal": 3000,
+  "calories_kcal": 1312,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,37 +15,37 @@
   "ingredients": [
     {
       "name": "杭茄",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "根",
       "category": "其他"
     },
     {
       "name": "猪肉末",
-      "amount": "60",
+      "amount": "60.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "蒜",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "瓣",
       "category": "其他"
     },
     {
       "name": "葱姜末",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "青红椒末",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "淀粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "category": "其他"
     }
@@ -53,43 +53,43 @@
   "seasonings": [
     {
       "name": "料酒",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香醋",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糖",
-      "amount": "4",
+      "amount": "4.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "盐",
-      "amount": "2",
+      "amount": "2.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香油",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "油",
-      "amount": "300",
+      "amount": "100",
       "unit": "毫升",
       "optional": false
     }
@@ -146,9 +146,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 7.0,
-    "carbs_g": 18.7,
-    "fat_g": 154.7
+    "protein_g": 7.8,
+    "carbs_g": 24.9,
+    "fat_g": 58.1
   },
   "substitutions": [],
   "tags": [
@@ -157,8 +157,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "杭茄",
-    "葱姜末"
-  ]
+  "_unknown": []
 }

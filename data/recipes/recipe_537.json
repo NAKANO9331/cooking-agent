@@ -6,7 +6,7 @@
   "prep_time_minutes": 60,
   "cook_time_minutes": 60,
   "difficulty": "困难",
-  "calories_kcal": 9183,
+  "calories_kcal": 7839,
   "appliances_needed": [
     "炒锅",
     "汤桶"
@@ -15,25 +15,25 @@
   "ingredients": [
     {
       "name": "肥肠",
-      "amount": "3000",
+      "amount": "1500.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "豌豆尖",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "芹菜",
-      "amount": "10",
+      "amount": "10.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鲜面条",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     }
@@ -41,181 +41,181 @@
   "seasonings": [
     {
       "name": "盐",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香醋",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "葱",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "姜",
-      "amount": "80",
+      "amount": "80.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "糟汁",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白糖",
-      "amount": "200",
+      "amount": "200.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "酱油",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "砂仁粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "沙姜粉",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "菜籽油",
-      "amount": "800",
+      "amount": "100",
       "unit": "g",
       "optional": false
     },
     {
       "name": "干红灯笼椒",
-      "amount": "120",
+      "amount": "120.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "干红花椒粒",
-      "amount": "30",
+      "amount": "30.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "郫县豆瓣",
-      "amount": "300",
+      "amount": "300.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "甜面酱",
-      "amount": "250",
+      "amount": "250.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "泡萝卜丁",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "泡酸菜碎",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "泡姜粒",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "泡椒碎",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "香叶",
-      "amount": "8",
+      "amount": "8.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "小茴香",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "草果",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "八角",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "optional": false
     },
     {
       "name": "红葡萄酒",
-      "amount": "150",
+      "amount": "150.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "生抽",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "黄酒",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "味精",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "鸡精",
-      "amount": "20",
+      "amount": "20.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "白胡椒粉",
-      "amount": "15",
+      "amount": "15.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "保宁醋",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     },
     {
       "name": "面条鲜酱油",
-      "amount": "3",
+      "amount": "3.0",
       "unit": "g",
       "optional": false
     }
@@ -286,9 +286,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 44.4,
-    "carbs_g": 439.8,
-    "fat_g": 811.2
+    "protein_g": 219.2,
+    "carbs_g": 689.5,
+    "fat_g": 425.5
   },
   "substitutions": [],
   "tags": [
@@ -298,19 +298,6 @@
   "source": "ocr_DM中国百面",
   "verified": false,
   "_unknown": [
-    "肥肠",
-    "糟汁",
-    "砂仁粉",
-    "沙姜粉",
-    "干红灯笼椒",
-    "郫县豆瓣",
-    "泡萝卜丁",
-    "泡姜粒",
-    "香叶",
-    "小茴香",
-    "草果",
-    "黄酒",
-    "味精",
-    "鸡精"
+    "干红灯笼椒"
   ]
 }

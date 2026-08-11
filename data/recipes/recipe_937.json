@@ -1,0 +1,131 @@
+{
+  "id": "recipe_937",
+  "title": "香蕉巧克力麦芬",
+  "description": "加入香蕉泥的麦芬，口感更湿润，带有香蕉的天然甜味。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 1378,
+  "appliances_needed": [
+    "烤箱",
+    "橡皮刮刀",
+    "纸杯",
+    "保鲜袋"
+  ],
+  "servings": 5,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡打粉",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "小苏打",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "可可粉",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红糖",
+      "amount": "80.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "植物油",
+      "amount": "50.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "65.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "香蕉",
+      "amount": "1.0",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备香蕉泥",
+      "instruction": "香蕉去皮，放进保鲜袋里，压成泥。",
+      "timer_seconds": 60,
+      "tip": "选择熟透的香蕉，更香甜且容易压成泥。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备粉类",
+      "instruction": "将低筋面粉、泡打粉、小苏打、可可粉混合后过筛。",
+      "timer_seconds": 0,
+      "tip": "过筛可使粉类混合均匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "混合湿性材料",
+      "instruction": "鸡蛋打散，加入植物油、牛奶、红糖，轻轻搅拌均匀。",
+      "timer_seconds": 60,
+      "tip": "红糖如有结块，可先压碎。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入香蕉泥",
+      "instruction": "将压好的香蕉泥倒入湿性材料中，搅拌均匀。",
+      "timer_seconds": 30,
+      "tip": "轻轻搅拌，保持香蕉的颗粒感。"
+    },
+    {
+      "step_number": 5,
+      "title": "混合粉类",
+      "instruction": "把过筛后的粉类混合物倒入混合物里，用橡皮刮刀拌匀。",
+      "timer_seconds": 30,
+      "tip": "不要翻拌过长时间，只要翻拌到无干粉即可。"
+    },
+    {
+      "step_number": 6,
+      "title": "装杯烘烤",
+      "instruction": "装入纸杯，六七成满即可，并立即放入预热好的烤箱里烤焙。",
+      "timer_seconds": 1200,
+      "tip": "拌好的面糊需要尽快放入烤箱烤焙。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.5,
+    "carbs_g": 37.9,
+    "fat_g": 11.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

@@ -6,7 +6,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 5,
   "difficulty": "简单",
-  "calories_kcal": 173,
+  "calories_kcal": 178,
   "appliances_needed": [
     "炒锅",
     "燃气灶"
@@ -15,13 +15,13 @@
   "ingredients": [
     {
       "name": "基围虾",
-      "amount": "100",
+      "amount": "100.0",
       "unit": "g",
       "category": "其他"
     },
     {
       "name": "鸡蛋",
-      "amount": "1",
+      "amount": "1.0",
       "unit": "个",
       "category": "其他"
     }
@@ -35,7 +35,7 @@
     },
     {
       "name": "盐",
-      "amount": "5",
+      "amount": "5.0",
       "unit": "g",
       "optional": false
     }
@@ -71,9 +71,9 @@
     }
   ],
   "nutrition_highlights": {
-    "protein_g": 24.9,
-    "carbs_g": 5.3,
-    "fat_g": 5.8
+    "protein_g": 25.2,
+    "carbs_g": 5.8,
+    "fat_g": 5.9
   },
   "substitutions": [],
   "tags": [
@@ -82,7 +82,5 @@
   ],
   "source": "3688道家常菜谱",
   "verified": false,
-  "_unknown": [
-    "鸡粉"
-  ]
+  "_unknown": []
 }

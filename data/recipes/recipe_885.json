@@ -1,0 +1,116 @@
+{
+  "id": "recipe_885",
+  "title": "担担面",
+  "description": "经典川味小吃，麻辣鲜香，臊子酥香，面条筋道。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 109,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶",
+    "炒锅"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "香棍面（碱水面）",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豌豆尖",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉臊子（肥三瘦七）",
+      "amount": "10.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱碎",
+      "amount": "5.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜汤",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "芽菜末",
+      "amount": "6.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "中坝口蘑酱油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "4.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒面",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调底料",
+      "instruction": "将芽菜末6克、中坝口蘑酱油5克、红油4克、保宁醋2克、花椒面1克放入碗中，加入鲜汤20克调匀。",
+      "timer_seconds": 0,
+      "tip": "碗底调料是担担面的灵魂，需提前调好。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮面条",
+      "instruction": "锅中清水烧开，下入豌豆尖10克煮两三秒，捞起放入调好底料的碗中。再下入香棍面50克，水沸时点入凉水，如此反复两次，待面条煮熟后捞入碗中。",
+      "timer_seconds": 120,
+      "tip": "点凉水可使面条更筋道。"
+    },
+    {
+      "step_number": 3,
+      "title": "浇臊子",
+      "instruction": "在面条上放上肉臊10克、香葱碎5克即可。",
+      "timer_seconds": 0,
+      "tip": "臊子需提前炒好，肥三瘦七，小火炒至酥香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.6,
+    "carbs_g": 5.5,
+    "fat_g": 8.3
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,109 @@
+{
+  "id": "recipe_731",
+  "title": "蒸蚌仔石蛤",
+  "description": "新鲜蚌仔与石蛤搭配，蒸制后鲜味十足。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 264,
+  "appliances_needed": [
+    "蒸箱"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "蚌仔",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "石蛤",
+      "amount": "200.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红枣丝",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "枸杞",
+      "amount": "8.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理蚌仔",
+      "instruction": "新鲜蚌仔放入清水中静养1-2天，捞出洗净，去壳取肉，改刀成小块。",
+      "timer_seconds": 0,
+      "tip": "每份约需100克。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理石蛤",
+      "instruction": "石蛤200克改刀成块。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "腌制",
+      "instruction": "两种原料分别加盐、白糖、蚝油、生粉拌匀腌制。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "将蚌仔块放在盘底，上方摆石蛤块，表面撒红枣丝和枸杞，入蒸箱猛火蒸10分钟。",
+      "timer_seconds": 600,
+      "tip": "红枣洗净去核，切成细丝。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 15.9,
+    "carbs_g": 13.7,
+    "fat_g": 1.7
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典粤菜100款",
+  "verified": false,
+  "_unknown": []
+}

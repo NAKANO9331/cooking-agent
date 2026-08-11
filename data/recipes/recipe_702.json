@@ -1,0 +1,116 @@
+{
+  "id": "recipe_702",
+  "title": "蟹粉豆腐",
+  "description": "嫩滑豆腐配以鲜美蟹粉，口感丰富，滋味醇厚。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 354,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "内酯豆腐",
+      "amount": "250.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蟹粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "350.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "20.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蟹油",
+      "amount": "15.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "绍酒",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "1.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理豆腐",
+      "instruction": "将内酯豆腐改刀成1.5厘米见方的小块，放入盐水中烫过后立即浸入冷水，防止豆腐易碎。",
+      "timer_seconds": 0,
+      "tip": "烫后过冷水能让豆腐更紧实，不易碎。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制蟹粉",
+      "instruction": "炒锅入底油烧热，下入姜末爆香，加入蟹粉100克、白胡椒粉1克，烹入绍酒，沿锅边淋入香醋炒匀。",
+      "timer_seconds": 0,
+      "tip": "调料要淋在锅边上，不要直接淋在原料上，否则蟹粉会变味。"
+    },
+    {
+      "step_number": 3,
+      "title": "炖煮豆腐",
+      "instruction": "将处理好的豆腐块和蟹油15克放入锅中，加入高汤350克，烹入绍酒15克，继续熬10分钟至水汽收干。",
+      "timer_seconds": 600,
+      "tip": "熬煮时注意火候，避免粘锅糊底。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "最后加入盐5克调味，出锅装盘即可。",
+      "timer_seconds": 0,
+      "tip": "根据口味可适量调整盐的用量。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.9,
+    "carbs_g": 10.1,
+    "fat_g": 6.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": []
+}

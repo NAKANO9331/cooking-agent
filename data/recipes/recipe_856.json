@@ -1,0 +1,66 @@
+{
+  "id": "recipe_856",
+  "title": "回鱼块",
+  "description": "回鱼切块，用菜籽油煎制，加盐调味",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 1351,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "回鱼",
+      "amount": "1.0",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "菜籽油",
+      "amount": "150.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "宰杀治净",
+      "instruction": "回鱼宰杀治净，切成长约3厘米的块待用",
+      "timer_seconds": 0,
+      "tip": "鱼块大小均匀便于烹饪"
+    },
+    {
+      "step_number": 2,
+      "title": "煎制",
+      "instruction": "锅入菜籽油，加盐2克烧至五成热，放入鱼块煎至两面金黄",
+      "timer_seconds": 300,
+      "tip": "五成热油温约150℃，煎制时翻动均匀"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.1,
+    "carbs_g": 0.0,
+    "fat_g": 37.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}

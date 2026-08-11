@@ -1,0 +1,178 @@
+{
+  "id": "recipe_924",
+  "title": "咖啡核桃巧克力软曲奇",
+  "description": "外酥内软，咖啡与巧克力、核桃的浓郁组合。",
+  "cuisine": "西式甜点",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1534,
+  "appliances_needed": [
+    "烤箱",
+    "打蛋器",
+    "大碗",
+    "烤盘"
+  ],
+  "servings": 20,
+  "ingredients": [
+    {
+      "name": "普通面粉",
+      "amount": "100.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄油",
+      "amount": "65.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "细砂糖",
+      "amount": "30.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红糖",
+      "amount": "50.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶巧克力",
+      "amount": "25.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "核桃碎",
+      "amount": "35.0",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "速溶咖啡粉",
+      "amount": "1.8",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "开水",
+      "amount": "5.0",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "泡打粉",
+      "amount": "1.25",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "小苏打",
+      "amount": "0.625",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备咖啡液",
+      "instruction": "将速溶咖啡粉溶解在1小勺（5ml）开水中，备用。",
+      "timer_seconds": 0,
+      "tip": "确保咖啡粉完全溶解。"
+    },
+    {
+      "step_number": 2,
+      "title": "打发黄油",
+      "instruction": "黄油软化后，和细砂糖、红糖一起放入大碗中，用打蛋器打发至颜色变浅、状态膨松。",
+      "timer_seconds": 0,
+      "tip": "黄油需充分软化。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入鸡蛋",
+      "instruction": "分3次加入打散的鸡蛋液，每次都要搅打均匀后再加下一次。",
+      "timer_seconds": 0,
+      "tip": "少量多次加入，避免油水分离。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入咖啡液",
+      "instruction": "将准备好的咖啡液倒入黄油糊中，用打蛋器搅打均匀，直到面糊呈现浓稠幼滑的状态。",
+      "timer_seconds": 0,
+      "tip": null
+    },
+    {
+      "step_number": 5,
+      "title": "混合粉类",
+      "instruction": "将普通面粉和泡打粉混合过筛，倒入黄油糊中。",
+      "timer_seconds": 0,
+      "tip": "过筛可使粉类更蓬松。"
+    },
+    {
+      "step_number": 6,
+      "title": "揉成面团",
+      "instruction": "用手将面粉和黄油糊揉成均匀的面团。",
+      "timer_seconds": 0,
+      "tip": "不要过度揉捏，以免起筋。"
+    },
+    {
+      "step_number": 7,
+      "title": "整形",
+      "instruction": "将揉好的面团整形成长条形。",
+      "timer_seconds": 0,
+      "tip": null
+    },
+    {
+      "step_number": 8,
+      "title": "烘烤",
+      "instruction": "将长条形面团放入预热好的烤箱中烘烤。",
+      "timer_seconds": 600,
+      "tip": "烤箱预热至180℃，烤约10分钟定型。"
+    },
+    {
+      "step_number": 9,
+      "title": "切片",
+      "instruction": "略微放凉的面团，横切成厚1cm左右的片状。",
+      "timer_seconds": 0,
+      "tip": "放凉后更容易切。"
+    },
+    {
+      "step_number": 10,
+      "title": "排盘",
+      "instruction": "将切好的面糊排放在烤盘上，用勺子稍稍压扁。",
+      "timer_seconds": 0,
+      "tip": "留出间距，防止粘连。"
+    },
+    {
+      "step_number": 11,
+      "title": "二次烘烤",
+      "instruction": "将烤盘放入烤箱，继续烘烤至表面金黄。",
+      "timer_seconds": 300,
+      "tip": "约烤5-8分钟，注意观察上色。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.1,
+    "carbs_g": 8.0,
+    "fat_g": 4.4
+  },
+  "substitutions": [],
+  "tags": [
+    "西式甜点",
+    "原书"
+  ],
+  "source": "skel_ocr_君之书《跟着君之学烘焙》",
+  "verified": false,
+  "_unknown": []
+}

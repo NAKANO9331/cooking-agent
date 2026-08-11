@@ -1,0 +1,79 @@
+{
+  "id": "recipe_834",
+  "title": "黑脚鸡炒块",
+  "description": "黑脚鸡切块炒制，调味鲜香",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 464,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "黑脚鸡",
+      "amount": "400.0",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "味精",
+      "amount": "5.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.0",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10.0",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切鸡块",
+      "instruction": "将黑脚鸡切成1.5厘米见方的小块。",
+      "timer_seconds": 0,
+      "tip": "鸡块大小均匀，便于入味和熟透。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "鸡块加味精5克、盐3克、生抽10克，拌匀腌制片刻。",
+      "timer_seconds": 300,
+      "tip": "腌制时间不宜过长，以免过咸。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "热锅下油，放入鸡块翻炒至变色，加入剩余调料（8克、6克、5克）炒匀，炒至熟透即可。",
+      "timer_seconds": 600,
+      "tip": "大火快炒，保持鸡肉嫩滑。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 45.4,
+    "carbs_g": 1.8,
+    "fat_g": 4.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典湘菜100款",
+  "verified": false,
+  "_unknown": []
+}
