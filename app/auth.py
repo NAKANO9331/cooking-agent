@@ -50,6 +50,45 @@ def init_db() -> None:
             preferences TEXT DEFAULT '{}',
             fridge TEXT DEFAULT '[]'
         )""")
+        # —— 后端方案落地：recipes / fridge_inventory / shopping_lists ——
+        conn.execute("""CREATE TABLE IF NOT EXISTS recipes (
+            id TEXT PRIMARY KEY,
+            title TEXT NOT NULL,
+            description TEXT,
+            cuisine TEXT,
+            prep_time_minutes INTEGER,
+            cook_time_minutes INTEGER,
+            servings INTEGER DEFAULT 2,
+            difficulty TEXT,
+            calories_kcal INTEGER,
+            protein_g REAL, fat_g REAL, carbs_g REAL,
+            appliances_json TEXT DEFAULT '[]',
+            ingredients_json TEXT NOT NULL,
+            seasonings_json TEXT NOT NULL,
+            steps_json TEXT NOT NULL,
+            substitutions_json TEXT DEFAULT '[]',
+            tags_json TEXT DEFAULT '[]',
+            source TEXT DEFAULT '',
+            verified BOOLEAN DEFAULT FALSE
+        )""")
+        conn.execute("""CREATE TABLE IF NOT EXISTS fridge_inventory (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            user_id INTEGER NOT NULL,
+            ingredient_name TEXT NOT NULL,
+            amount REAL NOT NULL,
+            unit TEXT NOT NULL,
+            updated_at REAL NOT NULL,
+            expire_at REAL NOT NULL
+        )""")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_fridge_user ON fridge_inventory(user_id)")
+        conn.execute("""CREATE TABLE IF NOT EXISTS shopping_lists (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            user_id INTEGER NOT NULL,
+            recipe_ids_json TEXT NOT NULL,
+            merged_items_json TEXT NOT NULL,
+            summary TEXT DEFAULT '',
+            created_at REAL NOT NULL
+        )""")
 
 
 def _hash_password(password: str, salt: str) -> str:

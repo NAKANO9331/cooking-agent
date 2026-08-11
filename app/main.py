@@ -136,6 +136,21 @@ def api_fridge_clear(authorization: str | None = Header(default=None)):
     return {"items": []}
 
 
+class ConsumeRequest(BaseModel):
+    recipe_id: str
+
+
+@app.post("/api/fridge/consume")
+def api_fridge_consume(req: ConsumeRequest, authorization: str | None = Header(default=None)):
+    """做完菜扣减库存：按菜谱消耗主食材，扣完自动删除"""
+    user = require_user(authorization)
+    from app.fridge import consume
+    from app.recipes import get_recipe
+    recipe = get_recipe(req.recipe_id)
+    if recipe is None:
+        raise HTTPException(status_code=404, detail=f"未找到菜谱: {req.recipe_id}")
+    return consume(user["id"], recipe)
+
 class ShoppingListRequest(BaseModel):
     """选中的菜（推荐结果的 matched_recipes 数组）"""
     recipes: list[dict] = []
@@ -143,12 +158,44 @@ class ShoppingListRequest(BaseModel):
 
 @app.post("/api/shopping-list/generate")
 def api_shopping_list(req: ShoppingListRequest, authorization: str | None = Header(default=None)):
-    """购物清单：选中的菜 → 合并缺失食材 → 分类 → Markdown"""
-    require_user(authorization)
+    """购物清单：选中的菜 → 合并缺失食材 → 分类 → Markdown（并存历史）"""
+    user = require_user(authorization)
     if not req.recipes:
         raise HTTPException(status_code=400, detail="请至少选择一道菜")
     from app.shopping import generate_shopping_list
-    return generate_shopping_list(req.recipes)
+    result = generate_shopping_list(req.recipes)
+    # 存历史（方案：shopping_lists 表）
+    import json as _json, time as _time
+    from app.auth import _connect, _lock
+    with _lock, _connect() as conn:
+        conn.execute(
+            "INSERT INTO shopping_lists (user_id, recipe_ids_json, merged_items_json, summary, created_at) "
+            "VALUES (?,?,?,?,?)",
+            (user["id"],
+             _json.dumps([r.get("id", r.get("title", "")) for r in req.recipes], ensure_ascii=False),
+             _json.dumps(result.get("categories", []), ensure_ascii=False),
+             result.get("summary", ""), _time.time()),
+        )
+    return result
+
+
+@app.get("/api/shopping-list/history")
+def api_shopping_history(authorization: str | None = Header(default=None), limit: int = 10):
+    """购物清单历史（最近 limit 条）"""
+    user = require_user(authorization)
+    import json as _json
+    from app.auth import _connect, _lock
+    with _lock, _connect() as conn:
+        rows = conn.execute(
+            "SELECT id, recipe_ids_json, merged_items_json, summary, created_at "
+            "FROM shopping_lists WHERE user_id = ? ORDER BY id DESC LIMIT ?",
+            (user["id"], min(limit, 50)),
+        ).fetchall()
+    return {"history": [
+        {"id": r[0], "recipe_ids": _json.loads(r[1] or "[]"),
+         "categories": _json.loads(r[2] or "[]"), "summary": r[3] or "", "created_at": r[4]}
+        for r in rows
+    ]}
 
 
 @app.get("/api/recipes")

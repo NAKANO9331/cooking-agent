@@ -1,14 +1,124 @@
-"""结构化菜谱库：加载 / 查询 / 消库存匹配引擎
+"""结构化菜谱库：DB（recipes 表）优先，JSON 文件兜底自动入库
 
-匹配策略（规则层，纯代码、可解释、无幻觉）：
-1. 主食材覆盖：计算每道菜有多少主食材被已有食材满足（名称+数量）
-2. 筛选：覆盖率≥1个主食材命中；时间约束；忌口过滤（食材/调料含忌口→排除）
-3. 排序：覆盖率降序 → 总时长升序 → 热量升序
-4. 输出：top N + 每道菜的缺失食材标注（is_existing / note）
+对应后端方案：菜谱以关系表存储（食材/调料/步骤 JSON 字段），
+既保留关系型查询能力，又保留嵌套数据的灵活性。
+JSON 文件仍是数据源（build_recipes.py 生成），首次读取自动迁移入库。
 """
 import json
 from pathlib import Path
 
+from app.auth import _connect, _lock
+
+RECIPES_DIR = Path(__file__).resolve().parent.parent / "data" / "recipes"
+_cache: list[dict] | None = None
+_migrated = False
+
+
+def _load_from_files() -> list[dict]:
+    """从 JSON 文件加载（数据源）"""
+    recipes = []
+    for f in sorted(RECIPES_DIR.glob("recipe_*.json")):
+        try:
+            recipes.append(json.loads(f.read_text(encoding="utf-8")))
+        except (json.JSONDecodeError, OSError):
+            continue
+    return recipes
+
+
+def _migrate_to_db() -> None:
+    """把 JSON 文件菜谱灌入 recipes 表（幂等：已存在跳过）"""
+    global _migrated
+    if _migrated:
+        return
+    _migrated = True
+    recipes = _load_from_files()
+    if not recipes:
+        return
+    with _lock, _connect() as conn:
+        existing = {r[0] for r in conn.execute("SELECT id FROM recipes").fetchall()}
+        for r in recipes:
+            if r["id"] in existing:
+                continue
+            n = r.get("nutrition_highlights", {})
+            conn.execute(
+                """INSERT INTO recipes (id, title, description, cuisine,
+                   prep_time_minutes, cook_time_minutes, servings, difficulty,
+                   calories_kcal, protein_g, fat_g, carbs_g, appliances_json,
+                   ingredients_json, seasonings_json, steps_json,
+                   substitutions_json, tags_json, source, verified)
+                   VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                (r["id"], r["title"], r.get("description", ""), r.get("cuisine", ""),
+                 r["prep_time_minutes"], r["cook_time_minutes"], r.get("servings", 2),
+                 r.get("difficulty", "简单"), r.get("calories_kcal", 0),
+                 n.get("protein_g", 0), n.get("fat_g", 0), n.get("carbs_g", 0),
+                 json.dumps(r.get("appliances_needed", []), ensure_ascii=False),
+                 json.dumps(r.get("ingredients", []), ensure_ascii=False),
+                 json.dumps(r.get("seasonings", []), ensure_ascii=False),
+                 json.dumps(r.get("steps", []), ensure_ascii=False),
+                 json.dumps(r.get("substitutions", []), ensure_ascii=False),
+                 json.dumps(r.get("tags", []), ensure_ascii=False),
+                 r.get("source", ""), 1 if r.get("verified") else 0),
+            )
+
+
+def _row_to_recipe(row) -> dict:
+    """DB 行 → 菜谱 dict（与 JSON 结构一致）"""
+    return {
+        "id": row[0], "title": row[1], "description": row[2] or "",
+        "cuisine": row[3] or "", "prep_time_minutes": row[4] or 0,
+        "cook_time_minutes": row[5] or 0, "servings": row[6] or 2,
+        "difficulty": row[7] or "简单", "calories_kcal": row[8] or 0,
+        "nutrition_highlights": {"protein_g": row[9] or 0, "fat_g": row[10] or 0, "carbs_g": row[11] or 0},
+        "appliances_needed": json.loads(row[12] or "[]"),
+        "ingredients": json.loads(row[13] or "[]"),
+        "seasonings": json.loads(row[14] or "[]"),
+        "steps": json.loads(row[15] or "[]"),
+        "substitutions": json.loads(row[16] or "[]"),
+        "tags": json.loads(row[17] or "[]"),
+        "source": row[18] or "", "verified": bool(row[19]),
+    }
+
+
+def load_recipes() -> list[dict]:
+    """加载全部菜谱（DB 优先；DB 空则从 JSON 自动入库）"""
+    global _cache
+    if _cache is not None:
+        return _cache
+    with _lock, _connect() as conn:
+        rows = conn.execute(
+            "SELECT id,title,description,cuisine,prep_time_minutes,cook_time_minutes,servings,"
+            "difficulty,calories_kcal,protein_g,fat_g,carbs_g,appliances_json,ingredients_json,"
+            "seasonings_json,steps_json,substitutions_json,tags_json,source,verified FROM recipes"
+        ).fetchall()
+    if not rows:
+        # 懒迁移：JSON → DB
+        _migrate_to_db()
+        with _lock, _connect() as conn:
+            rows = conn.execute(
+                "SELECT id,title,description,cuisine,prep_time_minutes,cook_time_minutes,servings,"
+                "difficulty,calories_kcal,protein_g,fat_g,carbs_g,appliances_json,ingredients_json,"
+                "seasonings_json,steps_json,substitutions_json,tags_json,source,verified FROM recipes"
+            ).fetchall()
+    _cache = [_row_to_recipe(r) for r in rows]
+    return _cache
+
+
+def get_recipe(recipe_id: str) -> dict | None:
+    """按 ID 查菜谱（consume 扣减用）"""
+    return next((r for r in load_recipes() if r["id"] == recipe_id), None)
+
+
+def refresh_cache() -> None:
+    """build 后调用：清缓存强制重读"""
+    global _cache
+    _cache = None
+
+
+# 常备调料：不参与覆盖率/缺失计算（葱姜蒜干辣椒等冰箱常备）
+PANTRY = {"小葱", "大葱", "大蒜", "生姜", "干辣椒", "花椒", "八角", "桂皮", "香叶", "香菜"}
+
+
+# ---------- 消库存匹配引擎（规则驱动） ----------
 from app.nutrition import ALIASES, grams_of
 
 
@@ -22,26 +132,6 @@ def _family(name: str) -> str:
     for w in ("里脊", "五花", "排骨", "肉末", "肉馅", "胸肉", "腿肉", "翅", "末", "馅", "腿", "胸", "肉"):
         name = name.replace(w, "")
     return name
-
-
-RECIPES_DIR = Path(__file__).resolve().parent.parent / "data" / "recipes"
-
-# 常备调料：不参与覆盖率/缺失计算（葱姜蒜干辣椒等冰箱常备）
-PANTRY = {"小葱", "大葱", "大蒜", "生姜", "干辣椒", "花椒", "八角", "桂皮", "香叶", "香菜"}
-_cache: list[dict] | None = None
-
-
-def load_recipes() -> list[dict]:
-    """加载 data/recipes/ 下所有结构化菜谱 JSON"""
-    global _cache
-    if _cache is None:
-        _cache = []
-        for f in sorted(RECIPES_DIR.glob("recipe_*.json")):
-            try:
-                _cache.append(json.loads(f.read_text(encoding="utf-8")))
-            except (json.JSONDecodeError, OSError):
-                continue
-    return _cache
 
 
 def _match_amount(have_name: str, have_amount, have_unit: str, need: dict) -> bool:
@@ -72,15 +162,11 @@ def match_recipes(
     """消库存匹配。
 
     available: [{"name","amount","unit"}]  已有主食材
-    seasonings: ["盐","生抽",...]           已有调料（缺失调料标记为可补充）
+    seasonings: ["盐","生抽",...]           已有调料
     appliances: ["平底锅",...]              厨房设备
     time_limit_minutes: 时间上限
     restrictions: ["不吃香菜","花生过敏"]    忌口
-    返回按匹配度排序的菜谱列表，每道菜附：
-      - matched: 命中的已有食材
-      - missing: 缺失的主食材（需购买）
-      - missing_seasonings: 缺失调料
-      - score: 匹配分
+    返回按匹配度排序的菜谱列表（含 matched/missing/missing_seasonings/score）
     """
     restrictions = [r.strip() for r in (restrictions or []) if r.strip()]
     results = []
@@ -155,18 +241,3 @@ def match_recipes(
 
     results.sort(key=lambda r: (-r["score"], r["recipe"]["prep_time_minutes"] + r["recipe"]["cook_time_minutes"]))
     return results[:top_n]
-
-
-if __name__ == "__main__":
-    # 自测：2.txt 示例输入
-    demo = [
-        {"name": "西红柿", "amount": "2", "unit": "个"},
-        {"name": "鸡蛋", "amount": "3", "unit": "个"},
-        {"name": "豆腐", "amount": "半块", "unit": "个"},
-        {"name": "猪里脊", "amount": "80", "unit": "g"},
-    ]
-    for r in match_recipes(demo, seasonings=["盐", "生抽", "食用油", "大蒜"],
-                           appliances=["平底锅"], time_limit_minutes=20, top_n=4):
-        rec = r["recipe"]
-        print(f"{rec['title']} | 覆盖 {len(r['matched'])}/{len(rec['ingredients'])} | "
-              f"缺失: {[m['name'] for m in r['missing']]} | 缺调料: {[s['name'] for s in r['missing_seasonings']]}")
