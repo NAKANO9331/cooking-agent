@@ -53,36 +53,42 @@ def get_time_context() -> dict:
     }
 
 
-def get_weather(city: str | None = None) -> dict | None:
-    """wttr.in 免费天气（无需 key）。失败返回 None（静默降级）。"""
+def get_weather(city: str | None = None, lat: float | None = None, lon: float | None = None) -> dict | None:
+    """wttr.in 免费天气（无需 key）。支持城市名或经纬度。失败返回 None（静默降级）。"""
     city = city or os.getenv("WEATHER_CITY", "")
-    if not city:
+    if lat is not None and lon is not None:
+        target = f"{lat},{lon}"
+        label = f"{lat:.2f},{lon:.2f}"
+    elif city:
+        target = urllib.request.quote(city)
+        label = city
+    else:
         return None
     try:
-        url = f"https://wttr.in/{urllib.request.quote(city)}?format=j1&lang=zh"
+        url = f"https://wttr.in/{target}?format=j1&lang=zh"
         req = urllib.request.Request(url, headers={"User-Agent": "curl/8.0"})
         with urllib.request.urlopen(req, timeout=8) as resp:
             data = json.loads(resp.read().decode("utf-8"))
         cur = data.get("current_condition", [{}])[0]
         desc = cur.get("lang_zh", [{}])[0].get("value", cur.get("weatherDesc", [{}])[0].get("value", ""))
         return {
-            "city": city,
+            "city": label,
             "temp_c": cur.get("temp_C"),
             "feels_c": cur.get("FeelsLikeC"),
             "desc": desc,
             "humidity": cur.get("humidity"),
             "wind": cur.get("windspeedKmph"),
-            "hint": f"{city}现在{desc}，{cur.get('temp_C')}°C，体感{cur.get('FeelsLikeC')}°C。"
+            "hint": f"{label}现在{desc}，{cur.get('temp_C')}°C，体感{cur.get('FeelsLikeC')}°C。"
                    f"{'雨天/寒冷，适合热汤热菜' if any(w in desc for w in ('雨', '雪', '阴')) and int(cur.get('temp_C', 20) or 20) < 15 else ''}",
         }
     except Exception:
         return None
 
 
-def build_env_context(city: str | None = None) -> dict:
-    """汇总环境上下文（LangGraph env_inject 节点用）"""
+def build_env_context(city: str | None = None, lat: float | None = None, lon: float | None = None) -> dict:
+    """汇总环境上下文（LangGraph env_inject 节点用 / 前台展示）"""
     ctx = {"time": get_time_context()}
-    w = get_weather(city)
+    w = get_weather(city, lat, lon)
     if w:
         ctx["weather"] = w
     return ctx

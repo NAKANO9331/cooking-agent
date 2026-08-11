@@ -9,6 +9,7 @@ import PrepPanel from './components/PrepPanel';
 import CostPanel from './components/CostPanel';
 import RescueTool from './components/RescueTool';
 import StepTimer from './components/StepTimer';
+import EnvBar from './components/EnvBar';
 
 export default function App() {
   const [fridge, setFridge] = useState([]);
@@ -253,6 +254,9 @@ export default function App() {
         </h1>
         <p className="text-sm text-slate-500 mt-2">消库存推荐 · 指定点菜 · 买菜不浪费</p>
       </header>
+
+      {/* 前台环境信息栏：时间/位置/天气 */}
+      <EnvBar />
 
       {/* 模式切换 Tab */}
       <div className="flex space-x-3 border-b border-slate-800 pb-3 mb-5">

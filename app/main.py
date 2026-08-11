@@ -137,10 +137,10 @@ def api_prep_checklist(req: PrepRequest):
 
 
 @app.get("/api/env/context")
-def api_env_context():
-    """MCP 环境上下文（时间/天气）"""
+def api_env_context(lat: float | None = None, lon: float | None = None, city: str | None = None):
+    """MCP 环境上下文（时间/天气/位置，前台展示用，支持经纬度）"""
     from app.envtools import build_env_context
-    return build_env_context()
+    return build_env_context(city=city, lat=lat, lon=lon)
 
 
 @app.get("/api/rag/search")
