@@ -25,6 +25,7 @@ export default function App() {
   const [specifyLoading, setSpecifyLoading] = useState(false);
   const [specifyMissing, setSpecifyMissing] = useState([]);
   const [specifyMsg, setSpecifyMsg] = useState('');
+  const [inputText, setInputText] = useState('');
   const [visionOpen, setVisionOpen] = useState(false);
   const [visionItems, setVisionItems] = useState([]);
   const [visionLoading, setVisionLoading] = useState(false);
@@ -50,8 +51,16 @@ export default function App() {
   useEffect(() => { loadFridge(); }, [loadFridge]);
 
   const handleRecommend = async () => {
-    const text = inputRef.current?.value.trim();
-    if (!text) { toast('先描述一下冰箱里有什么～'); return; }
+    // 逻辑优化：文本框有字用文本框；文本框空但冰箱有库存 → 自动用冰箱库存推荐
+    let text = inputText.trim();
+    if (!text) {
+      if (!fridge.length) {
+        toast('冰箱是空的，先拍照/输入食材或想吃的菜～');
+        return;
+      }
+      text = '请用我冰箱里的现有食材推荐菜谱：' + fridge.map(i => `${i.name}${i.amount}${i.unit}`).join('、');
+      toast(`📦 已自动使用冰箱 ${fridge.length} 种库存推荐`);
+    }
     setLoading(true);
     setRecipes([]);
     setSelectedIds({});
@@ -325,6 +334,8 @@ export default function App() {
           <section className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5">
             <textarea
               ref={inputRef}
+              value={inputText}
+              onChange={e => setInputText(e.target.value)}
               rows={3}
               placeholder="例：冰箱里有2个西红柿、3个鸡蛋、半块豆腐。调料有盐生抽油蒜。只有平底锅和电饭煲，想在20分钟内搞定晚餐，不要太辣。"
               className="w-full bg-slate-950/60 border border-slate-800 rounded-xl p-3 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500/50 resize-none"
@@ -337,6 +348,13 @@ export default function App() {
             >
               {loading ? '⏳ 正在翻菜谱库…' : '🍳 推荐菜谱'}
             </button>
+            <p className="text-center text-xs text-slate-500 mt-2">
+              {inputText.trim()
+                ? '按当前输入与需求匹配菜谱'
+                : fridge.length > 0
+                  ? `📦 已检测到冰箱 ${fridge.length} 种食材，点按钮直接消库存推荐！`
+                  : '输入食材或拍照后，为你推荐最省心的菜'}
+            </p>
           </section>
         </>
       )}
