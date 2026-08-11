@@ -4,6 +4,7 @@ export default function RecipeCard({ recipe, isSelected, onToggleSelect, onCookS
   const perServingCalories = Math.round(recipe.calories_kcal / (recipe.servings || 2));
   const missing = (recipe.ingredients_used || []).filter(i => !i.is_existing);
   const isBulk = recipe._bulk === true;
+  const cost = recipe._cost?.per_serving;
 
   return (
     <div className={`relative flex flex-col justify-between rounded-2xl border transition-all duration-200 overflow-hidden shadow-sm hover:shadow-md
@@ -23,6 +24,9 @@ export default function RecipeCard({ recipe, isSelected, onToggleSelect, onCookS
                 <span className="text-xs font-medium text-amber-400/90">🔥 批量配方</span>
               ) : (
                 <span className="text-xs font-medium text-slate-400">🔥 {perServingCalories} kcal/份</span>
+              )}
+              {cost != null && !isBulk && (
+                <span className="text-xs font-medium text-emerald-400/90">💰 {cost} 元/份</span>
               )}
             </div>
             <h3 className="text-xl font-bold text-slate-100 tracking-tight">{recipe.title}</h3>

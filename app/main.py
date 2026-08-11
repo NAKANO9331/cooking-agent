@@ -184,6 +184,28 @@ def api_vision_ingredients(req: VisionRequest):
         raise HTTPException(status_code=503, detail=f"视觉识别失败: {e}")
 
 
+@app.get("/api/prices")
+def api_prices():
+    """食材均价表（元/斤）"""
+    from app.cost import load_prices
+    return {"prices": load_prices()}
+
+
+@app.post("/api/cost/menu")
+def api_cost_menu(req: PrepRequest):
+    """菜单成本精算（3.4 伙食账本）"""
+    from app.cost import menu_cost
+    return menu_cost(req.recipes)
+
+
+@app.get("/api/budget/weekly")
+def api_budget_weekly(authorization: str | None = Header(default=None)):
+    """周伙食开支统计"""
+    user = require_user(authorization)
+    from app.cost import weekly_budget
+    return weekly_budget(user["id"])
+
+
 @app.get("/api/fridge")
 def api_fridge_get(authorization: str | None = Header(default=None)):
     """我的冰箱库存"""

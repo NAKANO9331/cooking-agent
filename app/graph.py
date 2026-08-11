@@ -223,6 +223,14 @@ def finalize_node(state: AgentState) -> dict:
     }
     if state.get("_reflection_changed"):
         meta["reflection_note"] = "已自动优化搭配"
+    # 3.4 伙食账本：给每道菜附成本（均价参考）
+    try:
+        from app.cost import recipe_cost
+        for m in output.get("matched_recipes", []):
+            c = recipe_cost(m)
+            m["_cost"] = {"per_serving": c["per_serving"], "total": c["total_cost"]}
+    except Exception:
+        pass
     output["_meta"] = meta
     return {"final_output": output}
 
