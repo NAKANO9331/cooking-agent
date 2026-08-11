@@ -1,9 +1,10 @@
 // 冰箱管理区：chips 样式 + 保质期倒计时
-const TTL_DAYS = 14;
+// 剩余天数以后端按食材类型算好的 expire_at 为准（FDA 保鲜期表）
 
-function daysLeft(addedAt) {
-  if (!addedAt) return null;
-  const left = Math.ceil((addedAt + TTL_DAYS * 86400 - Date.now() / 1000) / 86400);
+function daysLeft(item) {
+  const expire = item.expire_at;
+  if (!expire) return null;
+  const left = Math.ceil((expire - Date.now() / 1000) / 86400);
   return Math.max(left, 0);
 }
 
@@ -19,7 +20,7 @@ export default function FridgeChips({ items, onRemove, onClear }) {
     <div>
       <div className="flex flex-wrap gap-1.5">
         {items.map(it => {
-          const left = daysLeft(it.added_at);
+          const left = daysLeft(it);
           const urgent = left !== null && left <= 3;
           return (
             <span
