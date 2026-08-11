@@ -7,3 +7,6 @@ data/app.db*
 data/models/
 data/chroma_db/
 
+
+data/source_extracted/
+
