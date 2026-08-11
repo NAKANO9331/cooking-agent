@@ -149,6 +149,9 @@ def _family(name: str) -> str:
     """食材家族归一化：去掉部位/形态词，让「猪肉」能匹配「猪里脊/猪五花」"""
     for w in ("里脊", "五花", "排骨", "肉末", "肉馅", "胸肉", "腿肉", "翅", "末", "馅", "腿", "胸", "肉"):
         name = name.replace(w, "")
+    # 椒类互通：红尖椒/红椒/青椒/彩椒/辣椒 可互相替代（配菜级）
+    if "椒" in name and len(name) <= 4:
+        return "椒"
     return name
 
 
@@ -211,13 +214,13 @@ def match_recipes(
             for have in available:
                 have_name = _norm(have["name"])
                 need_name = _norm(need["name"])
+                # 直接匹配：同名/包含
                 if have_name == need_name or have_name in need_name or need_name in have_name:
-                    # 部位级匹配：猪肉能配猪里脊，鸡腿能配鸡胸
-                    if not (have_name == need_name or have_name in need_name or need_name in have_name):
-                        if _family(have_name) == _family(need_name) and _family(need_name):
-                            pass  # 家族匹配通过
-                        else:
-                            continue
+                    if _match_amount(have_name, have.get("amount", 0), have.get("unit", "g"), need):
+                        found = have
+                        break
+                # 家族匹配：猪肉→猪里脊、鸡腿→鸡胸、红尖椒→青椒
+                elif _family(have_name) == _family(need_name) and _family(need_name):
                     if _match_amount(have_name, have.get("amount", 0), have.get("unit", "g"), need):
                         found = have
                         break
@@ -243,8 +246,8 @@ def match_recipes(
             if not s.get("optional") and seasonings and s["name"] not in seasonings
         ]
 
-        # 评分：覆盖率为主 + 库存消耗奖励，时间短加分，缺设备扣分
-        score = cover * 100 + len(matched) * 6 - len(missing_seasonings) * 5 - len(missing_appliances) * 8
+        # 评分：覆盖率为主 + 库存消耗奖励，缺失主食材重罚（零缺失优先），时间短加分，缺设备扣分
+        score = cover * 100 + len(matched) * 6 - len(missing) * 30 - len(missing_seasonings) * 5 - len(missing_appliances) * 8
         if time_limit_minutes:
             score += max(0, (time_limit_minutes - total_time)) * 0.5
 

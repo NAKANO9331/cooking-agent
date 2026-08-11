@@ -56,8 +56,8 @@ export default function RecipeCard({ recipe, isSelected, onToggleSelect, onCookS
           <div className="text-xs font-semibold text-slate-400 mb-2 flex justify-between">
             <span>所需食材</span>
             {missing.length > 0
-              ? <span className="text-amber-400">缺 {missing.length} 种</span>
-              : <span className="text-emerald-400">✅ 食材齐了</span>}
+              ? <span className="text-amber-400">🛒 补 {missing.length} 样就能做</span>
+              : <span className="text-emerald-400">✅ 可直接做</span>}
           </div>
           <div className="flex flex-wrap gap-1.5">
             {recipe.ingredients_used.map((item, idx) => (
@@ -66,10 +66,10 @@ export default function RecipeCard({ recipe, isSelected, onToggleSelect, onCookS
                 className={`text-xs px-2.5 py-1 rounded-lg font-medium border flex items-center gap-1 ${
                   item.is_existing
                     ? 'bg-emerald-500/10 text-emerald-300 border-emerald-500/20'
-                    : 'bg-amber-500/10 text-amber-300 border-amber-500/20'
+                    : 'bg-slate-800/60 text-slate-400 border-slate-700/60'
                 }`}
               >
-                {item.is_existing ? '🧊' : '⚠️'} {item.name} {item.amount}{item.unit}
+                {item.is_existing ? '🧊' : '➕'} {item.name} {item.amount}{item.unit}
               </span>
             ))}
           </div>
