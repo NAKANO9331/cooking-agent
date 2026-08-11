@@ -23,18 +23,18 @@ export default function FridgeChips({ items, onRemove, onClear }) {
           const left = daysLeft(it);
           const urgent = left !== null && left <= 3;
           return (
-            <span
+          <span
               key={it.name}
-              className={`text-xs px-2.5 py-1 rounded-lg font-medium border flex items-center gap-1 ${
+              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-medium shadow-inner transition group-hover:border-emerald-500/40 ${
                 urgent
                   ? 'bg-amber-500/15 text-amber-300 border-amber-500/30'
-                  : 'bg-emerald-500/10 text-emerald-300 border-emerald-500/20'
+                  : 'bg-slate-950/60 text-slate-200 border-slate-800 hover:border-emerald-500/40'
               }`}
             >
-              🧊 {it.name} <b>{it.amount}{it.unit}</b>
+              🧊 {it.name} <b className="text-emerald-400">{it.amount}{it.unit}</b>
               {left !== null && (
-                <span className={`opacity-70 ${urgent ? 'text-amber-300' : 'text-emerald-400/70'}`}>
-                  [剩{left}天]
+                <span className={`text-[10px] px-1.5 py-0.5 rounded font-mono ${urgent ? 'bg-amber-500/20 text-amber-300 border border-amber-500/30' : 'bg-emerald-500/10 text-emerald-400'}`}>
+                  剩{left}天
                 </span>
               )}
               <button

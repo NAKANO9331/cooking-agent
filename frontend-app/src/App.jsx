@@ -246,7 +246,11 @@ export default function App() {
   const selectedCount = Object.values(selectedIds).filter(Boolean).length;
 
   return (
-    <div className="min-h-screen max-w-3xl mx-auto px-4 py-8">
+    <div className="min-h-screen bg-slate-950 text-slate-100 relative overflow-hidden">
+      {/* 背景渐变漫反射光源（美化1.0）*/}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-500/10 blur-[140px] rounded-full pointer-events-none" />
+      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[500px] h-[250px] bg-teal-500/5 blur-[120px] rounded-full pointer-events-none" />
+      <div className="min-h-screen max-w-2xl mx-auto px-4 py-8 relative z-10">
       {/* 顶部 */}
       <header className="text-center mb-6">
         <h1 className="text-3xl font-black text-slate-100 tracking-tight">
@@ -319,13 +323,17 @@ export default function App() {
         </>
       ) : (
         <>
-          {/* 冰箱库存 */}
-          <section className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 mb-5">
+          {/* 冰箱库存（美化1.0：玻璃拟态 + 发光边框）*/}
+          <section className="bg-slate-900/70 backdrop-blur-xl border border-slate-800 rounded-2xl p-5 mb-5 shadow-2xl transition-all hover:border-slate-700/80">
             <div className="flex items-center justify-between mb-3">
-              <h2 className="text-sm font-bold text-slate-300">🧊 我的冰箱</h2>
+              <div className="flex items-center gap-2">
+                <span className="text-lg">🧊</span>
+                <h2 className="text-sm font-bold text-slate-200">我的冰箱库存</h2>
+                <span className="text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-400 font-mono">{fridge.length} 种食材</span>
+              </div>
               <button
                 onClick={() => setVisionOpen(true)}
-                className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition"
+                className="px-3 py-1.5 bg-slate-800/80 hover:bg-slate-700 text-xs text-slate-300 rounded-xl border border-slate-700/60 transition flex items-center gap-1 shadow-sm"
               >📷 拍照识食材</button>
             </div>
             <FridgeChips
@@ -335,29 +343,30 @@ export default function App() {
             />
           </section>
 
-          {/* 输入区 */}
-          <section className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5">
+          {/* 输入与推荐主卡片（美化1.0：玻璃拟态 + 渐变发光按钮）*/}
+          <section className="bg-slate-900/70 backdrop-blur-xl border border-slate-800 rounded-2xl p-5 shadow-2xl space-y-4">
             <textarea
               ref={inputRef}
               value={inputText}
               onChange={e => setInputText(e.target.value)}
               rows={3}
-              placeholder="例：冰箱里有2个西红柿、3个鸡蛋、半块豆腐。调料有盐生抽油蒜。只有平底锅和电饭煲，想在20分钟内搞定晚餐，不要太辣。"
-              className="w-full bg-slate-950/60 border border-slate-800 rounded-xl p-3 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500/50 resize-none"
+              placeholder="例：想在20分钟内搞定晚餐，不要太辣。若不打字，点击按钮将直接分析冰箱所有食材～"
+              className="w-full bg-slate-950/90 border border-slate-800/90 rounded-xl p-3.5 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500/50 transition resize-none shadow-inner"
               onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleRecommend(); } }}
             />
             <button
               onClick={handleRecommend}
               disabled={loading}
-              className="mt-3 w-full py-3 bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 font-bold rounded-xl transition"
+              className="w-full py-3.5 bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 active:scale-[0.99] disabled:opacity-50 text-slate-950 font-black rounded-xl transition shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2 text-sm"
             >
-              {loading ? '⏳ 正在翻菜谱库…' : '🍳 推荐菜谱'}
+              <span>🔍</span>
+              <span>{loading ? '正在翻菜谱库…' : '一键智能生成推荐菜谱'}</span>
             </button>
-            <p className="text-center text-xs text-slate-500 mt-2">
-              {inputText.trim()
+            <p className="text-center text-[11px] text-slate-500">
+              💡 {inputText.trim()
                 ? '按当前输入与需求匹配菜谱'
                 : fridge.length > 0
-                  ? `📦 已检测到冰箱 ${fridge.length} 种食材，点按钮直接消库存推荐！`
+                  ? `已自动结合冰箱 ${fridge.length} 种食材量化规则匹配`
                   : '输入食材或拍照后，为你推荐最省心的菜'}
             </p>
           </section>
@@ -492,6 +501,7 @@ export default function App() {
             )}
           </div>
         ))}
+      </div>
       </div>
     </div>
   );
