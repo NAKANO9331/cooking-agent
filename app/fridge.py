@@ -6,10 +6,11 @@
 """
 import json
 import time
+from pathlib import Path
 
 from app.auth import _connect, _lock
 
-FRIDGE_TTL = 14 * 24 * 3600  # 14 天保鲜期
+FRIDGE_TTL = 14 * 24 * 3600  # 默认保鲜期（未收录食材兜底）
 
 
 def _migrate_legacy(user_id: int) -> None:
@@ -95,14 +96,41 @@ def _fmt(n: float) -> str:
     return f"{n:.1f}"
 
 
+def _shelf_days(name: str) -> int:
+    """食材保鲜期（天）：按 shelf_life.json 精确/别名/分类匹配，默认 FRIDGE_TTL"""
+    try:
+        import json as _json
+        data = _json.loads((Path(__file__).resolve().parent.parent / "data" / "shelf_life.json").read_text(encoding="utf-8"))
+    except Exception:
+        return FRIDGE_TTL
+    if name in data and isinstance(data[name], (int, float)):
+        return int(data[name])
+    # 别名归一后查
+    try:
+        from app.nutrition import ALIASES
+        canon = ALIASES.get(name)
+        if canon and canon in data and isinstance(data[canon], (int, float)):
+            return int(data[canon])
+    except Exception:
+        pass
+    # 分类匹配
+    cats = data.get("_categories", {})
+    for kw, days in cats.items():
+        if kw in name:
+            return int(days)
+    return FRIDGE_TTL // 86400  # 默认 14 天
+
+
 def add_item(user_id: int, name: str, amount, unit: str = "g") -> list[dict]:
-    """添加/更新食材：同名同单位累加；不同单位覆盖"""
+    """添加/更新食材：同名同单位累加；不同单位覆盖
+    保鲜期按食材类型计算（shelf_life.json，FDA/权威来源）"""
     name = (name or "").strip()
     if not name:
         raise ValueError("食材名不能为空")
     now = time.time()
     amt = _to_float(amount)
     unit = unit or "g"
+    ttl = _shelf_days(name) * 86400
     with _lock, _connect() as conn:
         _cleanup_expired(conn, user_id)
         row = conn.execute(
@@ -112,18 +140,18 @@ def add_item(user_id: int, name: str, amount, unit: str = "g") -> list[dict]:
         if row and row[2] == unit:
             conn.execute(
                 "UPDATE fridge_inventory SET amount = ?, updated_at = ?, expire_at = ? WHERE id = ?",
-                (row[1] + amt, now, now + FRIDGE_TTL, row[0]),
+                (row[1] + amt, now, now + ttl, row[0]),
             )
         elif row:
             conn.execute(
                 "UPDATE fridge_inventory SET amount = ?, unit = ?, updated_at = ?, expire_at = ? WHERE id = ?",
-                (amt, unit, now, now + FRIDGE_TTL, row[0]),
+                (amt, unit, now, now + ttl, row[0]),
             )
         else:
             conn.execute(
                 "INSERT INTO fridge_inventory (user_id, ingredient_name, amount, unit, updated_at, expire_at) "
                 "VALUES (?,?,?,?,?,?)",
-                (user_id, name, amt, unit, now, now + FRIDGE_TTL),
+                (user_id, name, amt, unit, now, now + ttl),
             )
     return get_fridge(user_id)
 
