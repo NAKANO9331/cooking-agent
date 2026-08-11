@@ -1,0 +1,26 @@
+{
+ "jpg": {
+  "done": 70,
+  "total": 202
+ },
+ "pdf:DM中国百面.pdf": {
+  "done_pages": 122,
+  "total": 122
+ },
+ "pdf:DM经典川菜100款.pdf": {
+  "done_pages": 114,
+  "total": 114
+ },
+ "pdf:DM经典淮扬菜100款.pdf": {
+  "done_pages": 114,
+  "total": 114
+ },
+ "pdf:DM经典湘菜100款.pdf": {
+  "done_pages": 114,
+  "total": 114
+ },
+ "pdf:DM经典粤菜100款.pdf": {
+  "done_pages": 114,
+  "total": 114
+ }
+}

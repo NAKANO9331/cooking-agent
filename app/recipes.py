@@ -26,16 +26,13 @@ def _load_from_files() -> list[dict]:
 
 
 def _migrate_to_db() -> None:
-    """把 JSON 文件菜谱灌入 recipes 表（幂等：已存在跳过）"""
-    global _migrated
-    if _migrated:
-        return
-    _migrated = True
+    """把 JSON 文件菜谱增量灌入 recipes 表（幂等：已存在跳过）"""
     recipes = _load_from_files()
     if not recipes:
         return
     with _lock, _connect() as conn:
         existing = {r[0] for r in conn.execute("SELECT id FROM recipes").fetchall()}
+        added = 0
         for r in recipes:
             if r["id"] in existing:
                 continue
@@ -80,7 +77,7 @@ def _row_to_recipe(row) -> dict:
 
 
 def load_recipes() -> list[dict]:
-    """加载全部菜谱（DB 优先；DB 空则从 JSON 自动入库）"""
+    """加载全部菜谱（DB 优先；JSON 有新增时自动增量入库）"""
     global _cache
     if _cache is not None:
         return _cache
@@ -90,8 +87,8 @@ def load_recipes() -> list[dict]:
             "difficulty,calories_kcal,protein_g,fat_g,carbs_g,appliances_json,ingredients_json,"
             "seasonings_json,steps_json,substitutions_json,tags_json,source,verified FROM recipes"
         ).fetchall()
-    if not rows:
-        # 懒迁移：JSON → DB
+    if len(rows) < len(_load_from_files()):
+        # 增量迁移：JSON 有新增文件（如 3688 解析产物）
         _migrate_to_db()
         with _lock, _connect() as conn:
             rows = conn.execute(

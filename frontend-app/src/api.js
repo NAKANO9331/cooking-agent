@@ -19,3 +19,4 @@ export const removeFridgeItem = (name) => api('/api/fridge/items', { name }, 'DE
 export const clearFridge = () => api('/api/fridge', null, 'DELETE');
 export const generateShoppingList = (recipes) => api('/api/shopping-list/generate', { recipes });
 export const getAuthStatus = () => api('/api/auth/status', null, 'GET');
+export { api };

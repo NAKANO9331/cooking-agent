@@ -198,6 +198,23 @@ def api_shopping_history(authorization: str | None = Header(default=None), limit
     ]}
 
 
+@app.get("/api/knowledge/search")
+def api_knowledge_search(q: str = "", limit: int = 5):
+    """厨艺知识搜索：刀工/预处理/技巧（如 ?q=切丝 / 苦瓜）"""
+    from app.knowledge import search
+    if not q.strip():
+        return {"results": []}
+    return {"results": search(q.strip(), limit=limit)}
+
+
+@app.get("/api/knowledge")
+def api_knowledge_list():
+    """厨艺知识总数"""
+    from app.knowledge import load_knowledge
+    items = load_knowledge()
+    return {"total": len(items), "categories": sorted({i.get("category", "厨艺知识") for i in items})}
+
+
 @app.get("/api/recipes")
 def api_recipes():
     recipes = load_recipes()

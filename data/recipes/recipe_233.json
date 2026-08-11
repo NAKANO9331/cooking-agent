@@ -1,0 +1,117 @@
+{
+  "id": "recipe_233",
+  "title": "清炒山药",
+  "description": "此菜属家常小炒，口感爽滑，营养丰富，既能减肥轻身，又可补益健脾。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 382,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "山药",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水发木耳",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备菜",
+      "instruction": "山药洗净，去皮，切菱形片；木耳撕小片；胡萝卜切菱形片。大葱洗净，切葱花。",
+      "timer_seconds": 0,
+      "tip": "山药去皮时建议戴手套，防止黏液过敏。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "将山药、木耳、胡萝卜放沸水锅内焯水。",
+      "timer_seconds": 60,
+      "tip": "焯水时间不宜过长，保持脆爽口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "过凉",
+      "instruction": "焯好水的原料过凉水，控干。",
+      "timer_seconds": 0,
+      "tip": "过凉水能让食材更爽脆。"
+    },
+    {
+      "step_number": 4,
+      "title": "爆香",
+      "instruction": "起锅爆香葱花。",
+      "timer_seconds": 0,
+      "tip": "油温稍热时下葱花，避免炒糊。"
+    },
+    {
+      "step_number": 5,
+      "title": "翻炒",
+      "instruction": "放入山药、木耳等原料翻炒。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "加盐调味，淋入水淀粉炒匀即可装盘。",
+      "timer_seconds": 0,
+      "tip": "水淀粉勾芡能让汤汁更均匀地裹在食材上。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.5,
+    "carbs_g": 27.9,
+    "fat_g": 7.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false
+}

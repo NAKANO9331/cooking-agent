@@ -999,5 +999,167 @@
     "protein_g": 1.8,
     "fat_g": 0.5,
     "carbs_g": 3.8
+  },
+  "鸡肉": {
+    "kcal": 167,
+    "protein_g": 19.3,
+    "fat_g": 9.4,
+    "carbs_g": 1.3
+  },
+  "猪脊骨": {
+    "kcal": 200,
+    "protein_g": 17.0,
+    "fat_g": 14.0,
+    "carbs_g": 0.0
+  },
+  "猪腰": {
+    "kcal": 137,
+    "protein_g": 15.4,
+    "fat_g": 5.6,
+    "carbs_g": 0.0
+  },
+  "猪肚": {
+    "kcal": 110,
+    "protein_g": 15.2,
+    "fat_g": 5.1,
+    "carbs_g": 0.0
+  },
+  "猪心": {
+    "kcal": 119,
+    "protein_g": 16.6,
+    "fat_g": 5.3,
+    "carbs_g": 1.0
+  },
+  "猪肝": {
+    "kcal": 129,
+    "protein_g": 19.3,
+    "fat_g": 3.5,
+    "carbs_g": 5.0
+  },
+  "熟猪肝": {
+    "kcal": 165,
+    "protein_g": 25.0,
+    "fat_g": 5.0,
+    "carbs_g": 5.0
+  },
+  "牛肚": {
+    "kcal": 72,
+    "protein_g": 14.5,
+    "fat_g": 1.6,
+    "carbs_g": 0.0
+  },
+  "竹笋": {
+    "kcal": 23,
+    "protein_g": 2.6,
+    "fat_g": 0.2,
+    "carbs_g": 3.6
+  },
+  "芸豆": {
+    "kcal": 25,
+    "protein_g": 1.5,
+    "fat_g": 0.2,
+    "carbs_g": 4.6
+  },
+  "甘蓝": {
+    "kcal": 25,
+    "protein_g": 1.4,
+    "fat_g": 0.2,
+    "carbs_g": 4.8
+  },
+  "紫甘蓝": {
+    "kcal": 25,
+    "protein_g": 1.4,
+    "fat_g": 0.2,
+    "carbs_g": 4.8
+  },
+  "芦荟": {
+    "kcal": 4,
+    "protein_g": 0.1,
+    "fat_g": 0.0,
+    "carbs_g": 1.0
+  },
+  "百合": {
+    "kcal": 346,
+    "protein_g": 19.4,
+    "fat_g": 1.3,
+    "carbs_g": 70.5
+  },
+  "白果": {
+    "kcal": 355,
+    "protein_g": 13.2,
+    "fat_g": 1.3,
+    "carbs_g": 72.6
+  },
+  "植物油": {
+    "kcal": 899,
+    "protein_g": 0.0,
+    "fat_g": 99.9,
+    "carbs_g": 0.0
+  },
+  "色拉油": {
+    "kcal": 899,
+    "protein_g": 0.0,
+    "fat_g": 99.9,
+    "carbs_g": 0.0
+  },
+  "清水": {
+    "kcal": 0,
+    "protein_g": 0.0,
+    "fat_g": 0.0,
+    "carbs_g": 0.0
+  },
+  "沙拉酱": {
+    "kcal": 530,
+    "protein_g": 2.8,
+    "fat_g": 52.0,
+    "carbs_g": 10.0
+  },
+  "红椒": {
+    "kcal": 30,
+    "protein_g": 1.3,
+    "fat_g": 0.3,
+    "carbs_g": 6.4
+  },
+  "彩椒": {
+    "kcal": 26,
+    "protein_g": 1.0,
+    "fat_g": 0.2,
+    "carbs_g": 6.0
+  },
+  "香葱": {
+    "kcal": 32,
+    "protein_g": 1.7,
+    "fat_g": 0.3,
+    "carbs_g": 6.5
+  },
+  "葱叶": {
+    "kcal": 32,
+    "protein_g": 1.7,
+    "fat_g": 0.3,
+    "carbs_g": 6.5
+  },
+  "葱白": {
+    "kcal": 30,
+    "protein_g": 1.7,
+    "fat_g": 0.3,
+    "carbs_g": 6.5
+  },
+  "西蓝花": {
+    "kcal": 36,
+    "protein_g": 4.1,
+    "fat_g": 0.6,
+    "carbs_g": 4.3
+  },
+  "脆皮肠": {
+    "kcal": 300,
+    "protein_g": 12.0,
+    "fat_g": 25.0,
+    "carbs_g": 8.0
+  },
+  "酸豆角": {
+    "kcal": 15,
+    "protein_g": 1.2,
+    "fat_g": 0.2,
+    "carbs_g": 2.4
   }
 }

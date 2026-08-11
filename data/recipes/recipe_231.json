@@ -1,0 +1,87 @@
+{
+  "id": "recipe_231",
+  "title": "葱拌牛肉",
+  "description": "酱牛肉片与大葱丝凉拌，简单调味，葱香浓郁。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 422,
+  "appliances_needed": [],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "酱牛肉",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "75",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切食材",
+      "instruction": "酱牛肉切成片，葱切成丝，蒜切小块，备用。",
+      "timer_seconds": 0,
+      "tip": "牛肉片切得薄一些，口感更好。"
+    },
+    {
+      "step_number": 2,
+      "title": "调汁",
+      "instruction": "将生抽、白糖、香油、蒜块放碗内调匀。",
+      "timer_seconds": 0,
+      "tip": "搅拌至白糖完全融化。"
+    },
+    {
+      "step_number": 3,
+      "title": "拌制",
+      "instruction": "再放入牛肉、大葱拌匀，装入盘中即可。",
+      "timer_seconds": 0,
+      "tip": "大葱丝最后放，保持脆爽口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 26.2,
+    "carbs_g": 9.6,
+    "fat_g": 7.8
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false
+}

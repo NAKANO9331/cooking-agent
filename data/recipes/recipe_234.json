@@ -1,0 +1,116 @@
+{
+  "id": "recipe_234",
+  "title": "椒盐小土豆",
+  "description": "外皮酥脆，内里绵软，椒盐味十足。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 9393,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "云南小土豆",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "彩椒",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "1000",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "椒盐",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "6",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "把小土豆削去皮，葱、姜切末，彩椒切粒。",
+      "timer_seconds": 0,
+      "tip": "小土豆要选大小相近的，不但成菜美观，而且可以同步烧熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮熟土豆",
+      "instruction": "把小土豆加入盐、白糖煮熟。",
+      "timer_seconds": 600,
+      "tip": "煮至土豆用筷子能轻松插入。"
+    },
+    {
+      "step_number": 3,
+      "title": "炸土豆",
+      "instruction": "锅内放入油烧至六成热，把土豆炸至金黄色，捞出。",
+      "timer_seconds": 180,
+      "tip": "炸至外皮金黄酥脆。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒香配料",
+      "instruction": "锅内留底油，下入葱末、姜末、彩椒粒煸香，放入土豆。",
+      "timer_seconds": 60,
+      "tip": "小火煸香，避免炒糊。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味出锅",
+      "instruction": "撒上椒盐翻炒均匀即可。",
+      "timer_seconds": 60,
+      "tip": "快速翻炒，使椒盐均匀裹在土豆上。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.2,
+    "carbs_g": 45.2,
+    "fat_g": 500.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false
+}

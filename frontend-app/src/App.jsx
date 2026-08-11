@@ -4,6 +4,7 @@ import { clearFridge, generateShoppingList, getFridge, recommend, removeFridgeIt
 import RecipeCard from './components/RecipeCard';
 import ShoppingListDrawer from './components/ShoppingListDrawer';
 import FridgeChips from './components/FridgeChips';
+import KnowledgePanel from './components/KnowledgePanel';
 
 export default function App() {
   const [fridge, setFridge] = useState([]);
@@ -76,7 +77,7 @@ export default function App() {
     setCurrentStep(0);
   };
 
-  // 做菜专注模式：超大字号 + 分步
+  // 做菜专注模式：超大字号 + 分步 + 查刀工知识
   if (cookMode) {
     const step = cookMode.steps[currentStep];
     return (
@@ -95,6 +96,8 @@ export default function App() {
               <div className="mt-6 text-2xl text-slate-400">⏲ {step.timer_seconds} 秒</div>
             )}
           </div>
+          {/* 查刀工/预处理：按当前菜的食材搜知识库 */}
+          <KnowledgePanel recipe={cookMode} />
           <div className="flex gap-4">
             <button
               onClick={() => setCurrentStep(Math.max(0, currentStep - 1))}
