@@ -178,16 +178,33 @@ export default function App() {
 
   // 做菜专注模式：超大字号 + 分步 + 查刀工知识
   if (cookMode) {
-    const step = cookMode.steps[currentStep];
+    const steps = cookMode.steps || [];
+    const step = steps[currentStep];
+    const isLastStep = currentStep >= steps.length - 1;
+    // 备菜/烹饪阶段区分：步骤文本含处理/洗/切/腌/泡 → 备菜阶段
+    const PREP_KW = ['处理', '剥', '去虾线', '洗', '切', '腌', '泡', '剁', '拍', '打蛋', '焯'];
+    const isPrepPhase = step && PREP_KW.some(k => (step.instruction || '').includes(k));
+    const handleNextStep = () => {
+      if (!isLastStep) {
+        // 没到最后一步：正常翻页，绝不弹窗
+        setCurrentStep(currentStep + 1);
+      } else {
+        // 真正到最后一步才触发 HITL 确认
+        handleFinishCook();
+      }
+    };
     return (
       <div className="min-h-screen bg-ink-950 flex flex-col">
         <div className="flex items-center justify-between p-4 border-b border-slate-800">
           <button onClick={() => setCookMode(null)} className="text-slate-400 hover:text-white text-sm">← 返回</button>
           <h1 className="text-lg font-bold text-slate-100">{cookMode.title}</h1>
-          <span className="text-xs text-slate-500">{currentStep + 1}/{cookMode.steps.length}</span>
+          <span className="text-xs text-slate-500">{currentStep + 1}/{steps.length}</span>
         </div>
         <div className="flex-1 flex flex-col items-center justify-center p-8 gap-8">
           <div className="text-center">
+            {isPrepPhase && (
+              <div className="mb-2 inline-block text-xs font-bold px-2.5 py-1 rounded-full bg-sky-500/10 text-sky-400 border border-sky-500/30">🧺 备菜阶段</div>
+            )}
             <div className="text-5xl font-black text-emerald-400 mb-3">{step.title}</div>
             <p className="text-3xl text-slate-100 leading-relaxed max-w-2xl">{step.instruction}</p>
             {step.tip && <p className="mt-4 text-xl text-amber-300/80">💡 {step.tip}</p>}
@@ -204,10 +221,10 @@ export default function App() {
               className="px-8 py-4 bg-slate-800 disabled:opacity-30 text-slate-200 text-xl font-bold rounded-2xl"
             >上一步</button>
             <button
-              onClick={handleFinishCook}
+              onClick={handleNextStep}
               className="px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xl font-bold rounded-2xl"
             >
-              {currentStep >= cookMode.steps.length - 1 ? '完成 🎉' : '下一步 →'}
+              {isLastStep ? '完成 🎉' : '下一步 →'}
             </button>
           </div>
         </div>
