@@ -1,0 +1,96 @@
+// 菜谱卡片组件（按前端打磨方案重构：深色 + 消库存标记 + 缺料黄/已有绿）
+export default function RecipeCard({ recipe, isSelected, onToggleSelect, onCookStart }) {
+  const totalTime = recipe.prep_time_minutes + recipe.cook_time_minutes;
+  const perServingCalories = Math.round(recipe.calories_kcal / (recipe.servings || 2));
+  const missing = (recipe.ingredients_used || []).filter(i => !i.is_existing);
+
+  return (
+    <div className={`relative flex flex-col justify-between rounded-2xl border transition-all duration-200 overflow-hidden shadow-sm hover:shadow-md
+      ${isSelected
+        ? 'border-emerald-500 bg-emerald-950/20 ring-2 ring-emerald-500/30'
+        : 'border-slate-800 bg-slate-900/60 hover:border-slate-700'}`}>
+      {/* 卡片头部 */}
+      <div className="p-5 border-b border-slate-800/80">
+        <div className="flex items-start justify-between gap-3">
+          <div>
+            <div className="flex items-center gap-2 mb-1">
+              <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
+                {recipe.difficulty || "简单"}
+              </span>
+              <span className="text-xs font-medium text-slate-400">⏱️ {totalTime} 分钟</span>
+              <span className="text-xs font-medium text-slate-400">🔥 {perServingCalories} kcal/份</span>
+            </div>
+            <h3 className="text-xl font-bold text-slate-100 tracking-tight">{recipe.title}</h3>
+          </div>
+          <button
+            onClick={() => onToggleSelect(recipe.id)}
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all whitespace-nowrap ${
+              isSelected
+                ? 'bg-emerald-500 text-slate-950 shadow-lg shadow-emerald-500/20'
+                : 'bg-slate-800 hover:bg-slate-700 text-slate-300'
+            }`}
+          >
+            {isSelected ? '✓ 已选择' : '+ 选它'}
+          </button>
+        </div>
+        <p className="text-xs text-slate-400 mt-2 line-clamp-2">{recipe.description}</p>
+      </div>
+
+      {/* 食材比对与分析区 */}
+      <div className="p-5 space-y-4 flex-1">
+        <div>
+          <div className="text-xs font-semibold text-slate-400 mb-2 flex justify-between">
+            <span>所需食材</span>
+            {missing.length > 0
+              ? <span className="text-amber-400">缺 {missing.length} 种</span>
+              : <span className="text-emerald-400">✅ 食材齐了</span>}
+          </div>
+          <div className="flex flex-wrap gap-1.5">
+            {recipe.ingredients_used.map((item, idx) => (
+              <span
+                key={idx}
+                className={`text-xs px-2.5 py-1 rounded-lg font-medium border flex items-center gap-1 ${
+                  item.is_existing
+                    ? 'bg-emerald-500/10 text-emerald-300 border-emerald-500/20'
+                    : 'bg-amber-500/10 text-amber-300 border-amber-500/20'
+                }`}
+              >
+                {item.is_existing ? '🧊' : '⚠️'} {item.name} {item.amount}{item.unit}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        {/* 调料精准量化 */}
+        <div>
+          <div className="text-xs font-semibold text-slate-400 mb-1.5">调料说明</div>
+          <div className="text-xs text-slate-300 bg-slate-950/40 p-2.5 rounded-xl border border-slate-800/50 flex flex-wrap gap-x-3 gap-y-1">
+            {recipe.seasonings.map((s, idx) => (
+              <span key={idx}>
+                {s.name} <strong className="text-slate-200">{s.amount}{s.unit}</strong>
+                {!s.is_existing && <span className="text-amber-400">⚠️</span>}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* 底部操作区 */}
+      <div className="px-5 py-3.5 bg-slate-950/60 border-t border-slate-800/80 flex items-center justify-between">
+        <div className="text-xs text-slate-400">
+          蛋白质 <strong className="text-emerald-400">{recipe.nutrition_highlights?.protein_g || 0}g</strong>
+          <span className="mx-1 text-slate-600">·</span>
+          碳水 <strong className="text-slate-300">{recipe.nutrition_highlights?.carbs_g || 0}g</strong>
+          <span className="mx-1 text-slate-600">·</span>
+          脂肪 <strong className="text-slate-300">{recipe.nutrition_highlights?.fat_g || 0}g</strong>
+        </div>
+        <button
+          onClick={() => onCookStart(recipe)}
+          className="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold rounded-xl transition"
+        >
+          开始做这道菜 →
+        </button>
+      </div>
+    </div>
+  );
+}

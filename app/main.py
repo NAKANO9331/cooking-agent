@@ -13,6 +13,7 @@ from pathlib import Path
 
 from fastapi import Depends, FastAPI, Header, HTTPException
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from app.auth import AUTH_DISABLED, ANONYMOUS_USER, get_user_by_token, init_db, login, register
@@ -170,4 +171,15 @@ def api_nutrition(name: str):
 
 @app.get("/")
 def index():
-    return FileResponse(Path(__file__).resolve().parent.parent / "frontend" / "index.html")
+    """前端：优先 React 构建产物 dist，回退旧版原生页面"""
+    base = Path(__file__).resolve().parent.parent
+    dist_index = base / "frontend-app" / "dist" / "index.html"
+    if dist_index.exists():
+        return FileResponse(dist_index)
+    return FileResponse(base / "frontend" / "index.html")
+
+
+# React 静态资源（dist/assets 等）
+_dist_dir = Path(__file__).resolve().parent.parent / "frontend-app" / "dist"
+if _dist_dir.exists():
+    app.mount("/assets", StaticFiles(directory=_dist_dir / "assets"), name="assets")
