@@ -53,6 +53,23 @@ def _cleanup_expired(conn, user_id: int) -> None:
                  (user_id, time.time()))
 
 
+def _restore_snapshot(user_id: int, items: list) -> list:
+    """恢复库存快照（Undo 用）：全量替换"""
+    with _lock, _connect() as conn:
+        conn.execute("DELETE FROM fridge_inventory WHERE user_id = ?", (user_id,))
+        now = time.time()
+        for it in items:
+            expire = it.get("expire_at") or (now + 14 * 86400)
+            conn.execute(
+                "INSERT OR REPLACE INTO fridge_inventory "
+                "(user_id, ingredient_name, amount, unit, updated_at, expire_at) "
+                "VALUES (?,?,?,?,?,?)",
+                (user_id, it.get("name", ""), float(it.get("amount", 0) or 0),
+                 it.get("unit", "g"), now, expire))
+        conn.commit()
+    return [{"name": it.get("name"), "amount": it.get("amount"), "unit": it.get("unit")} for it in items]
+
+
 def get_fridge(user_id: int) -> list[dict]:
     """读取未过期库存（含旧数据迁移）"""
     with _lock, _connect() as conn:

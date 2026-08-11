@@ -1,6 +1,6 @@
 // 主界面：输入 → 推荐（骨架屏）→ 选菜 → 购物清单抽屉 + Toast
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { clearFridge, generateShoppingList, getFridge, recommend, removeFridgeItem, specify } from './api';
+import { clearFridge, consume, generateShoppingList, getFridge, recommend, removeFridgeItem, specify, undo } from './api';
 import RecipeCard from './components/RecipeCard';
 import ShoppingListDrawer from './components/ShoppingListDrawer';
 import FridgeChips from './components/FridgeChips';
@@ -32,10 +32,10 @@ export default function App() {
   const specifyRef = useRef(null);
   const resultsRef = useRef(null);
 
-  const toast = useCallback((msg) => {
+  const toast = useCallback((msg, action) => {
     const id = Date.now();
-    setToasts(prev => [...prev, { id, msg }]);
-    setTimeout(() => setToasts(prev => prev.filter(t => t.id !== id)), 2200);
+    setToasts(prev => [...prev, { id, msg, action }]);
+    setTimeout(() => setToasts(prev => prev.filter(t => t.id !== id)), action ? 8000 : 2200);
   }, []);
 
   const loadFridge = useCallback(async () => {
@@ -146,6 +146,29 @@ export default function App() {
     }
   };
 
+  const handleFinishCook = async () => {
+    const recipe = cookMode;
+    // HITL：确认扣减库存
+    const spent = (recipe.ingredients_used || []).filter(i => i.is_existing).length;
+    if (!confirm(`🎉 做完「${recipe.title}」了吗？\n\n确认后将从冰箱扣减 ${spent} 种已有食材的用量（可撤销）。`)) return;
+    try {
+      const r = await consume(recipe.id);
+      loadFridge();
+      setCookMode(null);
+      const spentCount = (r.consumed?.length || 0) + (r.removed?.length || 0);
+      toast(`🎉 做完啦！已扣减库存（${spentCount} 种食材）`, {
+        label: '↩️ 撤销',
+        onClick: async () => {
+          const u = await undo();
+          loadFridge();
+          toast(u.message || '已撤销');
+        },
+      });
+    } catch (e) {
+      toast('扣减失败：' + e.message);
+    }
+  };
+
   const startCook = (recipe) => {
     setCookMode(recipe);
     setCurrentStep(0);
@@ -179,9 +202,7 @@ export default function App() {
               className="px-8 py-4 bg-slate-800 disabled:opacity-30 text-slate-200 text-xl font-bold rounded-2xl"
             >上一步</button>
             <button
-              onClick={() => currentStep >= cookMode.steps.length - 1
-                ? (setCookMode(null), toast('🎉 做完啦，开吃！'))
-                : setCurrentStep(currentStep + 1)}
+              onClick={handleFinishCook}
               className="px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xl font-bold rounded-2xl"
             >
               {currentStep >= cookMode.steps.length - 1 ? '完成 🎉' : '下一步 →'}
@@ -415,8 +436,14 @@ export default function App() {
       {/* Toast */}
       <div className="fixed top-4 right-4 z-[60] space-y-2">
         {toasts.map(t => (
-          <div key={t.id} className="toast-item bg-slate-800 border border-slate-700 text-slate-200 text-sm px-4 py-2.5 rounded-xl shadow-lg">
-            {t.msg}
+          <div key={t.id} className="toast-item bg-slate-800 border border-slate-700 text-slate-200 text-sm px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-3">
+            <span>{t.msg}</span>
+            {t.action && (
+              <button
+                onClick={() => { t.action.onClick(); setToasts(prev => prev.filter(x => x.id !== t.id)); }}
+                className="px-2.5 py-1 bg-emerald-600 text-slate-950 text-xs font-bold rounded-lg hover:bg-emerald-500 whitespace-nowrap"
+              >{t.action.label}</button>
+            )}
           </div>
         ))}
       </div>

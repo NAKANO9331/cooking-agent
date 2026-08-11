@@ -214,11 +214,14 @@ def api_fridge_remove(req: FridgeRemoveRequest, authorization: str | None = Head
 
 @app.delete("/api/fridge")
 def api_fridge_clear(authorization: str | None = Header(default=None)):
-    """清空冰箱"""
+    """清空冰箱（HITL：前端确认 + 可撤销）"""
     user = require_user(authorization)
-    from app.fridge import clear
+    from app.fridge import clear, get_fridge
+    from app.history import log_operation
+    before = get_fridge(user["id"])
     clear(user["id"])
-    return {"items": []}
+    log_operation(user["id"], "clear", f"清空冰箱（{len(before)} 种食材）", before, [])
+    return {"items": [], "undo": True}
 
 
 class ConsumeRequest(BaseModel):
@@ -227,14 +230,45 @@ class ConsumeRequest(BaseModel):
 
 @app.post("/api/fridge/consume")
 def api_fridge_consume(req: ConsumeRequest, authorization: str | None = Header(default=None)):
-    """做完菜扣减库存：按菜谱消耗主食材，扣完自动删除"""
+    """做完菜扣减库存：按菜谱消耗主食材，扣完自动删除（HITL 确认 + 可撤销）"""
     user = require_user(authorization)
-    from app.fridge import consume
+    from app.fridge import consume, get_fridge
+    from app.history import log_operation
     from app.recipes import get_recipe
     recipe = get_recipe(req.recipe_id)
     if recipe is None:
         raise HTTPException(status_code=404, detail=f"未找到菜谱: {req.recipe_id}")
-    return consume(user["id"], recipe)
+    before = get_fridge(user["id"])
+    result = consume(user["id"], recipe)
+    after = get_fridge(user["id"])
+    log_operation(user["id"], "consume", f"做完「{recipe['title']}」扣减库存", before, after)
+    result["undo"] = True
+    return result
+
+
+class UndoRequest(BaseModel):
+    log_id: int | None = None
+
+
+@app.post("/api/undo")
+def api_undo(req: UndoRequest, authorization: str | None = Header(default=None)):
+    """一键撤销上一步操作（恢复库存快照）"""
+    user = require_user(authorization)
+    from app.history import undo
+    result = undo(user["id"], req.log_id)
+    if result is None:
+        return {"status": "empty", "message": "没有可撤销的操作"}
+    result["status"] = "success"
+    result["message"] = f"已撤销：{result['detail']}"
+    return result
+
+
+@app.get("/api/history")
+def api_history(authorization: str | None = Header(default=None), limit: int = 10):
+    """操作历史（支持指定撤销）"""
+    user = require_user(authorization)
+    from app.history import get_history
+    return {"history": get_history(user["id"], min(limit, 20))}
 
 class ShoppingListRequest(BaseModel):
     """选中的菜（推荐结果的 matched_recipes 数组）"""

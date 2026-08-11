@@ -19,5 +19,8 @@ export const removeFridgeItem = (name) => api('/api/fridge/items', { name }, 'DE
 export const clearFridge = () => api('/api/fridge', null, 'DELETE');
 export const generateShoppingList = (recipes) => api('/api/shopping-list/generate', { recipes });
 export const specify = (dish) => api('/api/specify', { dish });
+export const consume = (recipeId) => api('/api/fridge/consume', { recipe_id: recipeId });
+export const undo = () => api('/api/undo', {});
+export const getHistory = () => api('/api/history', null, 'GET');
 export const getAuthStatus = () => api('/api/auth/status', null, 'GET');
 export { api };
