@@ -23,6 +23,11 @@ export default function App() {
   const [specifyLoading, setSpecifyLoading] = useState(false);
   const [specifyMissing, setSpecifyMissing] = useState([]);
   const [specifyMsg, setSpecifyMsg] = useState('');
+  const [visionOpen, setVisionOpen] = useState(false);
+  const [visionItems, setVisionItems] = useState([]);
+  const [visionLoading, setVisionLoading] = useState(false);
+  const [visionMsg, setVisionMsg] = useState('');
+  const fileRef = useRef(null);
   const inputRef = useRef(null);
   const specifyRef = useRef(null);
   const resultsRef = useRef(null);
@@ -90,6 +95,43 @@ export default function App() {
     } finally {
       setSpecifyLoading(false);
     }
+  };
+
+  const handleVisionFile = async (file) => {
+    if (!file) return;
+    // 压缩到合理尺寸再上传
+    const img = await createImageBitmap(file);
+    const scale = Math.min(1, 1024 / Math.max(img.width, img.height));
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(img.width * scale);
+    canvas.height = Math.round(img.height * scale);
+    const ctx = canvas.getContext('2d');
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    const b64 = canvas.toDataURL('image/jpeg', 0.85).split(',')[1];
+    setVisionLoading(true);
+    setVisionMsg('');
+    try {
+      const r = await api('/api/vision/ingredients', { image_base64: b64 });
+      setVisionItems(r.items || []);
+      setVisionMsg(r.message || '');
+    } catch (e) {
+      setVisionMsg('识别失败：' + e.message);
+    } finally {
+      setVisionLoading(false);
+    }
+  };
+
+  const confirmVision = async () => {
+    // 把识别到的食材写入冰箱
+    for (const it of visionItems) {
+      if (it.name && it.name !== '未知食材') {
+        try { await api('/api/fridge/items', { name: it.name, amount: it.amount, unit: it.unit }); } catch (e) { /* 忽略 */ }
+      }
+    }
+    setVisionOpen(false);
+    setVisionItems([]);
+    loadFridge();
+    toast(`已入库 ${visionItems.length} 种食材 🧊`);
   };
 
   const openShoppingList = async () => {
@@ -225,7 +267,13 @@ export default function App() {
         <>
           {/* 冰箱库存 */}
           <section className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 mb-5">
-            <h2 className="text-sm font-bold text-slate-300 mb-3">🧊 我的冰箱</h2>
+            <div className="flex items-center justify-between mb-3">
+              <h2 className="text-sm font-bold text-slate-300">🧊 我的冰箱</h2>
+              <button
+                onClick={() => setVisionOpen(true)}
+                className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition"
+              >📷 拍照识食材</button>
+            </div>
             <FridgeChips
               items={fridge}
               onRemove={async (name) => { await removeFridgeItem(name); loadFridge(); toast(`已移除 ${name}`); }}
@@ -310,6 +358,58 @@ export default function App() {
           onClose={() => setDrawerOpen(false)}
           shoppingList={shoppingList}
         />
+      )}
+
+      {/* 拍照识别弹窗 */}
+      {visionOpen && (
+        <div className="fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4" onClick={() => setVisionOpen(false)}>
+          <div className="bg-slate-900 border border-slate-700 rounded-2xl p-5 w-full max-w-md" onClick={e => e.stopPropagation()}>
+            <h3 className="text-lg font-bold text-slate-100 mb-3">📷 拍照/上传识别食材</h3>
+            <input
+              ref={fileRef}
+              type="file"
+              accept="image/*"
+              capture="environment"
+              className="hidden"
+              onChange={e => { const f = e.target.files?.[0]; if (f) handleVisionFile(f); e.target.value = ''; }}
+            />
+            <button
+              onClick={() => fileRef.current?.click()}
+              disabled={visionLoading}
+              className="w-full py-3 bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 font-bold rounded-xl transition"
+            >
+              {visionLoading ? '⏳ 识别中…' : '选择照片 / 拍摄'}
+            </button>
+            <p className="text-xs text-slate-500 mt-2">拍冰箱内部或一堆食材，自动识别种类和数量</p>
+            {visionMsg && <p className="text-xs text-slate-400 mt-2">{visionMsg}</p>}
+            {visionItems.length > 0 && (
+              <div className="mt-3 space-y-2 max-h-60 overflow-y-auto">
+                {visionItems.map((it, i) => (
+                  <div key={i} className="flex items-center gap-2 bg-slate-950/50 border border-slate-800 rounded-xl px-3 py-2">
+                    <span className="flex-1 text-sm text-slate-200">{it.name}</span>
+                    <input
+                      value={it.amount}
+                      onChange={e => { const arr = [...visionItems]; arr[i] = { ...it, amount: e.target.value }; setVisionItems(arr); }}
+                      className="w-16 bg-slate-800 border border-slate-700 rounded-lg px-2 py-1 text-sm text-slate-200 text-center"
+                    />
+                    <input
+                      value={it.unit}
+                      onChange={e => { const arr = [...visionItems]; arr[i] = { ...it, unit: e.target.value }; setVisionItems(arr); }}
+                      className="w-12 bg-slate-800 border border-slate-700 rounded-lg px-2 py-1 text-sm text-slate-200 text-center"
+                    />
+                    <button onClick={() => setVisionItems(arr => arr.filter((_, j) => j !== i))} className="text-slate-500 hover:text-red-400">✕</button>
+                  </div>
+                ))}
+              </div>
+            )}
+            {visionItems.length > 0 && (
+              <div className="flex gap-2 mt-4">
+                <button onClick={() => setVisionOpen(false)} className="flex-1 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold rounded-xl text-sm">取消</button>
+                <button onClick={confirmVision} className="flex-1 py-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold rounded-xl text-sm">✅ 确认入库</button>
+              </div>
+            )}
+          </div>
+        </div>
       )}
 
       {/* Toast */}

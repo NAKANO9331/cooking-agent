@@ -29,7 +29,14 @@ def sanitize_ingredient(name: str, amount: object = "", unit: str = "") -> tuple
         m = re.match(r"^([\d.]+)\s*(.*)$", amt_str)
         if m and m.group(2):
             amount, clean_unit = m.group(1), m.group(2)
-    if "g" in clean_unit or "克" in clean_unit:
+    _scale = 1
+    if "千克" in clean_unit or clean_unit.lower() == "kg":
+        _scale = 1000
+        clean_unit = "g"
+    elif "升" in clean_unit or clean_unit.lower() == "l":
+        _scale = 1000
+        clean_unit = "ml"
+    elif "g" in clean_unit or "克" in clean_unit:
         clean_unit = "g"
     elif "ml" in clean_unit or "毫升" in clean_unit:
         clean_unit = "ml"
@@ -54,9 +61,9 @@ def sanitize_ingredient(name: str, amount: object = "", unit: str = "") -> tuple
 
     # 数量清洗：纯数字→float；否则保留原文（模糊量词）
     amt_str = str(amount or "").strip()
-    if re.fullmatch(r"[\d.]+", amt_str):
+    if re.fullmatch(r"[\d.]+\s*", amt_str):
         try:
-            clean_amount = round(float(amt_str), 1)
+            clean_amount = round(float(amt_str), 1) * _scale
         except ValueError:
             clean_amount = amt_str
     else:

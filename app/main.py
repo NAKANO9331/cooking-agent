@@ -165,6 +165,25 @@ def api_substitutions(name: str):
     raise HTTPException(status_code=404, detail=f"未找到「{name}」的代换方案")
 
 
+class VisionRequest(BaseModel):
+    image_base64: str
+
+
+@app.post("/api/vision/ingredients")
+def api_vision_ingredients(req: VisionRequest):
+    """拍照/上传识别食材（3.1 视觉多模态）"""
+    if len(req.image_base64) < 100:
+        raise HTTPException(status_code=400, detail="图片数据无效")
+    try:
+        from app.vision import parse_fridge_image
+        items = parse_fridge_image(req.image_base64)
+        if not items:
+            return {"items": [], "message": "没有识别到食材，试试拍清楚一点、光线好一点"}
+        return {"items": items, "message": f"识别到 {len(items)} 种食材"}
+    except Exception as e:  # noqa: BLE001
+        raise HTTPException(status_code=503, detail=f"视觉识别失败: {e}")
+
+
 @app.get("/api/fridge")
 def api_fridge_get(authorization: str | None = Header(default=None)):
     """我的冰箱库存"""
