@@ -206,6 +206,58 @@ def api_budget_weekly(authorization: str | None = Header(default=None)):
     return weekly_budget(user["id"])
 
 
+# ---------- 优化 1.0：翻车救场 / 膳食分 / 口感平衡 / 季节平替 / 战报 ----------
+
+@app.get("/api/rescue")
+def api_rescue(problem: str = ""):
+    """翻车救场：咸了/酸了/太辣... → 紧急补救公式"""
+    from app.optimize import rescue_suggestion
+    return {"results": rescue_suggestion(problem)}
+
+
+class RecipesRequest(BaseModel):
+    recipes: list[dict] = []
+
+
+@app.post("/api/diet-score")
+def api_diet_score(req: RecipesRequest):
+    """膳食平衡分（1-100）"""
+    from app.optimize import diet_score
+    return {"scores": [{"title": r.get("title", ""), **diet_score(r)} for r in req.recipes]}
+
+
+@app.post("/api/texture-balance")
+def api_texture_balance(req: RecipesRequest):
+    """菜单口感平衡（有干有湿有汤有菜）"""
+    from app.optimize import texture_balance
+    return texture_balance(req.recipes)
+
+
+@app.post("/api/seasonal")
+def api_seasonal(req: RecipesRequest):
+    """季节价格平替建议"""
+    from app.optimize import seasonal_suggestion
+    all_ings = []
+    for r in req.recipes:
+        all_ings.extend(r.get("ingredients_used") or r.get("ingredients", []))
+    return {"suggestions": seasonal_suggestion(all_ings)}
+
+
+class RecipeIdRequest(BaseModel):
+    recipe_id: str
+
+
+@app.post("/api/cook-report")
+def api_cook_report(req: RecipeIdRequest):
+    """烹饪成就战报（做完菜后）"""
+    from app.optimize import cook_report
+    from app.recipes import get_recipe
+    recipe = get_recipe(req.recipe_id)
+    if recipe is None:
+        raise HTTPException(status_code=404, detail=f"未找到菜谱: {req.recipe_id}")
+    return cook_report(recipe, [], [])
+
+
 @app.get("/api/fridge")
 def api_fridge_get(authorization: str | None = Header(default=None)):
     """我的冰箱库存"""

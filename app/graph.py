@@ -231,6 +231,30 @@ def finalize_node(state: AgentState) -> dict:
             m["_cost"] = {"per_serving": c["per_serving"], "total": c["total_cost"]}
     except Exception:
         pass
+    # 优化1.0：膳食平衡分 + 菜单口感平衡 + 季节平替
+    try:
+        from app.optimize import diet_score, seasonal_suggestion, texture_balance
+        for m in output.get("matched_recipes", []):
+            ds = diet_score(m)
+            m["_diet"] = {"score": ds["score"], "level": ds["level"]}
+        meta["texture_balance"] = texture_balance(output.get("matched_recipes", []))
+        month = state.get("env_context", {}).get("time", {}).get("month")
+        ings = [i for m in output.get("matched_recipes", []) for i in (m.get("ingredients_used") or [])]
+        meta["seasonal"] = seasonal_suggestion(ings, month or None)
+    except Exception:
+        pass
+    # 优化1.0：临期食材提醒（保鲜衰减权重）
+    try:
+        from app.fridge import get_fridge
+        from app.optimize import urgent_fridge_items
+        if state.get("user_id") is not None:
+            urgent = urgent_fridge_items(get_fridge(state["user_id"]))
+            if urgent:
+                meta["urgent_fridge"] = [
+                    {"name": u["name"], "days_left": max(0, int((u.get("expire_at") - __import__("time").time()) / 86400))}
+                    for u in urgent[:3]]
+    except Exception:
+        pass
     output["_meta"] = meta
     return {"final_output": output}
 

@@ -7,6 +7,7 @@ import FridgeChips from './components/FridgeChips';
 import KnowledgePanel from './components/KnowledgePanel';
 import PrepPanel from './components/PrepPanel';
 import CostPanel from './components/CostPanel';
+import RescueTool from './components/RescueTool';
 
 export default function App() {
   const [fridge, setFridge] = useState([]);
@@ -358,6 +359,8 @@ export default function App() {
           {selectedCount >= 2 && <PrepPanel recipes={recipes.filter(r => selectedIds[r.id])} />}
           {/* 伙食账本（勾选 ≥1 道出现）*/}
           {selectedCount >= 1 && <CostPanel recipes={recipes.filter(r => selectedIds[r.id])} />}
+          {/* 翻车救场（常驻）*/}
+          <RescueTool />
         </div>
       )}
 
