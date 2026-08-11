@@ -3,3 +3,7 @@
 __pycache__/
 *.pyc
 data/app.db*
+
+data/models/
+data/chroma_db/
+
