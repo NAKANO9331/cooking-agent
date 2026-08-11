@@ -5,6 +5,7 @@ import RecipeCard from './components/RecipeCard';
 import ShoppingListDrawer from './components/ShoppingListDrawer';
 import FridgeChips from './components/FridgeChips';
 import KnowledgePanel from './components/KnowledgePanel';
+import PrepPanel from './components/PrepPanel';
 
 export default function App() {
   const [fridge, setFridge] = useState([]);
@@ -283,6 +284,8 @@ export default function App() {
               />
             ))}
           </div>
+          {/* 备菜流水线（勾选 2 道以上出现）*/}
+          {selectedCount >= 2 && <PrepPanel recipes={recipes.filter(r => selectedIds[r.id])} />}
         </div>
       )}
 
