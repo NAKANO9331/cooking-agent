@@ -8,6 +8,7 @@ import KnowledgePanel from './components/KnowledgePanel';
 import PrepPanel from './components/PrepPanel';
 import CostPanel from './components/CostPanel';
 import RescueTool from './components/RescueTool';
+import StepTimer from './components/StepTimer';
 
 export default function App() {
   const [fridge, setFridge] = useState([]);
@@ -218,7 +219,7 @@ export default function App() {
             <p className="text-3xl text-slate-100 leading-relaxed max-w-2xl">{step.instruction}</p>
             {step.tip && <p className="mt-4 text-xl text-amber-300/80">💡 {step.tip}</p>}
             {step.timer_seconds > 0 && (
-              <div className="mt-6 text-2xl text-slate-400">⏲ {step.timer_seconds} 秒</div>
+              <StepTimer initialSeconds={step.timer_seconds} />
             )}
           </div>
           {/* 查刀工/预处理：按当前菜的食材搜知识库 */}
