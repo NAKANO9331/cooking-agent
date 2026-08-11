@@ -1,0 +1,136 @@
+{
+  "id": "recipe_516",
+  "title": "老保定焖面（半煮半焖版）",
+  "description": "改良版焖面，面条先煮后焖，快速入味，浓香扑鼻。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 97,
+  "appliances_needed": [
+    "炒锅",
+    "锅盖",
+    "笊篱"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "手擀面",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芸豆丝",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜片",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生蒜末",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "槐茂酱油",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "槐茂醋",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮面",
+      "instruction": "先将手擀面350克入开水煮至七成熟，用笊篱捞起，过凉后盛入盆内。",
+      "timer_seconds": 180,
+      "tip": "煮至七成熟即可，过凉防粘。"
+    },
+    {
+      "step_number": 2,
+      "title": "拌酱油",
+      "instruction": "面条中拌入槐茂酱油15克上色。",
+      "timer_seconds": 0,
+      "tip": "酱油上色增香。"
+    },
+    {
+      "step_number": 3,
+      "title": "拉油芸豆",
+      "instruction": "芸豆丝150克入六成热油中拉油。",
+      "timer_seconds": 60,
+      "tip": "拉油使芸豆更翠绿。"
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒配料",
+      "instruction": "锅留底油，下入葱花、蒜片各5克煸锅，下入芸豆丝，调入酱油5克、盐3克煸至六成熟。",
+      "timer_seconds": 120,
+      "tip": "煸炒出香味。"
+    },
+    {
+      "step_number": 5,
+      "title": "焖制",
+      "instruction": "锅中添入少许清水，下入过凉的面条，使面条均匀覆盖在芸豆丝上，盖上锅盖，小火焖2-3分钟。",
+      "timer_seconds": 180,
+      "tip": "面条不要贴锅壁，防焦糊。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "水分蒸发、面条熟透，撒上生蒜末10克、烹入槐茂醋5克，淋少许香油，将面条和芸豆丝翻拌均匀，出锅即可。",
+      "timer_seconds": 0,
+      "tip": "翻拌均匀，使味道融合。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.7,
+    "carbs_g": 4.5,
+    "fat_g": 2.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "手擀面",
+    "葱花",
+    "蒜片",
+    "生蒜末"
+  ]
+}

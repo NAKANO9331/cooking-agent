@@ -1,0 +1,107 @@
+{
+  "id": "recipe_416",
+  "title": "木耳香葱爆河虾",
+  "description": "河虾鲜美，木耳爽脆，葱香浓郁，快手小炒。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 625,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "小河虾",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱段",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "小河虾洗干净，除去泥沙杂质。木耳用清水浸泡至涨发，捞出择洗干净，备用。",
+      "timer_seconds": 0,
+      "tip": "挑选小河虾时要选外壳清洁、颜色淡黄、有光泽、大小均匀、虾身硬实饱满、头尾齐全的。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫河虾",
+      "instruction": "炒锅置旺火上，加入清水烧沸，放入小河虾汆水。",
+      "timer_seconds": 30,
+      "tip": "汆水可以去除腥味和杂质。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆炒",
+      "instruction": "炒锅中加入植物油烧热，下入葱段爆香，加入小河虾、木耳。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "调入盐、鸡粉、味精翻炒均匀，炒至入味，淋明油，出锅盛盘即成。",
+      "timer_seconds": 60,
+      "tip": "明油可以让菜品色泽更亮。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 33.4,
+    "carbs_g": 8.0,
+    "fat_g": 16.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "味精",
+    "鸡粉"
+  ]
+}

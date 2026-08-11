@@ -1,0 +1,94 @@
+{
+  "id": "recipe_454",
+  "title": "海带冬瓜豆瓣汤",
+  "description": "清爽鲜美的家常汤品，海带与冬瓜搭配营养丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 128,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "水发海带",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬瓜",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "去皮蚕豆瓣",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "海带洗净，切成片。冬瓜去皮、瓤，洗净。将冬瓜切成长方块。蚕豆瓣洗净。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒香",
+      "instruction": "炒锅置火上，加香油烧热，放入海带、蚕豆瓣略炒。",
+      "timer_seconds": 120,
+      "tip": "中火翻炒出香味"
+    },
+    {
+      "step_number": 3,
+      "title": "加水烧煮",
+      "instruction": "炒锅内加入200毫升清水，加盖烧煮。",
+      "timer_seconds": 300,
+      "tip": "煮至蚕豆将熟"
+    },
+    {
+      "step_number": 4,
+      "title": "加入冬瓜煮熟",
+      "instruction": "至蚕豆将熟时放入冬瓜块，加盐调味，煮熟即可。",
+      "timer_seconds": 300,
+      "tip": "冬瓜煮至透明即可"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.8,
+    "carbs_g": 3.9,
+    "fat_g": 5.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "去皮蚕豆瓣"
+  ]
+}

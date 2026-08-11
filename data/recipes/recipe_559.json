@@ -1,0 +1,166 @@
+{
+  "id": "recipe_559",
+  "title": "鱼香肉丝",
+  "description": "鱼香风味，酸甜咸鲜，配莴笋木耳丝，经典下饭菜",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 167,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪后腿二刀肉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莴笋丝",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳丝",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "25",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "糖",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "熟菜籽油",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切肉腌肉",
+      "instruction": "二刀肉切成二粗丝，加入盐2克、料酒5克、水淀粉10克抓匀备用",
+      "timer_seconds": 0,
+      "tip": "肉丝切均匀，腌制10分钟更嫩"
+    },
+    {
+      "step_number": 2,
+      "title": "调碗汁",
+      "instruction": "将除菜籽油之外的所有调料（糖、醋、盐、味精、香油、料酒、湿淀粉）倒入小碗混匀",
+      "timer_seconds": 0,
+      "tip": "碗汁提前调好，炒制时快速下锅"
+    },
+    {
+      "step_number": 3,
+      "title": "炒肉丝",
+      "instruction": "锅烧热下熟菜籽油，放入肉丝大火滑炒至变色，盛出备用",
+      "timer_seconds": 60,
+      "tip": "油温六成热，快速滑散"
+    },
+    {
+      "step_number": 4,
+      "title": "炒香姜蒜",
+      "instruction": "锅中留底油，下姜末、蒜末炒香，再下莴笋丝、木耳丝翻炒",
+      "timer_seconds": 60,
+      "tip": "姜蒜先放，最后下葱，突出鱼香风味"
+    },
+    {
+      "step_number": 5,
+      "title": "合炒调味",
+      "instruction": "倒入肉丝和碗汁，大火翻炒均匀，最后撒葱花即可出锅",
+      "timer_seconds": 30,
+      "tip": "碗汁下锅后快速翻炒，防止淀粉结块"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.6,
+    "carbs_g": 17.2,
+    "fat_g": 1.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "猪后腿二刀肉",
+    "葱花",
+    "蒜末",
+    "姜末",
+    "味精",
+    "熟菜籽油"
+  ]
+}

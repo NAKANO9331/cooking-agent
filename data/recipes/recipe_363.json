@@ -1,0 +1,155 @@
+{
+  "id": "recipe_363",
+  "title": "土豆烧排骨",
+  "description": "经典家常菜，土豆软糯，排骨香浓，汤汁拌饭一绝。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 538,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肋排",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱段",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理排骨",
+      "instruction": "猪肋排洗净，用刀斩成段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "汆水",
+      "instruction": "锅中加水烧开，放入排骨段汆水，捞出，洗去血污，控水。",
+      "timer_seconds": 180,
+      "tip": "去除血沫和腥味。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理土豆",
+      "instruction": "土豆洗净，去皮，切成滚刀块。",
+      "timer_seconds": 0,
+      "tip": "滚刀块更易入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮排骨",
+      "instruction": "锅中加水烧开，放入汆好水的排骨段煮至八分熟，捞出。排骨汤倒入盛器中，备用。",
+      "timer_seconds": 600,
+      "tip": "保留排骨汤，味道更鲜。"
+    },
+    {
+      "step_number": 5,
+      "title": "爆锅",
+      "instruction": "锅中加花生油烧热，放入葱段、姜片、料酒爆锅。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "炒排骨",
+      "instruction": "再放入煮好的排骨段翻炒一下。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "炒土豆",
+      "instruction": "加入土豆块，倒入适量老抽煸炒上色。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "炖煮",
+      "instruction": "倒入适量排骨汤，加入盐、鸡精、白糖调味，烧至熟透入味，出锅装盘即可。",
+      "timer_seconds": 600,
+      "tip": "烧至汤汁浓稠。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.2,
+    "carbs_g": 29.1,
+    "fat_g": 15.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "猪肋排",
+    "葱段",
+    "姜片",
+    "鸡精"
+  ]
+}

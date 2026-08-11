@@ -1,0 +1,133 @@
+{
+  "id": "recipe_400",
+  "title": "干炸沙丁",
+  "description": "外酥里嫩，咸香适口，是下酒的好菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 6703,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "沙丁鱼",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "面粉",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "60",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "15",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "700",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理沙丁鱼",
+      "instruction": "沙丁鱼洗净，去鳃、鳞和内脏，用料酒、盐和葱姜片腌渍入味。",
+      "timer_seconds": 600,
+      "tip": "腌渍时间越长越入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "裹干粉",
+      "instruction": "将鱼身裹上一层干面粉，备用。",
+      "timer_seconds": 0,
+      "tip": "裹干粉有助于挂糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制炸糊",
+      "instruction": "全蛋、水和面粉入容器中，加1勺色拉油调成炸糊。",
+      "timer_seconds": 0,
+      "tip": "徐徐倒入水，直至炸糊用筷子捞起后呈线状滴下为宜。"
+    },
+    {
+      "step_number": 4,
+      "title": "炸制",
+      "instruction": "锅中放油烧至六七成热，转小火，逐个将沙丁鱼挂糊，入锅炸制。",
+      "timer_seconds": 180,
+      "tip": "小火炸制，避免外糊里生。"
+    },
+    {
+      "step_number": 5,
+      "title": "捞出",
+      "instruction": "炸至定形，捞出。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "复炸",
+      "instruction": "开大火，将沙丁鱼复炸一遍（约1分钟），至鱼酥脆，捞出沥油即可。",
+      "timer_seconds": 60,
+      "tip": "复炸可使口感更酥脆。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.1,
+    "carbs_g": 12.8,
+    "fat_g": 239.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "沙丁鱼",
+    "葱姜片"
+  ]
+}

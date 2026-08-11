@@ -1,0 +1,170 @@
+{
+  "id": "recipe_485",
+  "title": "海鳗鸡骨汤",
+  "description": "海鳗炸制后与多种蔬菜炖煮的鲜美汤品",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 4525,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "海鳗",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡骨",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛蒡",
+      "amount": "1/2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "鲜冬菇",
+      "amount": "4",
+      "unit": "朵",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "独活",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西芹",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "三叶芹",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "植物油",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡汤",
+      "amount": "800",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "黑胡椒粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炖鸡骨汤",
+      "instruction": "鸡骨洗净，放入沸水锅中，旺火烧沸后改用微火炖煮，汆至鸡骨发白时撇出浮沫，使汤保持滚开的状态，收至剩一半浓汤，用法兰绒布过滤。",
+      "timer_seconds": 600,
+      "tip": "保持汤滚开状态，撇净浮沫，汤更清澈。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸海鳗",
+      "instruction": "海鳗连皮带骨刺切成片，放入170～175℃的热油中，炸至表面变色后捞出。",
+      "timer_seconds": 120,
+      "tip": "油温控制在170-175℃，炸至表面变色即可，不要炸太久。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理蔬菜",
+      "instruction": "牛蒡用刀削成竹叶状，用醋漂洗，去除涩味，沥干水分。鲜冬菇切去硬蒂，再切成薄片。西芹去筋，切段，顺纤维切成细丝。胡萝卜削去皮，切细丝。独活切段，削去皮，切细丝，用醋水漂洗。",
+      "timer_seconds": 0,
+      "tip": "牛蒡和独活用醋水漂洗可去除涩味。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮汤",
+      "instruction": "鸡汤入锅煮沸，放入牛蒡、冬菇、独活和胡萝卜稍煮，加盐、酱油调味。",
+      "timer_seconds": 180,
+      "tip": "蔬菜稍煮即可，保持脆感。"
+    },
+    {
+      "step_number": 5,
+      "title": "完成",
+      "instruction": "放入海鳗鱼片，烹入少许白酒，撒入三叶芹，加少许黑胡椒粉翻匀即成。",
+      "timer_seconds": 60,
+      "tip": "海鳗片最后放入，煮开即可，避免煮老。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.7,
+    "carbs_g": 3.0,
+    "fat_g": 249.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "海鳗",
+    "鸡骨",
+    "鲜冬菇",
+    "独活",
+    "西芹",
+    "三叶芹",
+    "鸡汤",
+    "白酒",
+    "黑胡椒粉"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "recipe_422",
+  "title": "秋葵炒虾仁",
+  "description": "虾仁鲜嫩，秋葵脆爽，清爽可口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 303,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "虾仁",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "秋葵",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "1",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1/2",
+      "unit": "小勺",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1/4",
+      "unit": "小勺",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1/4",
+      "unit": "小勺",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "2",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "1/2",
+      "unit": "小勺",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理虾仁",
+      "instruction": "鲜虾洗净沥水，去头壳，去虾线，留尾，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "汆虾仁",
+      "instruction": "锅中放水，烧到八成开时加入料酒和葱姜片。将虾仁汆3~5秒钟至变色、打卷，即刻捞出沥水。",
+      "timer_seconds": 5,
+      "tip": "水温八成热下锅，可保证虾仁口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "焯秋葵",
+      "instruction": "将秋葵焯水3~5秒钟，捞出，投入凉水过凉。",
+      "timer_seconds": 5,
+      "tip": "焯水时间不宜过长，捞出后投入凉水，可使口感更脆爽。"
+    },
+    {
+      "step_number": 4,
+      "title": "切秋葵",
+      "instruction": "秋葵取出，切成小段，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "煸香调料",
+      "instruction": "锅烧热，倒入1勺油，煸香葱姜片。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "炒秋葵",
+      "instruction": "放入秋葵翻炒均匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "炒虾仁并调味",
+      "instruction": "倒入虾仁翻炒，放入盐、胡椒粉、鸡精调味，加2勺水淀粉翻炒均匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "出锅",
+      "instruction": "关火，淋入香油，拌匀后盛出即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.0,
+    "carbs_g": 22.2,
+    "fat_g": 0.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱姜片"
+  ]
+}

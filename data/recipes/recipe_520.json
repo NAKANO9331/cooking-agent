@@ -1,0 +1,91 @@
+{
+  "id": "recipe_520",
+  "title": "刀削面",
+  "description": "面叶中厚边薄，形如柳叶，入口柔滑劲韧，是山西面食的代表。",
+  "cuisine": "山西面食",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 3660,
+  "appliances_needed": [
+    "案板",
+    "刀",
+    "炒锅",
+    "燃气灶",
+    "木板"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "雪花高筋面粉",
+      "amount": "1000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用碱",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "面粉加盐、食用碱，水分多次加入，拌成絮状，揉成面团，盖上湿布饧发10分钟。",
+      "timer_seconds": 600,
+      "tip": "水要分次加，慢慢搅拌。"
+    },
+    {
+      "step_number": 2,
+      "title": "揉压",
+      "instruction": "将饧发的面团揉至表面光滑，继续饧发10分钟，反复三次。再将面团两端往中间折，压紧实，往前揉按，前后翻个儿，揉成长约50厘米的粗条坯，将有褶痕的上方压成左低右高的形状。",
+      "timer_seconds": 600,
+      "tip": "反复揉压使面团更劲道。"
+    },
+    {
+      "step_number": 3,
+      "title": "削面",
+      "instruction": "揉好的面团放在木板上，一端搭在肩膀上，另一端用左手握住，左前臂与后臂呈90°角，距锅边15厘米左右，用勾刀紧贴面团从上往下划弧线削出面叶儿，一轮一轮往下削，面叶儿直接飞入锅内沸水中，煮3分钟至熟捞起。",
+      "timer_seconds": 180,
+      "tip": "勾刀使用技巧：平削外翻。"
+    },
+    {
+      "step_number": 4,
+      "title": "上桌",
+      "instruction": "将煮熟的面条盛入碗内，带炸酱卤即可上桌。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.0,
+    "carbs_g": 184.0,
+    "fat_g": 3.8
+  },
+  "substitutions": [],
+  "tags": [
+    "山西面食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "食用碱"
+  ]
+}

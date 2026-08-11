@@ -1,0 +1,180 @@
+{
+  "id": "recipe_371",
+  "title": "黑胡椒牛柳",
+  "description": "嫩滑牛柳搭配洋葱和自制黑胡椒酱，风味浓郁，下饭佳品。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 2284,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "嫩牛肉",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红辣椒丝",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小苏打",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黑胡椒",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红葱末",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "200",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制牛肉",
+      "instruction": "牛肉逆纹理切成丝，洋葱切丝。将调料A（酱油、水、淀粉、小苏打）调匀，放入牛肉丝抓拌均匀，腌30分钟。",
+      "timer_seconds": 1800,
+      "tip": "逆纹切丝，腌制时抓匀，使牛肉更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "过油",
+      "instruction": "锅中加油烧至八成热，放入牛肉丝过油至九成熟，捞出。",
+      "timer_seconds": 60,
+      "tip": "油温要高，快速过油，保持牛肉嫩滑。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒洋葱",
+      "instruction": "炒锅洗净，置火上，加油烧热，放入洋葱丝炒香，加少许盐调味。",
+      "timer_seconds": 60,
+      "tip": "洋葱炒至半透明，香味释放。"
+    },
+    {
+      "step_number": 4,
+      "title": "盛盘",
+      "instruction": "放入红辣椒丝炒数下，一起盛出放在盘中。",
+      "timer_seconds": 30,
+      "tip": "红椒丝不宜久炒，保持脆感。"
+    },
+    {
+      "step_number": 5,
+      "title": "制作黑胡椒酱",
+      "instruction": "另起油锅，炒香蒜末和红葱末，加入调料B（酱油、料酒、黑胡椒、白糖、盐、高汤）炒煮至浓稠，成黑胡椒酱。",
+      "timer_seconds": 120,
+      "tip": "小火熬煮，让酱汁浓稠入味。"
+    },
+    {
+      "step_number": 6,
+      "title": "淋酱",
+      "instruction": "将一半黑胡椒酱淋在洋葱丝上。",
+      "timer_seconds": 0,
+      "tip": "先淋一半，让洋葱吸收酱汁。"
+    },
+    {
+      "step_number": 7,
+      "title": "拌炒牛肉",
+      "instruction": "将牛肉丝入锅中拌炒一下，加入剩余的胡椒酱，盛放在洋葱丝上即可。",
+      "timer_seconds": 60,
+      "tip": "牛肉回锅快速拌匀，裹上酱汁即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 30.8,
+    "carbs_g": 15.1,
+    "fat_g": 106.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "红辣椒丝",
+    "小苏打",
+    "黑胡椒",
+    "高汤",
+    "蒜末",
+    "红葱末"
+  ]
+}

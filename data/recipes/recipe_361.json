@@ -1,0 +1,186 @@
+{
+  "id": "recipe_361",
+  "title": "猪肉炖粉条",
+  "description": "经典东北菜，猪肉软烂，粉条爽滑，汤汁浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 1237,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "带皮五花肉",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "粉条",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大白菜叶",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "食用油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "绍酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜块",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理五花肉",
+      "instruction": "用火燎去肉皮上的毛，放温水中刮洗干净，切成块。",
+      "timer_seconds": 0,
+      "tip": "燎毛可以去腥，刮洗更干净。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸肉块",
+      "instruction": "肉块拌少许酱油，下入七成热油中炸至呈金黄色，倒入漏勺中控油。",
+      "timer_seconds": 180,
+      "tip": "炸制上色，口感更香。"
+    },
+    {
+      "step_number": 3,
+      "title": "泡粉条",
+      "instruction": "用温水浸泡粉条，洗净泡软，备用。",
+      "timer_seconds": 600,
+      "tip": "温水泡发更快。"
+    },
+    {
+      "step_number": 4,
+      "title": "处理配菜",
+      "instruction": "白菜叶洗净，切成8厘米长的段。香菜切末。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "准备调料包",
+      "instruction": "花椒、八角、桂皮装入纱布袋中，扎紧袋口，备用。",
+      "timer_seconds": 0,
+      "tip": "调料包便于捞出。"
+    },
+    {
+      "step_number": 6,
+      "title": "炖煮",
+      "instruction": "猪肉、粉条放入锅中，加绍酒、白糖、酱油、葱段、姜块、调料袋。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "调味炖熟",
+      "instruction": "锅内添汤烧沸，撇净浮沫，转小火炖至熟烂。加入白菜段，下盐、味精调好口味。",
+      "timer_seconds": 1800,
+      "tip": "小火慢炖，肉更软烂。"
+    },
+    {
+      "step_number": 8,
+      "title": "出锅",
+      "instruction": "拣出葱段、姜块和调料袋，撒香菜末，出锅装碗，上桌即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.7,
+    "carbs_g": 52.8,
+    "fat_g": 10.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "带皮五花肉",
+    "绍酒",
+    "味精",
+    "葱段",
+    "姜块"
+  ]
+}

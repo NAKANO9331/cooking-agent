@@ -1,0 +1,86 @@
+{
+  "id": "recipe_414",
+  "title": "鲜虾白菜",
+  "description": "鲜虾与白菜的经典搭配，虾油红亮，白菜爽脆。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 643,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾",
+      "amount": "6",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "大白菜",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "鲜虾剪去虾枪，剔除虾线。白菜叶与白菜帮分别处理，均切成块。",
+      "timer_seconds": 0,
+      "tip": "白菜最好选择京白菜，口感爽脆。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制鲜虾",
+      "instruction": "锅热后入油，放入鲜虾炒制，煸炒时用炒勺轻轻敲击虾头，使虾脑内的红油析出。",
+      "timer_seconds": 120,
+      "tip": "敲击虾头能让虾油更充分地释放。"
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒白菜帮",
+      "instruction": "将煸好的鲜虾推至锅边，虾油置于锅底，放入白菜帮煸炒。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "白菜帮变软后，将白菜叶放入锅中同时煸炒，加入盐调味，出锅时加入少许香油即可。",
+      "timer_seconds": 120,
+      "tip": "白菜叶比帮更容易熟，所以后放。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 57.4,
+    "carbs_g": 11.8,
+    "fat_g": 5.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

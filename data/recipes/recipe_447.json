@@ -1,0 +1,147 @@
+{
+  "id": "recipe_447",
+  "title": "韭菜炒海肠",
+  "description": "鲜嫩爽脆的韭菜炒海肠，快手美味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 160,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "海肠",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭菜",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "味极鲜",
+      "amount": "2",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "1",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1/4",
+      "unit": "小勺",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "3",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "1",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "4",
+      "unit": "滴",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理海肠",
+      "instruction": "海肠剪掉两头，去除内脏，用刀沿着外皮刮一遍，进一步去除血污，用水洗净，斜切成4~5厘米长的段。",
+      "timer_seconds": 0,
+      "tip": "刮皮时注意力度，去除血污更彻底。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "锅中放水，加入料酒、姜片，烧水至八成热，加入料酒，放入海肠，煮3~5秒钟至海肠鼓起来，立刻捞出。",
+      "timer_seconds": 5,
+      "tip": "焯水时间要短，保持海肠爽脆。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备韭菜",
+      "instruction": "韭菜切掉根部带泥的部分，洗净，切成3厘米长的段，备用。",
+      "timer_seconds": 0,
+      "tip": "韭菜段长度均匀，便于炒制。"
+    },
+    {
+      "step_number": 4,
+      "title": "调碗汁",
+      "instruction": "调好碗汁（味极鲜、香油、水淀粉、鸡精），搅拌均匀，备用。",
+      "timer_seconds": 0,
+      "tip": "提前调好碗汁，炒制时更快捷。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒韭菜",
+      "instruction": "锅中放油，倒入韭菜，炒香后加入盐。",
+      "timer_seconds": 30,
+      "tip": "旺火快炒，保持韭菜翠绿。"
+    },
+    {
+      "step_number": 6,
+      "title": "炒海肠",
+      "instruction": "放入海肠翻炒几下，倒入碗汁，将汤汁收干。",
+      "timer_seconds": 60,
+      "tip": "海肠不宜久炒，以免变老。"
+    },
+    {
+      "step_number": 7,
+      "title": "调味出锅",
+      "instruction": "滴上香醋，盛出装盘即可。",
+      "timer_seconds": 0,
+      "tip": "香醋提香，增加风味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.5,
+    "carbs_g": 11.2,
+    "fat_g": 2.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "海肠",
+    "味极鲜",
+    "姜片"
+  ]
+}

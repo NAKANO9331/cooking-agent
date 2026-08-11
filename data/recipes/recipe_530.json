@@ -1,0 +1,212 @@
+{
+  "id": "recipe_530",
+  "title": "户县软面",
+  "description": "面条宽似裤带，口感软滑，先拌面汁再盖臊子，入味十足。",
+  "cuisine": "陕西面食",
+  "prep_time_minutes": 90,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 22566,
+  "appliances_needed": [
+    "炒锅",
+    "煮锅",
+    "擀面杖"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "amount": "2500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭菜",
+      "amount": "1500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "中筋面粉",
+      "amount": "5000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "75",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "3000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "淀粉",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐（炒豆腐）",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "十三香",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小茴香",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "4",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "草果",
+      "amount": "4",
+      "unit": "粒",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "大王醋",
+      "amount": "2000",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油（拌面汁）",
+      "amount": "1000",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐（拌面汁）",
+      "amount": "400",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "200",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油泼辣子",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜蓉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作臊子",
+      "instruction": "豆腐切1厘米见方的丁，韭菜切3厘米段。净锅滑透留底油，下豆腐丁炒至边角微黄，加盐、十三香翻匀，淋酱油炒匀，下韭菜段炒至变色即可。",
+      "timer_seconds": 300,
+      "tip": "豆腐要炒到微黄才香"
+    },
+    {
+      "step_number": 2,
+      "title": "熬拌面汁",
+      "instruction": "锅滑透，放入八角、桂皮、小茴香、香叶、草果煸香，加清水大火烧沸，加葱段、姜片小火熬40分钟，加大王醋、酱油、盐、鸡精小火熬20分钟，滤渣留汁。",
+      "timer_seconds": 3600,
+      "tip": "香料要先煸香再熬"
+    },
+    {
+      "step_number": 3,
+      "title": "和面",
+      "instruction": "中筋面粉加盐、清水和成絮状，再加清水揉匀成团，最后加清水揉成光洁面团，分成200克一个的面剂子，封保鲜膜，入冰箱冷藏饧发。",
+      "timer_seconds": 1800,
+      "tip": "清水分三次加，第一次1/6，第二次2/3，第三次剩余"
+    },
+    {
+      "step_number": 4,
+      "title": "擀面切面",
+      "instruction": "取面剂子擀成2毫米厚薄片，表面撒淀粉，对折两次，切成宽4厘米的条，抖散摆盘。",
+      "timer_seconds": 0,
+      "tip": "撒淀粉防粘连"
+    },
+    {
+      "step_number": 5,
+      "title": "煮面装碗",
+      "instruction": "面条下沸水锅，水开后点凉水，再次沸腾捞出装碗，淋拌面汁80克、油泼辣子15克、蒜蓉5克拌匀，盖上豆腐臊子70克。",
+      "timer_seconds": 180,
+      "tip": "想吃筋道点水开一次就捞，想吃软点水开两次"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 90.2,
+    "carbs_g": 417.3,
+    "fat_g": 18.4
+  },
+  "substitutions": [],
+  "tags": [
+    "陕西面食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "十三香",
+    "小茴香",
+    "香叶",
+    "草果",
+    "葱段",
+    "姜片",
+    "鸡精",
+    "油泼辣子",
+    "蒜蓉"
+  ]
+}

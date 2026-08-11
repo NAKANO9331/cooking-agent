@@ -1,0 +1,123 @@
+{
+  "id": "recipe_441",
+  "title": "蒜蓉粉丝蒸扇贝",
+  "description": "蒜香浓郁，粉丝口感鲜美，是扇贝的经典吃法之一。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 698,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "扇贝",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "粉丝",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蒜蓉",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红杭椒圈",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮扇贝",
+      "instruction": "将扇贝放入锅中，放入适量的水，煮至成熟。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "取肉",
+      "instruction": "将扇贝取肉，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "泡粉丝",
+      "instruction": "粉丝放入盛器中泡开。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炸蒜蓉",
+      "instruction": "锅中放入适量花生油，放入蒜蓉，炸至金黄色。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "拌粉丝",
+      "instruction": "捞出粉丝放入盘中，放入炸好的蒜蓉、红杭椒圈和蚝油。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "蒸制",
+      "instruction": "将扇贝放入锅中，放入搅拌好的粉丝，大火蒸熟。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "淋油",
+      "instruction": "在蒸熟的扇贝上淋入滚烫的花生油即可食用。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.8,
+    "carbs_g": 64.0,
+    "fat_g": 10.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "扇贝",
+    "蒜蓉",
+    "红杭椒圈"
+  ]
+}

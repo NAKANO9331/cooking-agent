@@ -1,0 +1,115 @@
+{
+  "id": "recipe_448",
+  "title": "青菜钵",
+  "description": "清爽低脂的清肠素汤，符合现代人营养需求。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 164,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "菜心",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "枸杞",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "香葱末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "毫升",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理菜心",
+      "instruction": "菜心洗净，去老皮。",
+      "timer_seconds": 0,
+      "tip": "去除老皮使口感更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "锅中加水烧开，放入菜心焯水。",
+      "timer_seconds": 60,
+      "tip": "焯水可去除涩味。"
+    },
+    {
+      "step_number": 3,
+      "title": "切丁",
+      "instruction": "将焯水后的菜心控水，切成小丁。",
+      "timer_seconds": 0,
+      "tip": "切丁大小均匀，便于烹饪。"
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒",
+      "instruction": "锅中加花生油烧热，放入香葱末炝锅，放入菜心丁煸炒。",
+      "timer_seconds": 60,
+      "tip": "旺火煸炒，激发出香味。"
+    },
+    {
+      "step_number": 5,
+      "title": "加水煮制",
+      "instruction": "随后加入适量清水，烧开后，打去浮沫。",
+      "timer_seconds": 120,
+      "tip": "打去浮沫使汤更清澈。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "放入枸杞，加盐、鸡精调味，出锅倒入盛器中，上桌即可。",
+      "timer_seconds": 30,
+      "tip": "枸杞最后放，保持色泽。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.8,
+    "carbs_g": 3.5,
+    "fat_g": 7.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "菜心",
+    "鸡精"
+  ]
+}

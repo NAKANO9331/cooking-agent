@@ -1,0 +1,58 @@
+{
+  "id": "recipe_494",
+  "title": "小米绿豆粥",
+  "description": "清热解暑的经典粥品，搭配肉饼或饭团都很合适。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 532,
+  "appliances_needed": [
+    "电压力锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "小米",
+      "amount": "120",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "绿豆",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "淘洗",
+      "instruction": "小米和绿豆分别淘洗干净。",
+      "timer_seconds": 0,
+      "tip": "淘洗时轻轻搅拌，避免营养流失。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮粥",
+      "instruction": "将小米和绿豆放入电压力锅中，加入足量水，以预约方式煮粥。",
+      "timer_seconds": 1800,
+      "tip": "预约功能可以节省早晨时间。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.7,
+    "carbs_g": 54.4,
+    "fat_g": 1.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,146 @@
+{
+  "id": "recipe_445",
+  "title": "彩椒爆鲜鱿",
+  "description": "色彩鲜艳，口感鲜美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 678,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "小鱿鱼（笔管）",
+      "amount": "6",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "半个",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "8",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "清洗",
+      "instruction": "小鱿鱼清洗干净。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "处理鱿鱼",
+      "instruction": "去掉软刺，挤掉口器，将头部拔出，去内脏，切3~4厘米的段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "准备配料",
+      "instruction": "准备好葱姜片，彩椒洗净，掰成大小合适的块。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "汆烫",
+      "instruction": "锅中烧水，待水温八九成热，下入小鱿鱼汆3~5秒钟至变色，捞出沥水。",
+      "timer_seconds": 5,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炒彩椒",
+      "instruction": "锅中放油，煸香葱姜片，放入青红椒翻炒至有香味。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "下鱿鱼",
+      "instruction": "倒入小鱿鱼。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "调味",
+      "instruction": "翻炒十几下，放入生抽、料酒、盐、水淀粉，炒匀至汤汁收干后关火，淋入香油。",
+      "timer_seconds": 60,
+      "tip": "青红椒不易入味，因而炒制的时候要挂薄芡。"
+    },
+    {
+      "step_number": 8,
+      "title": "出锅",
+      "instruction": "盛出即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 51.7,
+    "carbs_g": 15.1,
+    "fat_g": 7.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱姜片"
+  ]
+}

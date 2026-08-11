@@ -1,0 +1,155 @@
+{
+  "id": "recipe_510",
+  "title": "南瓜剪刀面",
+  "description": "山西特色面食，用剪刀剪出银鱼状面条，配南瓜泥汤底，温暖鲜美。",
+  "cuisine": "主食",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 3951,
+  "appliances_needed": [
+    "炒锅",
+    "剪刀",
+    "蒸锅",
+    "细密漏"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "1000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "热水",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "南瓜泥",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "海带丝",
+      "amount": "35",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水晶粉",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腐竹",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青菜叶",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "8",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "热水加盐搅匀；面粉盆内加入鸡蛋，抄拌均匀，分三次倒入热盐水，用筷子搅拌成面絮后揉成面团，盖上湿布饧发15分钟。",
+      "timer_seconds": 900,
+      "tip": "用热水和面，口感更柔软。"
+    },
+    {
+      "step_number": 2,
+      "title": "剪面",
+      "instruction": "取出饧好的面团，反复揉按成表面光滑的南瓜状，托在左手上，右手用剪刀紧贴面团，快速剪出长条，一刀赶着一刀，剪成银鱼状，撒上补面，晃动使面条均匀粘一层面粉。",
+      "timer_seconds": 0,
+      "tip": "剪出的面条大小、长短要均匀，每根约5克。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮面",
+      "instruction": "剪刀面入沸水中，大火煮5分钟至熟，捞起沥干水分。",
+      "timer_seconds": 300,
+      "tip": "煮至面条浮起即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "制汤",
+      "instruction": "锅内宽水大火烧沸，将蒸熟的南瓜泥倒入细密漏内，用勺子快速按压、搅动，让南瓜泥渗入水中，过滤净渣子。",
+      "timer_seconds": 0,
+      "tip": "用细密漏过滤，使汤底细腻。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味出锅",
+      "instruction": "倒入剪刀面、海带丝、水晶粉、腐竹、青菜叶，大火烧沸，调入盐、味精、鸡精，搅匀调味后盛入铜锅内，撒葱花，下面点火后即可上桌。",
+      "timer_seconds": 300,
+      "tip": "大火烧沸，确保食材熟透。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 34.1,
+    "carbs_g": 188.8,
+    "fat_g": 7.1
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "热水",
+    "水晶粉",
+    "葱花",
+    "味精",
+    "鸡精"
+  ]
+}

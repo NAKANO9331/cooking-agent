@@ -1,0 +1,89 @@
+{
+  "id": "recipe_545",
+  "title": "酸萝卜老鸭汤",
+  "description": "川菜经典炖品，酸萝卜与老鸭同炖，味道鲜美，开胃解腻。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 180,
+  "difficulty": "中等",
+  "calories_kcal": 21,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "净水鸭",
+      "amount": "1800",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酸萝卜",
+      "amount": "900",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "7000",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "老姜",
+      "amount": "40",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒粒",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鸭子",
+      "instruction": "鸭子冲尽血水，改刀成块。炒锅烧热，下入鸭块，小火干炒至水分去尽、肉质紧实。",
+      "timer_seconds": 600,
+      "tip": "干炒可去污血，使鸭肉更紧实，便于吸收酸萝卜味道。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理酸萝卜",
+      "instruction": "酸萝卜改刀成长条备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炖制",
+      "instruction": "锅入清水烧开，下入鸭子、萝卜块、老姜（拍破）、花椒粒，大火烧开后转小火煨3小时至鸭肉软烂。",
+      "timer_seconds": 10800,
+      "tip": "小火慢炖，使鸭肉软烂入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.1,
+    "carbs_g": 0.9,
+    "fat_g": 0.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "净水鸭",
+    "酸萝卜",
+    "老姜"
+  ]
+}

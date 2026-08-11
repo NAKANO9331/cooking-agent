@@ -1,0 +1,147 @@
+{
+  "id": "recipe_364",
+  "title": "糯米蒸排骨",
+  "description": "糯米软糯，排骨鲜嫩，荷叶清香，蒸制更健康。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 130,
+  "cook_time_minutes": 90,
+  "difficulty": "中等",
+  "calories_kcal": 86,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "肋排",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糯米",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白菜叶",
+      "amount": "1",
+      "unit": "张",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱花",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌排骨",
+      "instruction": "肋排洗净，切小段，加入盐、糖、酱油、料酒、姜片、醋、鸡精、香油，腌渍2小时入味上色。",
+      "timer_seconds": 7200,
+      "tip": "腌制时间要足，更入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "泡糯米",
+      "instruction": "糯米淘洗干净，加水浸泡2小时，沥干水。",
+      "timer_seconds": 7200,
+      "tip": "糯米充分吸水，蒸出来更软糯。"
+    },
+    {
+      "step_number": 3,
+      "title": "铺白菜",
+      "instruction": "白菜叶在沸水中烫一下，沥干水，铺在盘子底部。",
+      "timer_seconds": 60,
+      "tip": "防粘增香。"
+    },
+    {
+      "step_number": 4,
+      "title": "裹糯米",
+      "instruction": "把腌好的排骨放在糯米中滚一下，使排骨表面裹上一层糯米，均匀平铺在白菜上。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "蒸制",
+      "instruction": "排骨周围略撒一些糯米，上屉蒸1.5小时，取出撒上葱花即可。",
+      "timer_seconds": 5400,
+      "tip": "大火蒸，时间要足。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.2,
+    "carbs_g": 1.7,
+    "fat_g": 1.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "肋排",
+    "糯米",
+    "葱花",
+    "姜片",
+    "鸡精"
+  ]
+}

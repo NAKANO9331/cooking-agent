@@ -1,0 +1,127 @@
+{
+  "id": "recipe_384",
+  "title": "蛋皮三丝卷",
+  "description": "蛋皮包裹鸡丝、黄瓜丝和火腿丝，清爽可口，适合作为凉菜或便当。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 557,
+  "appliances_needed": [
+    "汤锅",
+    "不粘锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "枚",
+      "category": "其他"
+    },
+    {
+      "name": "鸡胸肉",
+      "amount": "120",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小黄瓜",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "柠檬",
+      "amount": "0.5",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "沙拉酱",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮鸡胸肉",
+      "instruction": "鸡胸肉洗净，放入汤锅，加盐（1克）和柠檬片，小火煮开后煮5-8分钟，捞出放凉。",
+      "timer_seconds": 480,
+      "tip": "用筷子插一下，不出血水即熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理食材",
+      "instruction": "小黄瓜去心切丝，火腿切丝，晾凉的鸡胸肉撕成细条。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "调制蛋液",
+      "instruction": "鸡蛋打散，放入1克盐，加入水淀粉搅打均匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "煎蛋皮",
+      "instruction": "不粘锅倒入蛋液，无油煎制蛋皮。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "卷制",
+      "instruction": "蛋皮稍晾凉，将三丝放到蛋皮上，卷紧后切段。",
+      "timer_seconds": 0,
+      "tip": "卷紧切出来才美观。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味",
+      "instruction": "挤上沙拉酱即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.1,
+    "carbs_g": 16.8,
+    "fat_g": 15.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "柠檬"
+  ]
+}

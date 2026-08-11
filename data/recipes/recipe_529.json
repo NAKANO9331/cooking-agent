@@ -1,0 +1,197 @@
+{
+  "id": "recipe_529",
+  "title": "户县摆汤面",
+  "description": "汤面分碗，吃法独特，酸爽解酒，面条薄筋光。",
+  "cuisine": "陕西面食",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 50,
+  "difficulty": "中等",
+  "calories_kcal": 45007,
+  "appliances_needed": [
+    "炒锅",
+    "煮锅",
+    "擀面杖"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "amount": "5000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "中筋面粉",
+      "amount": "5000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食用碱",
+      "amount": "25",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "2500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆腐丁",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜丁",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜丁",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳丁",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄花菜丁",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苗碎",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭菜碎",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "大王醋",
+      "amount": "4000",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "500",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "400",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "十三香",
+      "amount": "45",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐（汤）",
+      "amount": "6",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作肉臊子",
+      "instruction": "肥三瘦七的五花肉切成1厘米见方的丁，肥瘦肉分开。净锅滑透留底油，先下肥肉丁煸炒出油至透明，下瘦肉丁炒香，烹入大王醋，大火烧开转小火，下姜末、盐、十三香，小火边熬边搅拌约40分钟。",
+      "timer_seconds": 2400,
+      "tip": "肥瘦肉分开炒，先炒肥肉出油再下瘦肉"
+    },
+    {
+      "step_number": 2,
+      "title": "和面",
+      "instruction": "中筋面粉加盐、食用碱、清水和成面絮，再加清水和成面团，最后加水和匀，表面刷油或包保鲜膜入冰箱冷藏半小时。",
+      "timer_seconds": 1800,
+      "tip": "面团冷藏后更好擀"
+    },
+    {
+      "step_number": 3,
+      "title": "擀面切面",
+      "instruction": "将面团擀成1.5毫米厚的薄片，切成宽3毫米的面条。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "煮面装碗",
+      "instruction": "面条下沸水锅，水沸2次捞出，整齐摆在碗中，浇煮面原汤待用。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "制作汤底",
+      "instruction": "锅入面汤500克大火烧沸，加豆腐丁、芹菜丁、胡萝卜丁、木耳丁、黄花菜丁，烧沸后下肉臊子50克，将凝固臊子烧融，调入盐、味精，下蒜苗碎、葱花煮约10秒，出锅盛碗，撒韭菜碎。",
+      "timer_seconds": 300,
+      "tip": "臊子要烧融化，汤才浓郁"
+    },
+    {
+      "step_number": 6,
+      "title": "上桌",
+      "instruction": "与面一起上桌，客人挑起面条入汤中摆透即可食用。",
+      "timer_seconds": 0,
+      "tip": "吃法类似过桥米线"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 111.5,
+    "carbs_g": 388.4,
+    "fat_g": 261.4
+  },
+  "substitutions": [],
+  "tags": [
+    "陕西面食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "食用碱",
+    "葱花",
+    "姜末",
+    "十三香",
+    "味精"
+  ]
+}

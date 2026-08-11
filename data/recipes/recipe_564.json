@@ -1,0 +1,103 @@
+{
+  "id": "recipe_564",
+  "title": "腊肉制作",
+  "description": "传统腊肉腌制与风干工艺",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 0,
+  "difficulty": "中等",
+  "calories_kcal": 1258,
+  "appliances_needed": [
+    "火枪",
+    "炒锅",
+    "大盆",
+    "挂钩"
+  ],
+  "servings": 50,
+  "ingredients": [
+    {
+      "name": "带皮猪腿肉",
+      "amount": "50000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "粗粒海盐",
+      "amount": "3500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白酒",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白糖",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "五香粉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒粒",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理肉块",
+      "instruction": "将猪腿肉放在火上燎烧去毛，刮洗干净。",
+      "timer_seconds": 0,
+      "tip": "燎烧可去除细毛和皮腥味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒盐",
+      "instruction": "净锅下入海盐和花椒粒，小火炒出香味，盛出晾凉。",
+      "timer_seconds": 300,
+      "tip": "炒盐可激发花椒香味，但不要炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制",
+      "instruction": "在猪肉块上先抹上一层白酒，再拌入混匀的盐、花椒、白糖、五香粉，将所有肉块均匀涂抹调料。",
+      "timer_seconds": 0,
+      "tip": "白酒可杀菌增香，涂抹要均匀。"
+    },
+    {
+      "step_number": 4,
+      "title": "风干",
+      "instruction": "将腌好的肉块清洗干净，挂在通风处风干，可冷冻保存3-4个月，味道更香浓。",
+      "timer_seconds": 0,
+      "tip": "风干时间视天气而定，以表面干燥、内部紧实为准。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.1,
+    "carbs_g": 6.3,
+    "fat_g": 0.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "带皮猪腿肉",
+    "白酒",
+    "五香粉"
+  ]
+}

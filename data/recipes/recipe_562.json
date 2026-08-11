@@ -1,0 +1,134 @@
+{
+  "id": "recipe_562",
+  "title": "复合豆瓣酱",
+  "description": "自制复合豆瓣酱，香辣浓郁，用于烧鱼等菜肴",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 14260,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "郫县豆瓣碎",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红泡椒碎",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡姜粒",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱碎",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "菜籽油",
+      "amount": "1000",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "猪油",
+      "amount": "500",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "500",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "500",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "150",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "80",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒香底料",
+      "instruction": "炒锅滑透，下入菜籽油1000克、猪油、红油各500克烧至四成热，下入郫县豆瓣碎500克、红泡椒碎300克中火炒匀炒香",
+      "timer_seconds": 0,
+      "tip": "四成热油温约120°C，中火慢炒出红油"
+    },
+    {
+      "step_number": 2,
+      "title": "加料熬制",
+      "instruction": "待水汽快干时下泡姜粒、洋葱碎各100克翻炒出香，倒入500克高汤",
+      "timer_seconds": 0,
+      "tip": "水汽快干时豆瓣酱更香"
+    },
+    {
+      "step_number": 3,
+      "title": "调味出锅",
+      "instruction": "调入白糖150克、保宁醋80克、鸡精、味精各50克翻匀，倒入葱花后搅匀出锅",
+      "timer_seconds": 0,
+      "tip": "糖醋比例平衡，突出复合味"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.7,
+    "carbs_g": 18.3,
+    "fat_g": 149.9
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "郫县豆瓣碎",
+    "泡姜粒",
+    "红油",
+    "高汤",
+    "鸡精",
+    "味精"
+  ]
+}

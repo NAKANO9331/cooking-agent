@@ -1,0 +1,147 @@
+{
+  "id": "recipe_396",
+  "title": "家常烧小黄花",
+  "description": "黄花鱼鲜美，汤汁浓郁，家常风味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 422,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "小黄花",
+      "amount": "6",
+      "unit": "条",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干淀粉",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜蒜片",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制黄花鱼",
+      "instruction": "小黄花去鳃和肠，去鳞后清洗干净，放上葱姜片和料酒，撒盐腌渍15分钟。",
+      "timer_seconds": 900,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "煎鱼",
+      "instruction": "将锅烧至足够热，加入2勺油，滑锅后，放入裹了一层干淀粉的小黄花，中小火煎至两面金黄。",
+      "timer_seconds": 300,
+      "tip": "煎鱼记得热锅凉油，这样不粘锅，同时要小火煎制。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香",
+      "instruction": "撒入葱姜蒜片。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "调味加水",
+      "instruction": "烹入料酒、生抽、醋，加糖和鸡精，倒入刚刚没过鱼的水，盖上锅盖。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "收汁",
+      "instruction": "中小火将汤汁收至浓稠。",
+      "timer_seconds": 600,
+      "tip": "黄花鱼肉质很嫩，尽量不要用铲子铲，炖煮一会儿后端起锅柄，晃一晃，即可避免鱼皮煳锅底。"
+    },
+    {
+      "step_number": 6,
+      "title": "出锅",
+      "instruction": "盛出，放香菜加以点缀即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.1,
+    "carbs_g": 15.6,
+    "fat_g": 15.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "小黄花",
+    "葱姜片",
+    "葱姜蒜片",
+    "鸡精"
+  ]
+}

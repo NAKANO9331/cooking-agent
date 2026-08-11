@@ -1,0 +1,135 @@
+{
+  "id": "recipe_424",
+  "title": "红焖大虾",
+  "description": "色泽红亮，虾肉酥脆，酸甜适口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 964,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾",
+      "amount": "10",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "1",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1/4",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "1/2",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "番茄酱",
+      "amount": "2",
+      "unit": "勺",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备材料",
+      "instruction": "准备好各种材料。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "处理虾",
+      "instruction": "将虾清洗干净，剪去虾须足和虾枪，将背部开浅口，用料酒姜片腌渍15分钟。",
+      "timer_seconds": 900,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煸香调料",
+      "instruction": "油锅烧热，下入姜片、葱段煸香。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "煎虾",
+      "instruction": "放入大虾，转小火煎制3~5分钟。",
+      "timer_seconds": 300,
+      "tip": "虾煎至皮脆就熟了，所以稍微煨制入味后要及时盛出来。如果时间长了肉质发柴，影响口感。"
+    },
+    {
+      "step_number": 5,
+      "title": "焖煮入味",
+      "instruction": "两面煎至虾皮酥脆，加入30毫升水、盐、糖，倒入番茄酱，翻炒均匀，将虾煮2~3分钟稍煨入味。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "收汁",
+      "instruction": "将虾盛出。汤汁旺火加热，烧至浓稠。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "摆盘",
+      "instruction": "盛出的虾摆盘。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "浇汁",
+      "instruction": "将烧好的汤汁浇淋在虾上即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 93.3,
+    "carbs_g": 16.8,
+    "fat_g": 4.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱段",
+    "姜片"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "recipe_386",
+  "title": "砂锅干豆角焗鸡腿",
+  "description": "利用鸡腿自身油脂煎制，与干豆角、香菇同焗，少油美味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 557,
+  "appliances_needed": [
+    "平底锅",
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "去骨鸡腿",
+      "amount": "1",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "干豆角",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜子",
+      "amount": "6",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "香菇",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小干洋葱",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "大料",
+      "amount": "1",
+      "unit": "颗",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "1",
+      "unit": "块",
+      "optional": false
+    },
+    {
+      "name": "冰糖",
+      "amount": "40",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡发干豆角",
+      "instruction": "干豆角提前4小时用温水泡发。",
+      "timer_seconds": 14400,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "煎鸡腿",
+      "instruction": "平底锅烧热后放入鸡腿肉，鸡皮面朝下，放入蒜子中火煎制。",
+      "timer_seconds": 180,
+      "tip": "利用鸡腿自身油脂。"
+    },
+    {
+      "step_number": 3,
+      "title": "翻面",
+      "instruction": "鸡皮面煎至彻底离开锅底时，轻轻翻面至呈金黄色。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "切块",
+      "instruction": "两面全部煎好后改刀成一指宽条。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "处理配菜",
+      "instruction": "泡发好的干豆角切寸段，香菇、小干洋葱处理备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "焗制",
+      "instruction": "将香菇、小干洋葱、干豆角放入砂锅，加入鸡腿、酱油、蚝油、冰糖、清水、大料、桂皮，大火烧至汤汁浓稠。",
+      "timer_seconds": 600,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.4,
+    "carbs_g": 42.3,
+    "fat_g": 7.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蒜子",
+    "大料"
+  ]
+}

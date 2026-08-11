@@ -1,0 +1,110 @@
+{
+  "id": "recipe_356",
+  "title": "什锦小菜",
+  "description": "彩椒、虾皮、洋葱、木耳等多种食材拌制，色彩丰富，口感多样。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 157,
+  "appliances_needed": [
+    "切刀",
+    "砧板"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "彩椒",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾皮",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "米醋",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡虾皮",
+      "instruction": "将虾皮用清水浸泡20分钟，洗净控水。",
+      "timer_seconds": 1200,
+      "tip": "浸泡去除多余盐分。"
+    },
+    {
+      "step_number": 2,
+      "title": "切丁",
+      "instruction": "洋葱、彩椒、木耳均切成虾皮大小的丁，备用。",
+      "timer_seconds": 0,
+      "tip": "切丁大小均匀，口感更好。"
+    },
+    {
+      "step_number": 3,
+      "title": "调汁",
+      "instruction": "将酱油、米醋、白糖、香油在盛器内搅匀。",
+      "timer_seconds": 0,
+      "tip": "搅拌至白糖融化。"
+    },
+    {
+      "step_number": 4,
+      "title": "拌菜",
+      "instruction": "再倒入虾皮、洋葱、彩椒、木耳，拌匀装盘即成。",
+      "timer_seconds": 0,
+      "tip": "拌匀后即可食用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.5,
+    "carbs_g": 9.5,
+    "fat_g": 2.9
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

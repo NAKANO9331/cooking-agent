@@ -1,0 +1,150 @@
+{
+  "id": "recipe_523",
+  "title": "茄子卤",
+  "description": "茄丁软糯，酱香浓郁，是长寿拉面的经典搭配。",
+  "cuisine": "山西面食",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 124,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "细密漏"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "圆茄",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "五花肉丁",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜子",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜蓉辣椒酱",
+      "amount": "0.5",
+      "unit": "瓶",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "1000",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "东古一品鲜",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理茄子",
+      "instruction": "圆茄去皮，改刀成1厘米见方小丁，入六成热油浸炸至透，水分略干、表面金黄，捞出沥干后焯水，去除多余油分。",
+      "timer_seconds": 180,
+      "tip": "炸透但不要炸焦。"
+    },
+    {
+      "step_number": 2,
+      "title": "熬酱汁",
+      "instruction": "锅留底油，加拍碎的蒜子、葱段，小火煸炒出香味，炒至水分略干变焦，下入蒜蓉辣椒酱炒匀炒香，加入清水搅匀烧开，加热时不停搅拌，烧制5分钟后用细密漏打去料渣，倒入盆内待用。",
+      "timer_seconds": 300,
+      "tip": "不停搅拌使酱料充分融入汤里。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒肉",
+      "instruction": "锅留底油，下入五花肉丁煸炒出油分。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "合烧",
+      "instruction": "倒入茄丁，翻匀后倒入熬好的汤汁，大火烧沸，调入东古一品鲜、老抽、盐、味精、鸡精、白糖，淋湿淀粉，搅匀勾芡，盛入料盆内即可。",
+      "timer_seconds": 300,
+      "tip": "勾芡使汤汁浓稠。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.1,
+    "carbs_g": 5.1,
+    "fat_g": 0.0
+  },
+  "substitutions": [],
+  "tags": [
+    "山西面食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "圆茄",
+    "五花肉丁",
+    "蒜子",
+    "葱段",
+    "蒜蓉辣椒酱",
+    "东古一品鲜",
+    "味精",
+    "鸡精"
+  ]
+}

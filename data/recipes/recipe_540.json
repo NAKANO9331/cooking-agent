@@ -1,0 +1,157 @@
+{
+  "id": "recipe_540",
+  "title": "辣鸡粉",
+  "description": "南宁人气米粉，鸡块加糟辣椒、白腐乳炒至软烂，香辣过瘾，带发酵香气。",
+  "cuisine": "米粉",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 1385,
+  "appliances_needed": [
+    "炒锅",
+    "电锅",
+    "漏勺",
+    "碗"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "米粉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡块",
+      "amount": "8",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "油酥花生米",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜片",
+      "amount": "80",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜瓣",
+      "amount": "80",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "80",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糟辣椒",
+      "amount": "200",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "桂林白腐乳碎",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "陈皮",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "1",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "40",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒鸡块",
+      "instruction": "锅入底油烧至四成热，下姜片、蒜瓣各80克爆香，放入鸡块3000克，加老抽30克、白糖80克小火煸炒10分钟至表皮收紧、上色。",
+      "timer_seconds": 600,
+      "tip": "小火煸炒，避免鸡块烧焦。"
+    },
+    {
+      "step_number": 2,
+      "title": "炖鸡块",
+      "instruction": "下入糟辣椒200克、桂林白腐乳碎30克、陈皮8克、香叶5克、八角1个继续翻炒5分钟，添入清水没过鸡块，调入味精40克、白胡椒粉20克，大火烧开转小火炖40分钟，待鸡肉软烂，起锅装入盆中。",
+      "timer_seconds": 2400,
+      "tip": "炖煮时间要足，鸡肉才能软烂入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮粉",
+      "instruction": "将电锅中的水温调至60℃，下入米粉150克浸煮30秒，捞出沥干，倒入碗中。",
+      "timer_seconds": 30,
+      "tip": "水温控制在60℃，煮30秒口感最Q弹。"
+    },
+    {
+      "step_number": 4,
+      "title": "装碗",
+      "instruction": "在米粉上加辣鸡8-10块，撒油酥花生米30克即可上桌，客人可依照喜好自行添加卤水和小料。",
+      "timer_seconds": 0,
+      "tip": "辣鸡块带些汤汁，味道更浓郁。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 31.7,
+    "carbs_g": 267.0,
+    "fat_g": 20.4
+  },
+  "substitutions": [],
+  "tags": [
+    "米粉",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "鸡块",
+    "姜片",
+    "蒜瓣",
+    "糟辣椒",
+    "桂林白腐乳碎",
+    "陈皮",
+    "香叶",
+    "味精"
+  ]
+}

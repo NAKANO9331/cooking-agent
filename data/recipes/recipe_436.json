@@ -1,0 +1,125 @@
+{
+  "id": "recipe_436",
+  "title": "五花肉炒花蛤",
+  "description": "五花肉香浓，花蛤鲜美，汤汁拌饭绝佳。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1214,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "花蛤",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪五花肉",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "15",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "葱姜丝",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红椒",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "毫升",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "花蛤吐净泥沙，洗净；猪五花肉洗净，切片；香菜择洗干净，切段。",
+      "timer_seconds": 0,
+      "tip": "花蛤提前用盐水浸泡吐沙。"
+    },
+    {
+      "step_number": 2,
+      "title": "爆香调料",
+      "instruction": "净锅置火上，倒入色拉油烧热，下葱姜丝、干红椒爆香。",
+      "timer_seconds": 0,
+      "tip": "小火爆香，避免炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒五花肉",
+      "instruction": "放入五花肉片煸炒至熟，调入盐、白糖。",
+      "timer_seconds": 180,
+      "tip": "煸炒出油，肉片微焦更香。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒花蛤",
+      "instruction": "下入花蛤，烹入酱油，炒至花蛤肉熟透后撒入香菜段，淋入香油，装入盘中即可。",
+      "timer_seconds": 300,
+      "tip": "炒至花蛤开口即熟。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.2,
+    "carbs_g": 3.7,
+    "fat_g": 59.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "花蛤",
+    "葱姜丝"
+  ]
+}

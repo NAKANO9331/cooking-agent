@@ -1,0 +1,113 @@
+{
+  "id": "recipe_404",
+  "title": "干煎带鱼",
+  "description": "外皮酥脆，内里鲜嫩，咸香适口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 94,
+  "appliances_needed": [
+    "平底锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "新鲜带鱼",
+      "amount": "1",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "淀粉",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜丝红椒丝",
+      "amount": "8",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "0.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理带鱼",
+      "instruction": "将刀鱼去头和内脏，洗净切段，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "在鱼段上切梳子花刀，加入盐、胡椒粉、料酒和葱姜片，腌渍15分钟。",
+      "timer_seconds": 900,
+      "tip": "梳子花刀更易入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "煎制",
+      "instruction": "锅子烧热后加入1勺油，将带鱼段裹干淀粉，下锅煎制。",
+      "timer_seconds": 180,
+      "tip": "热锅凉油，下锅后不要立刻翻动。"
+    },
+    {
+      "step_number": 4,
+      "title": "翻面焖制",
+      "instruction": "煎至能推动后翻面，至两面金黄，烹入1勺料酒，盖锅盖，稍微焖一下，收干水分。",
+      "timer_seconds": 120,
+      "tip": "烹入料酒可以去腥提味。"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘",
+      "instruction": "盛出摆盘。留底油，将姜丝和红椒丝煸香，点缀在刀鱼上即可。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.2,
+    "carbs_g": 9.2,
+    "fat_g": 0.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱姜片"
+  ]
+}

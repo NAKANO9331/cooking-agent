@@ -1,0 +1,159 @@
+{
+  "id": "recipe_366",
+  "title": "菜心炒培根",
+  "description": "鲜香不腻，营养开胃，做法简单，适合上班族。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 208,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "菜心",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "培根",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "彩椒",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "3",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备菜",
+      "instruction": "菜心斜刀切小段，培根切小块，彩椒切条，姜、蒜切片，小葱切段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "过油",
+      "instruction": "把培根过油。",
+      "timer_seconds": 60,
+      "tip": "培根过油更香。"
+    },
+    {
+      "step_number": 3,
+      "title": "焯水",
+      "instruction": "菜心、彩椒焯水。",
+      "timer_seconds": 60,
+      "tip": "焯水保持翠绿。"
+    },
+    {
+      "step_number": 4,
+      "title": "爆香",
+      "instruction": "锅内放入植物油烧热，煸香葱、姜、蒜。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "翻炒",
+      "instruction": "加入菜心和培根。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "加入调料翻炒，勾芡即可。",
+      "timer_seconds": 60,
+      "tip": "勾芡使汤汁浓稠。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.3,
+    "carbs_g": 3.2,
+    "fat_g": 10.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "菜心",
+    "培根",
+    "味精",
+    "鸡粉"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "recipe_486",
+  "title": "西红柿鲜虾蛋花汤",
+  "description": "鲜虾与西红柿、鸡蛋搭配的酸甜开胃汤品",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 452,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾仁",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西红柿",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "葱蒜片",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小香葱",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "番茄酱",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "2.5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制虾仁",
+      "instruction": "鲜虾仁入容器中，加入料酒、盐、胡椒粉和淀粉抓匀，备用。",
+      "timer_seconds": 0,
+      "tip": "腌制虾仁去腥入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香配料",
+      "instruction": "锅中放油，加入葱片和蒜片煸香。",
+      "timer_seconds": 30,
+      "tip": "小火煸香，避免炒焦。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒西红柿",
+      "instruction": "去皮的西红柿切小块，下锅翻炒十几下。",
+      "timer_seconds": 60,
+      "tip": "翻炒至西红柿出汁。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮汤",
+      "instruction": "加入1勺番茄酱炒匀，倒入热水，快烧开时加入虾仁。",
+      "timer_seconds": 120,
+      "tip": "热水可缩短煮汤时间。"
+    },
+    {
+      "step_number": 5,
+      "title": "淋蛋液",
+      "instruction": "汤烧开后倒入搅打均匀的蛋液。",
+      "timer_seconds": 30,
+      "tip": "蛋液倒入后稍等片刻再搅拌，形成蛋花。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "蛋液膨起后立即关火，用铲子将锅底轻推，加入盐、鸡精、香油调味。撒小香葱，盛出即可。",
+      "timer_seconds": 0,
+      "tip": "蛋液膨起立即关火，口感更嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.6,
+    "carbs_g": 8.8,
+    "fat_g": 13.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱蒜片",
+    "鸡精"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "recipe_367",
+  "title": "培根煎蛋饼",
+  "description": "简单的西式菜肴，制作简单，营养美味。",
+  "cuisine": "西式",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 335,
+  "appliances_needed": [
+    "平底锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "培根",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "红尖椒",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭菜",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切培根",
+      "instruction": "将培根切段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "打蛋",
+      "instruction": "把鸡蛋打入盛器中，搅匀，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "切配菜",
+      "instruction": "将韭菜择去老叶，切末；将红尖椒洗净，切末。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "调蛋液",
+      "instruction": "把韭菜末、红椒末放入鸡蛋中，放入盐、鸡精调味，搅匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "煎蛋",
+      "instruction": "锅中放入适量的花生油烧热，把调好的鸡蛋倒入锅中。",
+      "timer_seconds": 120,
+      "tip": "中小火煎制。"
+    },
+    {
+      "step_number": 6,
+      "title": "放培根",
+      "instruction": "把培根放到鸡蛋上面煎熟即可。",
+      "timer_seconds": 180,
+      "tip": "煎至蛋液凝固，培根出油。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.0,
+    "carbs_g": 2.5,
+    "fat_g": 14.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西式",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "培根",
+    "鸡精"
+  ]
+}

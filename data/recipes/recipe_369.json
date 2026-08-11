@@ -1,0 +1,180 @@
+{
+  "id": "recipe_369",
+  "title": "小炒美容蹄",
+  "description": "猪蹄先煮后炒，搭配美人椒、杭椒和香芹，口感丰富，香辣开胃。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 391,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪前蹄",
+      "amount": "700",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "美人椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "杭椒",
+      "amount": "70",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香芹",
+      "amount": "45",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "柱侯酱",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理猪蹄",
+      "instruction": "锅内放凉水，放入猪蹄煮熟透，捞出后剔骨，将肉切成条状备用。",
+      "timer_seconds": 0,
+      "tip": "煮猪蹄时水量要没过猪蹄，确保煮熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "切配菜",
+      "instruction": "将美人椒、杭椒和香芹洗净，切成条状。葱切段，姜、蒜切片。",
+      "timer_seconds": 0,
+      "tip": "配菜切条大小与猪蹄肉条相近，更美观。"
+    },
+    {
+      "step_number": 3,
+      "title": "过油",
+      "instruction": "锅中放油烧热，将切好的美人椒、杭椒和香芹放入锅中过油，捞出备用。",
+      "timer_seconds": 30,
+      "tip": "过油时间不宜过长，保持蔬菜脆嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "爆香调料",
+      "instruction": "热锅放油，加入葱段、姜片、蒜片和柱侯酱，小火爆香。",
+      "timer_seconds": 30,
+      "tip": "柱侯酱需炒出香味，才能更好地激发风味。"
+    },
+    {
+      "step_number": 5,
+      "title": "翻炒调味",
+      "instruction": "放入过油的美人椒、杭椒和香芹，与调料一起煸炒，再放入猪蹄肉条翻炒均匀。",
+      "timer_seconds": 60,
+      "tip": "大火快炒，锁住食材水分。"
+    },
+    {
+      "step_number": 6,
+      "title": "勾芡出锅",
+      "instruction": "用水淀粉勾芡，加入盐、味精、鸡粉、白糖、生抽调味，翻炒均匀，起锅时淋入香油。",
+      "timer_seconds": 30,
+      "tip": "勾芡后快速翻炒，使汤汁均匀包裹食材。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.6,
+    "carbs_g": 16.9,
+    "fat_g": 14.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "猪前蹄",
+    "美人椒",
+    "杭椒",
+    "香芹",
+    "味精",
+    "鸡粉",
+    "柱侯酱"
+  ]
+}

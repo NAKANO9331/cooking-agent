@@ -1,0 +1,92 @@
+{
+  "id": "recipe_557",
+  "title": "水盐菜炒五花肉",
+  "description": "咸香下饭，水盐菜风味独特",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 34,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "煮熟的带皮五花肉",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水盐菜碎",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒圈",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苗段",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "郫县豆瓣酱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水",
+      "amount": "60",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切肉",
+      "instruction": "熟五花肉切成长7厘米、宽3厘米的片。",
+      "timer_seconds": 0,
+      "tip": "肉片大小均匀，便于成熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅中放油，下五花肉片煸炒出油，加入郫县豆瓣酱炒出红油，放入水盐菜碎、红椒圈、蒜苗段，加生抽和水炒匀即可。",
+      "timer_seconds": 300,
+      "tip": "炒肉片时加上60克水，可使肉质更嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.2,
+    "carbs_g": 2.3,
+    "fat_g": 0.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "煮熟的带皮五花肉"
+  ]
+}

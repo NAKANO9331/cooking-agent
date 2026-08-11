@@ -1,0 +1,137 @@
+{
+  "id": "recipe_365",
+  "title": "蒸茄拌肉酱",
+  "description": "茄子软烂，肉酱咸香，简单快手，下饭好菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 548,
+  "appliances_needed": [
+    "蒸锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "嫩茄子",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪瘦肉末",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "黄豆酱",
+      "amount": "75",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理茄子",
+      "instruction": "茄子去皮，洗净，切成条，放盘内。",
+      "timer_seconds": 0,
+      "tip": "切好后撒少许盐拌匀，可防氧化变黑。"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸茄子",
+      "instruction": "茄条上锅蒸至熟烂，取出沥去水。",
+      "timer_seconds": 600,
+      "tip": "蒸软烂即可。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒肉末",
+      "instruction": "炒锅放油烧热，下姜末、蒜末爆香，加入肉末炒至变色。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒酱",
+      "instruction": "放入黄豆酱、葱花、料酒炒出香味。",
+      "timer_seconds": 60,
+      "tip": "炒出酱香味。"
+    },
+    {
+      "step_number": 5,
+      "title": "制肉酱",
+      "instruction": "再加入少许清水、味精炒至熟透，制成肉酱。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "拌制",
+      "instruction": "将蒸好的茄子放入盘内，把炒好的肉酱放在茄子上，食时拌匀即成。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.8,
+    "carbs_g": 20.1,
+    "fat_g": 16.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "猪瘦肉末",
+    "葱花",
+    "姜末",
+    "蒜末",
+    "味精"
+  ]
+}

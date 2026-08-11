@@ -1,0 +1,119 @@
+{
+  "id": "recipe_483",
+  "title": "萝卜丝鲫鱼汤",
+  "description": "汤汁鲜美，萝卜丝清甜，鲫鱼肉质细嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 750,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲫鱼",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白萝卜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "大葱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "白萝卜去皮，洗净，切成细丝。葱、姜洗净，葱切成长段，姜切成细丝。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "处理鲫鱼",
+      "instruction": "鲫鱼去鳞、鳃及内脏，洗干净，在鱼身两面划十字花刀。炒锅上火，倒油烧热，放进鲫鱼煎炸，炸至两面金黄。",
+      "timer_seconds": 300,
+      "tip": "小火慢煎，一面煎黄再翻面，避免鱼皮破损。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮汤",
+      "instruction": "倒入适量清水，放入葱、姜、萝卜丝、味精、盐和料酒，盖上锅盖，大火煮开。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "慢炖",
+      "instruction": "调至小火慢炖10分钟左右。",
+      "timer_seconds": 600,
+      "tip": "小火慢炖，汤更鲜美。"
+    },
+    {
+      "step_number": 5,
+      "title": "出锅",
+      "instruction": "取出葱段，装盘即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 44.2,
+    "carbs_g": 17.6,
+    "fat_g": 14.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "味精"
+  ]
+}

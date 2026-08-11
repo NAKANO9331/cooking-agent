@@ -1,0 +1,134 @@
+{
+  "id": "recipe_461",
+  "title": "花生排骨煲",
+  "description": "炸制后的排骨与花生同煲使汤味浓郁、肉酥味美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 2349,
+  "appliances_needed": [
+    "炒锅",
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "排骨",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生米",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "100",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮花生米",
+      "instruction": "花生米洗净，倒入锅里，加水和少许盐同煮。",
+      "timer_seconds": 0,
+      "tip": "加盐煮花生米可以提前入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌渍排骨",
+      "instruction": "排骨洗净，加入盐、姜粒、生粉腌渍。",
+      "timer_seconds": 0,
+      "tip": "腌渍10-15分钟，让排骨更入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "煎炸排骨",
+      "instruction": "锅烧热，倒入适量食用油，放入排骨煎炸，炸时火调小点，把一面煎成金黄后再煎另一面。",
+      "timer_seconds": 300,
+      "tip": "小火慢炸，确保排骨内部熟透且外皮金黄。"
+    },
+    {
+      "step_number": 4,
+      "title": "转入砂锅",
+      "instruction": "另起砂锅，将炸好的排骨放入砂锅。",
+      "timer_seconds": 0,
+      "tip": "砂锅保温性好，适合慢炖。"
+    },
+    {
+      "step_number": 5,
+      "title": "炖煮",
+      "instruction": "加入水，放葱段、姜片，下入花生米，大火煮开后转小火继续煮。",
+      "timer_seconds": 600,
+      "tip": "水量要没过食材，小火慢炖使排骨酥烂。"
+    },
+    {
+      "step_number": 6,
+      "title": "勾芡收汁",
+      "instruction": "待肉酥烂时，用生粉加水打个薄芡，大火收汁。",
+      "timer_seconds": 120,
+      "tip": "薄芡让汤汁更浓稠，大火收汁时注意搅拌防止粘锅。"
+    },
+    {
+      "step_number": 7,
+      "title": "调味出锅",
+      "instruction": "用盐和鸡精调味，加入葱花，即可享用。",
+      "timer_seconds": 0,
+      "tip": "根据个人口味调整盐量。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 37.6,
+    "carbs_g": 17.1,
+    "fat_g": 106.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "味精"
+  ]
+}

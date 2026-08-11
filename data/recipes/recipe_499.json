@@ -1,0 +1,69 @@
+{
+  "id": "recipe_499",
+  "title": "薏米红豆水",
+  "description": "祛湿利水的经典饮品，适合湿热季节饮用。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 0,
+  "appliances_needed": [
+    "锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "薏米",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红豆",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浸泡",
+      "instruction": "薏米、红豆分别洗净（无需浸泡），放入锅中，倒入足量的水，开火煮至水沸后关火，闷约1小时至锅子凉下来。",
+      "timer_seconds": 3600,
+      "tip": "三煮三闷的方法省火又省时。"
+    },
+    {
+      "step_number": 2,
+      "title": "再煮",
+      "instruction": "再开火，煮至锅中水再次沸腾，关火闷一夜。",
+      "timer_seconds": 600,
+      "tip": "闷一夜让味道更浓郁。"
+    },
+    {
+      "step_number": 3,
+      "title": "加热",
+      "instruction": "放薏米和红豆的锅再次开火煮沸，关火静置放凉。",
+      "timer_seconds": 300,
+      "tip": "早晨加热即可饮用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.0,
+    "carbs_g": 0.0,
+    "fat_g": 0.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "薏米",
+    "红豆"
+  ]
+}

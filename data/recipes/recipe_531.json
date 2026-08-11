@@ -1,0 +1,159 @@
+{
+  "id": "recipe_531",
+  "title": "镶皮子",
+  "description": "懒凉皮，不用洗面筋，口感柔软筋道，制作快捷。",
+  "cuisine": "陕西小吃",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 18693,
+  "appliances_needed": [
+    "蒸锅",
+    "箩箩（白铁皮盘）",
+    "大盆"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "普通面粉",
+      "amount": "5000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "5000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食用碱",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟菜籽油",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆芽",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜丝",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "芝麻酱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "五香料醋",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油泼辣子",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜泥",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调面浆",
+      "instruction": "面粉分六次倒入清水，每次搅拌均匀，依次为絮状、面团、稠糊、稀糊、面浆，将盐、食用碱用水化开倒入面糊搅匀。",
+      "timer_seconds": 600,
+      "tip": "面浆稀稠度以能呈筷子粗细垂直不间断下落为最佳"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸皮子",
+      "instruction": "箩箩刷薄油，倒一勺面浆，双手水平提起放入沸水锅，一边加热一边晃动让面浆摊平，加盖大火烧至热气腾起后继续加热2分钟。",
+      "timer_seconds": 120,
+      "tip": "必须用大火，否则影响软度和筋度"
+    },
+    {
+      "step_number": 3,
+      "title": "冷却成形",
+      "instruction": "取出箩箩迅速放入凉水大盆，使面浆急速冷却成形。",
+      "timer_seconds": 60,
+      "tip": "一定要快速降温，不能自然晾凉，否则口感发黏"
+    },
+    {
+      "step_number": 4,
+      "title": "刷油脱模",
+      "instruction": "在成形的皮子表面刷一层熟菜籽油，用筷子沿四周划一圈，使皮子与箩箩分开，取出叠放。",
+      "timer_seconds": 0,
+      "tip": "刷油防粘连"
+    },
+    {
+      "step_number": 5,
+      "title": "切条装碗",
+      "instruction": "将皮子叠3-4层，改刀成粗细均匀的条，装入碗内，调入芝麻酱、五香料醋、油泼辣子、蒜泥、香油、盐，放焯熟豆芽、黄瓜丝拌匀即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 56.4,
+    "carbs_g": 368.6,
+    "fat_g": 11.4
+  },
+  "substitutions": [],
+  "tags": [
+    "陕西小吃",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "食用碱",
+    "熟菜籽油",
+    "油泼辣子",
+    "蒜泥"
+  ]
+}

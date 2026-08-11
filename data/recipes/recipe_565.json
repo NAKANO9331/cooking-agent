@@ -1,0 +1,130 @@
+{
+  "id": "recipe_565",
+  "title": "川味腊肠",
+  "description": "麻辣鲜香，风干腊肠，适合冬季制作",
+  "cuisine": "川菜",
+  "prep_time_minutes": 90,
+  "cook_time_minutes": 0,
+  "difficulty": "中等",
+  "calories_kcal": 1256,
+  "appliances_needed": [
+    "盆",
+    "棉线",
+    "晾晒架"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "去皮猪后臀瘦肉",
+      "amount": "3500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肥肉",
+      "amount": "2000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪小肠",
+      "amount": "750",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "辣椒粉",
+      "amount": "350",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "150",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白酒",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒粉",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "35",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒面",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切肉腌制",
+      "instruction": "肥瘦肉分别洗净，改刀成1厘米见方的丁，装入盆中，加入所有调料拌匀，腌制1小时。",
+      "timer_seconds": 3600,
+      "tip": "肉丁大小均匀，腌制时间充足更入味"
+    },
+    {
+      "step_number": 2,
+      "title": "处理肠衣",
+      "instruction": "在腌肉时处理肠衣，将猪小肠表面清洗干净，去除杂质。",
+      "timer_seconds": 0,
+      "tip": "肠衣需彻底洗净，避免异味"
+    },
+    {
+      "step_number": 3,
+      "title": "灌肠",
+      "instruction": "用棉线栓住肠子的一端，另一端套入灌肠工具，将腌好的肉馅灌入肠衣中，分段扎紧。",
+      "timer_seconds": 0,
+      "tip": "灌肠时避免空气进入，压实但不过紧"
+    },
+    {
+      "step_number": 4,
+      "title": "风干晾晒",
+      "instruction": "灌好的肠子挂起晾晒3-5日，隔天翻面以保持干燥均匀。",
+      "timer_seconds": 259200,
+      "tip": "风干时间视天气而定，阴凉通风处最佳"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.4,
+    "carbs_g": 25.5,
+    "fat_g": 4.8
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "去皮猪后臀瘦肉",
+    "肥肉",
+    "猪小肠",
+    "白酒",
+    "味精",
+    "胡椒面"
+  ]
+}

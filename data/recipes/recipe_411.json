@@ -1,0 +1,135 @@
+{
+  "id": "recipe_411",
+  "title": "三鲜炒春笋",
+  "description": "春笋脆嫩，搭配海鲜，清爽鲜美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 348,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "春笋",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鱿鱼",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾仁",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蟹柳",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱花",
+      "amount": "6",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "6",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "25",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "春笋剥壳，削皮，去老根，洗净。将春笋和蟹柳分别切成菱形片。鱿鱼洗净，除去筋膜，切成花刀片。虾仁洗净，除去泥沙杂质。",
+      "timer_seconds": 0,
+      "tip": "菱形片美观，鱿鱼花刀更易入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "锅内加清水烧沸，将鱿鱼和虾仁一同下锅汆一下，捞出沥水，备用。",
+      "timer_seconds": 60,
+      "tip": "汆水可以去除腥味。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "净炒锅放油烧至六七成热，爆香葱、蒜，倒入春笋、鱿鱼、虾仁、蟹柳。",
+      "timer_seconds": 120,
+      "tip": "大火快炒，保持食材脆嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "加入盐、鸡粉、味精翻炒均匀入味，淋明油，出锅盛盘即成。",
+      "timer_seconds": 60,
+      "tip": "淋明油增加菜品光泽。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.9,
+    "carbs_g": 3.3,
+    "fat_g": 8.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "春笋",
+    "蟹柳",
+    "葱花",
+    "蒜末",
+    "味精",
+    "鸡粉"
+  ]
+}

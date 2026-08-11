@@ -1,0 +1,158 @@
+{
+  "id": "recipe_479",
+  "title": "鸭血粉丝汤",
+  "description": "南京传统名吃，口感鲜香爽滑，让人爱不释手。",
+  "cuisine": "南京小吃",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1125,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸭血",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆腐泡",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "粉丝",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒",
+      "amount": "3",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "香菜末",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "鸭血洗净，切块，豆腐泡切开，两者均入碗中，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "泡粉丝",
+      "instruction": "粉丝剪成段，放入清水中浸泡后，备用；香菜切末，备用。",
+      "timer_seconds": 300,
+      "tip": "粉丝提前浸泡，避免煮时糊汤。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香",
+      "instruction": "锅烧热，倒入油，爆香葱、姜、花椒、干辣椒。",
+      "timer_seconds": 30,
+      "tip": "小火爆香，炒出香味。"
+    },
+    {
+      "step_number": 4,
+      "title": "翻炒",
+      "instruction": "倒入豆腐泡和鸭血，慢慢翻炒。",
+      "timer_seconds": 120,
+      "tip": "轻翻，避免鸭血破碎。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮汤",
+      "instruction": "加入高汤或者清水，煮开后放入粉丝。",
+      "timer_seconds": 300,
+      "tip": "用高汤味道更鲜。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味",
+      "instruction": "待粉丝烧透后，加盐、味精调味。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "出锅",
+      "instruction": "出锅时撒上香菜、胡椒粉、香油即可享用美食。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 22.6,
+    "carbs_g": 100.0,
+    "fat_g": 18.9
+  },
+  "substitutions": [],
+  "tags": [
+    "南京小吃",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸭血",
+    "味精"
+  ]
+}

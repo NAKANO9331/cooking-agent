@@ -1,0 +1,158 @@
+{
+  "id": "recipe_519",
+  "title": "大柳面",
+  "description": "面条筋道爽滑，搭配丰富面码，是山东特色面食。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 2525,
+  "appliances_needed": [
+    "案板",
+    "擀面杖",
+    "刀",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "时令蔬菜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉丁",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花生碎",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用碱",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芝麻盐",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜泥",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "炸酱",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "将盐和食用碱加水化开，与鸡蛋一起倒入面粉中，双手抄拌均匀。",
+      "timer_seconds": 0,
+      "tip": "冬季用温水和面，可加快发酵速度。"
+    },
+    {
+      "step_number": 2,
+      "title": "揉面",
+      "instruction": "双拳用力按压面团，挤出面团里的空气，反复揉至表面光滑。",
+      "timer_seconds": 0,
+      "tip": "面团要硬，最少揉40分钟。"
+    },
+    {
+      "step_number": 3,
+      "title": "擀面",
+      "instruction": "将面团先从边缘擀薄，中间用擀面杖压几下后再擀压至薄，面片擀大后对折继续擀制。",
+      "timer_seconds": 0,
+      "tip": "擀面时用小米面或玉米淀粉作补面，防止粘连。"
+    },
+    {
+      "step_number": 4,
+      "title": "切面",
+      "instruction": "将面片一层层叠起来，下宽上窄，轻按快切，寸面十刀。",
+      "timer_seconds": 0,
+      "tip": "切面要均匀。"
+    },
+    {
+      "step_number": 5,
+      "title": "揉面",
+      "instruction": "面条切好后撒补面，双手捻起上层，慢慢提起，捧在手里猛然往前撒，如撒网般铺开，再撒一层补面，握住中间拎起抖散，摔打几下，反复几次至丝丝分明。",
+      "timer_seconds": 0,
+      "tip": "此步骤增加面条韧劲。"
+    },
+    {
+      "step_number": 6,
+      "title": "煮面",
+      "instruction": "右手拎面，左手托底，如撒网般将面条呈扇面状撒入沸水锅，用长筷子不停翻挑，煮至微黄，水滚开后捞起，放入温水盆中过一下。",
+      "timer_seconds": 180,
+      "tip": "煮至面条浮起即可。"
+    },
+    {
+      "step_number": 7,
+      "title": "上碗",
+      "instruction": "面条盛入碗中，跟时令蔬菜、肉丁、芝麻盐、花生碎、蒜泥、红油、炸酱等面码，由客人自行调配。",
+      "timer_seconds": 0,
+      "tip": "面码可随个人喜好调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.3,
+    "carbs_g": 95.2,
+    "fat_g": 16.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "时令蔬菜",
+    "食用碱",
+    "蒜泥",
+    "红油",
+    "炸酱"
+  ]
+}

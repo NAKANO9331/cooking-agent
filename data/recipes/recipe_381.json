@@ -1,0 +1,146 @@
+{
+  "id": "recipe_381",
+  "title": "香芋炒鸡柳",
+  "description": "鸡柳外酥里嫩，香芋软糯咸香，搭配椒盐，风味独特。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 424,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡柳",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "香芋",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青尖椒条",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红尖椒条",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜片",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "椒盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将鸡肉切成细条，洗净，备用。香芋去皮，洗净，切成条。",
+      "timer_seconds": 0,
+      "tip": "鸡柳切条均匀，便于炸制。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制与挂糊",
+      "instruction": "将鸡肉放入盛器中，放入盐、鸡精、料酒腌制调味。盛器中打入鸡蛋，放入淀粉搅拌成糊状，放入腌制的鸡肉，裹沾均匀。",
+      "timer_seconds": 600,
+      "tip": "面糊要均匀包裹鸡柳。"
+    },
+    {
+      "step_number": 3,
+      "title": "炸鸡柳",
+      "instruction": "锅中放入花生油烧至六成热，将裹沾好糊的鸡肉条放入锅中，炸至鸡柳为金黄色后捞出。",
+      "timer_seconds": 180,
+      "tip": "六成热油温约180℃。"
+    },
+    {
+      "step_number": 4,
+      "title": "炸香芋",
+      "instruction": "锅中放入花生油烧至六成热，放入香芋炸至金黄色，捞出。",
+      "timer_seconds": 180,
+      "tip": "香芋炸至表面金黄，内部软糯。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒制调味",
+      "instruction": "锅中放入适量的花生油，放入青尖椒条、红尖椒条、蒜片炒香。放入炸好的香芋条进行翻炒成熟，撒上椒盐即可。",
+      "timer_seconds": 0,
+      "tip": "最后撒椒盐，味道更香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.5,
+    "carbs_g": 10.1,
+    "fat_g": 17.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡柳",
+    "香芋",
+    "蒜片",
+    "鸡精"
+  ]
+}

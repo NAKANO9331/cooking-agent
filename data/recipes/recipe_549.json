@@ -1,0 +1,108 @@
+{
+  "id": "recipe_549",
+  "title": "松茸炖鸡",
+  "description": "用云南珍贵的野生菌松茸炖土鸡，营养丰富，味道鲜美。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 180,
+  "difficulty": "简单",
+  "calories_kcal": 196,
+  "appliances_needed": [
+    "炒锅",
+    "砂锅"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "土鸡",
+      "amount": "1",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "松茸",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "4000",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜片",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理土鸡",
+      "instruction": "土鸡洗净，下入沸水锅中焯水，捞起冲掉表面的浮沫，沥干备用。",
+      "timer_seconds": 300,
+      "tip": "焯水去除血沫和腥味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒香",
+      "instruction": "锅入鸡油烧至四成热，下入姜片、葱段爆香。",
+      "timer_seconds": 120,
+      "tip": "鸡油增香。"
+    },
+    {
+      "step_number": 3,
+      "title": "炖鸡",
+      "instruction": "将炒香的姜葱和鸡油倒入砂锅，掺入清水，放入土鸡，小火炖2小时。",
+      "timer_seconds": 7200,
+      "tip": "冷水下锅，小火慢炖，鸡肉更鲜嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入松茸",
+      "instruction": "放入松茸继续炖1小时，走菜时打去葱姜，调入盐、白胡椒粉大火煮10分钟，关火即可。",
+      "timer_seconds": 4200,
+      "tip": "松茸不宜久煮，最后放入。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.0,
+    "carbs_g": 1.9,
+    "fat_g": 2.4
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "松茸",
+    "姜片",
+    "葱段"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "recipe_489",
+  "title": "奶汤蛤蜊娃娃菜",
+  "description": "蛤蜊与娃娃菜搭配牛奶的浓郁汤品",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 982,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "蛤蜊肉",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "娃娃菜",
+      "amount": "1",
+      "unit": "棵",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小香葱末",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "牛奶",
+      "amount": "80",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "蛤蜊原汤",
+      "amount": "600",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "鸡蛋磕入碗中，打散。娃娃菜择好洗净，切条。蛤蜊肉洗净。",
+      "timer_seconds": 0,
+      "tip": "娃娃菜切条，方便食用。"
+    },
+    {
+      "step_number": 2,
+      "title": "滑炒鸡蛋",
+      "instruction": "锅烧热，放入平时炒菜2倍的油量，倒入蛋液，滑炒至蛋液刚刚凝固。",
+      "timer_seconds": 60,
+      "tip": "油要多些，火要轻些，鸡蛋更嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮汤",
+      "instruction": "倒入澄清的蛤蜊原汤。放入娃娃菜。倒入牛奶，将汤烧开，将娃娃菜加盐和味精调味，关火后放入蛤蜊肉。",
+      "timer_seconds": 300,
+      "tip": "蛤蜊肉关火后放入，避免煮老。"
+    },
+    {
+      "step_number": 4,
+      "title": "完成",
+      "instruction": "盛出，撒小香葱末即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 48.3,
+    "carbs_g": 14.1,
+    "fat_g": 26.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精"
+  ]
+}

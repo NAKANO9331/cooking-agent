@@ -28,7 +28,7 @@ from app.recipes import load_recipes
 
 OUT_DIR = ROOT / "data" / "recipes"
 KNOWLEDGE_DIR = ROOT / "data" / "kitchen_knowledge"
-BATCH_SIZE = 8
+BATCH_SIZE = 2
 
 STRUCT_PROMPT = """你是菜谱结构化专家。把【菜谱文本】转成严格 JSON，每段内容一个对象，只输出 JSON 数组。
 
@@ -50,20 +50,42 @@ STRUCT_PROMPT = """你是菜谱结构化专家。把【菜谱文本】转成严�
 
 【铁律】
 1. 完整菜谱（有主料+调料+烹饪步骤）→ type="recipe"，所有食材/调料必须量化（克/毫升/个/勺），文本里的"适量/少许"转成合理数值
-2. 不是完整菜谱的内容（刀工切法/食材预处理/烹饪技巧/食材百科/制作关键）→ type="knowledge"，steps 放操作说明，ingredients 可为空
+2. 不是完整菜谱的内容（刀工切法/食材预处理/烹饪技巧/食材百科/制作关键/菜系介绍）→ type="knowledge"，steps 放操作说明，ingredients 可为空
 3. 步骤要完整可执行；timer_seconds 是烧/煮/焖等需要计时的秒数
 4. 只能基于文本内容，缺失信息按常识补全但不要编造
-5. 只输出 JSON 数组，不要任何解释文字"""
+5. 只输出 JSON 数组，不要任何解释文字
+6. 【OCR 说明】文本来自扫描书 OCR，可能有多列排版交错/文字顺序错乱/个别错字：a) 尽力识别菜谱内容，以"原料/辅料/制作/步骤"等信息为准拼接；b) 识别不出完整菜谱但有关键做法 → type="knowledge"；c) 无法理解的杂讯 → 跳过，不要编造
+7. 如果整段文本完全没有烹饪内容，输出空数组 []"""
 
 
 def read_ocr(path: Path) -> str:
     return path.read_text(encoding="utf-8")
 
 
+RECIPE_MARKERS = ("原料", "主料", "辅料", "配料", "调料")
+STEP_RE = re.compile(r"[1１]\s*[、.]|第[一二三四五]步|步骤[一二三四五]")
+
+
+def _looks_like_recipe_page(p: str) -> bool:
+    """菜谱页判定：含 原料/主料/辅料 标记 且 含步骤编号（1、/1.）"""
+    has_ing = any(m in p for m in RECIPE_MARKERS)
+    has_step = bool(STEP_RE.search(p))
+    return has_ing and has_step
+
+
 def split_blocks(text: str) -> list[str]:
-    """按页标记切分后，再按菜名标题行聚合（简单策略：按页分块）"""
+    """按页标记切分；只保留菜谱页（原料标记 + 步骤编号双条件）
+
+    OCR 扫描书多列排版，食材百科/文化介绍页也常含"原料/制作"字样，
+    必须叠加步骤编号条件过滤，避免 LLM 空转。
+    """
     pages = re.split(r"<!-- 第\d+页 -->", text)
-    return [p.strip() for p in pages if len(p.strip()) > 20]
+    kept = []
+    for pg in pages:
+        pg = pg.strip()
+        if len(pg) > 20 and _looks_like_recipe_page(pg):
+            kept.append(pg)
+    return kept
 
 
 def get_llm():
@@ -76,7 +98,7 @@ def get_llm():
         api_key=os.getenv("CHAT_API_KEY", ""),
         base_url=os.getenv("CHAT_BASE_URL", "https://api.deepseek.com/v1"),
         temperature=0.2,
-        max_tokens=4000,
+        max_tokens=8000,
         timeout=120,
     )
 
@@ -163,15 +185,20 @@ def validate(recipe: dict) -> list[str]:
 
 def main():
     if len(sys.argv) < 2:
-        print("用法: python scripts/structurize.py <ocr文件> [--start N] [--limit-batches M]")
+        print("用法: python scripts/structurize.py <ocr文件> [--start N] [--limit-batches M] [--workers N]")
         sys.exit(1)
     ocr_file = Path(sys.argv[1])
     start = 0
     limit_batches = None
+    workers = 1
     if "--start" in sys.argv:
         start = int(sys.argv[sys.argv.index("--start") + 1])
     if "--limit-batches" in sys.argv:
         limit_batches = int(sys.argv[sys.argv.index("--limit-batches") + 1])
+    if "--workers" in sys.argv:
+        workers = int(sys.argv[sys.argv.index("--workers") + 1])
+    if "--workers" not in sys.argv and os.environ.get("STRUCTURIZE_WORKERS"):
+        workers = int(os.environ.get("STRUCTURIZE_WORKERS"))
 
     src_path = ROOT / "data" / "source_extracted" / ocr_file
     if not src_path.exists():
@@ -193,57 +220,93 @@ def main():
     k_ok = 0
     KNOWLEDGE_DIR.mkdir(parents=True, exist_ok=True)
     k_existing = {f.stem for f in KNOWLEDGE_DIR.glob("*.json")}
-    for bi in range(0, len(blocks), BATCH_SIZE):
-        batch = blocks[bi:bi + BATCH_SIZE]
-        batch_text = "\n\n---\n\n".join(batch)
-        try:
-            resp = llm.invoke([("system", STRUCT_PROMPT), ("human", f"【菜谱文本】\n{batch_text}")])
-            content = resp.content if hasattr(resp, "content") else str(resp)
-            parsed = extract_json(content)
-        except Exception as e:
-            print(f"  ⚠️ 批次{bi // BATCH_SIZE} LLM 失败: {e}")
-            errors += len(batch)
-            continue
-        if not parsed:
-            print(f"  ⚠️ 批次{bi // BATCH_SIZE} JSON 解析失败")
-            errors += len(batch)
-            continue
-        for rec in parsed:
+    # 并发 LLM 调用：线程池提交全部批次，主线程按顺序取结果写盘（ID 连续性）
+    from concurrent.futures import ThreadPoolExecutor
+
+    def _make_llm():
+        from langchain_openai import ChatOpenAI
+        import os as _os
+        from dotenv import load_dotenv as _load
+        _load(ROOT / ".env")
+        return ChatOpenAI(
+            model=_os.getenv("CHAT_MODEL", "deepseek-chat"),
+            api_key=_os.getenv("CHAT_API_KEY", ""),
+            base_url=_os.getenv("CHAT_BASE_URL", "https://api.deepseek.com/v1"),
+            temperature=0.2,
+            max_tokens=8000,
+            timeout=180,
+        )
+
+    def _call(batch_text: str):
+        """LLM 调用 + 失败重试（每线程独立实例，避免并发共享问题）"""
+        llm_local = _make_llm()
+        human = f"【菜谱文本】\n{batch_text}"
+        for attempt in range(2):
             try:
-                # 知识分流：刀工/技巧/预处理 → kitchen_knowledge
-                if rec.get("type") == "knowledge":
-                    k_title = _safe_name(rec.get("title", ""))
-                    k_file = KNOWLEDGE_DIR / f"{k_title}.json"
-                    if k_file.exists():
+                resp = llm.invoke([("system", STRUCT_PROMPT), ("human", human)])
+                content = resp.content if hasattr(resp, "content") else str(resp)
+                parsed = extract_json(content)
+                if parsed is not None:
+                    return parsed
+                if attempt == 0:
+                    # 重试：强调只输出 JSON 数组
+                    human = f"【菜谱文本】\n{batch_text}\n\n【再次提醒】只输出 JSON 数组，不要任何解释；没有内容就输出 []"
+            except Exception:
+                if attempt == 1:
+                    raise
+        return None
+
+    batch_indexes = list(range(0, len(blocks), BATCH_SIZE))
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = {bi: pool.submit(_call, "\n\n---\n\n".join(blocks[bi:bi + BATCH_SIZE])) for bi in batch_indexes}
+        for bi in batch_indexes:
+            batch = blocks[bi:bi + BATCH_SIZE]
+            try:
+                parsed = futures[bi].result(timeout=600)
+            except Exception as e:
+                print(f"  ⚠️ 批次{bi // BATCH_SIZE} LLM 失败: {e}")
+                errors += len(batch)
+                continue
+            if not parsed:
+                print(f"  ⚠️ 批次{bi // BATCH_SIZE} JSON 解析失败")
+                errors += len(batch)
+                continue
+            for rec in parsed:
+                try:
+                    # 知识分流：刀工/技巧/预处理 → kitchen_knowledge
+                    if rec.get("type") == "knowledge":
+                        k_title = _safe_name(rec.get("title", ""))
+                        k_file = KNOWLEDGE_DIR / f"{k_title}.json"
+                        if k_file.exists():
+                            skipped += 1
+                            continue
+                        k_file.write_text(json.dumps({
+                            "title": rec.get("title", ""),
+                            "category": "刀工/技巧" if any(k in rec.get("title", "") for k in ["切", "刀", "处理", "法"]) else "厨艺知识",
+                            "content": "\n".join(s.get("instruction", "") for s in rec.get("steps", [])),
+                            "source": src_path.stem,
+                        }, ensure_ascii=False, indent=2), encoding="utf-8")
+                        k_ok += 1
+                        continue
+                    if rec["title"] in existing_titles:
                         skipped += 1
                         continue
-                    k_file.write_text(json.dumps({
-                        "title": rec.get("title", ""),
-                        "category": "刀工/技巧" if any(k in rec.get("title", "") for k in ["切", "刀", "处理", "法"]) else "厨艺知识",
-                        "content": "\n".join(s.get("instruction", "") for s in rec.get("steps", [])),
-                        "source": src_path.stem,
-                    }, ensure_ascii=False, indent=2), encoding="utf-8")
-                    k_ok += 1
-                    continue
-                if rec["title"] in existing_titles:
-                    skipped += 1
-                    continue
-                recipe = build_recipe(rec, src_path.stem, next_idx)
-                # 营养未知不跳过：保留 _unknown 标记，用已知食材算热量（调料类未知影响小）
-                errs = validate(recipe)
-                if errs:
-                    skipped += 1
-                    print(f"  ⏭️ {recipe['title']}: {'; '.join(errs)}")
-                    continue
-                (OUT_DIR / f"{recipe['id']}.json").write_text(
-                    json.dumps(recipe, ensure_ascii=False, indent=2), encoding="utf-8")
-                existing_titles.add(recipe["title"])
-                next_idx += 1
-                ok += 1
-            except Exception as e:
-                errors += 1
-                print(f"  ❌ 单菜失败: {e}")
-        print(f"  批次 {bi // BATCH_SIZE + 1} 完成（累计成功 {ok}）")
+                    recipe = build_recipe(rec, src_path.stem, next_idx)
+                    # 营养未知不跳过：保留 _unknown 标记，用已知食材算热量（调料类未知影响小）
+                    errs = validate(recipe)
+                    if errs:
+                        skipped += 1
+                        print(f"  ⏭️ {recipe['title']}: {'; '.join(errs)}")
+                        continue
+                    (OUT_DIR / f"{recipe['id']}.json").write_text(
+                        json.dumps(recipe, ensure_ascii=False, indent=2), encoding="utf-8")
+                    existing_titles.add(recipe["title"])
+                    next_idx += 1
+                    ok += 1
+                except Exception as e:
+                    errors += 1
+                    print(f"  ❌ 单菜失败: {e}")
+            print(f"  批次 {bi // BATCH_SIZE + 1} 完成（累计成功 {ok}）")
 
     print(f"\n完成: 菜谱成功 {ok} | 知识 {k_ok} | 跳过 {skipped} | 错误 {errors}")
     print(f"菜谱库现有 {len(load_recipes())} 道 → 新文件写入 data/recipes/")

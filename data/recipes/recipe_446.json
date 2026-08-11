@@ -1,0 +1,120 @@
+{
+  "id": "recipe_446",
+  "title": "吉列鱿鱼圈",
+  "description": "外酥里嫩的黄金鱿鱼圈，经典吉列做法。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 5981,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鱿鱼",
+      "amount": "1",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "黄金面包糠",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2/3",
+      "unit": "小勺",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "0.8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "面粉",
+      "amount": "120",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油",
+      "amount": "600",
+      "unit": "毫升",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱿鱼",
+      "instruction": "将鱿鱼去头和内脏，留鱿鱼筒，清理干净，剥去鱿鱼外膜。",
+      "timer_seconds": 0,
+      "tip": "剥去外膜可使口感更佳。"
+    },
+    {
+      "step_number": 2,
+      "title": "切圈腌渍",
+      "instruction": "将鱿鱼筒切成1~1.5厘米宽的鱿鱼圈，放胡椒粉和盐腌渍10分钟入味。",
+      "timer_seconds": 600,
+      "tip": "腌渍时间不宜过长，以免过咸。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备裹料",
+      "instruction": "准备好面粉、蛋液和面包糠。",
+      "timer_seconds": 0,
+      "tip": "蛋液打散备用。"
+    },
+    {
+      "step_number": 4,
+      "title": "裹粉",
+      "instruction": "鱿鱼圈先蘸面粉，后裹蛋液，再蘸面包糠，逐个裹匀、压实。",
+      "timer_seconds": 0,
+      "tip": "蛋液要蘸匀，面包糠要压实，保证外壳完美。"
+    },
+    {
+      "step_number": 5,
+      "title": "炸制",
+      "instruction": "油烧至六成热，投入鱿鱼圈，转小火，炸至金黄后捞出。",
+      "timer_seconds": 180,
+      "tip": "炸的时间不要过长，观察颜色要细致，不要炸焦。"
+    },
+    {
+      "step_number": 6,
+      "title": "吸油装盘",
+      "instruction": "炸好的鱿鱼圈用纸吸净多余油脂，蘸番茄酱或甜辣酱食用。",
+      "timer_seconds": 0,
+      "tip": "吸油后口感更清爽。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.5,
+    "carbs_g": 45.9,
+    "fat_g": 305.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "黄金面包糠"
+  ]
+}

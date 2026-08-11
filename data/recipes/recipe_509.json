@@ -1,0 +1,227 @@
+{
+  "id": "recipe_509",
+  "title": "老北京炙子烤肥牛手擀面",
+  "description": "老北京炙子烤肉与手擀面的结合，面条劲道入味，香气四溢。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1931,
+  "appliances_needed": [
+    "炙子",
+    "燃气灶",
+    "蒸锅",
+    "炒锅"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "肥牛片",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "手擀面",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "卷心菜丝",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭菜段",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟芝麻",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "老北京甜面酱",
+      "amount": "1000",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "土酱油",
+      "amount": "150",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "东古一品鲜酱油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花雕酒",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "美极鲜味汁",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "柱侯酱",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "海鲜酱",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "40",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "40",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "米醋",
+      "amount": "80",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制烤肉汁",
+      "instruction": "将老北京甜面酱、土酱油、生抽、东古一品鲜酱油、花雕酒、料酒、美极鲜味汁、柱侯酱、海鲜酱、味精、蚝油、鸡粉、老抽充分搅匀，覆膜后上笼旺火蒸25分钟至熟透出香，取出后撒少许熟芝麻即成烤肉汁。",
+      "timer_seconds": 1500,
+      "tip": "蒸制时需旺火，确保酱料熟透出香。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制三合油汁",
+      "instruction": "将生抽、米醋、东古一品鲜、香油、蚝油调匀，加入适量葱、蒜即成。",
+      "timer_seconds": 0,
+      "tip": "葱蒜切末，增加香味。"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制肥牛",
+      "instruction": "肥牛片加入烤肉汁10克拌匀腌制。",
+      "timer_seconds": 0,
+      "tip": "腌制时间不宜过长，以免过咸。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮面",
+      "instruction": "手擀面入沸水煮至断生，捞出过凉后拌入少许熟油。",
+      "timer_seconds": 300,
+      "tip": "煮至断生即可，后续还要烤制。"
+    },
+    {
+      "step_number": 5,
+      "title": "烤制",
+      "instruction": "炙子淋少许料油，烧至冒烟后放入肥牛片烤至半熟，然后加入卷心菜丝翻烤均匀，放上手擀面，淋三合油汁继续烤匀，撒上韭菜段、蒜末，连同炙子一起上桌。",
+      "timer_seconds": 300,
+      "tip": "炙子需烧至冒烟，烤制时注意翻动，防止烤焦。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 81.2,
+    "carbs_g": 329.4,
+    "fat_g": 29.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "肥牛片",
+    "手擀面",
+    "卷心菜丝",
+    "蒜末",
+    "花雕酒",
+    "美极鲜味汁",
+    "柱侯酱",
+    "海鲜酱",
+    "味精",
+    "鸡粉",
+    "料油"
+  ]
+}

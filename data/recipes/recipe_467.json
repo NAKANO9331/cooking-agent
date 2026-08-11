@@ -1,0 +1,133 @@
+{
+  "id": "recipe_467",
+  "title": "胡萝卜炖牛肉",
+  "description": "牛肉软烂，胡萝卜香甜，汤汁浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 100,
+  "difficulty": "中等",
+  "calories_kcal": 1252,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "牛肉",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "土豆",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "洋葱",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "嫩豆荚",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "枸杞",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "面粉",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "奶油",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "牛肉切块，撒盐、胡椒粉和面粉拌匀；胡萝卜切小块，土豆、洋葱切片，豆荚切段。",
+      "timer_seconds": 0,
+      "tip": "面粉可以让牛肉更容易煎上色。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎牛肉",
+      "instruction": "奶油放炒锅内烧热，放入牛肉块炒成茶色。",
+      "timer_seconds": 300,
+      "tip": "中大火快炒，锁住牛肉汁水。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒洋葱",
+      "instruction": "放入洋葱片共炒，加4碗热水，放入枸杞，加盖煮开。",
+      "timer_seconds": 120,
+      "tip": "热水可以让牛肉更容易炖烂。"
+    },
+    {
+      "step_number": 4,
+      "title": "慢炖",
+      "instruction": "改用极弱的火，依次加入胡萝卜、土豆、豆荚和洋葱，煮1.5小时后放盐。",
+      "timer_seconds": 5400,
+      "tip": "小火慢炖，让牛肉充分吸收蔬菜的味道。"
+    },
+    {
+      "step_number": 5,
+      "title": "勾芡调味",
+      "instruction": "用3羹匙面粉调成糊状，倒入汤里搅匀，再煮半小时后加盐、胡椒粉调味即可。",
+      "timer_seconds": 1800,
+      "tip": "面粉糊可以让汤汁更浓稠。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 29.7,
+    "carbs_g": 37.5,
+    "fat_g": 5.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "嫩豆荚",
+    "奶油"
+  ]
+}

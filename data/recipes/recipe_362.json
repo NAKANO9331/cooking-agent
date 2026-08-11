@@ -1,0 +1,140 @@
+{
+  "id": "recipe_362",
+  "title": "糖醋排骨",
+  "description": "色泽红亮，酸甜可口，外酥里嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 4999,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪肋排",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白糖",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "50",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "葱末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制排骨",
+      "instruction": "肋排洗净，剁成段，加盐、料酒、淀粉拌匀，腌制入味。",
+      "timer_seconds": 600,
+      "tip": "加淀粉腌制可使肉质鲜嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "调芡汁",
+      "instruction": "白糖、醋放碗内，加入酱油、料酒、淀粉及适量清水调成芡汁。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炸排骨",
+      "instruction": "炒锅放油烧热，放入肋排，慢火炸至呈金黄色，捞出沥油。",
+      "timer_seconds": 300,
+      "tip": "用中小火慢炸，避免外糊内生。"
+    },
+    {
+      "step_number": 4,
+      "title": "爆香",
+      "instruction": "炒锅留少许油烧热，下葱末、姜末爆香，倒入调好的芡汁烧开推匀。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "裹汁",
+      "instruction": "放入炸好的排骨翻匀，使芡汁裹匀排骨。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "出锅",
+      "instruction": "淋入少许熟油，出锅即可。",
+      "timer_seconds": 0,
+      "tip": "淋明油可使菜肴更有光泽。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 60.6,
+    "fat_g": 249.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "猪肋排",
+    "葱末",
+    "姜末"
+  ]
+}

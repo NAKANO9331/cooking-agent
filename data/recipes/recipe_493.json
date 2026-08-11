@@ -1,0 +1,202 @@
+{
+  "id": "recipe_493",
+  "title": "千层肉饼",
+  "description": "外酥里嫩、层层分明的经典肉饼，搭配粥品是营养早餐的绝佳选择。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1536,
+  "appliances_needed": [
+    "平底锅",
+    "燃气灶",
+    "擀面杖",
+    "保鲜袋"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪五花绞肉",
+      "amount": "135",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "温水",
+      "amount": "130",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜末",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "五香粉",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "22",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "面粉中冲入50℃~60℃的温水130克，搅拌均匀，揉成光滑柔软的面团，装入保鲜袋中。",
+      "timer_seconds": 0,
+      "tip": "温水能让面团更柔软。"
+    },
+    {
+      "step_number": 2,
+      "title": "调肉馅",
+      "instruction": "猪绞肉加姜末、料酒、生抽、老抽、五香粉、蚝油、盐，分次淋入少许水搅拌顺滑，加生粉搅匀，淋香油拌匀。",
+      "timer_seconds": 0,
+      "tip": "分次加水搅拌，肉馅更嫩滑。"
+    },
+    {
+      "step_number": 3,
+      "title": "冷藏",
+      "instruction": "拌好的肉馅覆盖保鲜膜，放入冰箱冷藏。",
+      "timer_seconds": 0,
+      "tip": "冷藏让肉馅更入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "准备配料",
+      "instruction": "小米和绿豆分别淘洗干净，放入电压力锅中，加入水，以预约方式煮粥。苹果洗净。",
+      "timer_seconds": 0,
+      "tip": "提前一晚准备，节省早晨时间。"
+    },
+    {
+      "step_number": 5,
+      "title": "混合馅料",
+      "instruction": "葱切碎，加入前一晚调好的肉馅中，拌匀。",
+      "timer_seconds": 0,
+      "tip": "葱最后加，保持香味。"
+    },
+    {
+      "step_number": 6,
+      "title": "擀面",
+      "instruction": "冰箱中取出面团，搓成一头略粗的条，擀开，尽量擀薄。",
+      "timer_seconds": 0,
+      "tip": "擀得越薄，层次越多。"
+    },
+    {
+      "step_number": 7,
+      "title": "铺馅",
+      "instruction": "铺上肉馅，宽的那头留出边缘不抹。",
+      "timer_seconds": 0,
+      "tip": "留出边缘方便收口。"
+    },
+    {
+      "step_number": 8,
+      "title": "叠饼",
+      "instruction": "一层层叠起，边抻边叠，让面皮更薄一些。叠到宽头时，用多余的面皮包住，捏紧面皮边缘。",
+      "timer_seconds": 0,
+      "tip": "边抻边叠，层次更分明。"
+    },
+    {
+      "step_number": 9,
+      "title": "松弛",
+      "instruction": "盖干净纱布，松弛5~10分钟后轻轻擀开，擀薄成肉饼生坯。",
+      "timer_seconds": 600,
+      "tip": "松弛后面团更易擀开。"
+    },
+    {
+      "step_number": 10,
+      "title": "煎制",
+      "instruction": "平底锅烧热，锅底淋少许油抹匀，放入肉饼生坯，中小火煎半分钟后给其表面刷油。",
+      "timer_seconds": 30,
+      "tip": "中小火慢煎，避免外焦里生。"
+    },
+    {
+      "step_number": 11,
+      "title": "翻面",
+      "instruction": "将肉饼翻面，盖上锅盖，中途还需翻面，煎至两面金黄、上色均匀、面饼鼓起，即可出锅。",
+      "timer_seconds": 600,
+      "tip": "盖锅盖能锁住水分，让内部熟透。"
+    },
+    {
+      "step_number": 12,
+      "title": "装盘",
+      "instruction": "酸奶装杯中，淋入糖桂花拌开。粥装碗中。苹果切块装盘。肉饼切件装盘。完成！",
+      "timer_seconds": 0,
+      "tip": "搭配水果和饮品，营养更均衡。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 18.8,
+    "carbs_g": 81.1,
+    "fat_g": 38.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "温水",
+    "姜末",
+    "五香粉"
+  ]
+}

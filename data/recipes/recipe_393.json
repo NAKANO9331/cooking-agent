@@ -1,0 +1,111 @@
+{
+  "id": "recipe_393",
+  "title": "香煎鲈鱼",
+  "description": "外皮金黄酥脆，鱼肉鲜嫩入味，简单易做。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 130,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 811,
+  "appliances_needed": [
+    "煎锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲈鱼",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "6",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "彩椒粒",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鲈鱼",
+      "instruction": "把鲈鱼清洗干净，从背部开一刀，洗净。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "把葱、姜切碎，加入调料搅拌均匀，倒在鱼身上，腌制2小时。",
+      "timer_seconds": 7200,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煎制",
+      "instruction": "取出腌制好的鱼，放入煎锅中煎至两面金黄，放入少许的生抽煎干，放入彩椒粒和葱花即可。",
+      "timer_seconds": 600,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 47.5,
+    "carbs_g": 7.1,
+    "fat_g": 21.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "味精"
+  ]
+}

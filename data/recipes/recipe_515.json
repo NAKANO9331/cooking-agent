@@ -1,0 +1,195 @@
+{
+  "id": "recipe_515",
+  "title": "蓬莱小面",
+  "description": "蓬莱特色名吃，在福山拉面基础上发展而来，面少卤多，鱼卤鲜美。",
+  "cuisine": "主食",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 30,
+  "difficulty": "困难",
+  "calories_kcal": 143,
+  "appliances_needed": [
+    "炒锅",
+    "案板"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "中筋粉",
+      "amount": "1000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食盐",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "700",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食用碱",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜加吉鱼",
+      "amount": "1",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "五花肉丁",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱末",
+      "amount": "8",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "8",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "加吉鱼汤",
+      "amount": "1500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "草菇老抽",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "味精",
+      "amount": "6",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳丝",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水淀粉",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋清",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "加吉鱼块",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "把食盐放到水里搅匀，倒入面粉盆中和至没有疙瘩，用手反复捣匀并压实，捣至“三光”（盆光、面光、手光）时，盖上保鲜膜饧10分钟，然后二次捣压至“三光”，再饧10分钟，倒入食用碱水（5克碱加30克水融化）第三次捣压至“三光”，饧10分钟至面团光滑、不粘手，拉起时感觉富有弹性、不易断裂为宜。",
+      "timer_seconds": 1800,
+      "tip": "反复捣压，使面团筋道。"
+    },
+    {
+      "step_number": 2,
+      "title": "摔条",
+      "instruction": "抓出一块面团，揉匀后拉抻成条，用手拽住两头，不停地在桌面上摔打，反复20次左右停手。",
+      "timer_seconds": 120,
+      "tip": "摔条使面坯更有筋力。"
+    },
+    {
+      "step_number": 3,
+      "title": "溜条",
+      "instruction": "继续用两手抓住面坯的两端，然后转动手腕，让面坯悬空翻转，之后两手合拢，面坯像绳子一般拧成一股，然后两手各拽一头，继续翻转、拧起，反复10次左右停手。",
+      "timer_seconds": 60,
+      "tip": "溜条增加面条股数，使面条更均匀。"
+    },
+    {
+      "step_number": 4,
+      "title": "出条",
+      "instruction": "溜条之后用两手抓住面坯，拉抻、折叠，再次拉抻、折叠，如此反复六次（术语为“六扣”）之后即成粗细均匀的面条，每根面条仅比牙签粗一点儿。",
+      "timer_seconds": 0,
+      "tip": "六扣后面条粗细均匀。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮面",
+      "instruction": "将拉好的面条迅速投入开水锅里，煮1分钟左右，捞起过凉水，分盛入碗。",
+      "timer_seconds": 60,
+      "tip": "拉好的面条要立即下锅，稍有延误会泄劲断裂。"
+    },
+    {
+      "step_number": 6,
+      "title": "开卤",
+      "instruction": "鲜加吉鱼治净，放入锅里，添清水、葱段、姜片煮熟，捞出加吉鱼取肉，拆成小块，原汤打掉料渣备用。锅下底油烧热，加入五花肉丁煸熟，倒入葱、姜末稍煸，烹入生抽炒香，倒入加吉鱼汤，下草菇老抽、盐、味精，倒入木耳丝烧开，淋水淀粉勾芡，倒入打散的蛋清搅匀，下加吉鱼块即成。",
+      "timer_seconds": 600,
+      "tip": "煮鱼时以肉刚离骨为宜，不要过火。"
+    },
+    {
+      "step_number": 7,
+      "title": "出面",
+      "instruction": "面条煮熟过凉，盛入碗中，浇上一大勺鱼卤，带一碟腌韭菜即可上桌。",
+      "timer_seconds": 0,
+      "tip": "鱼卤要立即浇到面条上，凉了鲜度大打折扣。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.4,
+    "carbs_g": 5.6,
+    "fat_g": 0.0
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "中筋粉",
+    "食用碱",
+    "鲜加吉鱼",
+    "五花肉丁",
+    "葱末",
+    "姜末",
+    "加吉鱼汤",
+    "味精",
+    "蛋清",
+    "加吉鱼块"
+  ]
+}

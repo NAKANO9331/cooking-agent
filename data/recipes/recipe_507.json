@@ -1,0 +1,121 @@
+{
+  "id": "recipe_507",
+  "title": "煎饼果子",
+  "description": "自制绿豆粉浆摊薄饼，配油条、生菜和火腿丝的经典天津小吃。",
+  "cuisine": "小吃",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1008,
+  "appliances_needed": [
+    "平底不粘锅",
+    "燃气灶",
+    "烤箱"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "绿豆粉浆",
+      "amount": "200",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "油条或油饼",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "生菜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "甜面酱",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "腐乳",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备配料",
+      "instruction": "牛奶热好。将绿豆粉浆过滤，滤网上的渣挤干水分后扔掉不要（也可加些面粉摊饼）。小葱切细葱花，火腿切丝，甜面酱和腐乳碾匀，油条或油饼放入烤箱烤至表面酥脆。鸡蛋打在碗里，大体搅碎。",
+      "timer_seconds": 0,
+      "tip": "绿豆粉浆过滤后口感更细腻。"
+    },
+    {
+      "step_number": 2,
+      "title": "摊饼皮",
+      "instruction": "小火加热平底不粘锅，温热时抬起锅，倒入粉浆，一次倒入的量以转开后刚刚可以铺满锅底为宜，转动锅底小火加热。",
+      "timer_seconds": 60,
+      "tip": "锅子不能太热，否则粉浆摊不开。"
+    },
+    {
+      "step_number": 3,
+      "title": "加蛋液",
+      "instruction": "待饼底可以剥离锅底时，轻轻翻面，在饼皮表面倒入适量蛋液，用木铲将其均匀在饼皮上铲散摊开，撒上小葱花。",
+      "timer_seconds": 60,
+      "tip": "蛋液要摊匀，葱花撒均匀。"
+    },
+    {
+      "step_number": 4,
+      "title": "卷饼",
+      "instruction": "待蛋液略凝固时再翻面，刷上酱，放上油条、生菜和火腿丝，卷起即可。",
+      "timer_seconds": 30,
+      "tip": "卷的时候要压实，防止散开。"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘",
+      "instruction": "煎饼果子、桃子分别装盘，牛奶装杯，上桌即可。",
+      "timer_seconds": 0,
+      "tip": "搭配牛奶和水果，营养更均衡。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 33.3,
+    "carbs_g": 67.6,
+    "fat_g": 12.3
+  },
+  "substitutions": [],
+  "tags": [
+    "小吃",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "油条或油饼",
+    "腐乳"
+  ]
+}

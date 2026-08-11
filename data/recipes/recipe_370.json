@@ -1,0 +1,134 @@
+{
+  "id": "recipe_370",
+  "title": "台湾卤猪脚",
+  "description": "经典台湾风味，猪脚软糯入味，卤汁浓郁，色泽红亮。",
+  "cuisine": "台湾菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 120,
+  "difficulty": "中等",
+  "calories_kcal": 323,
+  "appliances_needed": [
+    "炒锅",
+    "深锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "猪脚",
+      "amount": "1000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大蒜",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "22",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "米酒",
+      "amount": "22",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "冰糖",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "猪脚去毛，洗净斩成块；姜切片，大蒜去皮，香葱打成结。",
+      "timer_seconds": 0,
+      "tip": "猪脚斩块大小均匀，便于烹饪。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫猪脚",
+      "instruction": "锅入水烧开，放入猪脚汆烫至水再次沸腾，捞起，放入冷水中冲洗干净。",
+      "timer_seconds": 300,
+      "tip": "汆烫后过冷水，能去除浮沫和腥味。"
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒猪脚",
+      "instruction": "锅入油烧热，放入猪脚，小火翻炒至肉皮紧缩时，放入姜片、香葱结、大蒜炒出香味。",
+      "timer_seconds": 180,
+      "tip": "小火慢炒，逼出猪脚油脂，口感更佳。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制汤汁",
+      "instruction": "锅内倒入适量清水，加入生抽、老抽、米酒，大火烧开，熄火。",
+      "timer_seconds": 120,
+      "tip": "水量约为猪脚的一半，这是入味关键。"
+    },
+    {
+      "step_number": 5,
+      "title": "转入深锅",
+      "instruction": "将猪脚及汤汁移入深锅内，再放入冰糖。",
+      "timer_seconds": 0,
+      "tip": "使用深锅能更好地容纳汤汁，防止溢出。"
+    },
+    {
+      "step_number": 6,
+      "title": "慢煮收汁",
+      "instruction": "加盖，用小火慢慢煮制，中途翻动几次，待汤汁收至浓稠时即可起锅。",
+      "timer_seconds": 7200,
+      "tip": "小火慢煮，中途翻动防止粘锅，收汁至浓稠即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.0,
+    "carbs_g": 10.9,
+    "fat_g": 3.9
+  },
+  "substitutions": [],
+  "tags": [
+    "台湾菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "猪脚",
+    "米酒"
+  ]
+}

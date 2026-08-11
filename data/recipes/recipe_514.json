@@ -1,0 +1,92 @@
+{
+  "id": "recipe_514",
+  "title": "福山肉末炸酱",
+  "description": "福山大面搭配的肉末炸酱，咸香浓郁，搭配黄瓜丁爽脆。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 1783,
+  "appliances_needed": [
+    "炒锅"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "花生油",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "五花肉末",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "豆瓣酱",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜丁",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒肉末",
+      "instruction": "锅内加花生油烧热，下入五花肉末煸炒出油分，加葱花、姜末、八角，炒至五花肉呈淡黄色。",
+      "timer_seconds": 300,
+      "tip": "煸炒出油，增加香味。"
+    },
+    {
+      "step_number": 2,
+      "title": "加酱炒制",
+      "instruction": "加豆瓣酱，翻炒至散，迅速倒入黄瓜丁，稍翻几下即可起锅。",
+      "timer_seconds": 120,
+      "tip": "加热时间过长，黄瓜出水，失去爽脆口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.1,
+    "carbs_g": 23.4,
+    "fat_g": 20.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "五花肉末",
+    "葱花",
+    "姜末"
+  ]
+}

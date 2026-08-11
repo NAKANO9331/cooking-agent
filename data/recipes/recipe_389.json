@@ -1,0 +1,146 @@
+{
+  "id": "recipe_389",
+  "title": "土豆焖鸡块",
+  "description": "鸡腿肉与土豆同焖，汤汁收干，土豆软糯，鸡肉香浓。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 25,
+  "difficulty": "简单",
+  "calories_kcal": 1710,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "amount": "3",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "土豆",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青蒜",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "白砂糖",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "鸡腿去骨取肉切小块，土豆去皮切小块，青蒜切段，姜切片，蒜切块。",
+      "timer_seconds": 0,
+      "tip": "土豆切块后用凉水冲洗净表面淀粉，防粘锅。"
+    },
+    {
+      "step_number": 2,
+      "title": "爆香",
+      "instruction": "锅入油烧热，放入姜片、蒜块爆香。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒鸡块",
+      "instruction": "放入鸡块、料酒，小火煸炒至出油脂。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒土豆",
+      "instruction": "放入土豆块，煸炒至表面呈金黄色。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调汁",
+      "instruction": "将生抽、蚝油、白砂糖、清水调成料汁。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "焖制",
+      "instruction": "将料汁倒入锅内，煮开后转小火加盖焖制，中途常翻动。",
+      "timer_seconds": 600,
+      "tip": "防止土豆粘锅。"
+    },
+    {
+      "step_number": 7,
+      "title": "收汁",
+      "instruction": "炒至汤汁收干时，下入青蒜，翻炒至断生即可。",
+      "timer_seconds": 120,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 63.2,
+    "carbs_g": 23.4,
+    "fat_g": 56.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "青蒜",
+    "白砂糖"
+  ]
+}

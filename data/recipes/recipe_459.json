@@ -1,0 +1,108 @@
+{
+  "id": "recipe_459",
+  "title": "冬瓜炖排骨",
+  "description": "口感鲜香宜人，制作简单，具有消暑、润燥等功效。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 159,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "肋排",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬瓜",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "大葱段",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理排骨",
+      "instruction": "将肋排洗净，剁块，放入滚烫的沸水中汆水，捞出洗净。",
+      "timer_seconds": 180,
+      "tip": "去除血沫"
+    },
+    {
+      "step_number": 2,
+      "title": "处理冬瓜",
+      "instruction": "将冬瓜去皮，洗净，切块。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炖排骨",
+      "instruction": "锅中放入少许花生油，放入葱段爆香后加入适量的水，放入排骨大火炖至七分熟。",
+      "timer_seconds": 900,
+      "tip": "大火烧开转中火"
+    },
+    {
+      "step_number": 4,
+      "title": "加入冬瓜调味",
+      "instruction": "放入冬瓜片炖熟，放入盐、鸡精调味，搅拌均匀，出锅即可。",
+      "timer_seconds": 300,
+      "tip": "冬瓜煮至透明"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.5,
+    "carbs_g": 2.6,
+    "fat_g": 7.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "肋排",
+    "葱段",
+    "鸡精"
+  ]
+}

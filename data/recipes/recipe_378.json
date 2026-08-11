@@ -1,0 +1,138 @@
+{
+  "id": "recipe_378",
+  "title": "干豆角炒鸡",
+  "description": "干豆角吸收鸡肉的油脂和汤汁，口感筋道，鸡肉干香，风味独特。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 35,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 442,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "嫩鸡",
+      "amount": "450",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干豆角",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜",
+      "amount": "5",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "鸡肉洗净，切块；姜、蒜均洗净，切片；青、红椒去蒂、籽，洗净切块。干豆角提前用凉水泡发半小时，冲洗干净，切成10厘米长的段。",
+      "timer_seconds": 1800,
+      "tip": "干豆角泡发时间要足，口感才好。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸炒豆角",
+      "instruction": "锅入油烧热，放入干豆角，调入生抽翻炒均匀，盛出备用。",
+      "timer_seconds": 0,
+      "tip": "先煸炒豆角可以增加香味。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香鸡块",
+      "instruction": "锅入油，冷油放入姜片、蒜片炒香。倒入鸡块，中火炒至鸡块明显缩小、鸡皮的油脂出来。",
+      "timer_seconds": 0,
+      "tip": "中火慢炒，逼出鸡油。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味焖煮",
+      "instruction": "倒入料酒，烧至汁干。再放入干豆角，调入生抽、白糖，倒入清水。大火煮开后，转小火煮至水干。",
+      "timer_seconds": 600,
+      "tip": "水量要没过食材一半。"
+    },
+    {
+      "step_number": 5,
+      "title": "收尾出锅",
+      "instruction": "再放入青、红椒块，调入鸡精，翻炒至断生即可。",
+      "timer_seconds": 0,
+      "tip": "青红椒断生即可，保持脆爽。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.7,
+    "carbs_g": 10.7,
+    "fat_g": 10.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "嫩鸡",
+    "鸡精"
+  ]
+}

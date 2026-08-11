@@ -1,0 +1,95 @@
+{
+  "id": "recipe_426",
+  "title": "盐焗虾",
+  "description": "咸香入味，虾肉紧实弹牙，原汁原味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 827,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "锅盖"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "粗海盐",
+      "amount": "700",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "20",
+      "unit": "粒",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒盐",
+      "instruction": "粗海盐烧热，放入葱姜片、花椒和八角，炒5~8分钟，直至炒出香味。",
+      "timer_seconds": 480,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "处理虾",
+      "instruction": "鲜活的海虾冲洗净，充分拭干水分，再晾干片刻。",
+      "timer_seconds": 0,
+      "tip": "切记，将虾身的水分用厨房纸吸干，否则焗出来的虾会咸。"
+    },
+    {
+      "step_number": 3,
+      "title": "焗虾",
+      "instruction": "将虾倒到粗海盐上，盖上锅盖，听到锅内没有动静了，就和粗盐翻拌一下。",
+      "timer_seconds": 0,
+      "tip": "将虾和海盐翻拌可以更好地受热。焗的时间根据虾的大小来定，不要过长，以免虾肉变老。"
+    },
+    {
+      "step_number": 4,
+      "title": "出锅",
+      "instruction": "约5分钟，待海虾变色后盛出，抖净盐粒即可。",
+      "timer_seconds": 300,
+      "tip": "一定要鲜活的虾，焗盐的味道才最好。最好选用皮厚肉鲜的竹节虾来操作。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 32.4,
+    "carbs_g": 61.0,
+    "fat_g": 6.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱姜片"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "recipe_375",
+  "title": "东坡羊肉",
+  "description": "羊肉先炸后焖，配以土豆胡萝卜，汤汁浓郁，肉质酥烂，风味独特。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 35,
+  "difficulty": "中等",
+  "calories_kcal": 970,
+  "appliances_needed": [
+    "炒锅",
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "羊腿肉",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "土豆",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青蒜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "60",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "冰糖",
+      "amount": "12",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "400",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "60",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "大蒜",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "4",
+      "unit": "颗",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "羊腿肉洗净，带骨斩成块；土豆、胡萝卜分别去皮，洗净切丁；青蒜分开蒜青、蒜白，分别切段。",
+      "timer_seconds": 0,
+      "tip": "食材切丁大小均匀，便于烹饪。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸羊肉",
+      "instruction": "锅入3大匙油烧至170℃，放入羊肉块，大火炸至表面酥脆，捞出沥油。",
+      "timer_seconds": 180,
+      "tip": "高温快炸，锁住肉汁，表面酥脆。"
+    },
+    {
+      "step_number": 3,
+      "title": "炸配菜",
+      "instruction": "再将土豆块、胡萝卜块放入油锅内炸至表面金黄，捞出备用。",
+      "timer_seconds": 120,
+      "tip": "炸至金黄，增加香味。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒香调料",
+      "instruction": "另起锅，放1大匙油，冷油放入姜、蒜炒香，放入炸好的羊肉块翻炒均匀。",
+      "timer_seconds": 60,
+      "tip": "冷油下锅，慢慢炒出香味。"
+    },
+    {
+      "step_number": 5,
+      "title": "加入香料",
+      "instruction": "再放入八角、桂皮，倒入高汤。",
+      "timer_seconds": 30,
+      "tip": "香料增香，高汤提味。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味焖煮",
+      "instruction": "大火烧开后，放入调料A（生抽、料酒、蚝油、冰糖）。盖上锅盖，转小火煮至羊肉熟透，再放入炸好的土豆块、胡萝卜块，继续用小火焖煮。",
+      "timer_seconds": 1800,
+      "tip": "小火慢焖，使羊肉软烂入味。"
+    },
+    {
+      "step_number": 7,
+      "title": "收汁",
+      "instruction": "待汤汁收至1/4时，放入蒜白段，略翻炒一下，再放入蒜青段。",
+      "timer_seconds": 300,
+      "tip": "收汁至浓稠，青蒜最后放，保持香味。"
+    },
+    {
+      "step_number": 8,
+      "title": "出锅",
+      "instruction": "最后将成品移至砂锅内，烧开即可。",
+      "timer_seconds": 60,
+      "tip": "砂锅保温，上桌时保持热度。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.6,
+    "carbs_g": 22.6,
+    "fat_g": 15.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "羊腿肉",
+    "青蒜",
+    "高汤"
+  ]
+}

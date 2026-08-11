@@ -1,0 +1,99 @@
+{
+  "id": "recipe_352",
+  "title": "鲜果沙拉菠菜",
+  "description": "口感柔软香甜，风味独特，是女性补血护肤的食疗佳品。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 448,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "菠菜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "圣女果",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜丝",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟芝麻",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "沙拉酱",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "菠菜洗净，切段；圣女果洗净，一切六瓣；胡萝卜丝备用。",
+      "timer_seconds": 0,
+      "tip": "菠菜段长度约5厘米。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "锅中烧开水，放入菠菜段焯水，烫至变软后立即捞出；胡萝卜丝也焯水。",
+      "timer_seconds": 30,
+      "tip": "菠菜焯水时间不要过长，下沸水锅烫至变软后立即捞出，否则口感会变软。"
+    },
+    {
+      "step_number": 3,
+      "title": "过凉攥干",
+      "instruction": "将焯好的菠菜过凉，攥干水分，放入容器中备用。",
+      "timer_seconds": 0,
+      "tip": "攥干水分可使沙拉口感更佳。"
+    },
+    {
+      "step_number": 4,
+      "title": "摆盘",
+      "instruction": "将菠菜放入盘内定型，外圈摆上圣女果。",
+      "timer_seconds": 0,
+      "tip": "定型时可用手轻轻压实。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "将沙拉酱挤在菠菜上，均匀撒上熟芝麻即可。",
+      "timer_seconds": 0,
+      "tip": "沙拉酱用量可根据个人口味调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.0,
+    "carbs_g": 15.8,
+    "fat_g": 15.3
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

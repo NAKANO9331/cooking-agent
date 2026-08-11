@@ -1,0 +1,148 @@
+{
+  "id": "recipe_427",
+  "title": "虾仁烧茄子",
+  "description": "虾仁鲜美，茄子软糯，酱香浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1146,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "圆茄子",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "鲜虾仁",
+      "amount": "6",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冰糖",
+      "amount": "5",
+      "unit": "颗",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "大料",
+      "amount": "1",
+      "unit": "颗",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "1",
+      "unit": "茶匙",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "2",
+      "unit": "茶匙",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理茄子",
+      "instruction": "圆茄子去蒂，用刀顺时针将茄皮去掉。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "切茄子",
+      "instruction": "削好皮的茄子切成厚片。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒虾仁",
+      "instruction": "锅热后加色拉油，油热后加虾仁煸炒成熟后铲出，虾油留锅中。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "煎茄子",
+      "instruction": "切好的茄子片放入虾油中煎制。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "煎至金黄",
+      "instruction": "切片煎至两面金黄变软、水分出尽。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "炒糖色",
+      "instruction": "炒锅洗净后烧热，加入适量色拉油及冰糖，烧至冰糖化开后放入煎好的茄子，翻炒至糖色均匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "调味",
+      "instruction": "锅中加入蚝油、姜蒜末继续翻炒至出来葱香味即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "调色出锅",
+      "instruction": "锅中加入少量酱油调配颜色后，加入蒜末即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 45.4,
+    "carbs_g": 59.8,
+    "fat_g": 17.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱姜",
+    "蒜末",
+    "大料"
+  ]
+}

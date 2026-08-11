@@ -1,0 +1,96 @@
+{
+  "id": "recipe_482",
+  "title": "黑豆鲤鱼汤",
+  "description": "此汤色白如奶、香气扑鼻，是很好的家常滋补汤品。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 25,
+  "difficulty": "简单",
+  "calories_kcal": 137,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "黑豆",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲤鱼",
+      "amount": "1",
+      "unit": "条",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生姜",
+      "amount": "1",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡黑豆",
+      "instruction": "黑豆洗净，用清水浸泡3小时。",
+      "timer_seconds": 10800,
+      "tip": "提前浸泡，更易煮软。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理鲤鱼",
+      "instruction": "鲤鱼去鳞、腮、内脏，洗净。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煎鱼",
+      "instruction": "起油锅烧热，放入鲤鱼略煎，取出，沥油。",
+      "timer_seconds": 180,
+      "tip": "煎至两面微黄，去腥增香。"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮",
+      "instruction": "鲤鱼、黑豆、姜片、清水同放锅内，武火煮沸，改文火煮至黑豆熟软，加盐调味即可。",
+      "timer_seconds": 1800,
+      "tip": "文火慢炖，汤色奶白。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.1,
+    "carbs_g": 0.2,
+    "fat_g": 7.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "黑豆",
+    "鲤鱼"
+  ]
+}

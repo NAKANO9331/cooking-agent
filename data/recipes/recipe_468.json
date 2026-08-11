@@ -1,0 +1,143 @@
+{
+  "id": "recipe_468",
+  "title": "黑色补肾汤",
+  "description": "富含胶质，汤汁鲜美，牛尾酥烂，为益肾补虚的食疗佳品。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 80,
+  "difficulty": "中等",
+  "calories_kcal": 20,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "牛尾",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "海带",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黑豆",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "桂圆",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "绍酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "黑豆提前半天用清水泡发；海带用水浸泡后，洗净切菱形块；葱切段；姜切片。",
+      "timer_seconds": 0,
+      "tip": "黑豆提前泡发，更容易煮烂。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理牛尾",
+      "instruction": "牛尾洗干净，凉水下锅煮开，汆水去净血沫，捞出，备用。",
+      "timer_seconds": 300,
+      "tip": "凉水下锅，可以更好地去除血沫。"
+    },
+    {
+      "step_number": 3,
+      "title": "剥桂圆",
+      "instruction": "去掉桂圆皮，剥出其肉。",
+      "timer_seconds": 0,
+      "tip": "桂圆肉可以增加汤的甜味。"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮牛尾",
+      "instruction": "锅中烧开水，放入牛尾、葱段和姜片，开锅撇去浮沫后再加入绍酒。",
+      "timer_seconds": 600,
+      "tip": "撇去浮沫，汤会更清澈。"
+    },
+    {
+      "step_number": 5,
+      "title": "加入黑豆",
+      "instruction": "旺火煮开，待飘出香味后加入黑豆，继续小火煮90分钟左右。",
+      "timer_seconds": 5400,
+      "tip": "小火慢炖，让黑豆和牛尾的味道充分融合。"
+    },
+    {
+      "step_number": 6,
+      "title": "加入海带",
+      "instruction": "海带焯水后，倒入汤中。",
+      "timer_seconds": 60,
+      "tip": "海带焯水可以去除腥味。"
+    },
+    {
+      "step_number": 7,
+      "title": "加入桂圆调味",
+      "instruction": "再稍微煮一会儿，放入桂圆肉，待肉烂时，加盐和味精调味即可。",
+      "timer_seconds": 300,
+      "tip": "盐不要放太早，以免影响汤的鲜味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.5,
+    "carbs_g": 1.3,
+    "fat_g": 0.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "牛尾",
+    "黑豆",
+    "桂圆",
+    "味精",
+    "绍酒"
+  ]
+}

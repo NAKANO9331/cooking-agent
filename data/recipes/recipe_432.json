@@ -1,0 +1,106 @@
+{
+  "id": "recipe_432",
+  "title": "白灼虾虎",
+  "description": "原汁原味，鲜甜弹牙，蘸汁更美味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 686,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "虾虎",
+      "amount": "700",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "3",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "10",
+      "unit": "粒",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "毫升",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "清洗虾虎",
+      "instruction": "将虾虎放到大盆中，放足量的水，用筷子搅拌，将虾虎清洗干净。",
+      "timer_seconds": 0,
+      "tip": "多洗几遍，确保干净。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备煮水",
+      "instruction": "锅中倒入水，放入姜片、花椒和盐。",
+      "timer_seconds": 0,
+      "tip": "海鲜是寒性的，烹制的时候，姜是必不可少的。"
+    },
+    {
+      "step_number": 3,
+      "title": "烧水",
+      "instruction": "将水烧至滚沸。",
+      "timer_seconds": 0,
+      "tip": "水不能过多，否则，水淋淋的，影响口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮虾虎",
+      "instruction": "放入洗净的虾虎，盖上盖煮，中间用铲子翻2~3次。",
+      "timer_seconds": 300,
+      "tip": "花椒可以将虾虎的鲜味激发出来，较之白水蒸煮更添风味。"
+    },
+    {
+      "step_number": 5,
+      "title": "调制料汁",
+      "instruction": "将料汁调好，备用。",
+      "timer_seconds": 0,
+      "tip": "料汁：香醋3勺、味极鲜2勺、姜末10克。"
+    },
+    {
+      "step_number": 6,
+      "title": "出锅蘸食",
+      "instruction": "煮约5分钟，待虾虎全部变红即可取出。剥壳蘸料汁食用。",
+      "timer_seconds": 0,
+      "tip": "煮至变红即可，不宜过久。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 65.5,
+    "carbs_g": 13.9,
+    "fat_g": 3.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,172 @@
+{
+  "id": "recipe_525",
+  "title": "西红柿卤",
+  "description": "酸甜开胃，色泽红亮，是剔尖的经典搭配。",
+  "cuisine": "山西面食",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 6116,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "细密漏"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "西红柿",
+      "amount": "5000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "500",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "胡麻油",
+      "amount": "250",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "大葱叶",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干花椒",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜片",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜米",
+      "amount": "75",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "番茄酱",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理西红柿",
+      "instruction": "西红柿用刀去掉蒂和顶端的尖，放入不锈钢托盘里，捏碎待用。",
+      "timer_seconds": 0,
+      "tip": "不要用搅拌机或刀切，否则口感软烂或有生铁味。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸香料油",
+      "instruction": "净锅内加入色拉油、胡麻油，大火烧热，下入大葱叶煸炒出香味，炒至水分略干，捞出不用。将干花椒、八角放在细密漏里，入热油中浸炸出香味，打去不用。",
+      "timer_seconds": 120,
+      "tip": "小火慢炸，避免炸糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香",
+      "instruction": "锅内加入蒜片、姜米，小火炸出香味，倒入葱花炒匀炒香，至葱花呈金黄色。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "熬卤",
+      "instruction": "加番茄酱翻炒均匀，倒入剁碎的西红柿块，大火烧沸后加适量清水，加热15分钟。",
+      "timer_seconds": 900,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "倒入青椒、香菜烧5分钟，用筷子拣出不用，调入盐、鸡精搅匀调味，淋适量老抽调色，调入白糖，搅动几下后起锅盛入盆内。",
+      "timer_seconds": 300,
+      "tip": "青椒和香菜的味道融入汤卤中。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.0,
+    "carbs_g": 34.5,
+    "fat_g": 51.4
+  },
+  "substitutions": [],
+  "tags": [
+    "山西面食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "胡麻油",
+    "蒜片",
+    "姜米",
+    "葱花",
+    "鸡精"
+  ]
+}

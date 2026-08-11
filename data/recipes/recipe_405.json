@@ -1,0 +1,121 @@
+{
+  "id": "recipe_405",
+  "title": "清蒸野生黑头鱼",
+  "description": "鱼肉鲜嫩，原汁原味，营养丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 265,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "野生黑头鱼",
+      "amount": "1",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜丝",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜段",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒸鱼豉油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "25",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "野生黑头鱼去鳃、鳞和内脏，清洗干净，在鱼身上打上花刀，备用。",
+      "timer_seconds": 0,
+      "tip": "打花刀更易入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "放入料酒和盐，盖上葱姜片，腌渍入味。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "锅中放水，水开后将鱼上屉，猛火蒸约5分钟。",
+      "timer_seconds": 300,
+      "tip": "鱼小，蒸的时间要短，保证鲜嫩。"
+    },
+    {
+      "step_number": 4,
+      "title": "淋汁",
+      "instruction": "将鱼取出，倒掉多余汤汁，去除葱姜片，在鱼身上均匀淋上蒸鱼豉油。",
+      "timer_seconds": 0,
+      "tip": "倒掉汤汁可以去腥。"
+    },
+    {
+      "step_number": 5,
+      "title": "浇油",
+      "instruction": "将食用油烧热。鱼身上放上葱姜丝和香菜段，将热油浇淋到鱼身上即可。",
+      "timer_seconds": 60,
+      "tip": "热油激发出香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 1.8,
+    "fat_g": 12.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "野生黑头鱼",
+    "葱姜片",
+    "葱姜丝"
+  ]
+}

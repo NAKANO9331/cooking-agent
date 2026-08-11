@@ -1,0 +1,121 @@
+{
+  "id": "recipe_487",
+  "title": "丝瓜虾米蛋汤",
+  "description": "丝瓜、虾米与鸡蛋饼搭配的清爽汤品",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 420,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "丝瓜",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾米",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡清汤",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "丝瓜刮去外皮，切成菱形片。鸡蛋磕入碗中，加盐打匀。虾米用温水泡软，待用。",
+      "timer_seconds": 0,
+      "tip": "虾米提前泡软，更易出味。"
+    },
+    {
+      "step_number": 2,
+      "title": "煎蛋饼",
+      "instruction": "炒锅上火，放油烧热，倒入鸡蛋液，摊成两面金黄的鸡蛋饼。",
+      "timer_seconds": 120,
+      "tip": "中小火煎至两面金黄。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理蛋饼",
+      "instruction": "将鸡蛋饼铲成小块，装入碗中待用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒丝瓜",
+      "instruction": "锅中放油再烧热，下葱花炒香，放入丝瓜炒至变软。",
+      "timer_seconds": 120,
+      "tip": "丝瓜炒软更易出味。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮汤",
+      "instruction": "加入适量开水、鸡清汤，放入虾米，烧沸后煮约5分钟。",
+      "timer_seconds": 300,
+      "tip": "煮出虾米的鲜味。"
+    },
+    {
+      "step_number": 6,
+      "title": "完成",
+      "instruction": "放入蛋饼块再煮3分钟，加盐调味即可。",
+      "timer_seconds": 180,
+      "tip": "蛋饼块煮3分钟即可，保持口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 12.6,
+    "carbs_g": 7.3,
+    "fat_g": 14.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱花",
+    "鸡清汤"
+  ]
+}

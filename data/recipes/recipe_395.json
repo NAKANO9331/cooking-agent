@@ -1,0 +1,134 @@
+{
+  "id": "recipe_395",
+  "title": "清蒸鲈鱼",
+  "description": "鱼肉鲜嫩，原汁原味，清淡健康。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 12,
+  "difficulty": "简单",
+  "calories_kcal": 442,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲈鱼",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "植物油",
+      "amount": "1",
+      "unit": "大匙",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "1.5",
+      "unit": "大匙",
+      "optional": false
+    },
+    {
+      "name": "细砂糖",
+      "amount": "1.5",
+      "unit": "小匙",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "凉开水",
+      "amount": "1",
+      "unit": "大匙",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鲈鱼",
+      "instruction": "姜切丝；葱一半切段，一半切葱花。鲈鱼开膛去内脏，刮净鱼鳞，洗净，在鱼背部割一刀，放入盘中。",
+      "timer_seconds": 0,
+      "tip": "制作蒸鱼要购买新鲜的活鱼，买回后放置20分钟再用于烹制。"
+    },
+    {
+      "step_number": 2,
+      "title": "铺料",
+      "instruction": "在鱼肚及鱼身放上姜丝、葱段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "调制料汁",
+      "instruction": "将调料B在碗内混合均匀，倒入锅内，烧至砂糖全部溶化，做成料汁。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "蒸鱼",
+      "instruction": "锅入水烧开，将鱼放在锅内笼篦上大火蒸10~12分钟。",
+      "timer_seconds": 720,
+      "tip": "视鱼的大小不同蒸制时间也不相同，用筷子在鱼背肉最厚的地方能轻松插入即表示鱼熟了。"
+    },
+    {
+      "step_number": 5,
+      "title": "装饰",
+      "instruction": "取出蒸好的鱼，拣去姜、葱，倒出盘内蒸出来的水，重新摆上葱花。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "淋油浇汁",
+      "instruction": "锅入油烧热，趁热将油浇在鱼身上，再将做好的料汁淋在鱼边盘内即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 37.5,
+    "carbs_g": 1.4,
+    "fat_g": 7.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "细砂糖",
+    "鸡精",
+    "凉开水"
+  ]
+}

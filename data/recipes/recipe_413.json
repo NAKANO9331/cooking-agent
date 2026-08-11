@@ -1,0 +1,88 @@
+{
+  "id": "recipe_413",
+  "title": "虾仁滑蛋",
+  "description": "鸡蛋滑嫩，虾仁鲜美，简单快手。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 173,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "基围虾",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡粉",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理虾仁",
+      "instruction": "锅中烧水，水开后放入鲜虾汆烫。虾仁变色后捞出，降温后去掉头尾，剥去外壳，挑去虾线。",
+      "timer_seconds": 120,
+      "tip": "虾仁变色即可捞出，加热太久会使虾肉变老。"
+    },
+    {
+      "step_number": 2,
+      "title": "摊蛋饼",
+      "instruction": "锅烧热，刷一层油，将蛋液倒入，摊成蛋饼。",
+      "timer_seconds": 60,
+      "tip": "蛋液中加少许水，可以使炒出的蛋更加滑嫩。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "蛋饼卷起，放在锅的一边，放入虾仁。将蛋饼铲碎，与虾仁一起翻炒均匀，加入少许盐。",
+      "timer_seconds": 60,
+      "tip": "保持大火快炒。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "再加入适量鸡粉，翻炒均匀即可。",
+      "timer_seconds": 30,
+      "tip": "加少许鸡粉和盐调味即可，保持鲜美的味道。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 24.9,
+    "carbs_g": 5.3,
+    "fat_g": 5.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡粉"
+  ]
+}

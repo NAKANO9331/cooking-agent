@@ -1,0 +1,120 @@
+{
+  "id": "recipe_376",
+  "title": "西芹鸡柳",
+  "description": "鸡胸肉嫩滑，西芹爽脆，酸甜口味，简单快捷的健康小炒。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 466,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡胸肉",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "西芹",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "玉米淀粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "细砂糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "陈醋",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黑胡椒粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "鸡胸肉洗净，切成8厘米左右的细条。西芹洗净，切段。胡萝卜去皮，切菱形块。",
+      "timer_seconds": 0,
+      "tip": "鸡胸肉切条均匀，便于腌制和烹饪。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制鸡肉",
+      "instruction": "切好的鸡胸肉放入碗中，加入1大勺生抽、1茶匙陈醋、1茶匙细砂糖、少许黑胡椒粉和1茶匙淀粉，用手抓匀，腌制半小时左右。",
+      "timer_seconds": 1800,
+      "tip": "腌制时间越久越入味，最好提前腌制。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "锅烧热，放少许植物油，油热后放入腌制好的鸡胸肉，用锅铲迅速滑散，翻炒至鸡肉变色。",
+      "timer_seconds": 120,
+      "tip": "大火快炒，鸡肉变色即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "加入配菜",
+      "instruction": "放入西芹和胡萝卜，继续翻炒1分钟左右即可。",
+      "timer_seconds": 60,
+      "tip": "西芹和胡萝卜断生即可，保持脆嫩。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.1,
+    "carbs_g": 9.8,
+    "fat_g": 12.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "西芹",
+    "细砂糖",
+    "黑胡椒粉"
+  ]
+}

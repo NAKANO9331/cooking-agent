@@ -1,0 +1,101 @@
+{
+  "id": "recipe_420",
+  "title": "小炒河虾",
+  "description": "河虾鲜香，搭配青蒜和红椒，简单快手，原汁原味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 308,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "河虾",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红辣椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "青蒜",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "蒜",
+      "amount": "3",
+      "unit": "瓣",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "青蒜切段，红辣椒切丝，蒜切粒。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒河虾",
+      "instruction": "锅中放入适量油，烧热后放入小河虾，炒至河虾变色。",
+      "timer_seconds": 60,
+      "tip": "小河虾最好买新鲜的。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入配料",
+      "instruction": "放入青蒜和红辣椒，继续翻炒1分钟。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "炒匀后加入适量生抽，再加入少许盐，继续翻炒均匀，最后加入蒜粒，炒匀即可出锅。",
+      "timer_seconds": 60,
+      "tip": "蒜粒最后放入，非常提味。河虾很易熟，不必炒太久。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.6,
+    "carbs_g": 7.0,
+    "fat_g": 1.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "红辣椒",
+    "青蒜"
+  ]
+}

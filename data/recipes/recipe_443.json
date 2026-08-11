@@ -1,0 +1,135 @@
+{
+  "id": "recipe_443",
+  "title": "蒜蓉粉丝蒸带子",
+  "description": "蒜香浓郁，粉丝鲜美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 637,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "新鲜带子",
+      "amount": "13",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "绿豆粉丝",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "45",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "砂糖",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "7.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜蓉",
+      "amount": "160",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香葱碎",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "泡粉丝",
+      "instruction": "绿豆粉丝用温水浸泡20分钟变软，捞出沥干水分，用剪刀剪成段。",
+      "timer_seconds": 1200,
+      "tip": "粉丝浸泡至变软即可，不需要浸泡太长时间，泡好的粉丝剪成两三段，太长的话夹菜时不方便。"
+    },
+    {
+      "step_number": 2,
+      "title": "清洗带子",
+      "instruction": "新鲜带子用清水浸泡30分钟，用牙刷把壳刷洗干净，捞出沥干。",
+      "timer_seconds": 1800,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒蒜蓉",
+      "instruction": "锅入油烧热，放入蒜蓉炒出香味，调入盐，翻炒片刻制成蒜蓉料汁。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "组装",
+      "instruction": "将带子肉取出，去内脏，洗净，放在带子壳上，把粉丝铺在带子肉上。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "铺蒜蓉",
+      "instruction": "用汤匙将蒜蓉平铺在粉丝上，淋上色拉油。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "蒸制",
+      "instruction": "锅入水烧开，将带子放入锅内蒸4~6分钟，取出。",
+      "timer_seconds": 360,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "调味",
+      "instruction": "将生抽、砂糖放入碗内，调匀至砂糖溶化，做成料汁，淋在带子上（每只带子1/2小匙的量），撒上香葱碎。将剩下的色拉油烧热，趁热浇在带子上即可。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.2,
+    "carbs_g": 22.8,
+    "fat_g": 10.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "新鲜带子",
+    "砂糖",
+    "蒜蓉"
+  ]
+}

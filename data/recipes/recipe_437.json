@@ -1,0 +1,120 @@
+{
+  "id": "recipe_437",
+  "title": "辣炒花蛤",
+  "description": "香辣开胃，花蛤鲜嫩，快手小炒。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 3,
+  "difficulty": "简单",
+  "calories_kcal": 215,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "花蛤",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "15",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜蒜末",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红椒",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "毫升",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "花蛤吐净泥沙后洗净，控干水。",
+      "timer_seconds": 0,
+      "tip": "蛤蜊类生长于滩涂中，壳内有很多泥沙，因此最好提前一天用水浸泡，使蛤蜊吐净泥沙。吐沙后还要多洗几遍，确保没有残留的沙子。"
+    },
+    {
+      "step_number": 2,
+      "title": "切香菜",
+      "instruction": "香菜择洗干净，切成段。",
+      "timer_seconds": 0,
+      "tip": "香菜段可稍长一些。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香",
+      "instruction": "净锅上火，倒入色拉油烧热，下葱姜蒜末、干红椒炒香。",
+      "timer_seconds": 0,
+      "tip": "小火爆香，避免炒糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒花蛤",
+      "instruction": "炒锅内烹入酱油，下入花蛤翻炒至张口。",
+      "timer_seconds": 180,
+      "tip": "大火快炒，花蛤开口即熟。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味出锅",
+      "instruction": "下入香菜，调入白糖，迅速翻炒均匀，淋香油即可。",
+      "timer_seconds": 30,
+      "tip": "香菜最后放，保持翠绿。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.4,
+    "carbs_g": 5.2,
+    "fat_g": 9.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "花蛤",
+    "葱姜蒜末"
+  ]
+}

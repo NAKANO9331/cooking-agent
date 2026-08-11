@@ -1,0 +1,178 @@
+{
+  "id": "recipe_471",
+  "title": "羊肉丸子萝卜汤",
+  "description": "羊肉丸子鲜嫩，萝卜清甜，汤味鲜美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 784,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "羊肉",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白萝卜",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "鲜香菇",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肥肉末",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜末",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜汁",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香菜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡蛋液",
+      "amount": "1",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切配",
+      "instruction": "白萝卜去皮，洗净，切块；香菇洗净，切块。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "制肉蓉",
+      "instruction": "羊肉剔去筋，剁成细蓉，放入盆中。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "打水",
+      "instruction": "将葱姜汁徐徐倒入盆中，顺着同一个方向搅打上劲。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "调馅",
+      "instruction": "再加入蛋液、肥肉末、芹菜末、盐、味精、胡椒粉、淀粉，搅匀。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "汆丸子",
+      "instruction": "锅置中火上，注入高汤大火烧沸，将羊肉馅下成小丸子，放入锅中。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "炖煮",
+      "instruction": "慢火将丸子汆熟，下入萝卜块和香菇块，加调料调味。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "出锅",
+      "instruction": "出锅时撒香菜末，淋上香油即成。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.9,
+    "carbs_g": 10.4,
+    "fat_g": 16.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "肥肉末",
+    "葱姜汁",
+    "味精",
+    "高汤"
+  ]
+}

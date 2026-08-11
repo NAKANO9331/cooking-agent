@@ -1,0 +1,141 @@
+{
+  "id": "recipe_388",
+  "title": "豉油皇鸡",
+  "description": "用豉油汤汁慢煮整鸡，色泽诱人，皮滑肉嫩，豉香浓郁。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 50,
+  "difficulty": "中等",
+  "calories_kcal": 404,
+  "appliances_needed": [
+    "炒锅",
+    "深锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "嫩子鸡",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "45",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "冰糖",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香葱段",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "3",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "草果",
+      "amount": "1",
+      "unit": "颗",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒香料",
+      "instruction": "锅入油烧热，放姜片、香葱段、桂皮炒出香味。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "煮汤汁",
+      "instruction": "倒入高汤，加入其他所有调料，大火煮开后转小火煮约15分钟至出香味。",
+      "timer_seconds": 900,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "浸煮鸡",
+      "instruction": "将煮好的汤汁倒入深锅，放入嫩鸡，小火煮约20分钟，中途翻面2次。",
+      "timer_seconds": 1200,
+      "tip": "小火慢煮，鸡熟即可，煮过头口感差。"
+    },
+    {
+      "step_number": 4,
+      "title": "完成",
+      "instruction": "煮好后熄火，在锅里浸一段时间更入味。",
+      "timer_seconds": 600,
+      "tip": "用筷子插入鸡腿最厚处，无血水即熟。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.0,
+    "carbs_g": 14.5,
+    "fat_g": 15.2
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "嫩子鸡",
+    "高汤",
+    "姜片",
+    "香叶",
+    "草果"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "recipe_501",
+  "title": "蜂蜜牛奶",
+  "description": "香甜顺滑的牛奶，加入蜂蜜，润燥止咳，孩子爱喝。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 2,
+  "cook_time_minutes": 2,
+  "difficulty": "简单",
+  "calories_kcal": 318,
+  "appliances_needed": [
+    "锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "牛奶",
+      "amount": "500",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "蜂蜜",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "加热",
+      "instruction": "牛奶加热至温热，不要煮沸。",
+      "timer_seconds": 120,
+      "tip": "高温会破坏蜂蜜的营养。"
+    },
+    {
+      "step_number": 2,
+      "title": "调味",
+      "instruction": "倒入杯中，待温热时加入蜂蜜搅匀。",
+      "timer_seconds": 0,
+      "tip": "蜂蜜冷却后加入，保留营养。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.5,
+    "carbs_g": 14.2,
+    "fat_g": 8.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

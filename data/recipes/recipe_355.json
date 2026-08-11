@@ -1,0 +1,86 @@
+{
+  "id": "recipe_355",
+  "title": "凉拌竹笋尖",
+  "description": "竹笋焯水后凉拌，清爽脆嫩，开胃健脾。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 90,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "竹笋",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理竹笋",
+      "instruction": "竹笋去皮，洗净，切片。",
+      "timer_seconds": 0,
+      "tip": "切片厚薄均匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "笋片入开水锅中焯水，捞出沥干水，装入盘中。",
+      "timer_seconds": 120,
+      "tip": "焯水去除涩味。"
+    },
+    {
+      "step_number": 3,
+      "title": "切红椒",
+      "instruction": "红椒洗净，切细丝。",
+      "timer_seconds": 0,
+      "tip": "红椒丝增加色彩和口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "调拌",
+      "instruction": "将红椒丝、醋、盐加入笋片中，拌匀即可。",
+      "timer_seconds": 0,
+      "tip": "拌匀后即可食用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.8,
+    "carbs_g": 7.2,
+    "fat_g": 0.4
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

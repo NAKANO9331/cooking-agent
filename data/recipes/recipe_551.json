@@ -1,0 +1,128 @@
+{
+  "id": "recipe_551",
+  "title": "老妈卷煎",
+  "description": "荠菜猪肉馅卷煎，外皮金黄酥脆，内馅鲜美",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1356,
+  "appliances_needed": [
+    "平底锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "山芋粉",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "精面粉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "1000",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "荠菜末",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪肉末",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜末",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "味精",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调制粉浆",
+      "instruction": "山芋粉、精面粉混合，加清水搅匀成粉浆。",
+      "timer_seconds": 0,
+      "tip": "粉浆要搅拌均匀，无颗粒。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制馅料",
+      "instruction": "荠菜末、猪肉末、鸡蛋、葱姜末、味精、盐混合拌匀制成馅料。",
+      "timer_seconds": 0,
+      "tip": "馅料搅拌至上劲，口感更佳。"
+    },
+    {
+      "step_number": 3,
+      "title": "制作卷煎",
+      "instruction": "平底锅滑透，倒出底油，一小勺粉浆摊于锅底，小火煎成粉皮，将馅料包入粉皮中，用铲子卷成长形卷煎，以此类推，将所有卷煎煎好后放于托盘中。",
+      "timer_seconds": 600,
+      "tip": "粉皮要煎得薄而均匀，包馅时不要太多，以免破裂。"
+    },
+    {
+      "step_number": 4,
+      "title": "走菜",
+      "instruction": "取卷煎3根，下入五成热油中小火煎至两面金黄，切块摆盘即成。",
+      "timer_seconds": 300,
+      "tip": "油温五成热时下锅，中小火慢煎，确保内部熟透。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.0,
+    "carbs_g": 19.0,
+    "fat_g": 10.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": [
+    "山芋粉",
+    "荠菜末",
+    "葱姜末",
+    "味精"
+  ]
+}

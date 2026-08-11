@@ -1,0 +1,152 @@
+{
+  "id": "recipe_506",
+  "title": "煎饼果子套餐",
+  "description": "绿豆小米煎饼果子搭配牛奶和桃子，适合夏季的清爽早餐。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 900,
+  "appliances_needed": [
+    "搅拌机",
+    "平底锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "绿豆",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小米",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "水",
+      "amount": "225",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生菜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "油条",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "400",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "桃子",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "甜面酱",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "腐乳",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备粉浆",
+      "instruction": "将绿豆用搅拌机打成细粉，倒入大碗里。将小米用搅拌机打成细粉，倒入同一个大碗里。",
+      "timer_seconds": 60,
+      "tip": "绿豆和小米要打得很细，口感才好。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制面糊",
+      "instruction": "碗中倒入水，将绿豆粉和小米粉充分混匀，盖好，放进冰箱冷藏一夜使其更好地融合。",
+      "timer_seconds": 0,
+      "tip": "冷藏一夜让粉和水充分融合，煎饼更劲道。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备配菜",
+      "instruction": "生菜、小葱、桃子分别洗净。",
+      "timer_seconds": 0,
+      "tip": "生菜和桃子沥干水分。"
+    },
+    {
+      "step_number": 4,
+      "title": "煎饼",
+      "instruction": "平底锅烧热，舀入一勺面糊，摊平成薄饼，打入鸡蛋，撒上葱花，煎至定型。",
+      "timer_seconds": 120,
+      "tip": "面糊摊得越薄，煎饼越脆。"
+    },
+    {
+      "step_number": 5,
+      "title": "组装煎饼果子",
+      "instruction": "翻面，抹上甜面酱和腐乳，放上生菜、火腿和油条，卷起。",
+      "timer_seconds": 60,
+      "tip": "卷的时候要压紧，防止散开。"
+    },
+    {
+      "step_number": 6,
+      "title": "装盘完成",
+      "instruction": "煎饼果子装盘，牛奶加热，桃子切块。完成！",
+      "timer_seconds": 0,
+      "tip": "搭配牛奶和桃子，营养更均衡。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 25.6,
+    "carbs_g": 46.3,
+    "fat_g": 18.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "油条",
+    "腐乳"
+  ]
+}

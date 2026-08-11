@@ -1,0 +1,149 @@
+{
+  "id": "recipe_372",
+  "title": "兰度牛柳",
+  "description": "牛柳嫩滑，芥蓝清脆，黑胡椒风味，简单快手的家常小炒。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 318,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "牛柳",
+      "amount": "450",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芥蓝",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "彩椒条",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "黑胡椒碎",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黑胡椒粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "美极鲜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制牛柳",
+      "instruction": "把牛柳切条，放入调料（黑胡椒碎、味精、白糖、黑胡椒粉、美极鲜、生粉、盐、植物油）腌制，备用。",
+      "timer_seconds": 600,
+      "tip": "腌制时间越长越入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理芥蓝",
+      "instruction": "把芥蓝切段后改十字花刀。",
+      "timer_seconds": 0,
+      "tip": "十字花刀让芥蓝更易熟和入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "炸牛柳",
+      "instruction": "锅中放植物油烧至八成热，下入牛肉条炸熟。",
+      "timer_seconds": 60,
+      "tip": "油温要高，快速炸熟，保持嫩滑。"
+    },
+    {
+      "step_number": 4,
+      "title": "焯水芥蓝",
+      "instruction": "把芥蓝焯水。",
+      "timer_seconds": 60,
+      "tip": "焯水后过凉水，保持翠绿。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒制",
+      "instruction": "锅内倒植物油，放入彩椒条炒香，下入牛柳翻炒，再放入芥蓝煸炒片刻，加少许盐调味。",
+      "timer_seconds": 120,
+      "tip": "大火快炒，锁住食材水分。"
+    },
+    {
+      "step_number": 6,
+      "title": "收汁勾芡",
+      "instruction": "大火收汁，勾芡即可。",
+      "timer_seconds": 30,
+      "tip": "勾芡使汤汁浓稠，包裹食材。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.1,
+    "carbs_g": 6.0,
+    "fat_g": 15.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "牛柳",
+    "芥蓝",
+    "黑胡椒碎",
+    "味精",
+    "黑胡椒粉",
+    "美极鲜"
+  ]
+}

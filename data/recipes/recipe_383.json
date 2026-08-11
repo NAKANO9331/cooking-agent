@@ -1,0 +1,143 @@
+{
+  "id": "recipe_383",
+  "title": "豆豉香煎鸡翅",
+  "description": "利用鸡翅自身油脂煎制，搭配豆豉和蔬菜，咸香浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 914,
+  "appliances_needed": [
+    "平底锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡翅中",
+      "amount": "5",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "香芹",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "蒜子",
+      "amount": "8",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "辣豆豉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煎鸡翅",
+      "instruction": "平底锅烧至七成热，放入鸡翅，鸡皮面朝下，用中火煎至焦黄色。",
+      "timer_seconds": 180,
+      "tip": "无需放油，利用鸡翅自身油脂。"
+    },
+    {
+      "step_number": 2,
+      "title": "翻面煎制",
+      "instruction": "鸡翅翻面，放入蒜子同煎至金黄。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "处理蔬菜",
+      "instruction": "香芹择好洗净，切成寸段；青椒去籽切块。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒青椒",
+      "instruction": "炒锅烧热后入少许色拉油，放入青椒煸炒，铲出备用。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "煸香蒜子",
+      "instruction": "炒锅内重新加入10克色拉油，放入蒜子煸香。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "调制酱汁",
+      "instruction": "在煸香的蒜油内加入辣豆豉、蚝油调匀。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "烧制鸡翅",
+      "instruction": "放入干红辣椒炒匀后加入清水，待汤汁烧开后加入鸡翅，烧至汤汁浓稠。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "收汁出锅",
+      "instruction": "汤汁浓稠时加入青椒、香芹翻炒均匀即可。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 36.4,
+    "carbs_g": 13.8,
+    "fat_g": 29.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "香芹",
+    "干红辣椒",
+    "蒜子"
+  ]
+}

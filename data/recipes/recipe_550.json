@@ -1,0 +1,98 @@
+{
+  "id": "recipe_550",
+  "title": "扬州炒饭",
+  "description": "经典扬州炒饭，粒粒分明，配料丰富",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 870,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "青豆粒",
+      "amount": "25",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟火腿",
+      "amount": "25",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "虾仁",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "米饭",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备配料",
+      "instruction": "鸡蛋磕入碗中搅打均匀；青豆粒入油盐水烫熟；熟火腿切丁；虾仁洗净待用。",
+      "timer_seconds": 0,
+      "tip": "青豆烫熟后沥干水分，避免炒饭时出水。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅入底油，倒入蛋液中火炒至七成熟，倒入米饭、虾仁、火腿丁、青豆粒、葱花，加盐调味，翻炒均匀装盘即可。",
+      "timer_seconds": 180,
+      "tip": "米饭最好提前一晚蒸好，入冰箱放一夜再取出炒制，这样做出来的炒饭粒粒饱满干松，口感筋道。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.8,
+    "carbs_g": 56.0,
+    "fat_g": 16.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "ocr_DM经典淮扬菜100款",
+  "verified": false,
+  "_unknown": [
+    "葱花"
+  ]
+}

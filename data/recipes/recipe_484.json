@@ -1,0 +1,133 @@
+{
+  "id": "recipe_484",
+  "title": "奶汤鱼头",
+  "description": "汤汁乳白鲜香，有利于延缓衰老、益智补脑。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 2730,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鱼头",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "植物油",
+      "amount": "300",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备配料",
+      "instruction": "把姜切片，葱切段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "煎鱼头",
+      "instruction": "热锅倒油，把鱼头煎至微黄。",
+      "timer_seconds": 300,
+      "tip": "小火慢煎，使鱼头定型。"
+    },
+    {
+      "step_number": 3,
+      "title": "加高汤",
+      "instruction": "加入高汤，放入葱、姜、蒜。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "调味炖煮",
+      "instruction": "加入盐、味精、白糖、鸡粉、胡椒粉调味，再煮15分钟即可。",
+      "timer_seconds": 900,
+      "tip": "小火炖煮，使汤汁浓郁。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.3,
+    "carbs_g": 3.8,
+    "fat_g": 149.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鱼头",
+    "味精",
+    "鸡粉",
+    "高汤"
+  ]
+}

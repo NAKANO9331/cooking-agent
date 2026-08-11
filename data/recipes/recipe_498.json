@@ -1,0 +1,60 @@
+{
+  "id": "recipe_498",
+  "title": "炒蛋",
+  "description": "简单快手的家常炒蛋，是下饭的好搭档。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 2,
+  "cook_time_minutes": 3,
+  "difficulty": "简单",
+  "calories_kcal": 216,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "打蛋",
+      "instruction": "鸡蛋充分打散，调入盐。",
+      "timer_seconds": 0,
+      "tip": "充分打散，炒出的蛋更蓬松。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "另起锅，油热后下蛋液大火快炒，炒至刚熟即关火盛出。",
+      "timer_seconds": 180,
+      "tip": "大火快炒，保持嫩滑。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.0,
+    "carbs_g": 2.1,
+    "fat_g": 6.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

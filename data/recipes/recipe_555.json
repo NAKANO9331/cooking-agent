@@ -1,0 +1,109 @@
+{
+  "id": "recipe_555",
+  "title": "白果炖土鸡",
+  "description": "清润滋补的白果炖土鸡，汤鲜味美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 60,
+  "difficulty": "简单",
+  "calories_kcal": 242,
+  "appliances_needed": [
+    "炒锅",
+    "砂锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "净土鸡",
+      "amount": "800",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白果",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "4000",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鸡油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "焯水",
+      "instruction": "土鸡洗净，下入沸水锅中焯水，捞出沥干。",
+      "timer_seconds": 0,
+      "tip": "冷水下锅焯水可更好地去除血沫。"
+    },
+    {
+      "step_number": 2,
+      "title": "爆香",
+      "instruction": "锅入鸡油100克烧至四成热，下入姜片、葱段各20克爆香。",
+      "timer_seconds": 0,
+      "tip": "四成热油温约120°C，葱姜爆香即可。"
+    },
+    {
+      "step_number": 3,
+      "title": "炖煮",
+      "instruction": "掺入清水4000克后倒入砂锅，放入土鸡、白果60克、白胡椒粉8克，大火煮10分钟，转小火炖煮至鸡肉熟软。",
+      "timer_seconds": 3600,
+      "tip": "盐不可过早放入，否则会使鸡肉变老，建议出锅前加盐调味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.2,
+    "carbs_g": 12.4,
+    "fat_g": 0.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "净土鸡",
+    "姜片",
+    "葱段",
+    "鸡油"
+  ]
+}

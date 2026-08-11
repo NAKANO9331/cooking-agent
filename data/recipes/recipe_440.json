@@ -1,0 +1,149 @@
+{
+  "id": "recipe_440",
+  "title": "香辣钉螺",
+  "description": "香辣过瘾，下酒好菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 263,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "钉螺",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜蒜片",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "10",
+      "unit": "粒",
+      "optional": false
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "4",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "青红小尖椒",
+      "amount": "4",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "辣椒酱",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水",
+      "amount": "50",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理钉螺",
+      "instruction": "钉螺洗净，剪掉尾部。",
+      "timer_seconds": 0,
+      "tip": "钉螺可以让卖家剪掉尾部，这样炒制更入味，而且方便食用。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备料头",
+      "instruction": "准备好料头，小葱切段，姜蒜切片，干红辣椒切粗丝，青红小尖椒切椒圈。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "爆香",
+      "instruction": "锅子烧热，放入1勺油，加入干红辣椒和花椒粒爆香，放入葱姜蒜。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒钉螺",
+      "instruction": "加入钉螺翻炒1分钟。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "放入辣椒酱，加入鸡精和盐翻炒均匀。",
+      "timer_seconds": 30,
+      "tip": "放的辣椒酱根据自己的口味来定，香辣酱、蒜蓉辣酱或郫县豆瓣酱都可以。"
+    },
+    {
+      "step_number": 6,
+      "title": "焖煮",
+      "instruction": "加入50毫升水，盖上锅盖，中小火焖煮2~3分钟，至水基本收干、钉螺成熟。",
+      "timer_seconds": 180,
+      "tip": "钉螺焖煮的步骤不可少，煮熟的钉螺食用起来才放心。"
+    },
+    {
+      "step_number": 7,
+      "title": "出锅",
+      "instruction": "盛出装盘即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.5,
+    "carbs_g": 14.1,
+    "fat_g": 8.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "钉螺",
+    "葱姜蒜片",
+    "干红辣椒",
+    "辣椒酱",
+    "鸡精"
+  ]
+}

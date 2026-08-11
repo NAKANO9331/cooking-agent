@@ -1,0 +1,165 @@
+{
+  "id": "recipe_469",
+  "title": "萝卜牛腩煲",
+  "description": "经典牛腩煲，萝卜清甜，牛腩软烂，汤汁浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 55,
+  "difficulty": "中等",
+  "calories_kcal": 2093,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "萝卜",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟牛腩",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花椒",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "桂皮",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "2",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "腐乳",
+      "amount": "35",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切配",
+      "instruction": "萝卜切成小块，姜切片，葱切段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "煸香",
+      "instruction": "热锅凉油，放入切好的葱、姜，煸出香味。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒牛腩",
+      "instruction": "将切好的熟牛腩放入锅中，煸干。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "焖煮",
+      "instruction": "加入500克水，放入花椒、桂皮、香叶、八角、老抽、蚝油、盐、白糖、腐乳、味精、鸡粉调味，焖煮30分钟。",
+      "timer_seconds": 1800,
+      "tip": "放盐不宜过早，以免影响汤的鲜味。"
+    },
+    {
+      "step_number": 5,
+      "title": "加入萝卜",
+      "instruction": "加入萝卜翻炒15分钟。",
+      "timer_seconds": 900,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "出锅",
+      "instruction": "再焖煮15分钟，即可出锅。",
+      "timer_seconds": 900,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.8,
+    "carbs_g": 46.7,
+    "fat_g": 47.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "香叶",
+    "味精",
+    "鸡粉",
+    "腐乳"
+  ]
+}

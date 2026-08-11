@@ -1,0 +1,127 @@
+{
+  "id": "recipe_428",
+  "title": "萝卜炖鲜虾",
+  "description": "汤鲜味美，萝卜清甜，虾肉鲜嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 503,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "萝卜",
+      "amount": "半个",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "鲜虾",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "粉丝",
+      "amount": "1",
+      "unit": "把",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "1/2",
+      "unit": "小勺",
+      "optional": false
+    },
+    {
+      "name": "味极鲜",
+      "amount": "1",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1/4",
+      "unit": "小勺",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "1/2",
+      "unit": "小勺",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理虾",
+      "instruction": "将虾清洗干净，去虾线、虾枪，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "切配菜",
+      "instruction": "萝卜切丝。准备好料头，葱姜片。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒鲜虾",
+      "instruction": "锅中放油烧热后，倒入鲜虾，煸炒的过程中用铲子不断地压虾头，将红油挤出来。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒萝卜",
+      "instruction": "放入葱姜丝，放入萝卜丝炒至变软，倒入1勺味极鲜酱油翻炒入味。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炖煮",
+      "instruction": "锅中放入没过食材1指的水烧开后，中小火煮约5分钟，待萝卜丝煮得变软，稍有口感，加入一把洗净泡软的粉丝，再煮2分钟，加入盐、鸡精和香油调味。",
+      "timer_seconds": 420,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "出锅",
+      "instruction": "盛出即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.6,
+    "carbs_g": 37.0,
+    "fat_g": 1.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱姜片",
+    "味极鲜"
+  ]
+}

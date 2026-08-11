@@ -1,0 +1,129 @@
+{
+  "id": "recipe_495",
+  "title": "糯米饭团",
+  "description": "圆润可爱的饭团，搭配蔬菜和肉类，营养丰富又吸引孩子。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 30,
+  "appliances_needed": [
+    "电压力锅",
+    "豆浆机",
+    "蒸架"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "糯米",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿",
+      "amount": "1",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "生菜叶",
+      "amount": "2",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "辣白菜",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "榨菜",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浸泡糯米",
+      "instruction": "糯米淘洗干净，提前浸泡10小时以上。",
+      "timer_seconds": 0,
+      "tip": "充分浸泡让糯米更软糯。"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸糯米",
+      "instruction": "将泡好的糯米捞出放入碗中，电压力锅中装入适量水，放入1个小蒸架，上面摆放盛糯米的碗，选预约方式定时将糯米在第二天早上蒸熟。",
+      "timer_seconds": 1800,
+      "tip": "预约蒸煮，早晨即可使用。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备胡萝卜",
+      "instruction": "胡萝卜去皮洗净，蒸至熟透。",
+      "timer_seconds": 600,
+      "tip": "蒸熟的胡萝卜更甜。"
+    },
+    {
+      "step_number": 4,
+      "title": "打米浆",
+      "instruction": "小米浸泡2个小时以上。将胡萝卜、小米连同浸泡的水一起倒入豆浆机中，打成细腻的米浆。",
+      "timer_seconds": 0,
+      "tip": "米浆细腻，口感更好。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮甜汤",
+      "instruction": "胡萝卜小米浆倒入锅中，补充足量的水煮开，加入冰糖，转小火煮10分钟左右。",
+      "timer_seconds": 600,
+      "tip": "小火慢煮，让甜味融入。"
+    },
+    {
+      "step_number": 6,
+      "title": "准备配料",
+      "instruction": "取出蒸熟的糯米，火腿切条，辣白菜切碎，榨菜切碎。",
+      "timer_seconds": 0,
+      "tip": "配料切碎，方便包裹。"
+    },
+    {
+      "step_number": 7,
+      "title": "包饭团",
+      "instruction": "案板上放一张大一些的保鲜膜，取适量糯米，摊平，放上适量火腿、辣白菜、榨菜和生菜。",
+      "timer_seconds": 0,
+      "tip": "保鲜膜防粘，操作更方便。"
+    },
+    {
+      "step_number": 8,
+      "title": "定型",
+      "instruction": "兜住保鲜膜包住，攥紧，整理成条形饭团。",
+      "timer_seconds": 0,
+      "tip": "攥紧让饭团更紧实。"
+    },
+    {
+      "step_number": 9,
+      "title": "装盘",
+      "instruction": "胡萝卜甜汤盛入碗中。饭团装盘，吃的时候揭掉保鲜膜即可。",
+      "timer_seconds": 0,
+      "tip": "趁热食用风味更佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 1.1,
+    "fat_g": 0.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "糯米"
+  ]
+}

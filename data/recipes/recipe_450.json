@@ -1,0 +1,128 @@
+{
+  "id": "recipe_450",
+  "title": "平菇蛋汤",
+  "description": "鲜美清淡的蛋汤，营养丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 366,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "鲜平菇",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青菜心",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "绍酒",
+      "amount": "5",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "5",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "毫升",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理青菜",
+      "instruction": "青菜心洗净，切成段。",
+      "timer_seconds": 0,
+      "tip": "切段便于食用。"
+    },
+    {
+      "step_number": 2,
+      "title": "调蛋液",
+      "instruction": "将鸡蛋磕入碗中，加绍酒、盐搅匀。",
+      "timer_seconds": 0,
+      "tip": "加绍酒可去腥增香。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理平菇",
+      "instruction": "鲜平菇洗净，撕成薄片，在沸水中略烫一下，捞出。",
+      "timer_seconds": 30,
+      "tip": "焯水去除杂质。"
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒青菜",
+      "instruction": "炒锅置旺火上，加油烧热，放入青菜心煸炒。",
+      "timer_seconds": 60,
+      "tip": "旺火快炒，保持翠绿。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮汤",
+      "instruction": "放入平菇，倒入适量水，调入鸡粉，烧开。",
+      "timer_seconds": 120,
+      "tip": "水量根据需求调整。"
+    },
+    {
+      "step_number": 6,
+      "title": "淋蛋液",
+      "instruction": "加盐、酱油，倒入鸡蛋液，再次烧开即成。",
+      "timer_seconds": 60,
+      "tip": "蛋液倒入后稍等片刻再搅拌，形成蛋花。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.6,
+    "carbs_g": 3.3,
+    "fat_g": 14.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鲜平菇",
+    "绍酒",
+    "鸡粉"
+  ]
+}

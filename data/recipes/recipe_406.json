@@ -1,0 +1,146 @@
+{
+  "id": "recipe_406",
+  "title": "荷叶软蒸鱼",
+  "description": "荷叶清香，鱼肉软嫩，风味独特。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 25,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 184,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "带皮鱼肉",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜荷叶",
+      "amount": "数张",
+      "unit": "张",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "熟猪油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制鱼块",
+      "instruction": "鱼肉洗净切块，加调料腌制入味，拌上干淀粉。",
+      "timer_seconds": 600,
+      "tip": "腌制可以去腥入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理荷叶",
+      "instruction": "荷叶修剪成圆形，焯水后洗净，抹上熟猪油。",
+      "timer_seconds": 60,
+      "tip": "焯水可以去除荷叶的涩味。"
+    },
+    {
+      "step_number": 3,
+      "title": "蒸制",
+      "instruction": "将鱼块放在垫有荷叶的小笼内，盖上荷叶，旺火蒸透。",
+      "timer_seconds": 1200,
+      "tip": "旺火蒸透，时间要足。"
+    },
+    {
+      "step_number": 4,
+      "title": "出锅",
+      "instruction": "取出撒上葱花，淋入香油，盖好荷叶即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.2,
+    "carbs_g": 3.6,
+    "fat_g": 5.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "带皮鱼肉",
+    "葱花",
+    "姜片",
+    "味精",
+    "红油"
+  ]
+}

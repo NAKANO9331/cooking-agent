@@ -1,0 +1,156 @@
+{
+  "id": "recipe_475",
+  "title": "蘑菇炖鸡",
+  "description": "东北风味传统美食，汤汁滋味鲜美，鸡肉肉质细嫩。",
+  "cuisine": "东北菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 144,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "小公鸡",
+      "amount": "半只",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "平菇",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱花",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鸡块",
+      "instruction": "将小公鸡剁块，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "汆水",
+      "instruction": "将剁好的鸡块放入沸水中汆水，洗净血污，捞出，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "处理平菇",
+      "instruction": "将平菇撕成小朵，洗净，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "焯水",
+      "instruction": "将撕碎的平菇放入滚烫的热水中焯水，捞出，冲凉，控净水。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "爆香",
+      "instruction": "锅中放入花生油，放入葱花、姜片爆香。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "炒鸡",
+      "instruction": "将鸡块放入锅中进行翻炒，烧至七分熟。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "炖煮",
+      "instruction": "加入高汤，放入平菇、木耳进行煮制。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "调味出锅",
+      "instruction": "放入盐、鸡精、生抽调味，待食材都煮熟后盛出装盘即可。",
+      "timer_seconds": 300,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.3,
+    "carbs_g": 0.5,
+    "fat_g": 5.0
+  },
+  "substitutions": [],
+  "tags": [
+    "东北菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "平菇",
+    "葱花",
+    "姜片",
+    "高汤",
+    "鸡精"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "recipe_435",
+  "title": "水炒蛤蜊鸡蛋",
+  "description": "少油健康，口感滑嫩，韭菜清香。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 3,
+  "difficulty": "简单",
+  "calories_kcal": 389,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "蛤蜊肉",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "韭菜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水",
+      "amount": "80",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "4",
+      "unit": "滴",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "准备好净蛤蜊肉。",
+      "timer_seconds": 0,
+      "tip": "蛤蜊肉要提前处理干净。"
+    },
+    {
+      "step_number": 2,
+      "title": "混合蛋液",
+      "instruction": "在蛤蜊肉中打上3个鸡蛋，充分搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "充分搅拌，使蛋液均匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入配料",
+      "instruction": "加入韭菜和盐、鸡精搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "韭菜切碎，更容易拌匀。"
+    },
+    {
+      "step_number": 4,
+      "title": "烧水",
+      "instruction": "锅中加入80毫升水，滴上3~5滴食用油。",
+      "timer_seconds": 0,
+      "tip": "水的量不用太多，1小茶碗即可。"
+    },
+    {
+      "step_number": 5,
+      "title": "倒入蛋液",
+      "instruction": "待水开时将鸡蛋液倒入。",
+      "timer_seconds": 0,
+      "tip": "水开后转中小火。"
+    },
+    {
+      "step_number": 6,
+      "title": "推炒至熟",
+      "instruction": "用中小火推炒至蛋液凝固，关火即可。",
+      "timer_seconds": 120,
+      "tip": "要想保持韭菜的翠绿清香，也可先将蛋液炒至快凝固时再放韭菜。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.7,
+    "carbs_g": 6.0,
+    "fat_g": 9.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鸡精"
+  ]
+}

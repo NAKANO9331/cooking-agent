@@ -1,0 +1,122 @@
+{
+  "id": "recipe_442",
+  "title": "豉油蒸鲍鱼",
+  "description": "肉质鲜嫩弹牙，豉油香气浓郁。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 302,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "活鲍鱼",
+      "amount": "5",
+      "unit": "只",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "蒸鱼豉油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "清洗鲍鱼",
+      "instruction": "用小刷子刷净鲍鱼外壳和鲍肉的黑边。",
+      "timer_seconds": 0,
+      "tip": "鲍鱼要选用鲜活的，这样才能保证肉质鲜嫩弹牙。"
+    },
+    {
+      "step_number": 2,
+      "title": "取肉",
+      "instruction": "用勺子沿着鲍鱼壳将肉剜下来，去除内脏，清洗干净，留鲍鱼肉，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "打花刀",
+      "instruction": "在鲍鱼上打均匀花刀，浇上料酒，覆盖葱姜片，连同壳一起，开水上屉，盖上锅盖，大火蒸3分钟。",
+      "timer_seconds": 180,
+      "tip": "如果选用中等大小的鲍鱼，蒸3分钟即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "调豉油",
+      "instruction": "拣出葱姜片。将蒸鱼豉油加糖和鸡精调和均匀，分别淋到鲍鱼上。",
+      "timer_seconds": 0,
+      "tip": "豉油调和后口味更丰富。"
+    },
+    {
+      "step_number": 5,
+      "title": "浇热油",
+      "instruction": "色拉油烧至微微冒烟后，浇到鲍鱼上。",
+      "timer_seconds": 30,
+      "tip": "色拉油不必太多，要烧热才能将豉油的香味激出来。"
+    },
+    {
+      "step_number": 6,
+      "title": "点缀",
+      "instruction": "点缀彩椒末和小葱圈即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.8,
+    "carbs_g": 2.0,
+    "fat_g": 15.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "活鲍鱼",
+    "葱姜片",
+    "鸡精"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "recipe_533",
+  "title": "油泼辣子面",
+  "description": "面条筋道，油泼辣子香气扑鼻，简单美味。",
+  "cuisine": "陕西面食",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 1392,
+  "appliances_needed": [
+    "煮锅",
+    "炒锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青菜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "辣椒面",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱花",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "面粉加盐、清水和成光滑面团，盖上湿布饧20分钟。",
+      "timer_seconds": 1200,
+      "tip": "面团要硬一些"
+    },
+    {
+      "step_number": 2,
+      "title": "擀面切面",
+      "instruction": "将面团擀成薄片，切成宽面条。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煮面",
+      "instruction": "面条下沸水锅煮熟，捞出装碗，放上青菜。",
+      "timer_seconds": 180,
+      "tip": "煮面时水开点凉水更筋道"
+    },
+    {
+      "step_number": 4,
+      "title": "泼油",
+      "instruction": "面上放辣椒面、蒜末、葱花，淋生抽、香醋，烧热油泼在调料上激出香味。",
+      "timer_seconds": 60,
+      "tip": "油要烧到冒烟"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.8,
+    "carbs_g": 112.3,
+    "fat_g": 17.4
+  },
+  "substitutions": [],
+  "tags": [
+    "陕西面食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "辣椒面",
+    "蒜末",
+    "葱花"
+  ]
+}

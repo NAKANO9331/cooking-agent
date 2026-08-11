@@ -1,0 +1,135 @@
+{
+  "id": "recipe_513",
+  "title": "福山海鲜卤",
+  "description": "福山大面搭配的海鲜卤，鲜美浓郁，用料丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 1808,
+  "appliances_needed": [
+    "炒锅"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "高汤",
+      "amount": "1000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干贝丁",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱段",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "八角",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "酱油",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白糖",
+      "amount": "8",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋清",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "味精",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜末",
+      "amount": "25",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香油",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮汤",
+      "instruction": "锅内加高汤，下入泡发至透的干贝丁、姜片、大葱段、八角，淋酱油，搅匀调色，大火烧5分钟。",
+      "timer_seconds": 300,
+      "tip": "大火烧出香味。"
+    },
+    {
+      "step_number": 2,
+      "title": "调味勾芡",
+      "instruction": "打去葱姜和八角，调入盐、白糖，淋入湿淀粉勾芡，改小火，淋蛋清，搅成蛋花。",
+      "timer_seconds": 0,
+      "tip": "勾芡使卤汁浓稠。"
+    },
+    {
+      "step_number": 3,
+      "title": "出锅",
+      "instruction": "加味精、香菜末、香油，稍翻几下，起锅后盛入碗内即可。",
+      "timer_seconds": 0,
+      "tip": "盛卤的碗内不能有水，否则卤汁易澥。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 25.1,
+    "carbs_g": 35.4,
+    "fat_g": 7.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "高汤",
+    "姜片",
+    "味精"
+  ]
+}

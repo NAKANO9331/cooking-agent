@@ -1,0 +1,157 @@
+{
+  "id": "recipe_374",
+  "title": "胡萝卜炖牛尾",
+  "description": "牛尾软烂，胡萝卜清甜，汤汁浓郁，营养丰富，适合秋冬滋补。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 120,
+  "difficulty": "中等",
+  "calories_kcal": 717,
+  "appliances_needed": [
+    "砂锅",
+    "蒸锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "牛尾中段",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱段",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "黄酒",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜瓣",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理牛尾",
+      "instruction": "牛尾斩段，用清水浸泡1小时，放入沸水锅中汆一下，捞出。",
+      "timer_seconds": 3600,
+      "tip": "浸泡去除血水，汆烫去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "煨煮牛尾",
+      "instruction": "牛尾段放入砂锅中，加水，大火煮沸，撇去浮沫，加黄酒。",
+      "timer_seconds": 300,
+      "tip": "撇净浮沫，汤更清澈。"
+    },
+    {
+      "step_number": 3,
+      "title": "慢煨",
+      "instruction": "小火煨40分钟后加入葱段、姜片、八角、黄酒、蒜瓣、盐、酱油，继续用小火煨煮成卤汁，备用。",
+      "timer_seconds": 2400,
+      "tip": "小火慢煨，使牛尾软烂入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "码放蒸碗",
+      "instruction": "胡萝卜切成片，与牛尾间隔整齐地码放入蒸碗内，倒入过滤好的卤汁。",
+      "timer_seconds": 0,
+      "tip": "过滤卤汁，口感更纯净。"
+    },
+    {
+      "step_number": 5,
+      "title": "蒸制",
+      "instruction": "将蒸碗上笼，用大火蒸5分钟后取出，倒出蒸肉原汁。",
+      "timer_seconds": 300,
+      "tip": "大火快蒸，使味道融合。"
+    },
+    {
+      "step_number": 6,
+      "title": "勾芡浇汁",
+      "instruction": "将倒出的原汁放入另一锅内，上火烧开，勾薄芡，淋香油，撒葱花、味精，浇在蒸碗内即成。",
+      "timer_seconds": 60,
+      "tip": "勾薄芡，使汤汁更亮泽。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 5.5,
+    "carbs_g": 70.5,
+    "fat_g": 7.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "牛尾中段",
+    "葱段",
+    "姜片",
+    "黄酒",
+    "蒜瓣",
+    "味精"
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "recipe_508",
+  "title": "老北京炸酱面",
+  "description": "老北京传统面食，讲究菜码丰富，炸酱香浓，面条筋道。",
+  "cuisine": "华北菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 8047,
+  "appliances_needed": [
+    "炒锅",
+    "煮锅",
+    "擀面杖"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "高筋面粉",
+      "amount": "1500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "食盐",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "玉米粉",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "五花肉",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青豆",
+      "amount": "45",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄豆",
+      "amount": "45",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红心萝卜",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "掐菜",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香椿苗",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "腊八蒜",
+      "amount": "35",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "六必居干黄酱",
+      "amount": "250",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清水",
+      "amount": "75",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱伴侣甜面酱",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "底油",
+      "amount": "250",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "颗",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "将高筋面粉1500克、清水400克、鸡蛋3个、食盐5克混合，揉匀后盖湿纱布饧30分钟。",
+      "timer_seconds": 1800,
+      "tip": "面团要充分揉匀，饧面时间要足够。"
+    },
+    {
+      "step_number": 2,
+      "title": "擀面切条",
+      "instruction": "将饧好的面团擀成厚薄均匀的面皮，表面撒一层玉米粉，折叠后切成韭叶宽的面条。",
+      "timer_seconds": 0,
+      "tip": "撒玉米粉防粘，切条宽窄要均匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理五花肉",
+      "instruction": "五花肉350克切成骰子大小的丁，葱200克、姜100克分别洗净切小丁。",
+      "timer_seconds": 0,
+      "tip": "肉丁大小要一致，便于炒制。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制酱料",
+      "instruction": "将六必居干黄酱250克加入清水75克稀释，再加入葱伴侣甜面酱100克充分调匀备用。",
+      "timer_seconds": 0,
+      "tip": "黄酱要澥开，稀稠适中。"
+    },
+    {
+      "step_number": 5,
+      "title": "炸酱",
+      "instruction": "锅入底油250克烧至七成热，下入葱丁100克、姜丁100克爆香，下五花肉丁及八角2颗煸至肉丁发白，倒入混合酱，大火炒5-10分钟至浓稠，转中火炒10分钟，再转小火炒10分钟，至油、料充分融合，撒葱丁100克，调入香油、味精少许，搅匀后关火。",
+      "timer_seconds": 1800,
+      "tip": "火候要掌握好，先大火后中火再小火，防止粘锅。"
+    },
+    {
+      "step_number": 6,
+      "title": "准备菜码",
+      "instruction": "将煮熟的青豆、黄豆共45克，红心萝卜丝、飞水的掐菜、黄瓜丝、芹菜粒、香椿苗各40克，腊八蒜35克（带醋汁）分别盛入小碟。",
+      "timer_seconds": 0,
+      "tip": "菜码种类丰富，可根据季节调整。"
+    },
+    {
+      "step_number": 7,
+      "title": "煮面",
+      "instruction": "锅入清水煮沸，取切好的手擀面200克展开，抖掉干粉，浸入沸水用筷子拨散，煮至沸腾加少许凉水，再次沸腾再加一次凉水，第三次沸腾时面条熟透。",
+      "timer_seconds": 300,
+      "tip": "点两次凉水，使面条煮透且筋道。"
+    },
+    {
+      "step_number": 8,
+      "title": "过凉盛碗",
+      "instruction": "捞出面条入凉水过一下，盛入面碗中，带菜码和炸酱一同上桌。",
+      "timer_seconds": 0,
+      "tip": "过凉水使面条更爽滑。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 63.1,
+    "carbs_g": 298.3,
+    "fat_g": 56.9
+  },
+  "substitutions": [],
+  "tags": [
+    "华北菜",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "红心萝卜",
+    "掐菜",
+    "香椿苗",
+    "腊八蒜",
+    "六必居干黄酱",
+    "底油",
+    "味精"
+  ]
+}

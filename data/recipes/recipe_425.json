@@ -1,0 +1,127 @@
+{
+  "id": "recipe_425",
+  "title": "椒盐大虾",
+  "description": "外酥里嫩，椒香浓郁，咸鲜适口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 4905,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "大虾",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "小匙",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1",
+      "unit": "小匙",
+      "optional": false
+    },
+    {
+      "name": "细辣椒面",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "500",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理大虾",
+      "instruction": "大虾背上切一刀，用牙签挑除虾线，洗净。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "汆水",
+      "instruction": "炒锅置旺火上，加入清水烧沸，放入大虾汆水，捞出控干。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炸虾",
+      "instruction": "处理好的大虾放入七八成热油锅中炸熟，捞出待用。",
+      "timer_seconds": 0,
+      "tip": "炸虾时油温可以稍高些，这样能使炸好的虾口感更酥脆可口。判断油温的方法：用一根干净的筷子插入油中，若筷子周围出现密集的气泡，且油上方有明显的油烟，说明油温正好合适。"
+    },
+    {
+      "step_number": 4,
+      "title": "切配菜",
+      "instruction": "将青红椒洗净，去蒂、籽，切片。大葱切段。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "爆香",
+      "instruction": "净锅放入植物油，下葱段爆香，放入红绿椒、大虾。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "调入盐、细辣椒面、味精，翻炒均匀入味，出锅装入盘中即成。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 38.1,
+    "carbs_g": 9.8,
+    "fat_g": 251.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "味精",
+    "细辣椒面"
+  ]
+}

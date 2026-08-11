@@ -1,0 +1,136 @@
+{
+  "id": "recipe_473",
+  "title": "芥菜咸鸡煲",
+  "description": "色泽翠绿怡人，口感鲜香不腻。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 162,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "蒸锅"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "老鸡",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芥菜",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "6",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制",
+      "instruction": "把老鸡清洗干净，用盐、姜腌制10小时。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "切鸡蒸熟",
+      "instruction": "把鸡肉切成1厘米宽、4厘米长的条状，蒸熟。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "切配",
+      "instruction": "把胡萝卜切成自己喜欢的花样。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "处理芥菜",
+      "instruction": "芥菜清洗干净，用刀稍拍下，切成块。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炒制",
+      "instruction": "炒锅放油，倒入葱、姜炒香，放入鸡肉和高汤，加入芥菜、胡萝卜花，调味即可。",
+      "timer_seconds": 300,
+      "tip": "炒时要用旺火，营养不易流失。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.2,
+    "carbs_g": 1.5,
+    "fat_g": 3.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "老鸡",
+    "芥菜",
+    "高汤",
+    "味精",
+    "鸡粉"
+  ]
+}

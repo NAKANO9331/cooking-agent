@@ -1,0 +1,154 @@
+{
+  "id": "recipe_452",
+  "title": "番茄煮鲜菇",
+  "description": "鲜美清香，老少皆宜，具有很好的清肠排毒功效。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 380,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "番茄",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "冬菇",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜蓉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "20",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "番茄汁",
+      "amount": "15",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "麻油",
+      "amount": "5",
+      "unit": "毫升",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "葱洗净，切成较短的段。鲜冬菇洗净，切成丁，沥干，备用。",
+      "timer_seconds": 0,
+      "tip": "冬菇丁大小均匀。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理番茄",
+      "instruction": "番茄洗净，切块，去蒂，备用。",
+      "timer_seconds": 0,
+      "tip": "去蒂后口感更佳。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香",
+      "instruction": "旺火烧油锅，爆香葱、姜，下冬菇爆炒。",
+      "timer_seconds": 60,
+      "tip": "旺火快炒，锁住水分。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒番茄",
+      "instruction": "加入蒜蓉及番茄爆炒片刻，加水煮开，煮约10分钟。",
+      "timer_seconds": 600,
+      "tip": "煮至番茄软烂，汤汁浓郁。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "加入番茄汁和各种调味料煮片刻。",
+      "timer_seconds": 120,
+      "tip": "调味料根据口味调整。"
+    },
+    {
+      "step_number": 6,
+      "title": "勾芡出锅",
+      "instruction": "勾芡，下葱花，淋入适量麻油，即可起锅。",
+      "timer_seconds": 30,
+      "tip": "勾芡使汤汁浓稠。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.9,
+    "carbs_g": 22.9,
+    "fat_g": 10.4
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "冬菇",
+    "蒜蓉",
+    "鸡粉",
+    "番茄汁",
+    "麻油"
+  ]
+}

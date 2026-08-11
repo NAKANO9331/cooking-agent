@@ -1,0 +1,167 @@
+{
+  "id": "recipe_391",
+  "title": "五味鸭",
+  "description": "鸭肉酥烂，五味调和，酱香浓郁的下饭菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 61,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "番鸭",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "2",
+      "unit": "大匙",
+      "optional": false
+    },
+    {
+      "name": "米酒",
+      "amount": "2",
+      "unit": "大匙",
+      "optional": false
+    },
+    {
+      "name": "陈醋",
+      "amount": "2",
+      "unit": "大匙",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "1",
+      "unit": "小匙",
+      "optional": false
+    },
+    {
+      "name": "砂糖",
+      "amount": "1.5",
+      "unit": "大匙",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "大蒜",
+      "amount": "5",
+      "unit": "瓣",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "3",
+      "unit": "颗",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "4",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "1",
+      "unit": "大匙",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "1",
+      "unit": "大匙",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "番鸭洗净，连骨斩成块；姜洗净，切片。",
+      "timer_seconds": 0,
+      "tip": "鸭子外皮的油比较多，切的时候把瘦肉和肥肉分开切。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫鸭块",
+      "instruction": "锅入水烧开，放入鸭块汆至变色，捞起，沥净水。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒香调料",
+      "instruction": "锅入油，冷油放入姜片、大蒜炒香。",
+      "timer_seconds": 0,
+      "tip": "先把锅烧热，再放油和鸭肉，炒的时候才不容易粘锅。"
+    },
+    {
+      "step_number": 4,
+      "title": "煸炒鸭块",
+      "instruction": "放入鸭块，小火煸至鸭块明显缩小、油脂逼出来。",
+      "timer_seconds": 0,
+      "tip": "此菜放一点点油即可，千万不要放多了，因为鸭子本身会炒出很多油。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味加水",
+      "instruction": "放入其余调料，再倒入400毫升清水。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "焖煮收汁",
+      "instruction": "大火煮开后，转小火加盖焖至收汁。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "勾芡",
+      "instruction": "将锅内煮出的油脂盛出1/2，倒入水淀粉。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "出锅",
+      "instruction": "小火煮至芡汁浓稠即可出锅。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.8,
+    "carbs_g": 5.6,
+    "fat_g": 0.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "番鸭",
+    "米酒",
+    "砂糖",
+    "香叶"
+  ]
+}

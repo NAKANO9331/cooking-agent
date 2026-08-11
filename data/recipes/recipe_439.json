@@ -1,0 +1,128 @@
+{
+  "id": "recipe_439",
+  "title": "酱爆香螺",
+  "description": "酱香浓郁，口感鲜美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 215,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "香螺",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "豆瓣酱",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水",
+      "amount": "40",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小香葱",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "清洗",
+      "instruction": "香螺清洗干净，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "爆香",
+      "instruction": "锅烧热，放1勺油，加入葱姜片爆香。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒香螺",
+      "instruction": "放入香螺翻炒1分钟。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "加酱",
+      "instruction": "加入1勺豆瓣酱，翻炒均匀。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "焖煮",
+      "instruction": "锅中点水，烧开后，加盖焖约2分钟。",
+      "timer_seconds": 120,
+      "tip": "香螺烧的时间不要太长，否则影响口感。"
+    },
+    {
+      "step_number": 6,
+      "title": "收汁",
+      "instruction": "加入水淀粉，汤汁收好，出锅。",
+      "timer_seconds": 30,
+      "tip": "水淀粉可以使酱汁均匀挂满香螺。"
+    },
+    {
+      "step_number": 7,
+      "title": "装盘",
+      "instruction": "装盘，撒小香葱即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 1.1,
+    "carbs_g": 8.0,
+    "fat_g": 8.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "香螺",
+    "葱姜片"
+  ]
+}

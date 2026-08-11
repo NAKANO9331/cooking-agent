@@ -1,0 +1,83 @@
+{
+  "id": "recipe_385",
+  "title": "哈林鱼刺身",
+  "description": "荷兰特色生食鱼，搭配芥末酱油，简单鲜美。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 9,
+  "appliances_needed": [
+    "刀",
+    "砧板"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "哈林鱼",
+      "amount": "1",
+      "unit": "条",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "芥末",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜味酱油",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "解冻",
+      "instruction": "将哈林鱼解冻。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "切块",
+      "instruction": "切成均匀的小块。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "调汁",
+      "instruction": "鲜味酱油与芥末调和。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "食用",
+      "instruction": "将哈林鱼肉蘸调味料食用即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.8,
+    "carbs_g": 1.5,
+    "fat_g": 0.0
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "哈林鱼",
+    "芥末"
+  ]
+}

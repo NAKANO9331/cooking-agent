@@ -1,0 +1,157 @@
+{
+  "id": "recipe_390",
+  "title": "麻辣鸡翅",
+  "description": "麻辣鲜香，鸡翅先腌后炒再焖，入味十足。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "difficulty": "中等",
+  "calories_kcal": 815,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡翅",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "大蒜",
+      "amount": "5",
+      "unit": "瓣",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "5",
+      "unit": "片",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "2",
+      "unit": "颗",
+      "optional": false
+    },
+    {
+      "name": "干红椒",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "四川麻辣火锅料",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制",
+      "instruction": "鸡翅斩成小块，用调料A（生抽、料酒、糖、盐、红油）拌匀腌制15分钟。",
+      "timer_seconds": 900,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "炒鸡块",
+      "instruction": "锅内烧热油，放入腌好的鸡块，中小火翻炒至表面金黄、出油脂，盛出备用。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "爆香",
+      "instruction": "锅留底油烧热，放入姜片、蒜片爆炒出香味。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炒香料",
+      "instruction": "再放入红椒、花椒炒至出香味。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "焖煮",
+      "instruction": "倒入鸡块，调入生抽、糖、香醋、火锅底料，倒入清水（水量至鸡翅的1/3处）。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "收汁",
+      "instruction": "大火煮开后转小火，盖上锅盖焖制约20分钟，打开锅盖，煮至水分收干即可。",
+      "timer_seconds": 1200,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 32.4,
+    "carbs_g": 22.2,
+    "fat_g": 21.0
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "红油",
+    "四川麻辣火锅料"
+  ]
+}

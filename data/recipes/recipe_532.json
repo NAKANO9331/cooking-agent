@@ -1,0 +1,140 @@
+{
+  "id": "recipe_532",
+  "title": "关中凉皮",
+  "description": "面皮吸附性强，入味足，口感软滑略带筋度。",
+  "cuisine": "陕西小吃",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 2434,
+  "appliances_needed": [
+    "蒸锅",
+    "不锈钢平底模具",
+    "凉水盆"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "450",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄瓜丝",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜蓉",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "恒顺香醋",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "200",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "芝麻酱",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油泼辣子",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "调面浆",
+      "instruction": "面粉加盐，倒入清水270克顺同一方向搅匀，加90克清水搅匀，再淋90克清水调成细腻面浆，静置15分钟。",
+      "timer_seconds": 900,
+      "tip": "水不可一次加完，否则有面疙瘩"
+    },
+    {
+      "step_number": 2,
+      "title": "蒸凉皮",
+      "instruction": "大锅烧沸水，不锈钢模具刷油，放入热水锅加热5分钟试温，倒一勺面浆盖住表面3/4，旋转模具使面糊均匀覆盖，放入开水锅转2-3圈，盖盖蒸约2分钟至面糊凝固起大泡。",
+      "timer_seconds": 120,
+      "tip": "看到透明锅盖下面糊起大泡就说明蒸好了"
+    },
+    {
+      "step_number": 3,
+      "title": "冷却撕皮",
+      "instruction": "取出模具放凉水中冷却，手指沿边缘划一圈，慢慢撕下整张皮，表面刷薄油，刷油面向里对折，用凉水冲过的刀切成宽1.5厘米的条。",
+      "timer_seconds": 60,
+      "tip": "刀过凉水防粘连"
+    },
+    {
+      "step_number": 4,
+      "title": "调制味汁",
+      "instruction": "将恒顺香醋、生抽、盐、味精调匀成香辣汁。芝麻酱用纯净水稀释，与香辣汁按1:1比例和匀成麻酱汁。",
+      "timer_seconds": 0,
+      "tip": "麻酱汁现拌现吃"
+    },
+    {
+      "step_number": 5,
+      "title": "装碗上桌",
+      "instruction": "凉皮装碗，放一勺蒜蓉、一勺油泼辣子，顶端放黄瓜丝，带香辣汁和麻酱汁各一碟上桌。",
+      "timer_seconds": 0,
+      "tip": "绿色凉皮可用菠菜汁代替最后加水制作"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 21.9,
+    "carbs_g": 106.3,
+    "fat_g": 8.9
+  },
+  "substitutions": [],
+  "tags": [
+    "陕西小吃",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "蒜蓉",
+    "味精",
+    "油泼辣子"
+  ]
+}

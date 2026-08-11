@@ -1,0 +1,200 @@
+{
+  "id": "recipe_410",
+  "title": "酸菜鱼",
+  "description": "酸辣开胃的川菜经典，鱼片嫩滑，酸菜爽脆。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 1079,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "草鱼",
+      "amount": "1",
+      "unit": "条",
+      "category": "其他"
+    },
+    {
+      "name": "四川酸菜",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱姜蒜片",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "10",
+      "unit": "根",
+      "optional": false
+    },
+    {
+      "name": "蛋清",
+      "amount": "1",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.75",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白醋",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红辣椒",
+      "amount": "5",
+      "unit": "根",
+      "optional": false
+    },
+    {
+      "name": "油",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "草鱼1条，去鳞、内脏，搓净腹部黑膜。将鱼斩掉头尾，去掉主刺，将鱼肉片下来，切掉腩部，留净鱼肉。",
+      "timer_seconds": 0,
+      "tip": "搓净黑膜可以去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "片鱼片",
+      "instruction": "将净鱼肉切夹刀片，用清水冲洗干净，沥干水分。",
+      "timer_seconds": 0,
+      "tip": "夹刀片展开后呈蝴蝶状，美观。"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制鱼片",
+      "instruction": "切好的鱼肉加盐、胡椒粉、料酒、蛋清和淀粉，腌制约15分钟至入味。",
+      "timer_seconds": 900,
+      "tip": "蛋清和淀粉能让鱼片更嫩滑。"
+    },
+    {
+      "step_number": 4,
+      "title": "处理酸菜",
+      "instruction": "酸菜冲洗干净，撕长条，切小段。葱姜蒜切片，干辣椒切段。",
+      "timer_seconds": 0,
+      "tip": "酸菜撕条再切，口感更好。"
+    },
+    {
+      "step_number": 5,
+      "title": "处理鱼骨",
+      "instruction": "将鱼头剖开，鱼骨切段，加盐和料酒腌渍备用。",
+      "timer_seconds": 0,
+      "tip": "鱼骨腌制去腥。"
+    },
+    {
+      "step_number": 6,
+      "title": "煎鱼骨",
+      "instruction": "锅子烧热后倒入油，放入鱼头、鱼尾和鱼骨，煎3~5分钟，盛出。",
+      "timer_seconds": 300,
+      "tip": "煎鱼骨能让汤更白更香。"
+    },
+    {
+      "step_number": 7,
+      "title": "炒酸菜",
+      "instruction": "将葱姜蒜片和干红辣椒爆香，放入酸菜翻炒。",
+      "timer_seconds": 120,
+      "tip": "炒出酸菜的香味。"
+    },
+    {
+      "step_number": 8,
+      "title": "煮汤",
+      "instruction": "加入鱼头和鱼骨，添加食材2倍的水，加盐和白醋、胡椒粉调味。半掩锅盖，将锅烧开。",
+      "timer_seconds": 600,
+      "tip": "半掩锅盖防止溢出，煮出鲜味。"
+    },
+    {
+      "step_number": 9,
+      "title": "捞出食材",
+      "instruction": "用漏勺将锅中的食材捞出，垫到盘底。",
+      "timer_seconds": 0,
+      "tip": "垫底食材丰富口感。"
+    },
+    {
+      "step_number": 10,
+      "title": "煮鱼片",
+      "instruction": "剩下的汤中下入鱼片，煮开后关火。将汤和鱼片倒入垫好鱼骨的盘中。",
+      "timer_seconds": 120,
+      "tip": "鱼片煮开即可，时间过长会老。"
+    },
+    {
+      "step_number": 11,
+      "title": "浇热油",
+      "instruction": "锅中放油烧热，放入干红辣椒炸出香味，一起浇到鱼肉上即可。",
+      "timer_seconds": 60,
+      "tip": "热油激发出辣椒的香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 25.9,
+    "carbs_g": 5.9,
+    "fat_g": 15.5
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱姜蒜片",
+    "干红辣椒",
+    "蛋清",
+    "干红辣椒"
+  ]
+}

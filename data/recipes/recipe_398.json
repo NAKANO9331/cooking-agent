@@ -1,0 +1,135 @@
+{
+  "id": "recipe_398",
+  "title": "五香小黄花",
+  "description": "外酥里嫩，五香味浓，越嚼越香。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 4526,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "小黄花",
+      "amount": "8",
+      "unit": "条",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.75",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "0.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜片",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "五香粉",
+      "amount": "2.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理小黄花",
+      "instruction": "小黄花洗净。将小黄花的鳃部翻开，将中间相连的部分用剪刀剪开。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "去内脏",
+      "instruction": "从鳃部用筷子伸到鱼肚子里，绕几下，将鳃揪掉，连鱼肠一块儿拽出，将鳃部开口处的脏物清理干净。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "腌制",
+      "instruction": "去除鱼鳞，鱼身剞一字花刀，加入生抽、料酒、盐、胡椒粉和葱姜片，腌渍15分钟。",
+      "timer_seconds": 900,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "吸干水分",
+      "instruction": "腌好的小黄花吸净水分，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炸制",
+      "instruction": "锅入油，烧至六七成热，放入鱼炸制，至鱼身定型硬挺后捞出，待油温升高至八成热，复炸一遍至金黄色。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "沥油",
+      "instruction": "捞出沥油，用吸油纸吸掉多余油脂。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "装盘",
+      "instruction": "装盘，趁热均匀筛上五香粉即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 1.8,
+    "fat_g": 249.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "小黄花",
+    "葱姜片",
+    "五香粉"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "recipe_354",
+  "title": "金玉酿苦瓜",
+  "description": "苦瓜清热，玉米虾仁鲜甜，营养丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 338,
+  "appliances_needed": [
+    "蒸锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "玉米粒",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟虾仁",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "苦瓜",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理苦瓜",
+      "instruction": "苦瓜从中间切开，将两边根蒂切去（根蒂要保留）。苦瓜子用筷子轻轻推出。",
+      "timer_seconds": 0,
+      "tip": "根蒂保留便于后续酿馅。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备馅料",
+      "instruction": "玉米粒用刀切碎。熟虾仁切成碎粒，与玉米碎粒一起倒入盛器中。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "调味馅料",
+      "instruction": "混合好的馅料内加入色拉油及盐调味。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "加入鸡蛋",
+      "instruction": "调好后的馅料内加入鸡蛋，以便更好地黏合馅料。",
+      "timer_seconds": 0,
+      "tip": "也可以换成沙拉酱，黏合好且略带甜香，还能省去蒸制。"
+    },
+    {
+      "step_number": 5,
+      "title": "酿入苦瓜",
+      "instruction": "调好的馅料装入苦瓜中。",
+      "timer_seconds": 0,
+      "tip": "馅料要填实，但不要过满。"
+    },
+    {
+      "step_number": 6,
+      "title": "蒸制",
+      "instruction": "蒸锅加热，水开后放入苦瓜，大火蒸制5分钟，取出晾凉后切段摆盘即可。",
+      "timer_seconds": 300,
+      "tip": "蒸制过程中，盖子不要盖得过严，否则会使苦瓜变色。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.4,
+    "carbs_g": 14.8,
+    "fat_g": 8.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,122 @@
+{
+  "id": "recipe_419",
+  "title": "橙花虾球",
+  "description": "虾球外酥里嫩，裹上酸甜的橙汁，果香浓郁，清新开胃。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 25,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 5276,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾仁",
+      "amount": "10",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "蛋清",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "柠檬",
+      "amount": "0.5",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "干淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "浓缩橙汁",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "绿芥膏",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理虾仁",
+      "instruction": "鲜虾去除虾线。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "调制汁料",
+      "instruction": "浓缩橙汁与白糖混合成汁料，汁料内挤入柠檬汁调匀。",
+      "timer_seconds": 0,
+      "tip": "加入柠檬汁会使汁料变得更加馨香。浓缩橙汁可用鲜榨橙汁代替，但白糖要多加入一些。"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制虾仁",
+      "instruction": "将蛋清加入虾仁内抓匀，把干淀粉均匀包裹在虾仁上，最后挤入适量青芥膏，调匀后静置20分钟。",
+      "timer_seconds": 1200,
+      "tip": "静置让虾仁更入味。"
+    },
+    {
+      "step_number": 4,
+      "title": "炸虾仁",
+      "instruction": "炒锅烧热后加入适量色拉油，待油温升至八成热时，放入腌渍好的虾仁炸制成熟。",
+      "timer_seconds": 120,
+      "tip": "油温要高，快速炸熟。"
+    },
+    {
+      "step_number": 5,
+      "title": "裹汁出锅",
+      "instruction": "将混合后的橙汁放入锅中，大火烧至浓稠后再放入炸好的虾仁翻炒均匀即可。",
+      "timer_seconds": 60,
+      "tip": "大火收汁，让橙汁裹满虾球。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 74.4,
+    "carbs_g": 15.8,
+    "fat_g": 252.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蛋清",
+    "柠檬",
+    "浓缩橙汁",
+    "绿芥膏"
+  ]
+}

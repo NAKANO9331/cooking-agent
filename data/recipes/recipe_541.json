@@ -1,0 +1,95 @@
+{
+  "id": "recipe_541",
+  "title": "酸汤粉",
+  "description": "以自制红酸汤煮制米粉，酸香清爽，十分开胃。",
+  "cuisine": "米粉",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 808,
+  "appliances_needed": [
+    "锅",
+    "电锅",
+    "漏勺",
+    "碗"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "米粉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳丝",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豆腐皮",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生菜叶",
+      "amount": "1",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "番茄碎",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "油酥花生米",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "红酸汤",
+      "amount": "400",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮粉",
+      "instruction": "将电锅中的水温调至60℃，下入米粉150克浸煮30秒，捞出沥干，倒入碗中。",
+      "timer_seconds": 30,
+      "tip": "水温控制在60℃，煮30秒口感最Q弹。"
+    },
+    {
+      "step_number": 2,
+      "title": "加料",
+      "instruction": "在米粉碗中加红酸汤400克、木耳丝30克（提前氽熟）、豆腐皮40克（提前过水）、生菜叶1片、番茄碎20克、油酥花生米15克即可上桌。",
+      "timer_seconds": 0,
+      "tip": "红酸汤是灵魂，可以提前熬制好备用。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 38.8,
+    "carbs_g": 123.1,
+    "fat_g": 15.9
+  },
+  "substitutions": [],
+  "tags": [
+    "米粉",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "番茄碎",
+    "红酸汤"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "recipe_457",
+  "title": "凉瓜黄豆排骨煲",
+  "description": "清热解暑，是最适合夏季饮用的汤品之一。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 781,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶",
+    "砂锅"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "凉瓜",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄豆",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "排骨",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "把排骨切成小段，凉瓜对半切开，去心，切菱形块；黄豆洗干净。",
+      "timer_seconds": 0,
+      "tip": "凉瓜去心可减苦味"
+    },
+    {
+      "step_number": 2,
+      "title": "汆水",
+      "instruction": "把排骨、黄豆汆水。",
+      "timer_seconds": 180,
+      "tip": "去除血沫和杂质"
+    },
+    {
+      "step_number": 3,
+      "title": "焯水",
+      "instruction": "将凉瓜焯水。",
+      "timer_seconds": 60,
+      "tip": "减轻苦味"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮",
+      "instruction": "锅内放入油，放入葱、姜煸炒，加入高汤。放入排骨、黄豆炖制10分钟。",
+      "timer_seconds": 600,
+      "tip": "大火烧开转小火"
+    },
+    {
+      "step_number": 5,
+      "title": "调味出锅",
+      "instruction": "加入凉瓜稍炖，再加入调料调味，炖至熟即可。",
+      "timer_seconds": 300,
+      "tip": "凉瓜不宜久炖"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.3,
+    "carbs_g": 8.7,
+    "fat_g": 19.3
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "凉瓜",
+    "味精",
+    "鸡粉",
+    "高汤"
+  ]
+}

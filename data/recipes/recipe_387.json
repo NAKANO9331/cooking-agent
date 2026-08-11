@@ -1,0 +1,154 @@
+{
+  "id": "recipe_387",
+  "title": "红烧鸡块",
+  "description": "经典红烧做法，鸡块先汆水再烧制，色泽红亮，肉质鲜嫩。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "difficulty": "简单",
+  "calories_kcal": 216,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "净鸡",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "大葱段",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "剁块",
+      "instruction": "将鸡剁成块，洗净。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "汆水",
+      "instruction": "将剁好的鸡块放入滚烫的沸水中汆水，捞出，洗净血污。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "爆香",
+      "instruction": "锅中放入少量花生油，放入大葱段、八角爆香。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "翻炒",
+      "instruction": "放入鸡块进行翻炒。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调味",
+      "instruction": "放入老抽、白糖、鸡精、盐调色调味。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "烧制",
+      "instruction": "大火烧开转小火烧汁入味，收汁。",
+      "timer_seconds": 600,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "勾芡",
+      "instruction": "淋入水淀粉勾芡。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 8,
+      "title": "出锅",
+      "instruction": "出锅装盘即可。",
+      "timer_seconds": 0,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.5,
+    "carbs_g": 9.4,
+    "fat_g": 7.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "净鸡",
+    "姜片",
+    "鸡精"
+  ]
+}

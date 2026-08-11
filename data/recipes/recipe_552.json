@@ -1,0 +1,115 @@
+{
+  "id": "recipe_552",
+  "title": "莲藕腊肉汤",
+  "description": "腊肉与莲藕、萝卜同煮，腊味浓郁，蔬菜吸油，汤鲜味美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 120,
+  "difficulty": "中等",
+  "calories_kcal": 54182,
+  "appliances_needed": [
+    "大桶",
+    "汤锅"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "腊肉",
+      "amount": "10000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "莲藕",
+      "amount": "6000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红糖",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱段",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香葱碎",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "浸泡腊肉",
+      "instruction": "腊肉20斤改刀成大块，放入清水中浸泡15个小时去除部分盐分。",
+      "timer_seconds": 54000,
+      "tip": "长时间浸泡去除多余盐分。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮腊肉",
+      "instruction": "放入大桶，倒入清水没过，加入红糖200克（去掉腊肉的部分咸味、异味），大火烧开后转小火煮20分钟，捞出腊肉。",
+      "timer_seconds": 1200,
+      "tip": "红糖可中和咸味和异味。"
+    },
+    {
+      "step_number": 3,
+      "title": "切配",
+      "instruction": "将肥瘦部分切开，瘦肉改刀为长条。",
+      "timer_seconds": 0,
+      "tip": "肥瘦分开，便于后续处理。"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮",
+      "instruction": "将腊肉放入锅中，倒入二汤浸没，再加红糖200克、葱段、姜片各80克小火煮1小时，加入莲藕块6000克后再煮40分钟，关火后浸泡待用。",
+      "timer_seconds": 6000,
+      "tip": "小火慢煮，莲藕软糯。"
+    },
+    {
+      "step_number": 5,
+      "title": "走菜",
+      "instruction": "从锅中出腊肉块500克、莲藕300克、原汤1200克大火烧开，关火盛入盆中，撒香葱碎5克即可上桌。",
+      "timer_seconds": 300,
+      "tip": "撒葱花增香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 129.4,
+    "carbs_g": 127.4,
+    "fat_g": 490.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "红糖",
+    "葱段",
+    "姜片"
+  ]
+}

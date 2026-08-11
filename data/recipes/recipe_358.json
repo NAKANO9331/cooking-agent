@@ -1,0 +1,126 @@
+{
+  "id": "recipe_358",
+  "title": "凉拌豆腐",
+  "description": "嫩滑的内酯豆腐，浇上香辣味汁，简单快手，美味下饭。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 227,
+  "appliances_needed": [],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "盒装内酯豆腐",
+      "amount": "1",
+      "unit": "盒",
+      "category": "其他"
+    },
+    {
+      "name": "炸花生米",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "辣椒油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "醋",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香菜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备配料",
+      "instruction": "香菜择洗净，切末。葱剥去干皮，切末。蒜剥皮，切末，备用。",
+      "timer_seconds": 0,
+      "tip": "配料切得越碎，香味释放越充分。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备豆腐",
+      "instruction": "将盒装豆腐撕开包装盒，倒入深盘中。",
+      "timer_seconds": 0,
+      "tip": "内酯豆腐质地细腻，适合凉拌。"
+    },
+    {
+      "step_number": 3,
+      "title": "处理花生",
+      "instruction": "将炸花生米去皮，压碎。",
+      "timer_seconds": 0,
+      "tip": "花生碎可以增加口感层次。"
+    },
+    {
+      "step_number": 4,
+      "title": "调制味汁",
+      "instruction": "花生碎、香菜末、葱末、蒜末同放碗中，加入生抽、白糖、辣椒油、香油拌匀成味汁。",
+      "timer_seconds": 0,
+      "tip": "味汁可以根据个人口味调整酸甜辣度。"
+    },
+    {
+      "step_number": 5,
+      "title": "浇汁",
+      "instruction": "将拌好的味汁浇在盒豆腐上即可。",
+      "timer_seconds": 0,
+      "tip": "食用前再浇汁，可以保持豆腐的嫩滑口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 3.0,
+    "carbs_g": 6.8,
+    "fat_g": 8.3
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

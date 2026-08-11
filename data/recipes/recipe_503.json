@@ -1,0 +1,173 @@
+{
+  "id": "recipe_503",
+  "title": "鲜香菌菇豆腐脑套餐",
+  "description": "用内酯豆腐制作豆腐脑，搭配菌菇卤和面鱼，营养丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1035,
+  "appliances_needed": [
+    "蒸锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "内酯豆腐",
+      "amount": "700",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蟹味菇",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白玉菇",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡发木耳",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "面鱼",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葡萄",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "蒸豆腐",
+      "instruction": "将内酯豆腐用勺子挖出大块儿，放入碗里，上锅，和面鱼一起蒸2~3分钟至热透。",
+      "timer_seconds": 180,
+      "tip": "内酯豆腐很嫩，用勺子挖可以保持形状。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备配料",
+      "instruction": "小葱切葱花。木耳切细丝。",
+      "timer_seconds": 0,
+      "tip": "木耳切丝口感更好。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒菌菇",
+      "instruction": "炒锅烧热适量油，下葱花爆香，倒入蟹味菇、白玉菇和木耳，大火炒至水分收干。",
+      "timer_seconds": 180,
+      "tip": "大火炒干水分，菌菇更香。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮卤汁",
+      "instruction": "倒入生抽、白糖，炒匀后倒入水没过原料，烧开后小火继续煮5分钟。",
+      "timer_seconds": 300,
+      "tip": "小火慢煮让菌菇味道充分释放。"
+    },
+    {
+      "step_number": 5,
+      "title": "准备蛋液和水淀粉",
+      "instruction": "鸡蛋充分打散。水淀粉调好。",
+      "timer_seconds": 0,
+      "tip": "水淀粉用1茶匙淀粉加2茶匙水调匀。"
+    },
+    {
+      "step_number": 6,
+      "title": "勾芡",
+      "instruction": "将水淀粉淋入锅里，边淋边用锅勺顺一个方向搅动。",
+      "timer_seconds": 30,
+      "tip": "顺一个方向搅动，防止淀粉结块。"
+    },
+    {
+      "step_number": 7,
+      "title": "淋蛋液",
+      "instruction": "汤汁变稠后，再细细地淋入蛋液，边淋边搅动。",
+      "timer_seconds": 30,
+      "tip": "细淋蛋液形成漂亮的蛋花。"
+    },
+    {
+      "step_number": 8,
+      "title": "完成",
+      "instruction": "关火，点几滴香油搅开，即成“素菌菇卤”。取出蒸好的豆花，将菌菇卤浇在上面即可。",
+      "timer_seconds": 0,
+      "tip": "香油提香，增加风味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 34.2,
+    "carbs_g": 39.4,
+    "fat_g": 24.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蟹味菇",
+    "白玉菇",
+    "面鱼"
+  ]
+}

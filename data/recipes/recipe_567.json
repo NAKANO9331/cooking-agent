@@ -1,0 +1,161 @@
+{
+  "id": "recipe_567",
+  "title": "香樟茶熏鸭",
+  "description": "以香樟叶、茉莉花茶熏制，外皮棕红酥脆，肉质鲜嫩，风味独特。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "困难",
+  "calories_kcal": 157,
+  "appliances_needed": [
+    "炒锅",
+    "蒸锅",
+    "熏炉",
+    "炸锅",
+    "燃气灶"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "肥公鸭",
+      "amount": "10",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香樟叶",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "茉莉花茶",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄酒",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糟汁",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "味精",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "柏树枝",
+      "amount": "7500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "锯木屑",
+      "amount": "5000",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "茉莉花茶（熏料）",
+      "amount": "400",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制",
+      "instruction": "炒锅烧热，下入盐300克小火炒至微黄，放入花椒40克、香樟叶50克、茉莉花茶30克小火炒出香气，关火盛出，抹在提前处理好的鸭子上，腌制30分钟。",
+      "timer_seconds": 1800,
+      "tip": "炒香料时火候要小，避免炒焦。"
+    },
+    {
+      "step_number": 2,
+      "title": "烫皮",
+      "instruction": "将腌制好的鸭子入沸水烫至紧皮，捞出沥干。",
+      "timer_seconds": 60,
+      "tip": "烫皮使鸭皮紧致，利于后续熏制。"
+    },
+    {
+      "step_number": 3,
+      "title": "熏制",
+      "instruction": "将茉莉花茶400克、柏树枝7500克、锯木屑5000克点燃，关紧炉门熏10分钟，翻面再熏10分钟，至外表棕红。",
+      "timer_seconds": 1200,
+      "tip": "熏制时保持炉内烟雾充足，翻面确保均匀。"
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "将黄酒、糟汁各500克、胡椒粉15克、味精10克调成汁，均匀地抹在鸭皮上，入蒸锅蒸熟。",
+      "timer_seconds": 1800,
+      "tip": "蒸制时间约30分钟，至鸭肉熟透。"
+    },
+    {
+      "step_number": 5,
+      "title": "风干",
+      "instruction": "蒸好的鸭子挂起风干保存。",
+      "timer_seconds": 0,
+      "tip": "风干使鸭皮更干爽，炸制时更酥脆。"
+    },
+    {
+      "step_number": 6,
+      "title": "炸制",
+      "instruction": "走菜时取鸭子一只，下入八成热油中炸至酥脆，捞出沥油。",
+      "timer_seconds": 180,
+      "tip": "油温八成热，炸至外皮金黄酥脆即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.4,
+    "carbs_g": 3.8,
+    "fat_g": 0.4
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "肥公鸭",
+    "香樟叶",
+    "茉莉花茶",
+    "黄酒",
+    "糟汁",
+    "味精",
+    "柏树枝",
+    "锯木屑",
+    "茉莉花茶（熏料）"
+  ]
+}

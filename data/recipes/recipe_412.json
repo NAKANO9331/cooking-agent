@@ -1,0 +1,126 @@
+{
+  "id": "recipe_412",
+  "title": "芦笋百合炒明虾",
+  "description": "色彩鲜艳，口感清爽，营养丰富。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 1108,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "芦笋",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "百合",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大虾",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱花",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜片",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "1.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "25",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理食材",
+      "instruction": "将芦笋剥壳，削皮，去老根，洗净。芦笋切段。鲜百合用水冲洗干净，待用。大虾洗净，用牙签挑除沙线。",
+      "timer_seconds": 0,
+      "tip": "挑除沙线可以去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯水",
+      "instruction": "锅中加水烧沸，放入大虾汆水，捞出，除去头，装盘备用。开水锅中再放入芦笋焯水，立即捞出，沥水。",
+      "timer_seconds": 60,
+      "tip": "大虾和芦笋焯水时间要短，保持口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒制",
+      "instruction": "炒锅置火上烧热，下入植物油，待油温升至六七成热时放入葱、蒜爆香，放入芦笋、百合、大虾同炒。",
+      "timer_seconds": 120,
+      "tip": "大火快炒。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "加入盐、白糖、味精翻炒均匀入味，用水淀粉勾芡，淋明油，出锅装盘即成。",
+      "timer_seconds": 60,
+      "tip": "勾芡让汤汁更浓稠。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.9,
+    "carbs_g": 54.7,
+    "fat_g": 9.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱花",
+    "蒜片",
+    "味精"
+  ]
+}

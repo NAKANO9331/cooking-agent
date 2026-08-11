@@ -1,0 +1,122 @@
+{
+  "id": "recipe_491",
+  "title": "文蛤豆腐汤",
+  "description": "文蛤与豆腐、裙带菜搭配的鲜美汤品",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 155,
+  "appliances_needed": [
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "文蛤",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "内酯豆腐",
+      "amount": "1",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "裙带菜",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "枸杞",
+      "amount": "10",
+      "unit": "粒",
+      "category": "其他"
+    },
+    {
+      "name": "姜片",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理文蛤",
+      "instruction": "文蛤清洗干净表面。将壳撬开后取肉，同时保留蛤蜊壳里的汁水。",
+      "timer_seconds": 0,
+      "tip": "保留蛤蜊壳里的汁水，是汤鲜美的关键。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备食材",
+      "instruction": "裙带菜洗净，泡发约半个小时，备用。内酯豆腐去包装，切小块备用。",
+      "timer_seconds": 1800,
+      "tip": "裙带菜提前泡发。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮汤",
+      "instruction": "锅中放水，加入豆腐和裙带菜煮开。",
+      "timer_seconds": 180,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "加文蛤",
+      "instruction": "倒入文蛤肉以及汤汁，放入姜片。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "完成",
+      "instruction": "加入枸杞，再次烧开后至蛤肉收紧，撇净浮沫关火，加入盐、鸡精，淋上香油即可。",
+      "timer_seconds": 120,
+      "tip": "蛤肉收紧即可，不要煮太久。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.8,
+    "carbs_g": 5.3,
+    "fat_g": 4.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "文蛤",
+    "裙带菜",
+    "姜片",
+    "鸡精"
+  ]
+}

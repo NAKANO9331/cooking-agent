@@ -1,0 +1,132 @@
+{
+  "id": "recipe_556",
+  "title": "蒜苗回锅肉",
+  "description": "经典川菜，咸鲜微辣，肥而不腻",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 110,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "煮熟的猪后腿二刀肉片",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苗梗",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜苗叶",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "永川豆豉",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "甜面酱",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "大王酱油",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "6",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "6",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "泡红辣椒碎",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "兑料汁",
+      "instruction": "将所有调料倒入碗中兑成料汁。",
+      "timer_seconds": 0,
+      "tip": "提前兑好料汁，炒制时更快捷。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制",
+      "instruction": "锅中放油，下入肉片煸炒至出油卷曲，加入蒜苗梗和蒜苗叶翻炒，倒入兑好的料汁炒匀即可。",
+      "timer_seconds": 300,
+      "tip": "肉片要炒至微微卷起呈灯盏窝状。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.7,
+    "carbs_g": 12.4,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "煮熟的猪后腿二刀肉片",
+    "鸡精",
+    "味精",
+    "郫县豆瓣",
+    "泡红辣椒碎"
+  ]
+}

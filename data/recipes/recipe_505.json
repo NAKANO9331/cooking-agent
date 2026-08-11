@@ -1,0 +1,115 @@
+{
+  "id": "recipe_505",
+  "title": "蛋煎馄饨套餐",
+  "description": "蛋煎馄饨搭配小米粥，创意地将蛋饼和馄饨结合，营养美味。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 404,
+  "appliances_needed": [
+    "小锅",
+    "小煎锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "馄饨",
+      "amount": "10",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "小香葱",
+      "amount": "1",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "小米",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮小米粥",
+      "instruction": "小米淘洗干净。锅里烧开足量的水，水沸后倒入小米，大火煮开后转小火煮10~15分钟。",
+      "timer_seconds": 900,
+      "tip": "水要足量，防止煮干。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备蛋液",
+      "instruction": "鸡蛋磕入碗中打散，加入切碎的香葱，调入少许盐，搅打匀。",
+      "timer_seconds": 0,
+      "tip": "蛋液加葱花更香。"
+    },
+    {
+      "step_number": 3,
+      "title": "煎馄饨",
+      "instruction": "小煎锅烧热，淋少许油，摆放入馄饨生坯，中小火略煎。",
+      "timer_seconds": 120,
+      "tip": "馄饨从冰箱冷冻室取出，可以直接用。"
+    },
+    {
+      "step_number": 4,
+      "title": "加水焖煮",
+      "instruction": "倒入水到1/2馄饨的高度，马上盖上锅盖。",
+      "timer_seconds": 180,
+      "tip": "加水后马上盖盖，防止油溅。"
+    },
+    {
+      "step_number": 5,
+      "title": "倒入蛋液",
+      "instruction": "煎煮到还剩一薄层水的时候，倒入蛋液。",
+      "timer_seconds": 0,
+      "tip": "水快干时倒入蛋液，蛋液能均匀铺开。"
+    },
+    {
+      "step_number": 6,
+      "title": "烘熟蛋饼",
+      "instruction": "盖上锅盖，小火将蛋烘熟，装盘。小米粥煮到有点黏稠感时关火，盛入碗中。完成！",
+      "timer_seconds": 180,
+      "tip": "如果蛋饼底部上色快，而表面还没凝固，可以顺锅边儿淋少许水，再盖盖儿继续烘熟。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.8,
+    "carbs_g": 25.9,
+    "fat_g": 8.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "馄饨"
+  ]
+}

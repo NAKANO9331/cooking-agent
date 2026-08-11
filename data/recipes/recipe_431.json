@@ -1,0 +1,92 @@
+{
+  "id": "recipe_431",
+  "title": "椒盐小酥虾",
+  "description": "外酥里嫩，椒盐味香，补钙佳品。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 5799,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "桃花虾",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "淀粉",
+      "amount": "35",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3.75",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "600",
+      "unit": "毫升",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制裹粉",
+      "instruction": "桃花虾清洗干净，撒胡椒粉和盐，腌渍15分钟；再拭干水分，均匀地裹上一层淀粉。",
+      "timer_seconds": 900,
+      "tip": "腌虾和挂粉都不要用筷子乱搅，否则虾头易掉。要把容器颠起来，以使调料均匀地裹到虾上。"
+    },
+    {
+      "step_number": 2,
+      "title": "热油",
+      "instruction": "锅入油，烧至六七成热。",
+      "timer_seconds": 0,
+      "tip": "油温适中，避免过高炸糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "下锅炸制",
+      "instruction": "将多余的淀粉掸掉，把虾放入锅中。",
+      "timer_seconds": 0,
+      "tip": "炸虾不要怕麻烦，最好逐个下，否则会粘在一起。"
+    },
+    {
+      "step_number": 4,
+      "title": "炸至酥脆",
+      "instruction": "炸至金黄酥脆，撒椒盐，趁热食用。",
+      "timer_seconds": 180,
+      "tip": "此法适合皮厚的小虾，皮壳炸至酥脆补钙最佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.0,
+    "carbs_g": 19.8,
+    "fat_g": 300.9
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,141 @@
+{
+  "id": "recipe_434",
+  "title": "水煮大闸蟹",
+  "description": "紫苏姜片去腥驱寒，蟹肉鲜甜，配姜茶更佳。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 120,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 66,
+  "appliances_needed": [
+    "煮锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "大闸蟹",
+      "amount": "7",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "紫苏",
+      "amount": "5",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "1",
+      "unit": "块",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水",
+      "amount": "400",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "红糖",
+      "amount": "60",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "镇江香醋",
+      "amount": "30",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "味极鲜",
+      "amount": "15",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备螃蟹",
+      "instruction": "取活大闸蟹，待用。",
+      "timer_seconds": 0,
+      "tip": "螃蟹一定要选用鲜活的。"
+    },
+    {
+      "step_number": 2,
+      "title": "吐净泥沙",
+      "instruction": "将螃蟹放到清水中养约2个小时，使其吐净泥污。",
+      "timer_seconds": 7200,
+      "tip": "中途可换水一次。"
+    },
+    {
+      "step_number": 3,
+      "title": "水煮螃蟹",
+      "instruction": "螃蟹剪掉标签，保持捆绑状态，加入刚好没过蟹的水，冷水下锅，放入5~6片姜，加入3~5片紫苏叶和一小勺盐，全程中小火，烧开后煮15分钟。",
+      "timer_seconds": 900,
+      "tip": "紫苏叶具有开宣肺气、发表散寒、行气宽中、解鱼蟹毒的功效。"
+    },
+    {
+      "step_number": 4,
+      "title": "制作姜茶",
+      "instruction": "制作姜茶：水中加入红糖，放入5~8片姜片，烧开后炖煮5分钟，关火即成。",
+      "timer_seconds": 300,
+      "tip": "姜是驱寒解毒必不可少的有药用价值的烹饪佐料。"
+    },
+    {
+      "step_number": 5,
+      "title": "制作姜醋汁",
+      "instruction": "制作姜醋汁：镇江香醋、味极鲜、白糖、香油及姜末一同搅拌均匀。",
+      "timer_seconds": 0,
+      "tip": "姜醋汁驱寒，食蟹必不可少。"
+    },
+    {
+      "step_number": 6,
+      "title": "装盘享用",
+      "instruction": "将螃蟹绑绳剪掉，装盘即可。蘸汁配姜茶食用。",
+      "timer_seconds": 0,
+      "tip": "趁热食用，风味最佳。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.5,
+    "carbs_g": 3.2,
+    "fat_g": 0.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "大闸蟹",
+    "紫苏",
+    "红糖",
+    "味极鲜"
+  ]
+}

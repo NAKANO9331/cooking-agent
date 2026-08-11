@@ -1,0 +1,172 @@
+{
+  "id": "recipe_538",
+  "title": "松茸面",
+  "description": "用菌汤煨制松茸，口感润滑，汤鲜味美，高端大气。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 5304,
+  "appliances_needed": [
+    "汤桶",
+    "炒锅"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "冰鲜松茸",
+      "amount": "1000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪棒骨",
+      "amount": "2500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "土鸡",
+      "amount": "1400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "瘦肉",
+      "amount": "1600",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干香菇",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干茶树菇",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "菌粉",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豌豆尖",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡肉块",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜面条",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "猪油",
+      "amount": "7",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "熬菌汤",
+      "instruction": "猪棒骨2500克（敲破）、土鸡2只（净重1400克）、瘦肉1600克冲去血水，分别氽水去掉血沫。另取一净锅放入原料，加清水30斤浸没，大火烧开打去血沫，添入干香菇500克、干茶树菇100克（两种蘑菇提前用温水涨发）、葱段、姜片各100克转小火煮1小时，打出所有原料，加菌粉200克（干制的牛肝菌、鸡油菌、羊肚菌杆、茶树菇、虎掌菌打碎制成）搅匀，放盐调味即成菌汤。",
+      "timer_seconds": 3600,
+      "tip": "吊汤时，香菇、茶树菇最好用干货，香味比鲜的更浓。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理松茸",
+      "instruction": "冰鲜松茸1000克放在常温下解冻15分钟，改刀成厚片，放进菌汤小火煨5分钟，关火捞出盛入小盆，浇少许菌汤浸泡入味。",
+      "timer_seconds": 300,
+      "tip": "速冻的菌子非常容易出水，因此冰鲜松茸提前15分钟解冻最适宜。"
+    },
+    {
+      "step_number": 3,
+      "title": "调底料",
+      "instruction": "碗中调入猪油7克、盐5克、鸡精、味精各3克、白胡椒粉4克，加豌豆尖30克，淋面汤50克搅匀。",
+      "timer_seconds": 0,
+      "tip": "豌豆尖用热汤烫熟。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮面",
+      "instruction": "将面条煮熟，捞入碗中。",
+      "timer_seconds": 180,
+      "tip": "面条煮至无硬芯即可。"
+    },
+    {
+      "step_number": 5,
+      "title": "组装",
+      "instruction": "取松茸片50克、鸡肉块80克放进漏勺，下入烧沸的菌汤中回热，放入盛有面条的碗中，加菌汤100克，撒芹菜碎10克即可上桌。",
+      "timer_seconds": 0,
+      "tip": "松茸本身有独特的鲜甜，调味应尽可能简单。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 626.4,
+    "carbs_g": 89.2,
+    "fat_g": 274.6
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "冰鲜松茸",
+    "猪棒骨",
+    "干茶树菇",
+    "菌粉",
+    "鸡精",
+    "味精"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "recipe_502",
+  "title": "紫菜手卷套餐",
+  "description": "紫菜手卷搭配牛奶和葡萄，营养均衡的早餐套餐。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 773,
+  "appliances_needed": [
+    "小锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "米饭",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "紫菜",
+      "amount": "2",
+      "unit": "张",
+      "category": "其他"
+    },
+    {
+      "name": "豆芽",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "肉片",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "400",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "葡萄",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "生抽",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "韩国辣酱",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "橄榄油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "蜂蜜",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "牛奶倒入小锅中加热。鸡蛋煮熟后过冷水，剥壳。豆芽洗净，沥水。葡萄清洗干净，沥水。",
+      "timer_seconds": 0,
+      "tip": "鸡蛋煮熟后过冷水更容易剥壳。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯豆芽",
+      "instruction": "锅中烧开水，将豆芽焯煮2分钟，捞出后过冷水，再沥净水分备用。",
+      "timer_seconds": 120,
+      "tip": "焯水后过冷水能保持豆芽爽脆口感。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制酱汁",
+      "instruction": "将生抽、白糖、韩国辣酱和料酒放入小碗里调匀。",
+      "timer_seconds": 0,
+      "tip": "酱汁提前调匀，方便后续使用。"
+    },
+    {
+      "step_number": 4,
+      "title": "煎肉片",
+      "instruction": "炒锅烧热后倒入适量橄榄油，油热后下入肉片煎至变色，用厨纸将多余油吸掉。",
+      "timer_seconds": 180,
+      "tip": "吸掉多余油可以让手卷更清爽不油腻。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒肉片",
+      "instruction": "倒入3步中备好的酱汁，小火煮至收汁入味，拌炒均匀，关火。",
+      "timer_seconds": 120,
+      "tip": "小火煮至收汁，让肉片充分吸收酱汁味道。"
+    },
+    {
+      "step_number": 6,
+      "title": "切鸡蛋",
+      "instruction": "白煮蛋去壳，切长条形。",
+      "timer_seconds": 0,
+      "tip": "切成长条形方便卷入紫菜卷中。"
+    },
+    {
+      "step_number": 7,
+      "title": "卷紫菜手卷",
+      "instruction": "案板上铺好一张紫菜，对角线方向铺约2/3长的米饭（一角留出不铺），再铺上豆芽、肉片和鸡蛋，将底部向上翻折，左右搭着紧紧卷起。",
+      "timer_seconds": 0,
+      "tip": "卷的时候稍微用力，紫菜有黏性，可以卷得很紧。"
+    },
+    {
+      "step_number": 8,
+      "title": "装盘完成",
+      "instruction": "牛奶装杯，加适量蜂蜜调开。紫菜手卷装盘。葡萄装盘。完成！",
+      "timer_seconds": 0,
+      "tip": "牛奶加蜂蜜增加甜味，更受孩子喜欢。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.4,
+    "carbs_g": 53.4,
+    "fat_g": 11.6
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "肉片",
+    "韩国辣酱",
+    "橄榄油"
+  ]
+}

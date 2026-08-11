@@ -1,0 +1,98 @@
+{
+  "id": "recipe_368",
+  "title": "炒猪肝胡萝卜玉米",
+  "description": "色彩鲜艳，营养丰富，快手小炒。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 398,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "熟猪肝",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": "0.5",
+      "unit": "根",
+      "category": "其他"
+    },
+    {
+      "name": "熟玉米粒",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "备菜",
+      "instruction": "胡萝卜去皮切半圆薄片。",
+      "timer_seconds": 0,
+      "tip": "胡萝卜尽量切薄片，比较易熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒胡萝卜",
+      "instruction": "锅中加入2茶匙油，烧热后放入胡萝卜片煸炒。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "炒猪肝",
+      "instruction": "胡萝卜片炒软之后放入猪肝，翻炒均匀。",
+      "timer_seconds": 60,
+      "tip": "如果用生猪肝，建议先炒猪肝。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "加入玉米粒、盐和糖，炒匀即可。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 14.8,
+    "carbs_g": 17.6,
+    "fat_g": 8.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

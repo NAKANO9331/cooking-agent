@@ -1,0 +1,164 @@
+{
+  "id": "recipe_380",
+  "title": "重庆辣子鸡",
+  "description": "麻辣鲜香，鸡块外酥里嫩，干辣椒的香气渗透其中，是重庆江湖菜的经典代表。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 640,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "嫩子鸡",
+      "amount": "350",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "干红椒",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白芝麻",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "砂糖",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "45",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "子鸡带骨斩成块，红椒切段，姜切丝，蒜剁成蓉，香葱切成段。白芝麻入锅炒香。",
+      "timer_seconds": 0,
+      "tip": "鸡块斩小块更易入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制鸡块",
+      "instruction": "将鸡块放入碗中，用调料A（盐、生抽、料酒）拌匀，腌制30分钟（时间越长越入味）。",
+      "timer_seconds": 1800,
+      "tip": "腌制时间充足更入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "第一次炸制",
+      "instruction": "锅入油烧至170℃，放入鸡块炸至表面呈微黄色，捞起，放凉片刻。",
+      "timer_seconds": 180,
+      "tip": "170℃约六成热油温。"
+    },
+    {
+      "step_number": 4,
+      "title": "复炸",
+      "instruction": "锅内的油再次加热至180℃，将鸡块倒入油锅复炸1分钟，捞出沥油。",
+      "timer_seconds": 60,
+      "tip": "复炸使鸡块更酥脆。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒香调料",
+      "instruction": "锅留底油烧热，放入干红椒、姜丝、蒜蓉煸炒至出香味。",
+      "timer_seconds": 0,
+      "tip": "小火煸炒，避免辣椒焦糊。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味出锅",
+      "instruction": "下入炸好的鸡块，放入生抽、砂糖、香醋、鸡精，倒入1汤匙清水，翻炒均匀。炒至水分收干时，加入香葱段，淋上香油，撒上炒香的白芝麻即可。",
+      "timer_seconds": 120,
+      "tip": "水分收干让味道更浓郁。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.3,
+    "carbs_g": 6.9,
+    "fat_g": 31.2
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "嫩子鸡",
+    "砂糖",
+    "鸡精"
+  ]
+}

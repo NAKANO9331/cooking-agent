@@ -1,0 +1,121 @@
+{
+  "id": "recipe_466",
+  "title": "牛肉海带汤",
+  "description": "牛肉嫩滑，海带鲜美，汤味清爽。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 798,
+  "appliances_needed": [
+    "不粘锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "牛里脊肉片",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "海带（泡发的）",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛肉汤",
+      "amount": "500",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "鲜味酱油",
+      "amount": "2",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "1",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "鱼露",
+      "amount": "1",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "腌制牛肉",
+      "instruction": "将牛里脊肉尽量切成薄片，加入鲜味酱油腌渍入味。",
+      "timer_seconds": 600,
+      "tip": "牛肉冷冻后更容易切薄片。"
+    },
+    {
+      "step_number": 2,
+      "title": "处理海带",
+      "instruction": "将海带洗净后泡发，多次用水冲洗后沥干水分，切段。",
+      "timer_seconds": 0,
+      "tip": "海带泡发后要多次冲洗，去除泥沙。"
+    },
+    {
+      "step_number": 3,
+      "title": "煸炒牛肉",
+      "instruction": "不粘锅中放入香油，下入腌好的牛肉片煸炒至变色。",
+      "timer_seconds": 120,
+      "tip": "中火煸炒，不要炒太久，以免牛肉变老。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒海带",
+      "instruction": "放入海带，加入鲜味酱油翻炒均匀。",
+      "timer_seconds": 60,
+      "tip": "让海带吸收酱油的香味。"
+    },
+    {
+      "step_number": 5,
+      "title": "炖煮",
+      "instruction": "倒入牛肉汤，大火烧开后小火炖约10分钟，关火前几分钟放入蒜末，加入鱼露和盐调味即可。",
+      "timer_seconds": 600,
+      "tip": "蒜末是海带汤的灵魂，不要省略。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 51.5,
+    "carbs_g": 8.1,
+    "fat_g": 18.1
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "牛里脊肉片",
+    "蒜末",
+    "鱼露"
+  ]
+}

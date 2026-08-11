@@ -1,0 +1,141 @@
+{
+  "id": "recipe_407",
+  "title": "剁椒鱼头",
+  "description": "鲜辣开胃的经典湘菜，剁椒与小米椒的香气完美融入鱼头。",
+  "cuisine": "湘菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1321,
+  "appliances_needed": [
+    "蒸锅",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鱼头",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "剁椒",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "小米椒",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "姜末",
+      "amount": "60",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "葱姜片",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "0.8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "40",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "小香葱",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼头",
+      "instruction": "鱼头洗净，从背部对剖开。在鱼头肉厚的地方划几刀，加入葱姜片和料酒以及胡椒粉，腌渍15分钟。",
+      "timer_seconds": 900,
+      "tip": "划刀有助于入味和成熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "准备剁椒料",
+      "instruction": "将小米椒洗净切圈，入容器中，加剁椒、切碎的姜末及1勺食用油拌匀，腌渍片刻。",
+      "timer_seconds": 300,
+      "tip": "腌渍片刻能让辣椒的风味更融合。"
+    },
+    {
+      "step_number": 3,
+      "title": "铺料",
+      "instruction": "将腌好的小米椒和剁椒铺到鱼身上。",
+      "timer_seconds": 0,
+      "tip": "铺满鱼身，让味道更均匀。"
+    },
+    {
+      "step_number": 4,
+      "title": "蒸制",
+      "instruction": "开水上屉，盖上锅盖，大火蒸8~10分钟，取出。",
+      "timer_seconds": 600,
+      "tip": "蒸的时间根据鱼头大小调整，时间过长会影响口感。"
+    },
+    {
+      "step_number": 5,
+      "title": "淋油",
+      "instruction": "锅中放入40克食用油，烧开。将热油浇淋到鱼头上，激出辣椒的香味。",
+      "timer_seconds": 60,
+      "tip": "热油能激发出辣椒和葱的香味。"
+    },
+    {
+      "step_number": 6,
+      "title": "点缀",
+      "instruction": "撒上小香葱末加以点缀即成。",
+      "timer_seconds": 0,
+      "tip": "增加色彩和清香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 10.4,
+    "carbs_g": 82.4,
+    "fat_g": 31.0
+  },
+  "substitutions": [],
+  "tags": [
+    "湘菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "鱼头",
+    "姜末",
+    "葱姜片"
+  ]
+}

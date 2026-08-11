@@ -1,0 +1,101 @@
+{
+  "id": "recipe_512",
+  "title": "福山大面（拉面）",
+  "description": "胶东传统拉面，手法复杂，面条细如龙须，筋道爽滑。",
+  "cuisine": "主食",
+  "prep_time_minutes": 90,
+  "cook_time_minutes": 20,
+  "difficulty": "困难",
+  "calories_kcal": 5490,
+  "appliances_needed": [
+    "炒锅",
+    "案板"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "1500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "6",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食用碱",
+      "amount": "8",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "600",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "面粉加盐，分多次加入清水，搓成絮状，再抄拌成面团，盖上湿布饧发15分钟（冬季20分钟）。将食用碱用水化开待用。",
+      "timer_seconds": 900,
+      "tip": "饧发时间比手擀面长，使面团产生更大筋力。"
+    },
+    {
+      "step_number": 2,
+      "title": "捣面",
+      "instruction": "20分钟后，用拳头蘸碱水，用力从不同角度挤压面团，在捣制过程中不停地折叠面团，将其捣匀透，盖上湿布静置饧发15分钟，然后继续捣，如此反复五次，直至面团表面柔润光滑，盖上湿布饧发30分钟。",
+      "timer_seconds": 1800,
+      "tip": "反复捣面，增强面团筋力。"
+    },
+    {
+      "step_number": 3,
+      "title": "溜条",
+      "instruction": "将饧好的面团放在案板上反复揉搓约3分钟，增强韧性，然后搓成粗长条，两手握住两端，左右抻拉，其间上下用力抖动，使长条摔打在案板上，抻长后对折，双手握住两端，继续抻拉、抖动、摔打。",
+      "timer_seconds": 180,
+      "tip": "溜条使面筋重新排列，表面光滑，内部顺茬。"
+    },
+    {
+      "step_number": 4,
+      "title": "走条",
+      "instruction": "双手握住长条两端，上下抖动抻长，然后双手靠近，稍微抖动手腕，使长条缠绕在一起，像绳子一样拧成一根，右手再握住另一端，继续抻拉、抖动、缠拧，如此反复10次左右。",
+      "timer_seconds": 0,
+      "tip": "走条增加面条股数，使面条更均匀。"
+    },
+    {
+      "step_number": 5,
+      "title": "出条",
+      "instruction": "将长条放在案板上，均匀裹一层补面，去掉两端多余的面头后双手握住，用力向左右抻拉，同时双手上下晃动，使长条凌空起伏翻飞，抻长至双臂张开，将右手的面头交到左手指缝里，使两端的面头合在一起，用右手中指朝下勾住打扣，双手腕部外翻，同时朝两边抻拉抖动，即为一扣。重复此动作，直至拉出所需扣数。",
+      "timer_seconds": 0,
+      "tip": "出条时随时撒补面，动作要迅速，防止断条。"
+    },
+    {
+      "step_number": 6,
+      "title": "煮面",
+      "instruction": "将拉面入锅内沸水中，用筷子不停地搅动，小火煮至面条光滑筋道，捞起后入凉开水中过一下，盛入碗内。",
+      "timer_seconds": 300,
+      "tip": "煮面时不要加冷水，可淋少量花生油防溢。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.0,
+    "carbs_g": 184.0,
+    "fat_g": 3.8
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "食用碱"
+  ]
+}

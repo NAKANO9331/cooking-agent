@@ -1,0 +1,96 @@
+{
+  "id": "recipe_524",
+  "title": "转盘剔尖",
+  "description": "用三棱筷拨出的银鱼面，中间粗两头尖，入口溜滑。",
+  "cuisine": "山西面食",
+  "prep_time_minutes": 40,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 3664,
+  "appliances_needed": [
+    "案板",
+    "平盘",
+    "炒锅",
+    "燃气灶",
+    "剔尖筷"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": "1000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "600",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "菠菜",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理菠菜",
+      "instruction": "菠菜焯水后挤干水分，剁碎待用。",
+      "timer_seconds": 60,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "和面",
+      "instruction": "盆内加低筋面粉，分多次加入清水，慢慢拌成絮状，倒入菠菜碎，拌匀后和成饼状。",
+      "timer_seconds": 0,
+      "tip": "低筋面粉是关键，高筋面粉不易拨离。"
+    },
+    {
+      "step_number": 3,
+      "title": "捣面",
+      "instruction": "双手蘸水握拳，用力从不同方向按压面团，使面粉与水充分融合。",
+      "timer_seconds": 300,
+      "tip": "不能揉，只能捣。"
+    },
+    {
+      "step_number": 4,
+      "title": "饧发",
+      "instruction": "按5分钟后静置饧发15分钟，继续用双拳蘸水捣，直至表面光滑柔润，再次饧发15分钟。",
+      "timer_seconds": 900,
+      "tip": "饧发时间越长，面团越软。"
+    },
+    {
+      "step_number": 5,
+      "title": "装盘",
+      "instruction": "饧好的面团放在平盘里，双手按压面团，使其与盘子边缘保持水平。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "剔面",
+      "instruction": "左手紧握盘边，将盘子托在左臂上，将剔尖竹筷蘸一下水，右手握紧，使其搭在盘子边缘，按紧后以此为支点旋转手腕，从后往前快速拨动，将面团拨成银鱼状的细长条入沸水锅，煮熟后捞起。",
+      "timer_seconds": 180,
+      "tip": "动作要又快又轻，利利索索。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.1,
+    "carbs_g": 184.2,
+    "fat_g": 3.8
+  },
+  "substitutions": [],
+  "tags": [
+    "山西面食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

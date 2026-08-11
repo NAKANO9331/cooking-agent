@@ -1,0 +1,151 @@
+{
+  "id": "recipe_558",
+  "title": "盐煎肉",
+  "description": "大火生爆肉片，配豆豉甜面酱，咸鲜微辣，锅气十足",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 804,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "去皮猪腿尖肉（二刀肉）",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香蒜苗",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鳝鱼段",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "花椒",
+      "amount": "2",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "色拉油",
+      "amount": "80",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "永川豆豉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "甜面酱",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮肉",
+      "instruction": "锅中加清水、少许葱姜、花椒烧开，下入二刀肉大火煮至八成熟（插入筷子还冒少量血水），捞出晾凉，切成薄片",
+      "timer_seconds": 600,
+      "tip": "煮肉时间约10分钟，八成熟即可，过熟口感发柴"
+    },
+    {
+      "step_number": 2,
+      "title": "爆炒肉片",
+      "instruction": "炒锅烧热，下色拉油80克烧热，放入肉片大火爆炒至吐油并卷曲",
+      "timer_seconds": 120,
+      "tip": "大火快炒，逼出油脂，肉片边缘微焦更香"
+    },
+    {
+      "step_number": 3,
+      "title": "炒香调料",
+      "instruction": "下入永川豆豉5克、甜面酱5克，小火炒至刚刚吐红油，加入鳝鱼段一起翻炒均匀",
+      "timer_seconds": 60,
+      "tip": "小火炒酱，防止糊锅"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "烹入少许料酒防止糊锅，加味精5克、鸡精5克、白糖3克，下入青蒜苗段翻炒均匀即可出锅",
+      "timer_seconds": 60,
+      "tip": "蒜苗最后放，保持翠绿和脆嫩"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 2.0,
+    "carbs_g": 8.8,
+    "fat_g": 40.5
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "去皮猪腿尖肉（二刀肉）",
+    "鳝鱼段",
+    "味精",
+    "鸡精"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "recipe_560",
+  "title": "糖醋里脊",
+  "description": "外酥里嫩，酸甜适口的经典川菜",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 1501,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "猪里脊肉",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "湿淀粉",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "淀粉",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "80",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "吉士粉",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜末",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜末",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱花",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "保宁醋",
+      "amount": "60",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄酒",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切肉",
+      "instruction": "里脊肉洗净沥干，剔去白膜，改刀成厚0.5厘米的片，在一面切横平竖直的花刀，再改刀成条。",
+      "timer_seconds": 0,
+      "tip": "花刀有助于入味和定型"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制",
+      "instruction": "将肉条加入盐5克、白胡椒粉3克，码入味。",
+      "timer_seconds": 300,
+      "tip": "腌制5分钟让肉入味"
+    },
+    {
+      "step_number": 3,
+      "title": "调糊",
+      "instruction": "将淀粉60克、清水80克、吉士粉20克混合调成糊。",
+      "timer_seconds": 0,
+      "tip": "糊的稠度以能挂住肉条为宜"
+    },
+    {
+      "step_number": 4,
+      "title": "裹糊",
+      "instruction": "将肉条裹匀淀粉糊。",
+      "timer_seconds": 0,
+      "tip": "确保每根肉条都均匀裹上糊"
+    },
+    {
+      "step_number": 5,
+      "title": "炸制",
+      "instruction": "锅中油烧至七成热，下入肉条小火炸至酥脆，捞出沥油。",
+      "timer_seconds": 180,
+      "tip": "小火慢炸，确保外酥里嫩"
+    },
+    {
+      "step_number": 6,
+      "title": "调汁",
+      "instruction": "在炸肉的同时，将所有调料（保宁醋、白糖、黄酒、酱油、姜末、蒜末）在碗中调匀。",
+      "timer_seconds": 0,
+      "tip": "提前调汁可节省时间"
+    },
+    {
+      "step_number": 7,
+      "title": "淋汁",
+      "instruction": "锅中留油20克，倒入调好的料汁烧开，起锅淋在盘中的肉条上，撒葱花10克。",
+      "timer_seconds": 60,
+      "tip": "料汁烧开即可，不要久煮"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 51.6,
+    "carbs_g": 68.6,
+    "fat_g": 29.9
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "吉士粉",
+    "姜末",
+    "蒜末",
+    "葱花",
+    "黄酒"
+  ]
+}

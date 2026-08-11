@@ -1,0 +1,164 @@
+{
+  "id": "recipe_504",
+  "title": "煎蛋培根三明治套餐",
+  "description": "煎蛋培根三明治搭配自制黑芝麻糊和果粒桂花酸奶，营养丰富。",
+  "cuisine": "西式",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 1059,
+  "appliances_needed": [
+    "搅拌机",
+    "小锅",
+    "平底煎锅",
+    "烤箱",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "淡奶小吐司",
+      "amount": "6",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "培根",
+      "amount": "4",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "生菜",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "熟黑芝麻",
+      "amount": "60",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "白糖",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "糯米粉",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酸奶",
+      "amount": "300",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "甜桃",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "沙拉酱",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖桂花",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "食用油",
+      "amount": "10",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作黑芝麻糊",
+      "instruction": "黑芝麻、白糖和糯米粉一起装入搅拌机的湿磨杯中，搅打细腻。",
+      "timer_seconds": 60,
+      "tip": "如果用的是生芝麻，需要提前烤熟或用干锅焙熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "煮黑芝麻糊",
+      "instruction": "打好的黑芝麻稠糊倒入小锅中，加入约500毫升水，煮开后转小火，再煮5分钟，关火。",
+      "timer_seconds": 300,
+      "tip": "煮的时候要搅拌，防止糊底。"
+    },
+    {
+      "step_number": 3,
+      "title": "煎培根和鸡蛋",
+      "instruction": "培根一切为二。平底煎锅烧热，放入培根，旁边放少许油，打入鸡蛋煎制。培根可直接放在锅里煎。",
+      "timer_seconds": 180,
+      "tip": "培根会出油，可以少放油。"
+    },
+    {
+      "step_number": 4,
+      "title": "煎蛋焖熟",
+      "instruction": "煎至培根两面变色、微焦时取出。剩下的煎蛋淋入几滴水，盖上锅盖焖煎至熟。",
+      "timer_seconds": 120,
+      "tip": "淋水焖煎可以让蛋黄凝固得更均匀。"
+    },
+    {
+      "step_number": 5,
+      "title": "烤吐司",
+      "instruction": "小吐司入烤箱，设定150℃烤3分钟，取出。",
+      "timer_seconds": 180,
+      "tip": "烤过的吐司更香脆。"
+    },
+    {
+      "step_number": 6,
+      "title": "组装三明治",
+      "instruction": "吐司内侧抹适量沙拉酱，上面依次摆放生菜、培根、吐司、生菜、煎蛋、吐司。",
+      "timer_seconds": 0,
+      "tip": "按顺序叠放，三明治更稳固。"
+    },
+    {
+      "step_number": 7,
+      "title": "装盘完成",
+      "instruction": "酸奶装碗，拌入糖桂花，放上切成小块的桃子。黑芝麻糊装杯。完成！",
+      "timer_seconds": 0,
+      "tip": "黑芝麻糊装杯前最好能过下筛子，口感更细滑。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 16.8,
+    "carbs_g": 44.0,
+    "fat_g": 32.5
+  },
+  "substitutions": [],
+  "tags": [
+    "西式",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "淡奶小吐司",
+    "培根",
+    "糯米粉",
+    "甜桃",
+    "糖桂花"
+  ]
+}

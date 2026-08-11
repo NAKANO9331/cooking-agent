@@ -1,0 +1,111 @@
+{
+  "id": "recipe_415",
+  "title": "金沙玉米虾仁",
+  "description": "炸至金黄的玉米粒与虾仁，口感酥脆，咸香适口。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 5211,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "虾仁",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "甜玉米粒",
+      "amount": "1",
+      "unit": "听",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "2",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "淀粉",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "面粉",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "色拉油",
+      "amount": "500",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将虾仁内虾线挑出。玉米粒控干水分，加入干淀粉裹匀。",
+      "timer_seconds": 0,
+      "tip": "玉米粒裹面粉的原因是怕里面有水分，以免炸制时会溅出油。"
+    },
+    {
+      "step_number": 2,
+      "title": "炸玉米粒",
+      "instruction": "炒锅烧热后加入适量色拉油，油温八成热时，将玉米粒炸至金黄，铲出晾凉备用。",
+      "timer_seconds": 120,
+      "tip": "油温要够高，才能快速炸脆。"
+    },
+    {
+      "step_number": 3,
+      "title": "调制面糊",
+      "instruction": "鸡蛋内加入面粉和成面糊，加入适量盐调味。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "炸虾仁",
+      "instruction": "炒锅烧热后加入刚刚炸过玉米的油。将虾仁裹匀面糊，放入锅中炸熟。",
+      "timer_seconds": 180,
+      "tip": "用炸过玉米的油，更香。"
+    },
+    {
+      "step_number": 5,
+      "title": "混合炒匀",
+      "instruction": "炸好的玉米粒与虾仁混合炒匀即可。",
+      "timer_seconds": 30,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 35.8,
+    "carbs_g": 13.9,
+    "fat_g": 170.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

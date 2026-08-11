@@ -1,0 +1,130 @@
+{
+  "id": "recipe_377",
+  "title": "木耳炒鸡碎米",
+  "description": "鸡肉滑嫩，木耳爽脆，青红椒增色，是一道简单快手的下饭菜。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 1606,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "amount": "3",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "泡发的木耳",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "尖椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "红椒",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "1",
+      "unit": "茶匙",
+      "optional": false
+    },
+    {
+      "name": "复合调味料",
+      "amount": "1",
+      "unit": "茶匙",
+      "optional": false
+    },
+    {
+      "name": "蚝油",
+      "amount": "1",
+      "unit": "茶匙",
+      "optional": false
+    },
+    {
+      "name": "淀粉",
+      "amount": "2",
+      "unit": "茶匙",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "0.5",
+      "unit": "茶匙",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "0.5",
+      "unit": "茶匙",
+      "optional": false
+    },
+    {
+      "name": "植物油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备与腌制",
+      "instruction": "鸡腿去骨取肉，切成米粒大小的碎丁。将鸡肉米放入碗中，加入1茶匙料酒、1茶匙复合调味料、1茶匙蚝油和2茶匙淀粉，充分抓匀，腌制15分钟。",
+      "timer_seconds": 900,
+      "tip": "加入淀粉可以使鸡肉口感更嫩。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制鸡肉",
+      "instruction": "锅中加入适量油，烧热后放入腌好的鸡肉米，一边滑散一边炒，炒至鸡肉米变色。",
+      "timer_seconds": 0,
+      "tip": "油温不要过高，避免鸡肉粘连。"
+    },
+    {
+      "step_number": 3,
+      "title": "加入配料",
+      "instruction": "加入木耳碎，炒1分钟。",
+      "timer_seconds": 60,
+      "tip": "木耳尽量切碎，与鸡肉粒差不多大小。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味出锅",
+      "instruction": "再加入青红椒碎，翻炒均匀即可出锅。",
+      "timer_seconds": 0,
+      "tip": "青红椒碎不宜久炒，保持脆感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 61.5,
+    "carbs_g": 12.7,
+    "fat_g": 56.5
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "复合调味料"
+  ]
+}

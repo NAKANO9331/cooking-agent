@@ -1,0 +1,142 @@
+{
+  "id": "recipe_444",
+  "title": "酱爆鱿鱼",
+  "description": "酱香浓郁，鱿鱼爽脆。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 110,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鱿鱼",
+      "amount": "1",
+      "unit": "条",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "青椒",
+      "amount": "半个",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "洋葱",
+      "amount": "半个",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "红朝天椒",
+      "amount": "3",
+      "unit": "根",
+      "optional": false
+    },
+    {
+      "name": "姜蒜",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "8",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1.5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱿鱼",
+      "instruction": "将鱿鱼打花刀，切成大小合适的块。青椒和洋葱切丝，姜蒜切片，朝天椒切圈儿，备用。",
+      "timer_seconds": 0,
+      "tip": "鱿鱼处理干净，将鱿鱼须切段，鱿鱼身撕去膜，翻面，刀身倾斜45度，切出6~8毫米间隔的花刀。记得不要切断，将鱿鱼转方向，继续切条，和原来切好的条呈90度角。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫",
+      "instruction": "锅中放水，烧至八成热，将鱿鱼汆烫3~5秒钟，打卷即刻捞出。",
+      "timer_seconds": 5,
+      "tip": "鱿鱼还要回锅，所以汆烫的时间要短。"
+    },
+    {
+      "step_number": 3,
+      "title": "过凉",
+      "instruction": "放入冷水中过凉，备用。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "爆香",
+      "instruction": "热油锅将姜蒜和朝天椒爆香。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "炒酱",
+      "instruction": "放入郫县豆瓣小火炒香。",
+      "timer_seconds": 30,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "炒鱿鱼",
+      "instruction": "放入鱿鱼，旺火翻炒5~8秒钟，烹入料酒。",
+      "timer_seconds": 8,
+      "tip": ""
+    },
+    {
+      "step_number": 7,
+      "title": "收汁",
+      "instruction": "放入洋葱和青椒翻炒至回软，倒入两勺水淀粉，加入鸡精调味，炒匀后汤汁收干，盛出即可。",
+      "timer_seconds": 60,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.1,
+    "carbs_g": 13.0,
+    "fat_g": 0.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "红朝天椒",
+    "姜蒜",
+    "郫县豆瓣",
+    "鸡精"
+  ]
+}

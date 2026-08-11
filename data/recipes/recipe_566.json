@@ -1,0 +1,83 @@
+{
+  "id": "recipe_566",
+  "title": "酱肉",
+  "description": "酱香浓郁，风干后风味独特，适合标准化制作",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 0,
+  "difficulty": "简单",
+  "calories_kcal": 3400,
+  "appliances_needed": [
+    "木桶",
+    "温水盆"
+  ],
+  "servings": 20,
+  "ingredients": [
+    {
+      "name": "五花肉（或后臀肉）",
+      "amount": "25000",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "甜面酱",
+      "amount": "2500",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "排骨酱",
+      "amount": "1000",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切肉",
+      "instruction": "五花肉洗净，切成宽8厘米的长条。",
+      "timer_seconds": 0,
+      "tip": "肉条宽度均匀，便于腌制入味"
+    },
+    {
+      "step_number": 2,
+      "title": "调制酱料",
+      "instruction": "将所有调料混匀成酱料，均匀地抹在肉条表面。",
+      "timer_seconds": 0,
+      "tip": "酱料要涂抹均匀，确保每面都覆盖"
+    },
+    {
+      "step_number": 3,
+      "title": "腌制",
+      "instruction": "将抹好酱料的肉块放入木桶内，腌制3-5天至入味。",
+      "timer_seconds": 259200,
+      "tip": "腌制时间越长越入味，期间可翻动一次"
+    },
+    {
+      "step_number": 4,
+      "title": "浸泡清洗",
+      "instruction": "把风干的酱肉用温水浸泡3小时，洗净表面酱料。",
+      "timer_seconds": 10800,
+      "tip": "温水浸泡可去除多余盐分，口感更佳"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 6.9,
+    "carbs_g": 33.9,
+    "fat_g": 0.8
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "五花肉（或后臀肉）",
+    "排骨酱"
+  ]
+}

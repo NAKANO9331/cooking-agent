@@ -1,0 +1,78 @@
+{
+  "id": "recipe_360",
+  "title": "一清二白",
+  "description": "豆腐与香葱的简单组合，清爽素净，寓意做人清清白白。",
+  "cuisine": "凉菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 5,
+  "difficulty": "简单",
+  "calories_kcal": 229,
+  "appliances_needed": [
+    "煮锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "豆腐洗净，切成方丁；香葱取葱绿，洗净，切小段。",
+      "timer_seconds": 0,
+      "tip": "豆腐丁大小适中，方便入味。"
+    },
+    {
+      "step_number": 2,
+      "title": "焯烫豆腐",
+      "instruction": "豆腐入沸水锅中焯透，捞出凉透，待用。",
+      "timer_seconds": 120,
+      "tip": "焯烫可以去除豆腥味。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味装盘",
+      "instruction": "将豆腐、香葱倒入盛器内，调入盐、香油拌匀，装入盘中即可。",
+      "timer_seconds": 0,
+      "tip": "轻轻拌匀，避免豆腐碎掉。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 8.5,
+    "carbs_g": 5.8,
+    "fat_g": 6.2
+  },
+  "substitutions": [],
+  "tags": [
+    "凉菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,123 @@
+{
+  "id": "recipe_543",
+  "title": "红豆肚丝",
+  "description": "在豌豆肚丝基础上改良，以豌豆汤煮红豆、肚条，上桌前浇黄油，颜色亮丽，散发淡淡奶香。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 60,
+  "difficulty": "中等",
+  "calories_kcal": 772,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "猪肚",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "红豆",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豌豆",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "高汤",
+      "amount": "700",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡汁",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄油",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将猪肚洗净，放入沸水中焯水，捞出后刮去内壁油脂，切成条状。红豆提前浸泡4小时。豌豆洗净备用。",
+      "timer_seconds": 0,
+      "tip": "猪肚焯水可去除异味。"
+    },
+    {
+      "step_number": 2,
+      "title": "熬制豌豆汤",
+      "instruction": "将豌豆放入锅中，加入高汤，大火烧开后转小火熬煮至豌豆软烂，用料理机打成细泥，再倒回锅中。",
+      "timer_seconds": 1800,
+      "tip": "豌豆打细后汤更浓郁。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮制肚丝和红豆",
+      "instruction": "将肚条和红豆放入豌豆汤中，大火烧开后转小火煮至红豆软烂、肚条熟透。",
+      "timer_seconds": 3600,
+      "tip": "小火慢煮，使食材充分吸收汤汁。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味装盘",
+      "instruction": "加入盐、鸡粉、鸡精、鸡汁调匀，煮5分钟。出锅前淋上黄油，待黄油融化后即可装盘。",
+      "timer_seconds": 300,
+      "tip": "黄油最后加入，增添奶香。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 22.7,
+    "carbs_g": 10.6,
+    "fat_g": 6.5
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "红豆",
+    "高汤",
+    "鸡粉",
+    "鸡精",
+    "鸡汁",
+    "黄油"
+  ]
+}

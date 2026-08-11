@@ -1,0 +1,316 @@
+{
+  "id": "recipe_537",
+  "title": "肥肠面",
+  "description": "结合川鲁两地做法，肥肠弹韧，汤底红亮，麻辣鲜香。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 60,
+  "difficulty": "困难",
+  "calories_kcal": 9183,
+  "appliances_needed": [
+    "炒锅",
+    "汤桶"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "肥肠",
+      "amount": "3000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豌豆尖",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜面条",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "300",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香醋",
+      "amount": "200",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱",
+      "amount": "80",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜",
+      "amount": "80",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糟汁",
+      "amount": "300",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白糖",
+      "amount": "200",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "酱油",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "砂仁粉",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "沙姜粉",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "菜籽油",
+      "amount": "800",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红灯笼椒",
+      "amount": "120",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红花椒粒",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣",
+      "amount": "300",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "甜面酱",
+      "amount": "250",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "泡萝卜丁",
+      "amount": "150",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "泡酸菜碎",
+      "amount": "150",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "泡姜粒",
+      "amount": "150",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "泡椒碎",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小茴香",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "草果",
+      "amount": "3",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "1",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "红葡萄酒",
+      "amount": "150",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄酒",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "面条鲜酱油",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "搓盐",
+      "instruction": "肥肠3000克放入盆中，加盐300克拌匀，不断揉搓20分钟，待肠壁上那层薄膜脱落，用清水冲洗干净。",
+      "timer_seconds": 1200,
+      "tip": "搓洗肥肠最好用香醋，去腥效果以及醋香味比白醋要好得多。"
+    },
+    {
+      "step_number": 2,
+      "title": "醋洗",
+      "instruction": "肥肠内壁外翻，摘去油脂，放入盆中加香醋200克继续搓洗10分钟，将肠子翻回原样。",
+      "timer_seconds": 600,
+      "tip": "香醋去腥效果更好。"
+    },
+    {
+      "step_number": 3,
+      "title": "氽水",
+      "instruction": "洗好的肥肠下入清水，中火氽10分钟，捞出冲水，使肠子涨发饱满。",
+      "timer_seconds": 600,
+      "tip": "氽水可基本去除腥臭味。"
+    },
+    {
+      "step_number": 4,
+      "title": "浸煮",
+      "instruction": "将氽过水的肥肠重新放入桶中，添清水浸没，加葱、姜各80克、糟汁300克大火烧沸，转小火浸煮20分钟至七成熟，捞出晾凉，改刀成段备用。",
+      "timer_seconds": 1200,
+      "tip": "浸煮后口感更弹。"
+    },
+    {
+      "step_number": 5,
+      "title": "炒制",
+      "instruction": "锅入底油烧至四成热，放入葱段、姜片各80克、八角3个、草果1个爆香，加白糖200克小火炒成糖色，马上倒入肥肠，小火煸炒至表面起泡、定型上色，然后烹入香醋150克去腥，同时加酱油30克翻匀“找色”，倒入提前熬好的红汤5000克，大火烧开转小火烧10分钟，加砂仁粉、沙姜粉各30克搅匀，关火放置一旁待用。",
+      "timer_seconds": 600,
+      "tip": "肥肠要“见油”炒过才香，煸至起泡马上烹香醋、酱油。"
+    },
+    {
+      "step_number": 6,
+      "title": "熬制红汤",
+      "instruction": "锅入菜籽油800克烧至五成热，下入干红灯笼椒120克、姜片、葱段各100克、干红花椒粒30克炸香，放入郫县豆瓣碎300克、甜面酱250克小火炒出红油，放入泡萝卜丁、泡酸菜碎、泡姜粒各150克、泡椒碎100克小火炒干水汽，加香叶8克、小茴香5克、草果3个、八角1个小火炒香，添入骨头汤5000克大火烧沸，转小火熬20分钟，滤去料渣，加红葡萄酒150克、生抽、黄酒各100克、白糖30克、味精、鸡精各20克、白胡椒粉15克搅匀即成。",
+      "timer_seconds": 1200,
+      "tip": "熬红汤时加点葡萄酒，淡淡的酒香很迷人，且去腥增鲜效果很好。"
+    },
+    {
+      "step_number": 7,
+      "title": "调底料",
+      "instruction": "碗中调入保宁醋5克、面条鲜酱油3克、盐2克、味精1克，加洗净的豌豆尖20克，浇入面汤50克搅匀。",
+      "timer_seconds": 0,
+      "tip": "豌豆尖用热汤烫熟。"
+    },
+    {
+      "step_number": 8,
+      "title": "煮面",
+      "instruction": "将面条煮熟，捞入碗中。",
+      "timer_seconds": 180,
+      "tip": "面条煮至无硬芯即可。"
+    },
+    {
+      "step_number": 9,
+      "title": "组装",
+      "instruction": "在碗中倒入煮好的肥肠50克、煮肥肠的红汤100克，撒芹菜碎10克即可上桌。",
+      "timer_seconds": 0,
+      "tip": "肥肠可以一次多做点，在汤汁中泡上两天，更加入味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 44.4,
+    "carbs_g": 439.8,
+    "fat_g": 811.2
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "肥肠",
+    "糟汁",
+    "砂仁粉",
+    "沙姜粉",
+    "干红灯笼椒",
+    "郫县豆瓣",
+    "泡萝卜丁",
+    "泡姜粒",
+    "香叶",
+    "小茴香",
+    "草果",
+    "黄酒",
+    "味精",
+    "鸡精"
+  ]
+}

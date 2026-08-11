@@ -1,0 +1,164 @@
+{
+  "id": "recipe_561",
+  "title": "麻婆豆腐",
+  "description": "麻辣鲜香，豆腐嫩滑，牛肉碎酥香",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 15,
+  "difficulty": "中等",
+  "calories_kcal": 597,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "南豆腐",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛肉碎",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "青蒜苗",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "熟菜籽油",
+      "amount": "75",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "豆豉碎",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红辣椒面",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱姜蒜末",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "6",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "老抽",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉",
+      "amount": "1",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "高汤",
+      "amount": "250",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒面",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理豆腐",
+      "instruction": "南豆腐削去表层老皮，改刀成块，入锅加高汤烫一下，取出备用",
+      "timer_seconds": 0,
+      "tip": "烫豆腐可去豆腥味并定型"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制底料",
+      "instruction": "另起一锅入熟菜籽油75克烧至四成热，下牛肉碎炒酥，加入豆豉碎5克、干红辣椒面5克炒出红油，加入葱姜蒜末各5克炒香",
+      "timer_seconds": 0,
+      "tip": "四成热油温约120°C，避免炒糊"
+    },
+    {
+      "step_number": 3,
+      "title": "调味烧煮",
+      "instruction": "调入料酒6克、老抽2克、生抽5克、白胡椒粉1克、盐2克、糖4克、高汤250克烧开，转小火下入豆腐块，慢慢加热笃熟",
+      "timer_seconds": 300,
+      "tip": "小火慢煮让豆腐入味，避免翻动破碎"
+    },
+    {
+      "step_number": 4,
+      "title": "勾芡出锅",
+      "instruction": "勾第二次芡，淋红油10克晃匀出锅，盛碗中撒花椒面3克，点缀青蒜苗即可",
+      "timer_seconds": 0,
+      "tip": "分次勾芡使汤汁浓稠挂味"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 31.2,
+    "carbs_g": 16.8,
+    "fat_g": 11.7
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "熟菜籽油",
+    "干红辣椒面",
+    "葱姜蒜末",
+    "高汤",
+    "红油"
+  ]
+}

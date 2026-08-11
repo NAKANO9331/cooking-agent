@@ -1,0 +1,74 @@
+{
+  "id": "recipe_526",
+  "title": "豆面抿尖",
+  "description": "用绿豆面制成，形如小蝌蚪，爽滑带豆香，适合儿童老人食用。",
+  "cuisine": "山西面食",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 2164,
+  "appliances_needed": [
+    "案板",
+    "抿尖床",
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "绿豆面",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "生粉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "375",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "盆内加绿豆面、生粉，分多次加入清水，和成面团。",
+      "timer_seconds": 0,
+      "tip": "面团不要太硬。"
+    },
+    {
+      "step_number": 2,
+      "title": "抿面",
+      "instruction": "抿尖床子搭在锅沿上，床面先淋少许水，放上面团后使劲往下搓，豆面通过擦子变成细长条，落入锅内热水中。搓到最后，手上倒入少许清水，清洗一下擦子，使绿豆面条全部落入锅内。",
+      "timer_seconds": 180,
+      "tip": "揉好面团后要尽快下锅，否则走筋粘性增大。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮面",
+      "instruction": "煮熟后盛入碗内，浇上醋料即可上桌。",
+      "timer_seconds": 180,
+      "tip": ""
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 27.1,
+    "carbs_g": 109.9,
+    "fat_g": 1.1
+  },
+  "substitutions": [],
+  "tags": [
+    "山西面食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

@@ -1,0 +1,95 @@
+{
+  "id": "recipe_511",
+  "title": "福山大面（手擀面）",
+  "description": "胶东传统面食，手擀面细如银丝，搭配海鲜卤或炸酱，鲜美爽滑。",
+  "cuisine": "主食",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 5490,
+  "appliances_needed": [
+    "炒锅",
+    "擀面杖",
+    "蒸锅"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "amount": "1500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "6",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食用碱",
+      "amount": "8",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "600",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "将盐、食用碱入温水中搅匀化开，倒入面粉盆内，分五次加清水，抄拌均匀，和成面团。盖上湿布，静置饧发10分钟（冬季需15分钟）至面团变软，再继续揉约5分钟，然后盖上湿布饧发，如此反复五次，直至表面光滑。",
+      "timer_seconds": 3000,
+      "tip": "反复饧发和揉制，使面团更筋道。"
+    },
+    {
+      "step_number": 2,
+      "title": "擀面",
+      "instruction": "案板上撒补面，用擀面杖从中间往外擀制面团，擀的时候要不停地转动面团，保持规则的圆形，随时撒面补，防止粘连，擀成厚约2毫米的面片。",
+      "timer_seconds": 0,
+      "tip": "擀制时保持圆形，厚薄均匀。"
+    },
+    {
+      "step_number": 3,
+      "title": "切面",
+      "instruction": "将面片卷在擀面杖上，慢慢往下送，边送边把面片打折，叠起来，切成宽约2毫米的条。",
+      "timer_seconds": 0,
+      "tip": "切面时刀要快，保证面条均匀。"
+    },
+    {
+      "step_number": 4,
+      "title": "抖面",
+      "instruction": "用手捻起顶端的面条，向前甩开，然后握住中间拎起来，抖散理顺，用手捋一下即成。",
+      "timer_seconds": 0,
+      "tip": "抖散面条，防止粘连。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮面",
+      "instruction": "将面条入沸水中，用筷子不停地搅动，小火煮至面条光滑筋道，捞起后入凉开水中过一下，盛入碗内。",
+      "timer_seconds": 300,
+      "tip": "煮面时不要加冷水，可淋少量花生油防溢。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 28.0,
+    "carbs_g": 184.0,
+    "fat_g": 3.8
+  },
+  "substitutions": [],
+  "tags": [
+    "主食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "食用碱"
+  ]
+}

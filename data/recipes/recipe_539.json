@@ -1,0 +1,95 @@
+{
+  "id": "recipe_539",
+  "title": "桂林卤肉粉",
+  "description": "桂林经典干捞粉，卤水香浓，配上卤牛肉和脆皮锅烧，爽滑柔韧。",
+  "cuisine": "米粉",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 633,
+  "appliances_needed": [
+    "电锅",
+    "漏勺",
+    "碗"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "米粉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "卤牛肉",
+      "amount": "4",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "脆皮锅烧",
+      "amount": "4",
+      "unit": "片",
+      "category": "其他"
+    },
+    {
+      "name": "油酥花生",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜叶",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "卤水",
+      "amount": "30",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮粉",
+      "instruction": "将电锅中的水温调至60℃，下入米粉150克浸煮30秒，捞出沥干，倒入碗中。",
+      "timer_seconds": 30,
+      "tip": "水温控制在60℃，煮30秒口感最Q弹。"
+    },
+    {
+      "step_number": 2,
+      "title": "加料",
+      "instruction": "在米粉上放卤牛肉、脆皮锅烧各4片，油酥花生10克，香菜叶5克。",
+      "timer_seconds": 0,
+      "tip": "卤牛肉和锅烧切片要均匀，口感更好。"
+    },
+    {
+      "step_number": 3,
+      "title": "调味",
+      "instruction": "根据个人喜好加入适量卤水和小料（酸番茄、酸辣椒、酸豇豆、泡卷心菜）。",
+      "timer_seconds": 0,
+      "tip": "卤水是灵魂，建议先少加，尝味后再调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 23.4,
+    "carbs_g": 113.3,
+    "fat_g": 7.4
+  },
+  "substitutions": [],
+  "tags": [
+    "米粉",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "脆皮锅烧",
+    "卤水"
+  ]
+}

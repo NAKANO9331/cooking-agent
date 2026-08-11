@@ -1,0 +1,245 @@
+{
+  "id": "recipe_528",
+  "title": "岐山臊子面",
+  "description": "酸辣香浓的陕西传统面食，臊子油汪、面条薄筋光、酸汤宽稀。",
+  "cuisine": "陕西面食",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 50,
+  "difficulty": "中等",
+  "calories_kcal": 15622,
+  "appliances_needed": [
+    "炒锅",
+    "煮锅",
+    "擀面杖"
+  ],
+  "servings": 10,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "amount": "2500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "面粉",
+      "amount": "500",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "食用碱",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "盐",
+      "amount": "10",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "175",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋皮丝",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "韭菜段",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "木耳丁",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱段",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红干椒节",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "小茴香",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香叶",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "肉蔻",
+      "amount": "8",
+      "unit": "粒",
+      "optional": false
+    },
+    {
+      "name": "草果",
+      "amount": "5",
+      "unit": "粒",
+      "optional": false
+    },
+    {
+      "name": "丁香",
+      "amount": "2",
+      "unit": "粒",
+      "optional": false
+    },
+    {
+      "name": "细辣椒面",
+      "amount": "150",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "岐山香醋",
+      "amount": "400",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "岐山香醋（酸汤）",
+      "amount": "500",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "黄豆酱油",
+      "amount": "250",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "清水（酸汤）",
+      "amount": "4000",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "八角（酸汤）",
+      "amount": "5",
+      "unit": "颗",
+      "optional": false
+    },
+    {
+      "name": "桂皮（酸汤）",
+      "amount": "1",
+      "unit": "块",
+      "optional": false
+    },
+    {
+      "name": "盐（酸汤）",
+      "amount": "40",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精（酸汤）",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "白胡椒粉（酸汤）",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "制作臊子",
+      "instruction": "净锅滑透留少许底油，下五花肉片煸炒约5分钟至出油，下葱段、姜片、红干椒节煸香，再下小茴香、八角、香叶、肉蔻、草果、丁香小火煸炒10分钟，下细辣椒面快速翻炒至油色变红，烹入岐山香醋，文火炒至醋香柔和，冲入清水，小火熬制40分钟。",
+      "timer_seconds": 2400,
+      "tip": "五花肉切长3厘米、宽2厘米的片，肥肉多些（肥六瘦四）"
+    },
+    {
+      "step_number": 2,
+      "title": "熬制酸汤",
+      "instruction": "将岐山香醋、黄豆酱油、清水调匀入锅，加八角、桂皮、盐、味精、白胡椒粉大火烧开，打去香料渣，淋入200克臊子油调匀。",
+      "timer_seconds": 300,
+      "tip": "最后淋一勺臊子油，汤汁更香更润"
+    },
+    {
+      "step_number": 3,
+      "title": "和面",
+      "instruction": "面粉加食用碱、盐、清水和匀，揉约10分钟至面团有光泽弹性，盖湿布饧15分钟，再揉8分钟至重新有弹性。",
+      "timer_seconds": 900,
+      "tip": "夏天面要硬，冬天面要软"
+    },
+    {
+      "step_number": 4,
+      "title": "擀面切面",
+      "instruction": "将面团擀成比报纸略厚的薄饼，用刀切成4毫米宽的长条。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "煮面装碗",
+      "instruction": "面条入沸水煮熟，捞入碗中，浇一勺臊子，撒蛋皮丝、韭菜段、木耳丁，淋半勺酸汤即可。",
+      "timer_seconds": 180,
+      "tip": "面条要烫，汤要宽"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 33.3,
+    "carbs_g": 57.4,
+    "fat_g": 128.2
+  },
+  "substitutions": [],
+  "tags": [
+    "陕西面食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "食用碱",
+    "蛋皮丝",
+    "葱段",
+    "姜片",
+    "红干椒节",
+    "小茴香",
+    "香叶",
+    "肉蔻",
+    "草果",
+    "丁香",
+    "细辣椒面",
+    "味精（酸汤）"
+  ]
+}

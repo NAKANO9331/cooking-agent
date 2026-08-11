@@ -1,0 +1,230 @@
+{
+  "id": "recipe_536",
+  "title": "回锅肉面（双拼版）",
+  "description": "将四川名菜回锅肉改良，用猪油炒猪肉，搭配鳝鱼段，麻辣鲜香、肥而不腻。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 30,
+  "difficulty": "中等",
+  "calories_kcal": 3922,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "猪后腿二刀肉",
+      "amount": "2000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鳝鱼段",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "豌豆尖",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡白萝卜丁",
+      "amount": "15",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香菜",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜面条",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "猪油",
+      "amount": "400",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "永川豆豉",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "甜面酱",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红酱油",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "35",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣",
+      "amount": "180",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "葱段",
+      "amount": "60",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜片",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "保宁醋",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "面条鲜酱油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒粉",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮肉",
+      "instruction": "锅入清水4000克烧开，下入姜片、葱段各100克、蒜瓣50克、干红花椒20克大火煮5分钟，待出味后放入猪后腿二刀肉块2000克，小火煮15-20分钟，关火再泡40-50分钟，让肉块充分吸入水分，之后取出沥干，改刀成片。",
+      "timer_seconds": 3600,
+      "tip": "煮肉时加入葱姜可去腥。"
+    },
+    {
+      "step_number": 2,
+      "title": "调调料",
+      "instruction": "盐20克、鸡精、味精各25克、永川豆豉、甜面酱、红酱油各30克、料酒35克、郫县豆瓣180克放入碗中搅匀成调料。",
+      "timer_seconds": 0,
+      "tip": "红酱油即复制酱油，也可直接购买成品。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒回锅肉",
+      "instruction": "锅入猪油400克烧至五成热，下入葱段60克（拍松）、姜片30克小火炒香，放肉片中火煸出油分，倒入调料转大火翻匀，整个炒制时间约8分钟，出锅装入盆中。",
+      "timer_seconds": 480,
+      "tip": "炒制时用猪油更香，但腥味略重，需加葱姜去腥。"
+    },
+    {
+      "step_number": 4,
+      "title": "调底料",
+      "instruction": "保宁醋8克、面条鲜酱油5克、盐3克、糖2克、味精1克放入碗中，加洗净的豌豆尖30克。",
+      "timer_seconds": 0,
+      "tip": "豌豆尖用热汤烫熟。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮面",
+      "instruction": "按照鳝鱼面的方法将面条煮熟，捞起盛入碗中。",
+      "timer_seconds": 180,
+      "tip": "面条煮至无硬芯即可。"
+    },
+    {
+      "step_number": 6,
+      "title": "烫浇头",
+      "instruction": "老汤烧沸，打去表面浮沫，下入回锅肉片100克、鳝鱼段50克小火“冒”30秒，捞出入碗，再浇老汤100克。",
+      "timer_seconds": 30,
+      "tip": "浇头回热后更香。"
+    },
+    {
+      "step_number": 7,
+      "title": "加小料",
+      "instruction": "在碗中撒红油5克、花椒粉4克，加自制泡白萝卜丁15克、香菜碎、芹菜碎各5克即可上桌。",
+      "timer_seconds": 0,
+      "tip": "小料增加风味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 17.6,
+    "carbs_g": 60.1,
+    "fat_g": 401.9
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "猪后腿二刀肉",
+    "鳝鱼段",
+    "鸡精",
+    "味精",
+    "郫县豆瓣",
+    "葱段",
+    "姜片",
+    "红油"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "recipe_417",
+  "title": "芙蓉虾球",
+  "description": "虾球滑嫩，蛋白如芙蓉般洁白，口感清淡鲜美。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 5,
+  "difficulty": "中等",
+  "calories_kcal": 436,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾仁",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蛋清",
+      "amount": "3",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "牛奶",
+      "amount": "50",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "火腿末",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "胡椒粉",
+      "amount": "0.3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水淀粉",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    },
+    {
+      "name": "玉米淀粉",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "油",
+      "amount": "20",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理虾仁",
+      "instruction": "鲜虾去头、壳，剥出虾仁。在背部打虾球花刀，去除虾线，加入盐（1克）、胡椒粉和水淀粉抓匀，腌渍入味。",
+      "timer_seconds": 0,
+      "tip": "虾仁不要买现成的，最好买活虾现剥。鲜虾买回后放入冰箱急冻半小时，更容易剥壳。"
+    },
+    {
+      "step_number": 2,
+      "title": "调制牛奶蛋白液",
+      "instruction": "蛋清中倒入牛奶，加入玉米淀粉搅拌均匀，成牛奶蛋白液，放入2克盐调味。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "滑炒虾球",
+      "instruction": "锅中倒油烧热，放入腌好的虾球滑熟至打卷变色，盛出。",
+      "timer_seconds": 60,
+      "tip": "虾仁滑熟后尽快盛出，以保证鲜嫩的口感。"
+    },
+    {
+      "step_number": 4,
+      "title": "炒蛋白",
+      "instruction": "锅中倒入牛奶蛋白液，中小火，慢慢推炒。",
+      "timer_seconds": 60,
+      "tip": "蛋白液炒的时候不必再加油了，因为滑炒虾仁留的底油足够了。"
+    },
+    {
+      "step_number": 5,
+      "title": "混合出锅",
+      "instruction": "待稍微凝固时倒入虾球，翻炒数下，蛋白将虾球裹匀，撒上切好的火腿末，立即关火，炒拌均匀，即刻出锅装盘。",
+      "timer_seconds": 30,
+      "tip": "快凝固时要及时关火，以免炒老了影响口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 11.7,
+    "carbs_g": 11.2,
+    "fat_g": 14.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "蛋清"
+  ]
+}

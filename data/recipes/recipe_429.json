@@ -1,0 +1,93 @@
+{
+  "id": "recipe_429",
+  "title": "粤式白灼虾",
+  "description": "原汁原味，虾肉鲜甜弹牙，蘸汁食用更佳。",
+  "cuisine": "粤菜",
+  "prep_time_minutes": 5,
+  "cook_time_minutes": 2,
+  "difficulty": "简单",
+  "calories_kcal": 279,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "1",
+      "unit": "块",
+      "category": "其他"
+    },
+    {
+      "name": "香葱",
+      "amount": "2",
+      "unit": "根",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "料酒",
+      "amount": "1",
+      "unit": "小匙",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备材料",
+      "instruction": "姜洗净，切片；香葱洗净，打成结；虾洗净，剪去须、脚，挑去虾线。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 2,
+      "title": "烧水",
+      "instruction": "锅内倒入清水，放入姜片、香葱结、料酒大火烧开。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "煮虾",
+      "instruction": "放入处理好的虾，中火煮1~2分钟。",
+      "timer_seconds": 120,
+      "tip": ""
+    },
+    {
+      "step_number": 4,
+      "title": "捞出",
+      "instruction": "水开后将虾马上捞起，沥干水。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 5,
+      "title": "调制蘸汁",
+      "instruction": "准备好喜爱的调味料调成味汁，蘸食即可。",
+      "timer_seconds": 0,
+      "tip": "味汁1：将2大匙生抽、1厘米日本芥辣放入碗内，拌匀即可。味汁2：将30克蒜蓉、1/4小匙盐、2大匙生抽、1小匙砂糖放入碗内调匀，锅入2大匙油烧热，趁热浇在碗内拌匀即可。味汁3：将30克香葱末和姜末、1/4小匙盐、2大匙生抽、1.5小匙砂糖放入碗内，调匀即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 20.6,
+    "carbs_g": 13.2,
+    "fat_g": 1.4
+  },
+  "substitutions": [],
+  "tags": [
+    "粤菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

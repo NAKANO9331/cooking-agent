@@ -1,0 +1,87 @@
+{
+  "id": "recipe_563",
+  "title": "豆瓣烧钳鱼",
+  "description": "钳鱼鲜嫩，复合豆瓣酱香辣浓郁",
+  "cuisine": "川菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 237,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "钳鱼",
+      "amount": "900",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芹菜末",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "香葱末",
+      "amount": "40",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "自制复合豆瓣酱",
+      "amount": "120",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香葱碎",
+      "amount": "20",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "处理鱼",
+      "instruction": "钳鱼宰杀治净，在鱼身两侧各打上花刀",
+      "timer_seconds": 0,
+      "tip": "花刀便于入味，也可用草鱼代替"
+    },
+    {
+      "step_number": 2,
+      "title": "烧制",
+      "instruction": "锅中放入复合豆瓣酱120克炒香，下钳鱼烧制，加适量水焖煮至熟",
+      "timer_seconds": 600,
+      "tip": "小火焖煮使鱼肉入味"
+    },
+    {
+      "step_number": 3,
+      "title": "装盘",
+      "instruction": "出锅装盘，撒芹菜末20克、香葱末40克，再撒香葱碎20克即可走菜",
+      "timer_seconds": 0,
+      "tip": "撒葱花增香提色"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 4.4,
+    "carbs_g": 6.3,
+    "fat_g": 2.1
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "钳鱼"
+  ]
+}

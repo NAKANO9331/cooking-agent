@@ -1,0 +1,153 @@
+{
+  "id": "recipe_497",
+  "title": "菜肉汤面",
+  "description": "蔬菜、肉类、主食一锅出，营养均衡，适合夏日补水。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 15,
+  "difficulty": "简单",
+  "calories_kcal": 752,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "西红柿",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "卷心菜",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "泡发木耳",
+      "amount": "75",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪五花肉",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "挂面",
+      "amount": "120",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "葱花",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜丝",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "生抽",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "西红柿去皮，切块。卷心菜、木耳、猪肉分别切丝。",
+      "timer_seconds": 0,
+      "tip": "西红柿去皮口感更好。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒肉",
+      "instruction": "炒锅放油烧热，下入肉丝炒至变色，下葱花、姜丝炒匀，淋入料酒、生抽，炒至肉丝上色。",
+      "timer_seconds": 120,
+      "tip": "肉丝炒至上色更香。"
+    },
+    {
+      "step_number": 3,
+      "title": "炒菜",
+      "instruction": "倒入菜丝和木耳丝，翻炒均匀。",
+      "timer_seconds": 120,
+      "tip": "翻炒均匀，让蔬菜断生。"
+    },
+    {
+      "step_number": 4,
+      "title": "加水",
+      "instruction": "倒入足量的水。",
+      "timer_seconds": 0,
+      "tip": "水量要足够煮面。"
+    },
+    {
+      "step_number": 5,
+      "title": "煮面",
+      "instruction": "将水再次烧开，下入挂面、西红柿块，调入盐，大火烧开，转中火煮。",
+      "timer_seconds": 600,
+      "tip": "中火煮面，避免汤汁溢出。"
+    },
+    {
+      "step_number": 6,
+      "title": "调味",
+      "instruction": "煮至挂面熟透、汤变稠，关火，淋入少许香油拌匀。",
+      "timer_seconds": 0,
+      "tip": "香油提香，关火后加入。"
+    },
+    {
+      "step_number": 7,
+      "title": "装盘",
+      "instruction": "面条盛碗。完成！",
+      "timer_seconds": 0,
+      "tip": "搭配炒蛋和水果，营养更全面。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 9.8,
+    "carbs_g": 49.9,
+    "fat_g": 14.7
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "卷心菜",
+    "葱花",
+    "姜丝"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "recipe_554",
+  "title": "毛血旺",
+  "description": "麻辣红汤煮制多种食材，口感丰富，麻辣过瘾。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 25,
+  "cook_time_minutes": 20,
+  "difficulty": "中等",
+  "calories_kcal": 306,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "猪血块",
+      "amount": "200",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸭肠段",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜毛肚片",
+      "amount": "100",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄喉片",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "火腿片",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "牛肉片",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鳝鱼段",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "黄豆芽",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "红油",
+      "amount": "100",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干红辣椒段",
+      "amount": "10",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒粒",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "姜末",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "蒜末",
+      "amount": "8",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糍粑辣椒",
+      "amount": "30",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "郫县豆瓣碎",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鲜汤",
+      "amount": "1500",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "味精",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "红油（最后用）",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花椒粒（最后用）",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "干辣椒段（最后用）",
+      "amount": "15",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "预处理食材",
+      "instruction": "猪血、毛肚、火腿肠、黄豆芽分别氽水备用；鸭肠、黄喉、牛肉、鳝鱼处理好。",
+      "timer_seconds": 180,
+      "tip": "猪血、牛肉等需久煮的食材先下锅，易熟食材后下，保证同时成熟。"
+    },
+    {
+      "step_number": 2,
+      "title": "炒制底料",
+      "instruction": "锅入红油100克烧至五成热，下入干红辣椒段10克、花椒粒5克、姜末、蒜末各8克爆香，下入糍粑辣椒30克、郫县豆瓣碎50克小火煸炒出红油。",
+      "timer_seconds": 180,
+      "tip": "小火慢炒，避免糊锅。"
+    },
+    {
+      "step_number": 3,
+      "title": "熬制红汤",
+      "instruction": "倒入鲜汤1500克熬成红汤，调入盐5克、味精3克。",
+      "timer_seconds": 600,
+      "tip": "熬煮时间要足，让汤味浓郁。"
+    },
+    {
+      "step_number": 4,
+      "title": "煮制食材",
+      "instruction": "红汤烧开，先放入猪血、牛肉等耐煮食材煮至入味，再放入鸭肠、毛肚、黄喉、鳝鱼等易熟食材，煮开后关火。",
+      "timer_seconds": 300,
+      "tip": "按食材耐煮程度分次下锅，确保成熟度一致。"
+    },
+    {
+      "step_number": 5,
+      "title": "浇油激香",
+      "instruction": "将煮好的食材连汤倒入碗中，锅入红油50克烧至六成热，下入花椒粒5克、干辣椒段15克炸香，浇在食材上即可。",
+      "timer_seconds": 60,
+      "tip": "热油浇淋激发麻辣香味。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 7.3,
+    "carbs_g": 5.8,
+    "fat_g": 6.3
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "skel_ocr_DM经典川菜100款",
+  "verified": false,
+  "_unknown": [
+    "猪血块",
+    "鸭肠段",
+    "鲜毛肚片",
+    "黄喉片",
+    "鳝鱼段",
+    "红油",
+    "干红辣椒段",
+    "姜末",
+    "蒜末",
+    "糍粑辣椒",
+    "郫县豆瓣碎",
+    "鲜汤",
+    "味精",
+    "红油（最后用）"
+  ]
+}

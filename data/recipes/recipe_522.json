@@ -1,0 +1,116 @@
+{
+  "id": "recipe_522",
+  "title": "山西长寿拉面",
+  "description": "一根面条拉出三百米，寓意一根到底、顺顺溜溜，是生日宴上的主角。",
+  "cuisine": "山西面食",
+  "prep_time_minutes": 60,
+  "cook_time_minutes": 10,
+  "difficulty": "困难",
+  "calories_kcal": 12850,
+  "appliances_needed": [
+    "案板",
+    "压面机",
+    "炒锅",
+    "燃气灶",
+    "托盘"
+  ],
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "高筋雪花面粉",
+      "amount": "3000",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "清水",
+      "amount": "1500",
+      "unit": "ml",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    },
+    {
+      "name": "色拉油",
+      "amount": "200",
+      "unit": "ml",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "48",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "和面",
+      "instruction": "清水内加盐搅拌均匀，盆内加面粉、鸡蛋，倒入盐水，搅拌和匀后放入压面机反复压几次，成光滑的长方形面片。",
+      "timer_seconds": 0,
+      "tip": "面粉与水的比例为2:1。"
+    },
+    {
+      "step_number": 2,
+      "title": "卷条",
+      "instruction": "将压好的面片平铺在案板上，从一侧长边边缘卷起，卷成直径约8厘米的圆柱形长条。",
+      "timer_seconds": 0,
+      "tip": ""
+    },
+    {
+      "step_number": 3,
+      "title": "拉拽",
+      "instruction": "两人分别握住长条两端，向外均匀用力拉拽，将其抻得更长更细，去掉两端不规则部分。",
+      "timer_seconds": 0,
+      "tip": "用力要均匀。"
+    },
+    {
+      "step_number": 4,
+      "title": "抹油盘条",
+      "instruction": "将抻好的长条摆在案板上，用刷子抹一层色拉油，案板上也抹一层，将长条盘成斗笠状，盖上保鲜膜，饧发15分钟。",
+      "timer_seconds": 900,
+      "tip": "抹油和盖保鲜膜防止变干。"
+    },
+    {
+      "step_number": 5,
+      "title": "二次拉拽",
+      "instruction": "拎起长条一端，左手往后授，右手往外向前拽拉，抻成粗细均匀、直径约4厘米的细长条，盘起来，覆盖保鲜膜继续饧发5分钟。",
+      "timer_seconds": 300,
+      "tip": ""
+    },
+    {
+      "step_number": 6,
+      "title": "三次拉拽",
+      "instruction": "再继续将面棍拉细长，先在案板上揉一下，揉成拇指粗细为宜。将揉好的面棍盘在盛有色拉油的托盘内，均匀盘两层，上面倒色拉油抹均匀。",
+      "timer_seconds": 0,
+      "tip": "盘在油里防止变干变硬。"
+    },
+    {
+      "step_number": 7,
+      "title": "出面",
+      "instruction": "客人点单后，用左手拎起面头，右手扯住往外拉，拉至筷子粗细，甩到锅里热水中，右手不停地往外甩，左手握住面条尽量保持不动，待面条在锅中浮起来，再加热1分钟，捞起盛入碗内。",
+      "timer_seconds": 60,
+      "tip": "通过右手力量控制面条粗细。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 57.1,
+    "carbs_g": 368.2,
+    "fat_g": 41.5
+  },
+  "substitutions": [],
+  "tags": [
+    "山西面食",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": []
+}

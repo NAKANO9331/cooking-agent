@@ -1,0 +1,115 @@
+{
+  "id": "recipe_542",
+  "title": "海鲜砂锅粉",
+  "description": "米粉与酸笋、肉片、鱿鱼、鲜虾、蛋五种配料一同放入砂锅煮制，鲜香味美，上桌后能长久保持热气。",
+  "cuisine": "米粉",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 10,
+  "difficulty": "简单",
+  "calories_kcal": 725,
+  "appliances_needed": [
+    "砂锅",
+    "电锅",
+    "漏勺",
+    "碗"
+  ],
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "米粉",
+      "amount": "150",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "酸笋",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "猪里脊肉片",
+      "amount": "20",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鱿鱼段",
+      "amount": "30",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鲜虾",
+      "amount": "1",
+      "unit": "只",
+      "category": "其他"
+    },
+    {
+      "name": "卤鹑蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "清汤",
+      "amount": "500",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "4",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "香油",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "煮汤底",
+      "instruction": "砂锅内添入清汤500克，加酸笋30克搅匀，加盖大火烧沸。",
+      "timer_seconds": 300,
+      "tip": "酸笋先煮出味，汤底更鲜美。"
+    },
+    {
+      "step_number": 2,
+      "title": "加配料",
+      "instruction": "下入猪里脊肉片20克、鱿鱼段30克、鲜虾1只（提前入葱姜水氽至表面变红，去掉腥味）、卤鹑蛋1个，待汤汁再次烧沸。",
+      "timer_seconds": 120,
+      "tip": "鲜虾提前氽水可以去腥，保持鲜甜。"
+    },
+    {
+      "step_number": 3,
+      "title": "煮粉",
+      "instruction": "放米粉150克中火煮20秒，加盐4克调味，起锅淋香油3克即可。",
+      "timer_seconds": 20,
+      "tip": "米粉不要煮太久，保持Q弹口感。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 44.5,
+    "carbs_g": 113.3,
+    "fat_g": 8.1
+  },
+  "substitutions": [],
+  "tags": [
+    "米粉",
+    "原书"
+  ],
+  "source": "ocr_DM中国百面",
+  "verified": false,
+  "_unknown": [
+    "酸笋",
+    "卤鹑蛋",
+    "清汤"
+  ]
+}

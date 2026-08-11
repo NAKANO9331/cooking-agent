@@ -1,0 +1,105 @@
+{
+  "id": "recipe_359",
+  "title": "鞭炮豆腐",
+  "description": "金黄酥脆的豆腐条，搭配川味剁椒，形似鞭炮，寓意红火。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 475,
+  "appliances_needed": [
+    "平底锅"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "卤水豆腐",
+      "amount": "250",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "川味剁椒",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": "1",
+      "unit": "个",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "淀粉",
+      "amount": "50",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "3",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "切豆腐",
+      "instruction": "卤水豆腐切成两指宽的长方条。",
+      "timer_seconds": 0,
+      "tip": "豆腐条大小均匀，方便煎制。"
+    },
+    {
+      "step_number": 2,
+      "title": "腌制豆腐",
+      "instruction": "入锅炸之前用盐腌半小时。",
+      "timer_seconds": 1800,
+      "tip": "腌制可以让豆腐更入味。"
+    },
+    {
+      "step_number": 3,
+      "title": "准备蛋黄液",
+      "instruction": "鸡蛋取蛋黄备用。",
+      "timer_seconds": 0,
+      "tip": "只用蛋黄，可以让豆腐颜色更金黄。"
+    },
+    {
+      "step_number": 4,
+      "title": "裹淀粉",
+      "instruction": "盐腌过的豆腐用干淀粉裹匀。",
+      "timer_seconds": 0,
+      "tip": "裹淀粉可以锁住豆腐水分，煎制时更酥脆。"
+    },
+    {
+      "step_number": 5,
+      "title": "裹蛋黄液",
+      "instruction": "裹好干淀粉的豆腐放入蛋黄液中裹匀。",
+      "timer_seconds": 0,
+      "tip": "蛋黄液可以让豆腐颜色更漂亮。"
+    },
+    {
+      "step_number": 6,
+      "title": "煎豆腐",
+      "instruction": "平底锅烧热后放油，将豆腐煎至金黄。用川味剁椒加以装饰或佐食。",
+      "timer_seconds": 300,
+      "tip": "中小火慢煎，防止外糊里生。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 13.8,
+    "carbs_g": 29.2,
+    "fat_g": 7.0
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": []
+}

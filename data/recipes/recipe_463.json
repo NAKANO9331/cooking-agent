@@ -1,0 +1,134 @@
+{
+  "id": "recipe_463",
+  "title": "农家炖龙骨",
+  "description": "此汤香甜可口，金黄的玉米与排骨相搭配，洋溢着满满的田园味道。",
+  "cuisine": "家常菜",
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 30,
+  "difficulty": "简单",
+  "calories_kcal": 208,
+  "appliances_needed": [
+    "炒锅",
+    "汤锅",
+    "燃气灶"
+  ],
+  "servings": 3,
+  "ingredients": [
+    {
+      "name": "龙骨",
+      "amount": "300",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "芋头",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "玉米",
+      "amount": "50",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "枸杞",
+      "amount": "5",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "大葱",
+      "amount": "2",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "姜",
+      "amount": "2",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "蒜",
+      "amount": "2",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "盐",
+      "amount": "5",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "花生油",
+      "amount": "15",
+      "unit": "ml",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "准备食材",
+      "instruction": "将龙骨洗净，剁成块；玉米剁成块；芋头去皮，洗净，切成滚刀块；葱切葱花，姜切片，蒜切片。",
+      "timer_seconds": 0,
+      "tip": "芋头切块后可以泡在水中防止氧化。"
+    },
+    {
+      "step_number": 2,
+      "title": "汆烫龙骨",
+      "instruction": "把龙骨放入滚烫的沸水汆水，捞出洗净血污，备用。",
+      "timer_seconds": 180,
+      "tip": "汆水可以去除血沫和腥味。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香",
+      "instruction": "锅中放入适量的花生油，放入葱花、姜片、蒜片爆炒，放入排骨汤。",
+      "timer_seconds": 60,
+      "tip": "爆香时火候不要太大，以免炒糊。"
+    },
+    {
+      "step_number": 4,
+      "title": "炖煮",
+      "instruction": "放入玉米、龙骨、芋头、枸杞，大火烧开后转小火炖熟。",
+      "timer_seconds": 1800,
+      "tip": "小火慢炖，让食材的味道充分融合。"
+    },
+    {
+      "step_number": 5,
+      "title": "调味出锅",
+      "instruction": "放入盐、鸡精调味，即可出锅。",
+      "timer_seconds": 0,
+      "tip": "出锅前尝一下味道，根据需要调整。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 0.9,
+    "carbs_g": 5.2,
+    "fat_g": 5.2
+  },
+  "substitutions": [],
+  "tags": [
+    "家常菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "龙骨",
+    "芋头",
+    "鸡精"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "recipe_430",
+  "title": "香辣小龙虾",
+  "description": "香辣过瘾，肉质鲜嫩，汤汁浓郁。",
+  "cuisine": "川菜",
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 10,
+  "difficulty": "中等",
+  "calories_kcal": 640,
+  "appliances_needed": [
+    "炒锅",
+    "燃气灶"
+  ],
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "小龙虾",
+      "amount": "400",
+      "unit": "g",
+      "category": "其他"
+    },
+    {
+      "name": "葱姜蒜片",
+      "amount": "25",
+      "unit": "g",
+      "category": "其他"
+    }
+  ],
+  "seasonings": [
+    {
+      "name": "花椒",
+      "amount": "1",
+      "unit": "小勺",
+      "optional": false
+    },
+    {
+      "name": "八角",
+      "amount": "1",
+      "unit": "个",
+      "optional": false
+    },
+    {
+      "name": "辣椒酱",
+      "amount": "1",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "料酒",
+      "amount": "1",
+      "unit": "勺",
+      "optional": false
+    },
+    {
+      "name": "盐",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "糖",
+      "amount": "2",
+      "unit": "g",
+      "optional": false
+    },
+    {
+      "name": "水",
+      "amount": "30",
+      "unit": "毫升",
+      "optional": false
+    },
+    {
+      "name": "鸡精",
+      "amount": "1.25",
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "炒制小龙虾",
+      "instruction": "小龙虾洗净沥水。锅烧热，倒入1勺油，将小龙虾炒约3分钟至变色，盛出。",
+      "timer_seconds": 180,
+      "tip": "提前炒制小龙虾是为了煸出水分，加料后加水是为了入味儿。"
+    },
+    {
+      "step_number": 2,
+      "title": "煸香调料",
+      "instruction": "锅烧热放油，放入花椒和八角煸出香味，放入1勺辣椒酱，炒香。",
+      "timer_seconds": 0,
+      "tip": "小火煸炒，避免炒糊。"
+    },
+    {
+      "step_number": 3,
+      "title": "爆香配料",
+      "instruction": "加入葱姜蒜片翻炒。",
+      "timer_seconds": 0,
+      "tip": "炒出香味即可。"
+    },
+    {
+      "step_number": 4,
+      "title": "调味烧制",
+      "instruction": "倒入小龙虾翻炒，烹入料酒，放盐、糖、鸡精调味，加入水，将小龙虾烧至入味。",
+      "timer_seconds": 300,
+      "tip": "加水后烧制，让小龙虾充分吸收汤汁。"
+    },
+    {
+      "step_number": 5,
+      "title": "收汁出锅",
+      "instruction": "将汤汁收浓，关火即可。",
+      "timer_seconds": 0,
+      "tip": "糖是提鲜的，用少许即可。"
+    }
+  ],
+  "nutrition_highlights": {
+    "protein_g": 39.1,
+    "carbs_g": 32.1,
+    "fat_g": 3.9
+  },
+  "substitutions": [],
+  "tags": [
+    "川菜",
+    "原书"
+  ],
+  "source": "3688道家常菜谱",
+  "verified": false,
+  "_unknown": [
+    "葱姜蒜片",
+    "辣椒酱",
+    "鸡精"
+  ]
+}
