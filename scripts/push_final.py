@@ -7,12 +7,16 @@ from pathlib import Path
 
 USER = "131huahua"
 REPO = "cooking-agent"
-tok = sys.argv[1].strip()
 
-# 1. 更新 git-cred.sh（真实值）
-Path(r"C:\Users\zzy\.openclaw\workspace\git-cred.sh").write_text(
-    f'#!/bin/bash\necho "password={tok}"\n', encoding="utf-8")
-print("✅ git-cred.sh 已更新")
+# token 从 git-cred.sh 读取（真实值，避免聊天脱敏干扰）
+cred = Path(r"C:\Users\zzy\.openclaw\workspace\git-cred.sh").read_text(encoding="utf-8")
+import re as _re
+_m = _re.search(r"password=(\S+)", cred)
+if not _m:
+    print("❌ git-cred.sh 无 token")
+    raise SystemExit(1)
+tok = _m.group(1).strip()
+print(f"✅ 已从 git-cred.sh 读取 token（长度 {len(tok)}）")
 
 # 2. 验证 token
 try:
