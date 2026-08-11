@@ -1,4 +1,7 @@
 // 菜谱卡片组件（按前端打磨方案重构：深色 + 消库存标记 + 缺料黄/已有绿）
+import { useEffect, useState } from 'react';
+import { api } from '../api';
+
 export default function RecipeCard({ recipe, isSelected, onToggleSelect, onCookStart }) {
   const totalTime = recipe.prep_time_minutes + recipe.cook_time_minutes;
   const perServingCalories = Math.round(recipe.calories_kcal / (recipe.servings || 2));
@@ -7,6 +10,23 @@ export default function RecipeCard({ recipe, isSelected, onToggleSelect, onCookS
   const cost = recipe._cost?.per_serving;
   const diet = recipe._diet;
   const dietColor = diet?.score >= 80 ? 'text-emerald-400' : diet?.score >= 60 ? 'text-lime-400' : diet?.score >= 40 ? 'text-amber-400' : 'text-red-400';
+  // 缺料替代方案（最多查 2 个主缺料）
+  const [subs, setSubs] = useState({});
+  useEffect(() => {
+    if (!missing.length) return;
+    let cancelled = false;
+    (async () => {
+      const out = {};
+      for (const m of missing.slice(0, 2)) {
+        try {
+          const r = await api('/api/substitutions?name=' + encodeURIComponent(m.name), null, 'GET');
+          if (!cancelled) out[m.name] = r.substitutes?.slice(0, 2) || null;
+        } catch (e) { /* 无替代方案 */ }
+      }
+      if (!cancelled) setSubs(out);
+    })();
+    return () => { cancelled = true; };
+  }, [recipe.id]);
 
   return (
     <div className={`relative flex flex-col justify-between rounded-2xl border transition-all duration-200 overflow-hidden shadow-sm hover:shadow-md
@@ -71,6 +91,13 @@ export default function RecipeCard({ recipe, isSelected, onToggleSelect, onCookS
               >
                 {item.is_existing ? '🧊' : '➕'} {item.name} {item.amount}{item.unit}
               </span>
+            ))}
+            {Object.entries(subs).map(([name, alts]) => (
+              alts && (
+                <span key={'sub-' + name} className="text-[10px] px-2 py-0.5 rounded-lg bg-teal-500/10 text-teal-300 border border-teal-500/20">
+                  {name}可换{alts.join('/')}
+                </span>
+              )
             ))}
           </div>
         </div>

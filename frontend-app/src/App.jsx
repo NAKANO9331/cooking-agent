@@ -10,11 +10,13 @@ import CostPanel from './components/CostPanel';
 import RescueTool from './components/RescueTool';
 import StepTimer from './components/StepTimer';
 import EnvBar from './components/EnvBar';
+import InsightPanel from './components/InsightPanel';
 
 export default function App() {
   const [fridge, setFridge] = useState([]);
   const [recipes, setRecipes] = useState([]);
   const [summary, setSummary] = useState('');
+  const [recMeta, setRecMeta] = useState(null);
   const [loading, setLoading] = useState(false);
   const [selectedIds, setSelectedIds] = useState({});
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -71,6 +73,7 @@ export default function App() {
       const r = await recommend(text);
       setRecipes(r.matched_recipes || []);
       setSummary(r.summary || '');
+      setRecMeta(r._meta || null);
       toast(`推荐了 ${(r.matched_recipes || []).length} 道菜 🍳`);
       loadFridge();
       setTimeout(() => resultsRef.current?.scrollIntoView({ behavior: 'smooth' }), 100);
@@ -393,6 +396,8 @@ export default function App() {
       {!loading && !specifyLoading && recipes.length > 0 && (
         <div ref={resultsRef} className="mt-5">
           <p className="text-sm text-emerald-400 font-semibold mb-3">{summary}</p>
+          {/* 智能提示：临期/反思/口感/季节 */}
+          <InsightPanel meta={recMeta} />
           <div className="grid gap-4">
             {recipes.map(recipe => (
               <RecipeCard
