@@ -1,0 +1,17 @@
+{
+  "name": "問問大廚",
+  "short_name": "問問大廚",
+  "description": "說說冰箱有什麼，幫你決定今天煮什麼、缺什麼、怎麼做。",
+  "lang": "zh-Hant-TW",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7edda",
+  "theme_color": "#f7edda",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
