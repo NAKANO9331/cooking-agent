@@ -2772,6 +2772,18 @@ ALIASES = {
 _cache: dict | None = None
 
 
+# 台湾用语别名（只补充，不覆盖既有映射；「奶油」在台湾指黄油，例外覆盖）
+def _merge_tw_aliases() -> None:
+    from app.locale_tw import TW_INPUT_ALIASES
+    for k, v in TW_INPUT_ALIASES.items():
+        canon = ALIASES.get(v, v)
+        if k == "奶油" or k not in ALIASES:
+            ALIASES[k] = canon
+
+
+_merge_tw_aliases()
+
+
 def _load() -> dict:
     global _cache
     if _cache is None:
@@ -2812,7 +2824,9 @@ UNIT_TO_GRAM = {
 SPECIAL_UNIT_GRAM = {
     "鸡腿": {"个": 200, "只": 250}, "鸡翅": {"个": 50, "只": 60},
     "鸡蛋": {"个": 50}, "鸭蛋": {"个": 70}, "皮蛋": {"个": 60},
-    "土豆": {"个": 150}, "西红柿": {"个": 100}, "洋葱": {"个": 150},
+    "土豆": {"个": 150}, "西红柿": {"个": 150}, "洋葱": {"个": 150},
+    "卷心菜": {"个": 1000, "颗": 1000}, "大白菜": {"个": 1500, "颗": 1500}, "生菜": {"颗": 300},
+    "西兰花": {"个": 350, "颗": 350}, "花菜": {"个": 500, "颗": 500}, "圣女果": {"个": 15, "颗": 15},
     "茄子": {"个": 150}, "青椒": {"个": 50}, "尖椒": {"个": 30},
     "黄瓜": {"根": 150}, "胡萝卜": {"根": 100}, "玉米": {"根": 200},
     "鲈鱼": {"条": 500}, "鲫鱼": {"条": 300}, "草鱼": {"条": 600},
@@ -2829,9 +2843,26 @@ def grams_of(name: str, amount, unit: str) -> float:
         amount = float(amount)
     except (TypeError, ValueError):
         return 0.0
-    special = SPECIAL_UNIT_GRAM.get(name or "", {})
-    per = special.get(unit, UNIT_TO_GRAM.get(unit, 1))
+    unit = {"顆": "颗", "隻": "只", "條": "条", "塊": "块", "個": "个"}.get(unit, unit)
+    special = _special_for(name or "")
+    if unit in special:
+        per = special[unit]
+    elif unit == "颗" and "个" in special:
+        per = special["个"]  # 台湾「一颗蛋/一颗番茄」= 一个
+    else:
+        per = UNIT_TO_GRAM.get(unit, 1)
     return amount * per
+
+
+def _special_for(name: str) -> dict:
+    """特化重量：原名 → 别名标准名 → 同一标准名的其他写法（番茄/西红柿 共用）"""
+    if name in SPECIAL_UNIT_GRAM:
+        return SPECIAL_UNIT_GRAM[name]
+    canon = ALIASES.get(name, name)
+    for key, val in SPECIAL_UNIT_GRAM.items():
+        if ALIASES.get(key, key) == canon:
+            return val
+    return {}
 
 
 def estimate(ingredients: list[dict]) -> dict:

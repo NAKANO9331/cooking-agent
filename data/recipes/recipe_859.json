@@ -35,13 +35,13 @@
       "optional": false
     },
     {
-      "name": "辣妹子酱",
+      "name": "辣椒酱",
       "amount": "400.0",
       "unit": "g",
       "optional": false
     },
     {
-      "name": "阿香婆香辣酱",
+      "name": "香辣酱",
       "amount": "200.0",
       "unit": "g",
       "optional": false
@@ -76,7 +76,7 @@
     {
       "step_number": 2,
       "title": "炒制酱料",
-      "instruction": "锅入葱油500克烧至三成热，下辣妹子酱400克、阿香婆香辣酱200克、鹅肝酱100克、十三香10克，小火炒香。",
+      "instruction": "锅入葱油500克烧至三成热，下辣椒酱400克、香辣酱200克、鹅肝酱100克、十三香10克，小火炒香。",
       "timer_seconds": 180,
       "tip": "油温三成热时下酱料，避免炒糊。"
     },

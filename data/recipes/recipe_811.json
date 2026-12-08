@@ -34,7 +34,7 @@
       "optional": false
     },
     {
-      "name": "味达美酱油",
+      "name": "味极鲜酱油",
       "amount": "5.0",
       "unit": "g",
       "optional": false
@@ -82,7 +82,7 @@
     {
       "step_number": 3,
       "title": "拌制",
-      "instruction": "蒸熟的芸豆加入脂渣、蒜泥、味达美酱油、香油、米醋、盐、味精，拌匀即可装盘。",
+      "instruction": "蒸熟的芸豆加入脂渣、蒜泥、味极鲜酱油、香油、米醋、盐、味精，拌匀即可装盘。",
       "timer_seconds": 0,
       "tip": "脂渣最后放，保持酥脆口感。"
     }

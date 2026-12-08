@@ -52,7 +52,7 @@
       "optional": false
     },
     {
-      "name": "东古一品鲜酱油",
+      "name": "一品鲜酱油",
       "amount": "3.0",
       "unit": "g",
       "optional": false
@@ -113,7 +113,7 @@
     {
       "step_number": 4,
       "title": "调味出锅",
-      "instruction": "快速调入生抽、东古一品鲜酱油、干辣椒粉、味精、盐、鸡粉翻炒1分钟，淋花椒油走菜即可。",
+      "instruction": "快速调入生抽、一品鲜酱油、干辣椒粉、味精、盐、鸡粉翻炒1分钟，淋花椒油走菜即可。",
       "timer_seconds": 60,
       "tip": "大火快炒，保持苦瓜脆嫩"
     }

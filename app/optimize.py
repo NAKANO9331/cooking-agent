@@ -115,9 +115,9 @@ KEYWORDS = {"咸": "咸了", "酸": "酸了", "辣": "太辣", "苦": "苦了", 
 def rescue_suggestion(problem: str) -> list[dict]:
     """翻车救场：输入问题描述 → 匹配救场公式"""
     prob = (problem or "").strip()
-    for key, rule in RESCUE_RULES:
+    for key, fixes in RESCUE_RULES:
         if key in prob:
-            return [{"problem": rule[0], "fixes": rule[1]}]
+            return [{"problem": key, "fixes": fixes}]
     # 关键词映射
     for kw, rule_name in KEYWORDS.items():
         if kw in prob:
@@ -146,41 +146,43 @@ def texture_balance(recipes: list[dict]) -> dict:
     if n < 2:
         return {"ok": True, "note": "菜太少，不用平衡", "textures": ts}
     ok = wet >= 1 and dry >= 1
-    note = "✅ 干湿搭配合理" if ok else ("⚠️ 全是干菜，建议加一道汤/炖菜" if dry == n else "⚠️ 全是汤菜，建议加一道炒/炸菜")
+    note = "干湿搭配合理" if ok else ("全是干菜，建议加一道汤/炖菜" if dry == n else "全是汤菜，建议加一道炒/炸菜")
     return {"ok": ok, "note": note, "textures": ts}
 
 
-# ---------- ⑥ 季节价格平替 ----------
+# ---------- ⑥ 季节价格平替（台湾产季） ----------
 
 SEASONAL = {
-    "西红柿": {"seasons": [6, 7, 8, 9], "alt": ["番茄罐头", "圣女果"]},
-    "黄瓜": {"seasons": [5, 6, 7, 8], "alt": ["西葫芦", "冬瓜"]},
-    "茄子": {"seasons": [6, 7, 8], "alt": ["西葫芦", "南瓜"]},
-    "丝瓜": {"seasons": [6, 7, 8, 9], "alt": ["西葫芦", "黄瓜"]},
-    "冬瓜": {"seasons": [6, 7, 8, 9], "alt": ["南瓜", "白萝卜"]},
-    "西瓜": {"seasons": [6, 7, 8], "alt": ["甜瓜", "梨"]},
-    "白萝卜": {"seasons": [10, 11, 12, 1, 2], "alt": ["胡萝卜", "山药"]},
-    "白菜": {"seasons": [10, 11, 12, 1, 2], "alt": ["娃娃菜", "包菜"]},
-    "菠菜": {"seasons": [10, 11, 12, 1, 2, 3], "alt": ["小油菜", "生菜"]},
-    "冬笋": {"seasons": [11, 12, 1, 2], "alt": ["竹笋干", "莴笋"]},
-    "草莓": {"seasons": [2, 3, 4, 5], "alt": ["蓝莓", "樱桃"]},
+    "西红柿": {"seasons": [12, 1, 2, 3, 4], "alt": ["番茄罐头", "圣女果"]},
+    "番茄": {"seasons": [12, 1, 2, 3, 4], "alt": ["番茄罐头", "圣女果"]},
+    "卷心菜": {"seasons": [11, 12, 1, 2, 3, 4], "alt": ["大白菜", "上海青"]},
+    "茄子": {"seasons": [4, 5, 6, 7, 8, 9, 10], "alt": ["丝瓜", "南瓜"]},
+    "丝瓜": {"seasons": [4, 5, 6, 7, 8, 9], "alt": ["黄瓜", "冬瓜"]},
+    "冬瓜": {"seasons": [5, 6, 7, 8, 9], "alt": ["丝瓜", "白萝卜"]},
+    "苦瓜": {"seasons": [5, 6, 7, 8, 9], "alt": ["丝瓜", "黄瓜"]},
+    "竹笋": {"seasons": [5, 6, 7, 8, 9], "alt": ["茭白", "玉米笋"]},
+    "西瓜": {"seasons": [5, 6, 7, 8], "alt": ["木瓜", "菠萝"]},
+    "芒果": {"seasons": [5, 6, 7, 8], "alt": ["木瓜", "菠萝"]},
+    "白萝卜": {"seasons": [11, 12, 1, 2, 3], "alt": ["胡萝卜", "山药"]},
+    "白菜": {"seasons": [11, 12, 1, 2, 3], "alt": ["娃娃菜", "卷心菜"]},
+    "菠菜": {"seasons": [11, 12, 1, 2, 3], "alt": ["上海青", "空心菜"]},
+    "冬笋": {"seasons": [11, 12, 1, 2], "alt": ["竹笋", "茭白"]},
+    "草莓": {"seasons": [12, 1, 2, 3, 4], "alt": ["圣女果", "芭乐"]},
 }
 
 
 def seasonal_suggestion(ingredients: list[dict], month: int | None = None) -> list[dict]:
-    """季节平替建议：非时令且价格高的食材 → 平替"""
-    from app.cost import get_price
+    """季节平替建议：不是台湾产季的食材 → 当季的替代食材"""
     month = month or time.localtime().tm_mon
     out = []
     for ing in ingredients:
         name = ing.get("name", "")
         info = SEASONAL.get(name)
         if info and month not in info["seasons"]:
-            price = get_price(name) or 0
             out.append({
-                "ingredient": name, "month": month, "price_per_jin": price,
+                "ingredient": name, "month": month,
                 "not_in_season": True, "alternatives": info["alt"],
-                "hint": f"{name}现在不是时令，价格偏高，可用{'/'.join(info['alt'])}平替"},
+                "hint": f"{name}现在不是产季，可以改用当季的{'/'.join(info['alt'])}"},
             )
     return out
 
@@ -188,24 +190,20 @@ def seasonal_suggestion(ingredients: list[dict], month: int | None = None) -> li
 # ---------- ⑨ 成就战报 ----------
 
 def cook_report(recipe: dict, consumed: list, removed: list) -> dict:
-    """烹饪成就战报：消耗食材 / 省时 / 对比外卖省钱精算"""
-    from app.cost import recipe_cost
-    cost = recipe_cost(recipe)
-    servings = max(recipe.get("servings", 2), 1)
-    home_cost = cost["total_cost"]
-    # 外卖均价估算：家常菜 25-35 元/份（城市参考）
-    takeout_per = 30
-    takeout_total = takeout_per * servings
-    saved = max(0, round(takeout_total - home_cost, 1))
+    """烹饪成就战报：用掉多少库存、比叫外送省多少时间"""
     cook_min = recipe.get("prep_time_minutes", 5) + recipe.get("cook_time_minutes", 10)
+    used = len(consumed) + len(removed)
+    saved_min = max(0, 40 - cook_min)   # 外送平均约 40 分钟送达
+    parts = [f"「{recipe.get('title', '')}」完成了"]
+    if used:
+        parts.append(f"用掉冰箱里 {used} 种食材")
+    if saved_min:
+        parts.append(f"比叫外送快 {saved_min} 分钟")
     return {
         "title": recipe.get("title", ""),
-        "home_cost": home_cost,
-        "takeout_estimate": takeout_total,
-        "saved_yuan": saved,
         "cook_minutes": cook_min,
         "takeout_time_estimate": 40,
-        "saved_minutes": max(0, 40 - cook_min),
-        "ingredients_used": len(consumed) + len(removed),
-        "cheer": f"👍 这一餐自己做省了 {saved} 元，比点外卖快 {max(0, 40 - cook_min)} 分钟！",
+        "saved_minutes": saved_min,
+        "ingredients_used": used,
+        "cheer": "，".join(parts) + "！",
     }

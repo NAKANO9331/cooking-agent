@@ -71,7 +71,7 @@
       "optional": false
     },
     {
-      "name": "保宁醋",
+      "name": "醋",
       "amount": "5.0",
       "unit": "g",
       "optional": false
@@ -89,7 +89,7 @@
       "optional": false
     },
     {
-      "name": "保宁醋（烧椒汁）",
+      "name": "醋（烧椒汁）",
       "amount": "20.0",
       "unit": "g",
       "optional": false
@@ -150,7 +150,7 @@
     {
       "step_number": 4,
       "title": "炒制烧椒汁",
-      "instruction": "炒锅炙净，下入姜末、蒜末干煸出香，关火后倒入烧椒碎，趁热放入盐8克、酱油15克、保宁醋20克、白糖6克、鸡精5克、鲜汤40克，翻匀",
+      "instruction": "炒锅炙净，下入姜末、蒜末干煸出香，关火后倒入烧椒碎，趁热放入盐8克、酱油15克、醋20克、白糖6克、鸡精5克、鲜汤40克，翻匀",
       "timer_seconds": 0,
       "tip": "关火后趁热加调料，使香味充分释放"
     },

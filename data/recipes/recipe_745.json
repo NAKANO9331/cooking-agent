@@ -65,7 +65,7 @@
       "optional": false
     },
     {
-      "name": "美极鲜味汁",
+      "name": "鲜味汁",
       "amount": "3.0",
       "unit": "g",
       "optional": false
@@ -119,7 +119,7 @@
       "optional": false
     },
     {
-      "name": "致美斋生抽",
+      "name": "生抽",
       "amount": "10.0",
       "unit": "g",
       "optional": false
@@ -156,7 +156,7 @@
     {
       "step_number": 4,
       "title": "炖煮",
-      "instruction": "放入煎好的鱼块、鸡块，倒入骨头汤1000克，加入美极鲜味汁、蚝油、鲍汁、生抽、盐、味精、鸡粉、白糖，大火烧开转小火炖煮20分钟。",
+      "instruction": "放入煎好的鱼块、鸡块，倒入骨头汤1000克，加入鲜味汁、蚝油、鲍汁、生抽、盐、味精、鸡粉、白糖，大火烧开转小火炖煮20分钟。",
       "timer_seconds": 1200,
       "tip": "小火慢炖使汤汁浓郁。"
     },

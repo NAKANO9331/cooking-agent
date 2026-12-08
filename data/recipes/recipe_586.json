@@ -34,7 +34,7 @@
       "optional": false
     },
     {
-      "name": "保宁醋",
+      "name": "醋",
       "amount": "10.0",
       "unit": "g",
       "optional": false
@@ -76,7 +76,7 @@
     {
       "step_number": 3,
       "title": "调味装盘",
-      "instruction": "将焯好的豇豆加盐、保宁醋、酱油、味精、芝麻油以及姜末、姜汁拌匀即成。",
+      "instruction": "将焯好的豇豆加盐、醋、酱油、味精、芝麻油以及姜末、姜汁拌匀即成。",
       "timer_seconds": 0,
       "tip": "调料可根据口味调整。"
     }

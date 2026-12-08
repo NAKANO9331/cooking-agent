@@ -58,13 +58,13 @@
       "optional": false
     },
     {
-      "name": "海天酱油",
+      "name": "酱油",
       "amount": "10.0",
       "unit": "g",
       "optional": false
     },
     {
-      "name": "味达美",
+      "name": "味极鲜酱油",
       "amount": "10.0",
       "unit": "g",
       "optional": false
@@ -106,7 +106,7 @@
     {
       "step_number": 3,
       "title": "调味烧制",
-      "instruction": "加入葱、姜、花椒、八角、酱油、味达美、米醋和适量清水（约300毫升），大火烧开转小火烧10分钟。",
+      "instruction": "加入葱、姜、花椒、八角、酱油、味极鲜酱油、米醋和适量清水（约300毫升），大火烧开转小火烧10分钟。",
       "timer_seconds": 600,
       "tip": "烧制过程中可将汤汁不断浇在鱼身上，使其入味均匀。"
     },

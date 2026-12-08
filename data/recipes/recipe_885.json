@@ -53,7 +53,7 @@
       "optional": false
     },
     {
-      "name": "中坝口蘑酱油",
+      "name": "口蘑酱油",
       "amount": "5.0",
       "unit": "g",
       "optional": false
@@ -65,7 +65,7 @@
       "optional": false
     },
     {
-      "name": "保宁醋",
+      "name": "醋",
       "amount": "2.0",
       "unit": "g",
       "optional": false
@@ -81,7 +81,7 @@
     {
       "step_number": 1,
       "title": "调底料",
-      "instruction": "将芽菜末6克、中坝口蘑酱油5克、红油4克、保宁醋2克、花椒面1克放入碗中，加入鲜汤20克调匀。",
+      "instruction": "将芽菜末6克、口蘑酱油5克、红油4克、醋2克、花椒面1克放入碗中，加入鲜汤20克调匀。",
       "timer_seconds": 0,
       "tip": "碗底调料是担担面的灵魂，需提前调好。"
     },

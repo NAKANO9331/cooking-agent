@@ -64,7 +64,7 @@
   ],
   "seasonings": [
     {
-      "name": "保宁醋",
+      "name": "醋",
       "amount": "60.0",
       "unit": "g",
       "optional": false
@@ -145,7 +145,7 @@
     {
       "step_number": 6,
       "title": "调汁",
-      "instruction": "在炸肉的同时，将所有调料（保宁醋、白糖、黄酒、酱油、姜末、蒜末）在碗中调匀。",
+      "instruction": "在炸肉的同时，将所有调料（醋、白糖、黄酒、酱油、姜末、蒜末）在碗中调匀。",
       "timer_seconds": 0,
       "tip": "提前调汁可节省时间"
     },

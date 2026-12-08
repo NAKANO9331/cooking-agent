@@ -95,7 +95,7 @@
       "optional": false
     },
     {
-      "name": "中坝口蘑酱油",
+      "name": "口蘑酱油",
       "amount": "5.0",
       "unit": "g",
       "optional": false
@@ -144,9 +144,9 @@
     {
       "step_number": 4,
       "title": "调制碗底",
-      "instruction": "碗中调入中坝口蘑酱油、盐、白胡椒粉、白糖、味精。",
+      "instruction": "碗中调入口蘑酱油、盐、白胡椒粉、白糖、味精。",
       "timer_seconds": 0,
-      "tip": "中坝口蘑酱油产于四川江油，汁稠色艳，咸甜适度。"
+      "tip": "口蘑酱油汁稠色艳，咸甜适度。"
     },
     {
       "step_number": 5,

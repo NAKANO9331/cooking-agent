@@ -52,7 +52,7 @@
       "optional": false
     },
     {
-      "name": "老干妈风味豆豉",
+      "name": "风味豆豉",
       "amount": "15.0",
       "unit": "g",
       "optional": false
@@ -102,7 +102,7 @@
     {
       "step_number": 5,
       "title": "调味出锅",
-      "instruction": "加入老干妈豆豉、蚝油、老抽调味炒熟即可。",
+      "instruction": "加入风味豆豉、蚝油、老抽调味炒熟即可。",
       "timer_seconds": 60,
       "tip": ""
     }

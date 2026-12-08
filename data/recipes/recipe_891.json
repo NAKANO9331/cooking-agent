@@ -77,7 +77,7 @@
       "optional": false
     },
     {
-      "name": "中坝口蘑酱油",
+      "name": "口蘑酱油",
       "amount": "5.0",
       "unit": "g",
       "optional": false
@@ -113,7 +113,7 @@
     {
       "step_number": 3,
       "title": "调制面碗底料",
-      "instruction": "碗中调入中坝口蘑酱油5克、芝麻酱5克、盐2克、味精1克，捞入煮熟的面条100克。",
+      "instruction": "碗中调入口蘑酱油5克、芝麻酱5克、盐2克、味精1克，捞入煮熟的面条100克。",
       "timer_seconds": 0,
       "tip": ""
     },

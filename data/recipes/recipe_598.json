@@ -40,13 +40,13 @@
       "optional": false
     },
     {
-      "name": "辣妹子酱",
+      "name": "辣椒酱",
       "amount": "60.0",
       "unit": "g",
       "optional": false
     },
     {
-      "name": "阿香婆红油牛肉酱",
+      "name": "红油牛肉酱",
       "amount": "40.0",
       "unit": "g",
       "optional": false
@@ -63,7 +63,7 @@
     {
       "step_number": 2,
       "title": "炒酱料",
-      "instruction": "加辣妹子酱、阿香婆红油牛肉酱炒出香味",
+      "instruction": "加辣椒酱、红油牛肉酱炒出香味",
       "timer_seconds": 120,
       "tip": "炒出红油"
     },

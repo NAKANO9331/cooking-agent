@@ -70,7 +70,7 @@
       "optional": false
     },
     {
-      "name": "保宁醋",
+      "name": "醋",
       "amount": "80.0",
       "unit": "g",
       "optional": false
@@ -106,7 +106,7 @@
     {
       "step_number": 3,
       "title": "调味出锅",
-      "instruction": "调入白糖150克、保宁醋80克、鸡精、味精各50克翻匀，倒入葱花后搅匀出锅",
+      "instruction": "调入白糖150克、醋80克、鸡精、味精各50克翻匀，倒入葱花后搅匀出锅",
       "timer_seconds": 0,
       "tip": "糖醋比例平衡，突出复合味"
     }

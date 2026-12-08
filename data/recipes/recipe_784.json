@@ -74,7 +74,7 @@
       "category": "其他"
     },
     {
-      "name": "鼎丰白醋",
+      "name": "白醋",
       "amount": "300.0",
       "unit": "g",
       "category": "其他"
@@ -147,7 +147,7 @@
     {
       "step_number": 8,
       "title": "调糖醋汁",
-      "instruction": "在蒸好的糖水中调入鼎丰白醋300克，加水淀粉调匀。",
+      "instruction": "在蒸好的糖水中调入白醋300克，加水淀粉调匀。",
       "timer_seconds": 0,
       "tip": "白醋最后放，保持酸味。"
     },

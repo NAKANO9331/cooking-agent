@@ -53,11 +53,11 @@ def _parse_input(text: str) -> dict:
     if parsed.get("is_cooking_related") is False:
         return {
             "is_cooking_related": False,
-            "refusal_reason": parsed.get("refusal_reason") or "抱歉，我是您的智能烹饪管家，只能为您提供烹饪、菜谱推荐和食材管理方面的帮助。",
+            "refusal_reason": parsed.get("refusal_reason") or "抱歉，我是冰箱清库存的料理助理，只能为您提供烹饪、菜谱推荐和食材管理方面的帮助。",
             "available": [], "seasonings": [], "appliances": [],
             "time_limit_minutes": None, "restrictions": [],
         }
-    return {
+    out = {
         "is_cooking_related": True,
         "refusal_reason": "",
         # 清洗管道：过滤乱码 + 规范化单位（sanitize_ingredient）
@@ -69,6 +69,12 @@ def _parse_input(text: str) -> dict:
         }),
         "time_limit_minutes": parsed.get("time_limit_minutes"),
     }
+    # 「我不吃番茄」偶尔会被解析成「有番茄」：忌口的东西不算现有食材，也不会被存进冰箱
+    from app.recipes import clean_restriction, food_keys
+    out["restrictions"] = [c for c in map(clean_restriction, out["restrictions"]) if c]
+    banned = {k for r in out["restrictions"] for k in food_keys(r)[1]}
+    out["available"] = [a for a in out["available"] if not any(k in a["name"] for k in banned)]
+    return out
 
 
 def _extract_json(text: str) -> dict | None:
@@ -123,6 +129,11 @@ def recommend(text: str, top_n: int = 3, user_id: int | None = None,
                     available.append({"name": it["name"], "amount": it.get("amount", ""), "unit": it.get("unit", "")})
                     fridge_used.append(it["name"])
 
+    likes, dislikes = [], []
+    if user_id is not None:
+        from app.profile import get_profile
+        profile = get_profile(user_id)
+        likes, dislikes = profile["likes"], profile["dislikes"]
     matched = match_recipes(
         available=available,
         seasonings=parsed["seasonings"],
@@ -130,6 +141,7 @@ def recommend(text: str, top_n: int = 3, user_id: int | None = None,
         time_limit_minutes=parsed["time_limit_minutes"],
         restrictions=parsed["restrictions"],
         top_n=top_n,
+        likes=likes, dislikes=dislikes,
     )
     # 把已有调料传给组装器（用于 is_existing 标注）
     for m in matched:
@@ -154,12 +166,54 @@ def recommend(text: str, top_n: int = 3, user_id: int | None = None,
     return output
 
 
+def annotate_recipe(rec: dict, have_names: set[str]) -> dict:
+    """完整菜谱 → 前端卡片格式：逐项标注食材是否已有（常备调料视为已有，别名归一比对）"""
+    from app.recipes import _norm, is_pantry
+    have_norm = {_norm(n) for n in have_names}
+    ingredients_used = []
+    for item in rec["ingredients"]:
+        name = item["name"]
+        if is_pantry(name):
+            ingredients_used.append({**item, "is_existing": True, "note": "常备调料"})
+        elif name in have_names or _norm(name) in have_norm:
+            ingredients_used.append({**item, "is_existing": True})
+        else:
+            ingredients_used.append({**item, "is_existing": False, "note": "缺少，建议购买或可替换"})
+    seasonings_out = []
+    for s in rec["seasonings"]:
+        have = is_pantry(s["name"]) or s["name"] in have_names or _norm(s["name"]) in have_norm
+        note = "常备" if have else ("可选，没有可不加" if s.get("optional") else "缺少，建议购买或用替代品")
+        seasonings_out.append({"name": s["name"], "amount": s["amount"], "unit": s["unit"],
+                               "optional": bool(s.get("optional")), "is_existing": have, "note": note})
+    out = {
+        "id": rec["id"], "title": rec["title"], "description": rec.get("description", ""),
+        "cuisine": rec.get("cuisine", "家常菜"),
+        "prep_time_minutes": rec.get("prep_time_minutes", 5),
+        "cook_time_minutes": rec.get("cook_time_minutes", 10),
+        "difficulty": rec.get("difficulty", "简单"),
+        "calories_kcal": rec.get("calories_kcal", 0),
+        "servings": rec.get("servings", 2),
+        "appliances_needed": rec.get("appliances_needed", []),
+        "ingredients_used": ingredients_used,
+        "seasonings": seasonings_out,
+        "steps": rec["steps"],
+        "nutrition_highlights": rec.get("nutrition_highlights", {}),
+    }
+    try:
+        from app.optimize import diet_score
+        d = diet_score(rec)
+        out["_diet"] = {"score": d["score"], "level": d["level"]}
+    except Exception:  # noqa: BLE001 — 膳食分是附加信息，失败不影响主流程
+        pass
+    return out
+
+
 def specify(dish: str, user_id: int | None = None, use_fridge: bool = True) -> dict:
     """指定点菜（查缺补漏）：用户点菜 → 找菜谱 → 对照冰箱/输入算差额
 
     返回：{status, matched_recipes: [完整菜谱 + ingredients_used 标注 is_existing], missing: 缺失汇总}
     """
-    from app.recipes import find_by_title, PANTRY as _pantry
+    from app.recipes import find_by_title
     from app.fridge import get_fridge
 
     dish = (dish or "").strip()
@@ -178,36 +232,11 @@ def specify(dish: str, user_id: int | None = None, use_fridge: bool = True) -> d
     results = []
     all_missing = {}
     for rec in candidates[:3]:
-        ingredients_used = []
-        missing_here = []
-        for item in rec["ingredients"]:
-            name = item["name"]
-            if name in _pantry:
-                ingredients_used.append({**item, "is_existing": True, "note": "常备调料"})
-                continue
-            if name in have_names:
-                ingredients_used.append({**item, "is_existing": True})
-            else:
-                ingredients_used.append({**item, "is_existing": False, "note": "缺少，建议购买或可替换"})
-                missing_here.append(item)
-                all_missing.setdefault(name, item)
-        seasonings_out = [{"name": s["name"], "amount": s["amount"], "unit": s["unit"],
-                           "is_existing": s.get("optional", False), "note": "可选" if s.get("optional") else ""}
-                          for s in rec["seasonings"]]
-        results.append({
-            "id": rec["id"], "title": rec["title"], "description": rec.get("description", ""),
-            "cuisine": rec.get("cuisine", "家常菜"),
-            "prep_time_minutes": rec.get("prep_time_minutes", 5),
-            "cook_time_minutes": rec.get("cook_time_minutes", 10),
-            "difficulty": rec.get("difficulty", "简单"),
-            "calories_kcal": rec.get("calories_kcal", 0),
-            "servings": rec.get("servings", 2),
-            "appliances_needed": rec.get("appliances_needed", []),
-            "ingredients_used": ingredients_used,
-            "seasonings": seasonings_out,
-            "steps": rec["steps"],
-            "nutrition_highlights": rec.get("nutrition_highlights", {}),
-        })
+        out = annotate_recipe(rec, have_names)
+        for item in out["ingredients_used"]:
+            if not item["is_existing"]:
+                all_missing.setdefault(item["name"], item)
+        results.append(out)
     return {
         "status": "success",
         "query": dish,

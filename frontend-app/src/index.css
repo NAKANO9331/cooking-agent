@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* 主题：健康绿 + 深沉黑（对应前端打磨方案的设计语言） */
+/* 設計原則見專案根目錄 SKILL.md（Apple 介面設計：回饋、材質、字體、無障礙） */
 @theme {
   --color-brand-50: #ecfdf5;
   --color-brand-100: #d1fae5;
@@ -11,50 +11,220 @@
   --color-ink-800: #1e293b;
   --color-ink-900: #0f172a;
   --color-ink-950: #020617;
+  --color-on-accent: #03160e;   /* 綠色按鈕上的文字：深淺模式都用深色，確保對比 */
+  --font-sans: -apple-system, BlinkMacSystemFont, system-ui, "PingFang TC", "Microsoft JhengHei",
+    "Noto Sans TC", "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
 
-html, body, #root {
-  height: 100%;
+:root {
+  --mat-highlight: rgb(255 255 255 / 0.06);
+  --mat-shadow: 0 16px 48px rgb(0 0 0 / 0.45), 0 1px 2px rgb(0 0 0 / 0.3);
+  color-scheme: dark;
 }
 
-body {
-  background-color: var(--color-ink-950);
-  color: #e2e8f0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-    "Microsoft YaHei", sans-serif;
+/* ---------- 淺色模式：跟隨系統，在介面層把色票反轉 ----------
+   元件用的是 slate-950（底）→ slate-100（字）這組深色系語意；淺色時同一組名稱對應到淺色值，
+   強調色的「文字用」淺色階（300/400）改成深色階，維持 4.5:1 以上的對比 */
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-slate-50: #000000;
+    --color-slate-100: #1d1d1f;
+    --color-slate-200: #1d1d1f;
+    --color-slate-300: #3a3a3c;
+    --color-slate-400: #545458;
+    --color-slate-500: #6e6e73;
+    --color-slate-600: #86868b;
+    --color-slate-700: #d2d2d7;
+    --color-slate-800: #e5e5ea;
+    --color-slate-900: #ffffff;
+    --color-slate-950: #f5f5f7;
+    --color-ink-800: #e5e5ea;
+    --color-ink-900: #ffffff;
+    --color-ink-950: #f5f5f7;
+    --color-emerald-200: #065f46;
+    --color-emerald-300: #065f46;
+    --color-emerald-400: #047857;
+    --color-emerald-950: #ecfdf5;
+    --color-amber-300: #92400e;
+    --color-amber-400: #b45309;
+    --color-red-200: #991b1b;
+    --color-red-300: #b91c1c;
+    --color-red-400: #dc2626;
+    --color-sky-300: #075985;
+    --color-sky-400: #0369a1;
+    --color-teal-300: #115e59;
+    --color-teal-400: #0f766e;
+    --color-lime-400: #4d7c0f;
+    --color-orange-300: #9a3412;
+    --mat-highlight: rgb(255 255 255 / 0.7);
+    --mat-shadow: 0 8px 32px rgb(0 0 0 / 0.08), 0 1px 2px rgb(0 0 0 / 0.06);
+    color-scheme: light;
+  }
 }
 
-/* 骨架屏动画 */
+@layer base {
+  html, body, #root { height: 100%; }
+
+  /* 字體：系統字型、正文行高 1.6（中文需要比英文寬鬆）、小字略為加寬字距 */
+  html {
+    font: 100%/1.6 var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background-color: var(--color-slate-950);
+    color: var(--color-slate-200);
+    transition: background-color 300ms ease, color 300ms ease;   /* 深淺切換不要瞬間跳亮 */
+  }
+  h1, h2, h3 { letter-spacing: -0.01em; line-height: 1.25; }
+  .text-xs, .text-\[11px\], .text-\[10px\] { letter-spacing: 0.01em; }
+  .font-mono, time { font-variant-numeric: tabular-nums; }
+
+  /* 回饋在按下的瞬間：消除點擊延遲、按下立刻縮放 */
+  button, [role="button"], summary, label {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+  button {
+    transition-property: color, background-color, border-color, opacity, box-shadow, scale, filter;
+    transition-duration: 120ms;
+    transition-timing-function: ease-out;
+  }
+  button:not(:disabled):active { scale: 0.97; transition-duration: 60ms; }
+
+  :focus-visible { outline: 2px solid var(--color-emerald-500); outline-offset: 2px; }
+}
+
+/* ---------- 材質：半透明表面＝層級，內容在下方捲動 ---------- */
+@layer components {
+  /* 頂部導覽列：最輕的鉻層，下緣用漸層淡出取代硬分隔線 */
+  .material-chrome {
+    background: color-mix(in oklab, var(--color-slate-950) 72%, transparent);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+  }
+  .material-chrome::after {
+    content: "";
+    position: absolute;
+    inset: 100% 0 auto;
+    height: 16px;
+    background: linear-gradient(color-mix(in oklab, var(--color-slate-950) 60%, transparent), transparent);
+    pointer-events: none;
+  }
+  /* 一般卡片／面板 */
+  .material {
+    background: color-mix(in oklab, var(--color-slate-900) 78%, transparent);
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    box-shadow: inset 0 1px 0 var(--mat-highlight), var(--mat-shadow);
+  }
+  /* 浮在內容上的元件（toast、底部選擇欄）：更厚的模糊與更深的陰影；
+     抽屜、彈窗面積大又疊在其他材質上，另外加 bg-slate-900 改成不透明，確保可讀 */
+  .material-thick {
+    background: color-mix(in oklab, var(--color-slate-900) 95%, transparent);
+    backdrop-filter: blur(40px) saturate(180%);
+    -webkit-backdrop-filter: blur(40px) saturate(180%);
+    box-shadow: inset 0 1px 0 var(--mat-highlight), 0 24px 80px rgb(0 0 0 / 0.35);
+  }
+  /* 分段控制：凹槽＋浮起的選中塊（淺色時是白色卡片感） */
+  .seg-track { background: color-mix(in oklab, var(--color-slate-800) 75%, transparent); }
+  .seg-indicator { background: var(--color-slate-700); box-shadow: 0 1px 2px rgb(0 0 0 / 0.3); }
+  @media (prefers-color-scheme: light) {
+    .seg-indicator { background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / 0.12), 0 0 0 0.5px rgb(0 0 0 / 0.04); }
+  }
+
+  /* 模態任務的遮罩：變暗以聚焦 */
+  .scrim { background: rgb(0 0 0 / 0.45); }
+
+  /* 捲動區上下緣淡出，取代貼在浮動元件下的 1px 線 */
+  .scroll-edges {
+    mask-image: linear-gradient(transparent, #000 14px, #000 calc(100% - 14px), transparent);
+  }
+
+  /* 大字：越大越緊（字距、行高） */
+  .display {
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+  }
+  .display-body {
+    font-size: clamp(1.375rem, 3.6vw, 2rem);
+    line-height: 1.5;
+    letter-spacing: -0.005em;
+  }
+}
+
+/* ---------- 動態：只動 transform / opacity；進出走同一條路 ---------- */
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.rise-in { animation: rise-in 280ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.fade-in { animation: fade-in 200ms ease both; }
+
+/* 彈窗「實體化」：模糊＋縮放一起進場，從觸發按鈕的位置長出來（transform-origin 由 JS 設定） */
+.materialize {
+  transition: opacity 220ms ease, transform 320ms cubic-bezier(0.2, 0.9, 0.25, 1), filter 260ms ease;
+}
+.materialize[data-state="closed"] { opacity: 0; transform: scale(0.94); filter: blur(8px); }
+.materialize[data-state="open"] { opacity: 1; transform: none; filter: none; }
+.scrim-fade { transition: opacity 220ms ease; }
+.scrim-fade[data-state="closed"] { opacity: 0; }
+
+/* Toast：從上方進、往上方出 */
+.toast {
+  transition: opacity 200ms ease, transform 320ms cubic-bezier(0.2, 0.9, 0.25, 1);
+}
+.toast[data-state="closed"] { opacity: 0; transform: translateY(-10px) scale(0.98); }
+
+/* 骨架屏：閃光掃過（2 秒一次，避開會引起不適的慢速週期） */
 @keyframes shimmer {
   0% { background-position: -400px 0; }
   100% { background-position: 400px 0; }
 }
 .skeleton {
-  background: linear-gradient(90deg, #1e293b 25%, #334155 50%, #1e293b 75%);
+  background: linear-gradient(90deg, var(--color-slate-800) 25%, var(--color-slate-700) 50%, var(--color-slate-800) 75%);
   background-size: 800px 100%;
   animation: shimmer 1.4s infinite;
   border-radius: 0.5rem;
 }
 
-/* 抽屉滑入动画 */
-@keyframes drawer-in {
-  from { transform: translateX(100%); }
-  to { transform: translateX(0); }
-}
-.drawer-panel {
-  animation: drawer-in 0.25s ease-out;
-}
-
-/* Toast 浮入 */
-@keyframes toast-in {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.toast-item {
-  animation: toast-in 0.2s ease-out;
-}
-
-/* 滚动条 */
+/* 捲軸 */
 ::-webkit-scrollbar { width: 8px; height: 8px; }
 ::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+::-webkit-scrollbar-thumb { background: var(--color-slate-700); border-radius: 4px; }
+
+/* ---------- 無障礙 ---------- */
+/* 減少動態效果：滑動／彈簧改成短暫淡入淡出，去掉循環與回彈 */
+@media (prefers-reduced-motion: reduce) {
+  .rise-in { animation-name: fade-in; animation-duration: 160ms; }
+  .materialize, .toast { transition: opacity 180ms ease; }
+  .materialize[data-state], .toast[data-state] { transform: none; filter: none; }
+  .animate-pulse, .animate-bounce, .skeleton { animation: none; }
+  button:not(:disabled):active { scale: none; }
+}
+
+/* 減少透明度：材質改成不透明、拿掉模糊 */
+@media (prefers-reduced-transparency: reduce) {
+  .material, .material-thick, .material-chrome {
+    background: var(--color-slate-900);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .material-chrome { background: var(--color-slate-950); }
+}
+
+/* 增加對比：實心背景＋明確邊框 */
+@media (prefers-contrast: more) {
+  .material, .material-thick, .material-chrome {
+    background: var(--color-slate-900);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    outline: 1px solid var(--color-slate-500);
+  }
+  .scroll-edges { mask-image: none; }
+}

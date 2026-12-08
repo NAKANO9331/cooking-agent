@@ -1,7 +1,7 @@
 {
   "id": "recipe_842",
   "title": "擂辣椒炒肉",
-  "description": "以扯树辣椒和龙牌酱油为标志性原料的湘式小炒",
+  "description": "以扯树辣椒和酱油为标志性原料的湘式小炒",
   "cuisine": "湘菜",
   "prep_time_minutes": 20,
   "cook_time_minutes": 15,
@@ -35,7 +35,7 @@
   ],
   "seasonings": [
     {
-      "name": "龙牌酱油",
+      "name": "酱油",
       "amount": "50.0",
       "unit": "g",
       "optional": false
@@ -59,7 +59,7 @@
       "optional": false
     },
     {
-      "name": "龙牌酱油（腌肉）",
+      "name": "酱油（腌肉）",
       "amount": "5.0",
       "unit": "g",
       "optional": false
@@ -69,7 +69,7 @@
     {
       "step_number": 1,
       "title": "切肉腌制",
-      "instruction": "五花肉、瘦肉切成2毫米厚的片，瘦肉加龙牌酱油2克抓拌均匀待用",
+      "instruction": "五花肉、瘦肉切成2毫米厚的片，瘦肉加酱油2克抓拌均匀待用",
       "timer_seconds": 0,
       "tip": "瘦肉腌制更嫩滑"
     },
@@ -83,7 +83,7 @@
     {
       "step_number": 3,
       "title": "炒制",
-      "instruction": "锅入猪油烧至五成热，下入五花肉炒出油，加入擂好的青椒，淋入龙牌酱油6克，调入盐、味精",
+      "instruction": "锅入猪油烧至五成热，下入五花肉炒出油，加入擂好的青椒，淋入酱油6克，调入盐、味精",
       "timer_seconds": 300,
       "tip": "大火快炒"
     }

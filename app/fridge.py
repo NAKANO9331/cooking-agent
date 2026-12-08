@@ -1,7 +1,7 @@
 """冰箱库存：fridge_inventory 关系表（对应后端方案）
 
 - 每行一个食材（user_id, ingredient_name, amount, unit, updated_at, expire_at）
-- expire_at = 入库时间 + 14 天，查询时过滤过期并清理
+- expire_at = 入库时间 + 保存天数（使用者在清单上确认/修改过的天数优先，否则按食材类型），查询时过滤过期并清理
 - 旧版 user_profiles.fridge JSON 数据自动迁移
 """
 import json
@@ -62,7 +62,7 @@ def _restore_snapshot(user_id: int, items: list) -> list:
         for it in items:
             expire = it.get("expire_at") or (now + 14 * 86400)
             conn.execute(
-                "INSERT OR REPLACE INTO fridge_inventory "
+                "INSERT INTO fridge_inventory "
                 "(user_id, ingredient_name, amount, unit, updated_at, expire_at) "
                 "VALUES (?,?,?,?,?,?)",
                 (user_id, it.get("name", ""), float(it.get("amount", 0) or 0),
@@ -96,13 +96,13 @@ def _fmt(n: float) -> str:
     return f"{n:.1f}"
 
 
-def _shelf_days(name: str) -> int:
-    """食材保鲜期（天）：按 shelf_life.json 精确/别名/分类匹配，默认 FRIDGE_TTL"""
+def default_shelf_days(name: str) -> int:
+    """食材保鲜期（天）：按 shelf_life.json 精确/别名/分类匹配，默认 14 天"""
     try:
         import json as _json
         data = _json.loads((Path(__file__).resolve().parent.parent / "data" / "shelf_life.json").read_text(encoding="utf-8"))
     except Exception:
-        return FRIDGE_TTL
+        return FRIDGE_TTL // 86400
     if name in data and isinstance(data[name], (int, float)):
         return int(data[name])
     # 别名归一后查
@@ -121,16 +121,29 @@ def _shelf_days(name: str) -> int:
     return FRIDGE_TTL // 86400  # 默认 14 天
 
 
-def add_item(user_id: int, name: str, amount, unit: str = "g") -> list[dict]:
+def _ttl(name: str, shelf_days: int | None, now: float) -> float:
+    """保存期限（秒）：指定天数优先（0 = 今天到期，留到今天结束），否则按食材类型"""
+    if shelf_days is None:
+        return default_shelf_days(name) * 86400
+    if shelf_days <= 0:
+        from datetime import datetime, timedelta
+
+        from app.envtools import TZ
+        today = datetime.fromtimestamp(now, TZ).replace(hour=0, minute=0, second=0, microsecond=0)
+        return (today + timedelta(days=1)).timestamp() - 1 - now
+    return int(shelf_days) * 86400
+
+
+def add_item(user_id: int, name: str, amount, unit: str = "g", shelf_days: int | None = None) -> list[dict]:
     """添加/更新食材：同名同单位累加；不同单位覆盖
-    保鲜期按食材类型计算（shelf_life.json，FDA/权威来源）"""
+    保鲜期：shelf_days（照片辨识预估、使用者确认过）优先，否则按食材类型（shelf_life.json，FDA/权威来源）"""
     name = (name or "").strip()
     if not name:
         raise ValueError("食材名不能为空")
     now = time.time()
     amt = _to_float(amount)
     unit = unit or "g"
-    ttl = _shelf_days(name) * 86400
+    ttl = _ttl(name, shelf_days, now)
     with _lock, _connect() as conn:
         _cleanup_expired(conn, user_id)
         row = conn.execute(
@@ -157,9 +170,19 @@ def add_item(user_id: int, name: str, amount, unit: str = "g") -> list[dict]:
 
 
 def remove_item(user_id: int, name: str) -> list[dict]:
+    """删除食材：同名优先；否则按别名标准名匹配（显示「高丽菜」也能删掉库存里的「包菜」）"""
+    from app.nutrition import ALIASES
+    name = (name or "").strip()
+    canon = ALIASES.get(name, name)
     with _lock, _connect() as conn:
-        conn.execute("DELETE FROM fridge_inventory WHERE user_id = ? AND ingredient_name = ?",
-                     (user_id, name))
+        cur = conn.execute("DELETE FROM fridge_inventory WHERE user_id = ? AND ingredient_name = ?",
+                           (user_id, name))
+        if cur.rowcount == 0:
+            rows = conn.execute("SELECT id, ingredient_name FROM fridge_inventory WHERE user_id = ?",
+                                (user_id,)).fetchall()
+            for row_id, row_name in rows:
+                if ALIASES.get(row_name, row_name) == canon:
+                    conn.execute("DELETE FROM fridge_inventory WHERE id = ?", (row_id,))
     return get_fridge(user_id)
 
 
@@ -186,12 +209,12 @@ def consume(user_id: int, recipe: dict) -> dict:
     只扣主食材（葱姜蒜等常备调料不扣）
     """
     from app.nutrition import grams_of
-    from app.recipes import PANTRY
+    from app.recipes import is_pantry
 
     consumed, removed = [], []
     for ing in recipe.get("ingredients", []):
         name = ing["name"]
-        if name in PANTRY:
+        if is_pantry(name):
             continue
         try:
             need_amount = float(ing["amount"])

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-Hant-TW">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>冰箱消库存 · 智能烹饪管家</title>
+<title>冰箱清庫存</title>
 <style>
   :root { --green: #0c4a3e; --bg: #f7f5f0; --card: #fff; --text: #1f2937; --muted: #9ca3af; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -39,55 +39,55 @@
 <body>
 <div class="container">
   <header>
-    <h1>🍳 冰箱消库存 · 智能烹饪管家</h1>
-    <p>告诉我冰箱里有什么，帮你决定今晚吃什么</p>
+    <h1>🍳 冰箱清庫存</h1>
+    <p>告訴我冰箱裡有什麼，幫你決定今晚吃什麼</p>
   </header>
 
-  <!-- 登录/注册 -->
+  <!-- 登入/註冊 -->
   <div class="card" id="authCard">
     <div class="row">
-      <input id="username" placeholder="用户名" autocomplete="username">
-      <input id="password" type="password" placeholder="密码（至少6位）" autocomplete="current-password">
+      <input id="username" placeholder="使用者名稱" autocomplete="username">
+      <input id="password" type="password" placeholder="密碼（至少6位）" autocomplete="current-password">
     </div>
     <div class="row" style="justify-content: space-between;">
       <div class="auth-box">
-        <button class="btn" onclick="doAuth('login')">登录</button>
-        <button class="btn ghost" onclick="doAuth('register')">注册</button>
+        <button class="btn" onclick="doAuth('login')">登入</button>
+        <button class="btn ghost" onclick="doAuth('register')">註冊</button>
       </div>
       <span class="err" id="authErr"></span>
     </div>
   </div>
 
-  <!-- 推荐 -->
+  <!-- 推薦 -->
   <div class="card hidden" id="mainCard">
     <div class="userbar" id="userBar">👤 <span id="curUser"></span> <button class="btn ghost" style="padding:4px 12px;font-size:12px;" onclick="logout()">退出</button></div>
-    <!-- 冰箱库存 -->
+    <!-- 冰箱庫存 -->
     <div id="fridgeBox" style="margin-bottom:14px;">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
         <b style="font-size:14px;">🧊 我的冰箱</b>
         <button class="btn ghost" style="padding:3px 10px;font-size:11px;" onclick="clearFridge()">清空</button>
       </div>
       <div id="fridgeItems" style="display:flex;flex-wrap:wrap;gap:6px;">
-        <span style="font-size:12px;color:#9ca3af;">加载中…</span>
+        <span style="font-size:12px;color:#9ca3af;">載入中…</span>
       </div>
     </div>
-    <textarea id="fridgeText" placeholder="例：我冰箱里只有：2个西红柿、3个鸡蛋、半块豆腐、一点猪肉末。调料有盐、生抽、油、蒜。只有平底锅和电饭煲，想在20分钟内搞定晚餐，不要太辣。"></textarea>
-    <button class="btn" id="recBtn" onclick="recommend()">🍳 推荐菜谱</button>
+    <textarea id="fridgeText" placeholder="例：我冰箱裡只有：2個番茄、3個雞蛋、半塊豆腐、一點豬絞肉。調料有鹽、醬油、油、蒜。只有平底鍋和電子鍋，想在20分鐘內搞定晚餐，不要太辣。"></textarea>
+    <button class="btn" id="recBtn" onclick="recommend()">🍳 推薦食譜</button>
     <div class="err" id="recErr"></div>
   </div>
 
-  <!-- 结果 -->
+  <!-- 結果 -->
   <div id="results"></div>
 
-  <!-- 购物清单选择栏（动态） -->
+  <!-- 購物清單選擇欄（動態） -->
   <div class="card hidden" id="pickBar" style="position:sticky;bottom:16px;background:#0c4a3e;color:#fff;border:none;box-shadow:0 8px 24px rgba(12,74,62,0.35);">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
       <span id="pickInfo" style="font-size:14px;font-weight:600;"></span>
-      <button class="btn" id="pickBtn" style="background:#fff;color:#0c4a3e;margin:0;" onclick="generateShoppingList()">🛒 生成购物清单</button>
+      <button class="btn" id="pickBtn" style="background:#fff;color:#0c4a3e;margin:0;" onclick="generateShoppingList()">🛒 生成購物清單</button>
     </div>
   </div>
 
-  <!-- 购物清单结果 -->
+  <!-- 購物清單結果 -->
   <div id="shoppingBox" style="margin-top:16px;"></div>
 </div>
 
@@ -103,7 +103,7 @@ async function api(path, body, method = 'POST') {
   console.log('[debug] api', method, path, 'token=', token ? token.slice(0, 8) + '...' : 'EMPTY');
   const res = await fetch(path, { method, headers, body: body ? JSON.stringify(body) : undefined });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data.detail || data.message || '请求失败');
+  if (!res.ok) throw new Error(data.detail || data.message || '請求失敗');
   return data;
 }
 
@@ -124,38 +124,38 @@ async function doAuth(kind) {
 function enterApp(username) {
   document.getElementById('authCard').classList.add('hidden');
   document.getElementById('mainCard').classList.remove('hidden');
-  document.getElementById('curUser').textContent = username || '已登录';
+  document.getElementById('curUser').textContent = username || '已登入';
   loadFridge();
 }
 
-// 冰箱库存
+// 冰箱庫存
 async function loadFridge() {
   const box = document.getElementById('fridgeItems');
   try {
     const r = await api('/api/fridge', null, 'GET');
     const items = r.items || [];
-    if (!items.length) { box.innerHTML = '<span style="font-size:12px;color:#9ca3af;">空 —— 推荐后食材会自动记进来</span>'; return; }
+    if (!items.length) { box.innerHTML = '<span style="font-size:12px;color:#9ca3af;">空 —— 推薦後食材會自動記進來</span>'; return; }
     box.innerHTML = items.map(it =>
       `<span style="font-size:12px;background:#ecfdf5;color:#0c4a3e;padding:4px 10px;border-radius:10px;">
         ${esc(it.name)} ${esc(it.amount)}${esc(it.unit)}
         <a href="#" onclick="removeFridgeItem('${esc(it.name)}');return false;" style="margin-left:4px;color:#9ca3af;">✕</a>
       </span>`).join('');
-  } catch (e) { box.innerHTML = '<span style="font-size:12px;color:#dc2626;">冰箱加载失败</span>'; }
+  } catch (e) { box.innerHTML = '<span style="font-size:12px;color:#dc2626;">冰箱載入失敗</span>'; }
 }
 
 async function removeFridgeItem(name) {
   try {
     await api('/api/fridge/items', { name }, 'DELETE');
     loadFridge();
-  } catch (e) { alert('删除失败：' + e.message); }
+  } catch (e) { alert('刪除失敗：' + e.message); }
 }
 
 async function clearFridge() {
-  if (!confirm('确定清空冰箱？')) return;
+  if (!confirm('確定清空冰箱？')) return;
   try {
     await api('/api/fridge', null, 'DELETE');
     loadFridge();
-  } catch (e) { alert('清空失败：' + e.message); }
+  } catch (e) { alert('清空失敗：' + e.message); }
 }
 
 function logout() {
@@ -170,13 +170,13 @@ async function recommend() {
   const btn = document.getElementById('recBtn');
   const err = document.getElementById('recErr');
   const box = document.getElementById('results');
-  if (!text) { err.textContent = '先描述一下冰箱里有什么～'; return; }
+  if (!text) { err.textContent = '先描述一下冰箱裡有什麼～'; return; }
   err.textContent = ''; btn.disabled = true;
-  box.innerHTML = '<div class="card">⏳ 正在翻菜谱库…</div>';
+  box.innerHTML = '<div class="card">⏳ 正在翻食譜庫…</div>';
   try {
     const r = await api('/api/recommend', { text, top_n: 3 });
     render(r);
-    loadFridge();  // 推荐后刷新冰箱（新食材已自动入库）
+    loadFridge();  // 推薦後重新整理冰箱（新食材已自動入庫）
   } catch (e) {
     box.innerHTML = ''; err.textContent = e.message;
   } finally { btn.disabled = false; }
@@ -184,11 +184,11 @@ async function recommend() {
 
 function render(r) {
   const box = document.getElementById('results');
-  // 保存推荐结果供购物清单使用
+  // 儲存推薦結果供購物清單使用
   window.lastRecommend = r.matched_recipes || [];
   let html = `<div class="card"><p class="summary">${esc(r.summary)}</p></div>`;
   if (!window.lastRecommend.length) {
-    html += `<div class="card"><p>没有匹配到合适的菜谱，试试补充一两样主食材？</p></div>`;
+    html += `<div class="card"><p>沒有匹配到合適的食譜，試試補充一兩樣主食材？</p></div>`;
     box.innerHTML = html; hidePickBar(); return;
   }
   window.lastRecommend.forEach((rec, idx) => {
@@ -201,29 +201,29 @@ function render(r) {
           <p style="font-size:13px;color:#6b7280;">${esc(rec.description)}</p>
         </div>
         <label style="display:flex;align-items:center;gap:4px;font-size:13px;color:#0c4a3e;cursor:pointer;white-space:nowrap;">
-          <input type="checkbox" class="pick-recipe" data-idx="${idx}" onchange="updatePickBar()"> 选它
+          <input type="checkbox" class="pick-recipe" data-idx="${idx}" onchange="updatePickBar()"> 選它
         </label>
       </div>
       <div class="tags">
-        <span class="tag">⏱ ${rec.prep_time_minutes}+${rec.cook_time_minutes} 分钟</span>
-        <span class="tag">难度 ${esc(rec.difficulty)}</span>
+        <span class="tag">⏱ ${rec.prep_time_minutes}+${rec.cook_time_minutes} 分鐘</span>
+        <span class="tag">難度 ${esc(rec.difficulty)}</span>
         <span class="tag">🔥 ${Math.round(rec.calories_kcal / rec.servings)} 千卡/份</span>
       </div>
       <div class="section"><b>食材</b></div>
       <div class="ing">${rec.ingredients_used.map(i =>
         `<span class="${i.is_existing ? '' : 'no'}">${esc(i.name)} ${esc(i.amount)}${esc(i.unit)}${i.is_existing ? '' : ' ⚠️缺'}</span>`).join('')}</div>
-      ${missing.length ? `<p style="font-size:12px;color:#b45309;">需补充：${missing.map(i => esc(i.name)).join('、')}</p>` : '<p style="font-size:12px;color:#059669;">✅ 现有食材完全够做！</p>'}
-      <div class="section"><b>步骤</b></div>
+      ${missing.length ? `<p style="font-size:12px;color:#b45309;">需補充：${missing.map(i => esc(i.name)).join('、')}</p>` : '<p style="font-size:12px;color:#059669;">✅ 現有食材完全夠做！</p>'}
+      <div class="section"><b>步驟</b></div>
       <ol class="steps">${rec.steps.map(s =>
         `<li><b>${esc(s.title || s.step_number)}</b> ${esc(s.instruction)}${s.timer_seconds ? ` <span class="tag">⏲ ${s.timer_seconds}秒</span>` : ''}</li>`).join('')}</ol>
-      <p class="why">🥗 每份约：蛋白 ${rec.nutrition_highlights.protein_g}g · 碳水 ${rec.nutrition_highlights.carbs_g}g · 脂肪 ${rec.nutrition_highlights.fat_g}g</p>
+      <p class="why">🥗 每份約：蛋白 ${rec.nutrition_highlights.protein_g}g · 碳水 ${rec.nutrition_highlights.carbs_g}g · 脂肪 ${rec.nutrition_highlights.fat_g}g</p>
     </div>`;
   });
   box.innerHTML = html;
   hidePickBar();
 }
 
-// ---- 购物清单：选择栏 ----
+// ---- 購物清單：選擇欄 ----
 function hidePickBar() {
   document.getElementById('pickBar').classList.add('hidden');
 }
@@ -232,7 +232,7 @@ function updatePickBar() {
   const checks = document.querySelectorAll('.pick-recipe:checked');
   const bar = document.getElementById('pickBar');
   if (!checks.length) { hidePickBar(); return; }
-  // 统计缺失食材
+  // 統計缺失食材
   const missingNames = new Set();
   checks.forEach(c => {
     const rec = window.lastRecommend[+c.dataset.idx];
@@ -240,7 +240,7 @@ function updatePickBar() {
     (rec.seasonings || []).forEach(s => { if (!s.is_existing) missingNames.add(s.name); });
   });
   bar.classList.remove('hidden');
-  document.getElementById('pickInfo').textContent = `已选 ${checks.length} 道菜 · 缺失 ${missingNames.size} 种食材`;
+  document.getElementById('pickInfo').textContent = `已選 ${checks.length} 道菜 · 缺失 ${missingNames.size} 種食材`;
 }
 
 async function generateShoppingList() {
@@ -252,7 +252,7 @@ async function generateShoppingList() {
   try {
     const r = await api('/api/shopping-list/generate', { recipes });
     renderShoppingList(r);
-  } catch (e) { alert('生成失败：' + e.message); }
+  } catch (e) { alert('生成失敗：' + e.message); }
   finally { btn.disabled = false; }
 }
 
@@ -261,14 +261,14 @@ function renderShoppingList(r) {
   let html = `<div class="card" style="border:2px solid #0c4a3e;">
     <div style="display:flex;justify-content:space-between;align-items:center;">
       <h3 style="color:#0c4a3e;margin:0;">🛒 ${esc(r.summary)}</h3>
-      <button class="btn ghost" style="padding:6px 14px;font-size:12px;" onclick="copyShoppingList()">📋 复制清单</button>
+      <button class="btn ghost" style="padding:6px 14px;font-size:12px;" onclick="copyShoppingList()">📋 複製清單</button>
     </div>
     <div id="shoppingMd" style="display:none;">${esc(r.markdown)}</div>`;
   r.categories.forEach(cat => {
-    html += `<div style="margin-top:12px;"><b>${cat.icon} ${cat.category}</b>
+    html += `<div style="margin-top:12px;"><b>${cat.category}</b>
       <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">
       ${cat.items.map(it => `<span style="font-size:13px;background:#f3f4f6;padding:5px 12px;border-radius:10px;">
-        <input type="checkbox" style="margin-right:4px;">${esc(it.name)} <b>${esc(it.amount)}${esc(it.unit)}</b>${it.optional ? '（可选）' : ''}</span>`).join('')}
+        <input type="checkbox" style="margin-right:4px;">${esc(it.name)} <b>${esc(it.amount)}${esc(it.unit)}</b>${it.optional ? '（可選）' : ''}</span>`).join('')}
       </div></div>`;
   });
   html += '</div>';
@@ -279,22 +279,22 @@ function renderShoppingList(r) {
 function copyShoppingList() {
   const md = document.getElementById('shoppingMd').textContent;
   navigator.clipboard.writeText(md).then(() => {
-    alert('✅ 购物清单已复制，粘贴到微信/备忘录即可');
-  }).catch(() => { alert('复制失败，请手动选择'); });
+    alert('✅ 購物清單已複製，貼上到LINE/備忘錄即可');
+  }).catch(() => { alert('複製失敗，請手動選擇'); });
 }
 
-// 恢复会话：匿名模式直接进主界面；登录模式校验 token
+// 恢復會話：匿名模式直接進主介面；登入模式校驗 token
 (async function () {
   try {
     const st = await api('/api/auth/status', null, 'GET');
     if (!st.auth_required) {
-      // 匿名模式：跳过登录，直接进入主界面
+      // 匿名模式：跳過登入，直接進入主介面
       document.getElementById('authCard').classList.add('hidden');
       document.getElementById('userBar').style.display = 'none';
-      enterApp('访客');
+      enterApp('訪客');
       return;
     }
-  } catch (e) { /* 服务不可用时保持登录界面 */ }
+  } catch (e) { /* 服務不可用時保持登入介面 */ }
   if (!token) return;
   try {
     const me = await api('/api/auth/me', null, 'GET');

@@ -47,7 +47,7 @@
   ],
   "seasonings": [
     {
-      "name": "槐茂酱油",
+      "name": "酱油",
       "amount": "20.0",
       "unit": "g",
       "optional": false
@@ -59,7 +59,7 @@
       "optional": false
     },
     {
-      "name": "槐茂醋",
+      "name": "醋",
       "amount": "5.0",
       "unit": "g",
       "optional": false
@@ -82,7 +82,7 @@
     {
       "step_number": 2,
       "title": "拌酱油",
-      "instruction": "面条中拌入槐茂酱油15克上色。",
+      "instruction": "面条中拌入酱油15克上色。",
       "timer_seconds": 0,
       "tip": "酱油上色增香。"
     },
@@ -110,7 +110,7 @@
     {
       "step_number": 6,
       "title": "调味出锅",
-      "instruction": "水分蒸发、面条熟透，撒上生蒜末10克、烹入槐茂醋5克，淋少许香油，将面条和芸豆丝翻拌均匀，出锅即可。",
+      "instruction": "水分蒸发、面条熟透，撒上生蒜末10克、烹入醋5克，淋少许香油，将面条和芸豆丝翻拌均匀，出锅即可。",
       "timer_seconds": 0,
       "tip": "翻拌均匀，使味道融合。"
     }

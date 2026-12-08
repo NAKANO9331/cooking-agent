@@ -47,7 +47,7 @@
   ],
   "seasonings": [
     {
-      "name": "恒顺香醋",
+      "name": "香醋",
       "amount": "500.0",
       "unit": "ml",
       "optional": false
@@ -108,7 +108,7 @@
     {
       "step_number": 4,
       "title": "调制味汁",
-      "instruction": "将恒顺香醋、生抽、盐、味精调匀成香辣汁。芝麻酱用纯净水稀释，与香辣汁按1:1比例和匀成麻酱汁。",
+      "instruction": "将香醋、生抽、盐、味精调匀成香辣汁。芝麻酱用纯净水稀释，与香辣汁按1:1比例和匀成麻酱汁。",
       "timer_seconds": 0,
       "tip": "麻酱汁现拌现吃"
     },

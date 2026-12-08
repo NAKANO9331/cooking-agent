@@ -1,16 +1,26 @@
-// 主界面：输入 → 推荐（骨架屏）→ 选菜 → 购物清单抽屉 + Toast
+// 主介面：輸入 → 推薦（骨架屏）→ 選菜 → 購物清單抽屜 + Toast
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { clearFridge, consume, generateShoppingList, getFridge, recommend, removeFridgeItem, specify, undo } from './api';
+import { Camera, ChefHat, Heart, MessageCircle, Refrigerator, ScanBarcode, ShoppingCart, Target, X } from 'lucide-react';
+import { addFridgeItem, api, clearFridge, consume, generateShoppingList, getFridge, recommend, removeFridgeItem, specify, undo } from './api';
 import RecipeCard from './components/RecipeCard';
 import ShoppingListDrawer from './components/ShoppingListDrawer';
 import FridgeChips from './components/FridgeChips';
-import KnowledgePanel from './components/KnowledgePanel';
 import PrepPanel from './components/PrepPanel';
-import CostPanel from './components/CostPanel';
 import RescueTool from './components/RescueTool';
-import StepTimer from './components/StepTimer';
+import CookMode from './components/CookMode';
+import SegmentedTabs from './components/SegmentedTabs';
 import EnvBar from './components/EnvBar';
 import InsightPanel from './components/InsightPanel';
+import ChatPanel from './components/ChatPanel';
+import AccessGate from './components/AccessGate';
+import VisionItemsEditor from './components/VisionItemsEditor';
+import BarcodeDialog from './components/BarcodeDialog';
+import TasteDialog from './components/TasteDialog';
+import MealPicker, { mealLabel, mealNow } from './components/MealPicker';
+import { loadTaste } from './taste';
+import { track } from './analytics';
+import { useOriginFrom, usePresence } from './hooks';
+import { createRecognizer, speak, speechSupported, stopSpeaking, ttsSupported } from './media';
 
 export default function App() {
   const [fridge, setFridge] = useState([]);
@@ -24,7 +34,10 @@ export default function App() {
   const [toasts, setToasts] = useState([]);
   const [cookMode, setCookMode] = useState(null);
   const [currentStep, setCurrentStep] = useState(0);
-  const [mode, setMode] = useState('stock');      // 'stock' 消库存 | 'specify' 指定点菜
+  const [mode, setMode] = useState('chat');       // 'chat' 對話助手 | 'stock' 消庫存 | 'specify' 指定點菜
+  const [readAloud, setReadAloud] = useState(ttsSupported);
+  const [voiceCtl, setVoiceCtl] = useState(false);
+  const [replay, setReplay] = useState(0);
   const [specifyInput, setSpecifyInput] = useState('');
   const [specifyLoading, setSpecifyLoading] = useState(false);
   const [specifyMissing, setSpecifyMissing] = useState([]);
@@ -34,51 +47,81 @@ export default function App() {
   const [visionItems, setVisionItems] = useState([]);
   const [visionLoading, setVisionLoading] = useState(false);
   const [visionMsg, setVisionMsg] = useState('');
+  const [visionAnchor, setVisionAnchor] = useState(null);
+  const [visionBatch, setVisionBatch] = useState(0);   // 每拍一張新照片，清單重新開始
+  const [barcodeOpen, setBarcodeOpen] = useState(false);
+  const [barcodeAnchor, setBarcodeAnchor] = useState(null);
+  const [tasteOpen, setTasteOpen] = useState(false);
+  const [tasteAnchor, setTasteAnchor] = useState(null);
+  const [gate, setGate] = useState('checking');   // 邀請碼：checking | needed | ok
   const fileRef = useRef(null);
   const inputRef = useRef(null);
   const specifyRef = useRef(null);
   const resultsRef = useRef(null);
 
-  const toast = useCallback((msg, action) => {
-    const id = Date.now();
-    setToasts(prev => [...prev, { id, msg, action }]);
-    setTimeout(() => setToasts(prev => prev.filter(t => t.id !== id)), action ? 8000 : 2200);
+  // Toast：先標記 leaving 播放離場動畫，再移除
+  const toastSeq = useRef(0);
+  const dismissToast = useCallback((id) => {
+    setToasts(prev => prev.map(t => (t.id === id ? { ...t, leaving: true } : t)));
+    setTimeout(() => setToasts(prev => prev.filter(t => t.id !== id)), 320);
   }, []);
+  const toast = useCallback((msg, action) => {
+    const id = ++toastSeq.current;
+    setToasts(prev => [...prev.slice(-2), { id, msg, action }]);   // 最多同時 3 則
+    setTimeout(() => dismissToast(id), action ? 8000 : 2600);
+  }, [dismissToast]);
 
   const loadFridge = useCallback(async () => {
     try {
       const r = await getFridge();
       setFridge(r.items || []);
-    } catch (e) { /* 冰箱加载失败静默 */ }
+      return r.items || [];
+    } catch (e) { return null; /* 冰箱載入失敗靜默 */ }
   }, []);
 
-  useEffect(() => { loadFridge(); }, [loadFridge]);
+  // 公開測試：先確認需不需要邀請碼；任何 API 回「需要邀請碼」也會切回輸入畫面
+  useEffect(() => {
+    api('/api/access', null, 'GET')
+      .then(r => setGate(r.required && !r.ok ? 'needed' : 'ok'))
+      .catch(() => setGate('ok'));
+    const onRequired = () => setGate('needed');
+    window.addEventListener('access-required', onRequired);
+    return () => window.removeEventListener('access-required', onRequired);
+  }, []);
 
-  const handleRecommend = async () => {
-    // 逻辑优化：文本框有字用文本框；文本框空但冰箱有库存 → 自动用冰箱库存推荐
+  useEffect(() => { if (gate === 'ok') { loadFridge(); loadTaste(); } }, [loadFridge, gate]);
+  const closeTaste = useCallback(() => setTasteOpen(false), []);
+
+  // freshFridge：剛放進冰箱、state 還沒更新時，由呼叫端直接給最新的冰箱內容（按鈕點擊時傳進來的是事件，忽略）
+  const [meal, setMeal] = useState(mealNow);   // 時段：早餐／午餐／晚餐／宵夜
+  const handleRecommend = async (freshFridge) => {
+    // 文字框有字用文字框；文字框空但冰箱有庫存 → 用冰箱庫存推薦
+    const items = Array.isArray(freshFridge) ? freshFridge : fridge;
     let text = inputText.trim();
+    let fromFridge = false;
     if (!text) {
-      if (!fridge.length) {
-        toast('冰箱是空的，先拍照/输入食材或想吃的菜～');
+      if (!items.length) {
+        toast('冰箱是空的，先拍照/輸入食材或想吃的菜～');
         return;
       }
-      text = '请用我冰箱里的现有食材推荐菜谱：' + fridge.map(i => `${i.name}${i.amount}${i.unit}`).join('、');
-      toast(`📦 已自动使用冰箱 ${fridge.length} 种库存推荐`);
+      text = `請用我冰箱裡剩下的食材推薦${mealLabel(meal)}：` + items.map(i => `${i.name}${i.amount}${i.unit}`).join('、');
+      fromFridge = true;
+      toast(`已使用冰箱裡的 ${items.length} 種食材推薦`);
     }
     setLoading(true);
     setRecipes([]);
     setSelectedIds({});
     setCookMode(null);
     try {
-      const r = await recommend(text);
+      const r = await recommend(text, { saveToFridge: !fromFridge, meal });
       setRecipes(r.matched_recipes || []);
       setSummary(r.summary || '');
       setRecMeta(r._meta || null);
-      toast(`推荐了 ${(r.matched_recipes || []).length} 道菜 🍳`);
+      toast(`推薦了 ${(r.matched_recipes || []).length} 道菜`);
       loadFridge();
       setTimeout(() => resultsRef.current?.scrollIntoView({ behavior: 'smooth' }), 100);
     } catch (e) {
-      toast('推荐失败：' + e.message);
+      toast('推薦失敗：' + e.message);
     } finally {
       setLoading(false);
     }
@@ -90,7 +133,7 @@ export default function App() {
 
   const handleSpecify = async () => {
     const dish = specifyInput.trim();
-    if (!dish) { toast('先告诉我你想吃什么菜～'); return; }
+    if (!dish) { toast('先告訴我你想吃什麼菜～'); return; }
     setSpecifyLoading(true);
     setRecipes([]);
     setSelectedIds({});
@@ -99,15 +142,15 @@ export default function App() {
     try {
       const r = await specify(dish);
       if (r.status === 'not_found') {
-        setSpecifyMsg(r.message || `没找到「${dish}」`);
+        setSpecifyMsg(r.message || `沒找到「${dish}」`);
       } else {
         setRecipes(r.matched_recipes || []);
         setSpecifyMissing(r.missing || []);
-        toast(`找到 ${(r.matched_recipes || []).length} 道「${dish}」相关菜 🎯`);
+        toast(`找到 ${(r.matched_recipes || []).length} 道「${dish}」相關的菜`);
         setTimeout(() => resultsRef.current?.scrollIntoView({ behavior: 'smooth' }), 100);
       }
     } catch (e) {
-      toast('查询失败：' + e.message);
+      toast('查詢失敗：' + e.message);
     } finally {
       setSpecifyLoading(false);
     }
@@ -115,7 +158,7 @@ export default function App() {
 
   const handleVisionFile = async (file) => {
     if (!file) return;
-    // 压缩到合理尺寸再上传
+    // 壓縮到合理尺寸再上傳
     const img = await createImageBitmap(file);
     const scale = Math.min(1, 1024 / Math.max(img.width, img.height));
     const canvas = document.createElement('canvas');
@@ -129,190 +172,214 @@ export default function App() {
     try {
       const r = await api('/api/vision/ingredients', { image_base64: b64 });
       setVisionItems(r.items || []);
+      setVisionBatch(b => b + 1);
       setVisionMsg(r.message || '');
     } catch (e) {
-      setVisionMsg('识别失败：' + e.message);
+      setVisionMsg('辨識失敗：' + e.message);
     } finally {
       setVisionLoading(false);
     }
   };
 
-  const confirmVision = async () => {
-    // 把识别到的食材写入冰箱
-    for (const it of visionItems) {
+  // 使用者在清單上確認（可能改過名稱、數量）後才寫入冰箱
+  const confirmVision = async (items) => {
+    let ok = 0;
+    for (const it of items) {
       if (it.name && it.name !== '未知食材') {
-        try { await api('/api/fridge/items', { name: it.name, amount: it.amount, unit: it.unit }); } catch (e) { /* 忽略 */ }
+        try { await addFridgeItem(it); ok += 1; } catch (e) { /* 單項失敗略過 */ }
       }
     }
     setVisionOpen(false);
     setVisionItems([]);
-    loadFridge();
-    toast(`已入库 ${visionItems.length} 种食材 🧊`);
+    toast(`已放進冰箱 ${ok} 種食材`);
+    // 先放進冰箱，再用冰箱裡的食材推薦
+    const latest = await loadFridge();
+    if (latest) handleRecommend(latest);
   };
+
+  // 掃條碼：剛買回來的東西，放進冰箱就好（不自動推薦）
+  const confirmBarcode = async (items) => {
+    let ok = 0;
+    for (const it of items) {
+      try { await addFridgeItem(it); ok += 1; } catch (e) { /* 單項失敗略過 */ }
+    }
+    track('barcode_to_fridge', { count: ok });
+    setBarcodeOpen(false);
+    toast(`已放進冰箱 ${ok} 種食材`);
+    loadFridge();
+  };
+  const closeBarcode = useCallback(() => setBarcodeOpen(false), []);
 
   const openShoppingList = async () => {
     const picked = recipes.filter(r => selectedIds[r.id]);
-    if (!picked.length) { toast('先勾选至少一道菜～'); return; }
+    if (!picked.length) { toast('先勾選至少一道菜～'); return; }
     try {
       const r = await generateShoppingList(picked);
       setShoppingList(r);
       setDrawerOpen(true);
     } catch (e) {
-      toast('生成失败：' + e.message);
+      toast('生成失敗：' + e.message);
     }
   };
 
   const handleFinishCook = async () => {
     const recipe = cookMode;
-    // HITL：确认扣减库存
+    // HITL：確認扣減庫存
     const spent = (recipe.ingredients_used || []).filter(i => i.is_existing).length;
-    if (!confirm(`🎉 做完「${recipe.title}」了吗？\n\n确认后将从冰箱扣减 ${spent} 种已有食材的用量（可撤销）。`)) return;
+    if (!confirm(`做完「${recipe.title}」了嗎？\n\n確認後將從冰箱釦減 ${spent} 種已有食材的用量（可撤銷）。`)) return;
     try {
       const r = await consume(recipe.id);
+      track('cook_finish', { recipe_id: recipe.id });
       loadFridge();
       setCookMode(null);
       const spentCount = (r.consumed?.length || 0) + (r.removed?.length || 0);
-      toast(`🎉 做完啦！已扣减库存（${spentCount} 种食材）`, {
-        label: '↩️ 撤销',
+      toast(`做完了！已扣減庫存（${spentCount} 種食材）`, {
+        label: '撤銷',
         onClick: async () => {
           const u = await undo();
           loadFridge();
-          toast(u.message || '已撤销');
+          toast(u.message || '已撤銷');
         },
       });
     } catch (e) {
-      toast('扣减失败：' + e.message);
+      toast('扣減失敗：' + e.message);
     }
   };
 
   const startCook = (recipe) => {
+    track('cook_start', { recipe_id: recipe.id });
     setCookMode(recipe);
     setCurrentStep(0);
   };
 
-  // 做菜专注模式：超大字号 + 分步 + 查刀工知识
-  if (cookMode) {
-    const steps = cookMode.steps || [];
-    const step = steps[currentStep];
-    const isLastStep = currentStep >= steps.length - 1;
-    // 备菜/烹饪阶段区分：步骤文本含处理/洗/切/腌/泡 → 备菜阶段
-    const PREP_KW = ['处理', '剥', '去虾线', '洗', '切', '腌', '泡', '剁', '拍', '打蛋', '焯'];
-    const isPrepPhase = step && PREP_KW.some(k => (step.instruction || '').includes(k));
-    const handleNextStep = () => {
-      if (!isLastStep) {
-        // 没到最后一步：正常翻页，绝不弹窗
-        setCurrentStep(currentStep + 1);
-      } else {
-        // 真正到最后一步才触发 HITL 确认
-        handleFinishCook();
-      }
+  // 做菜模式・朗讀當前步驟（手忙時不用看螢幕）
+  useEffect(() => {
+    if (!cookMode) { stopSpeaking(); return; }
+    if (!readAloud) { stopSpeaking(); return; }
+    const st = (cookMode.steps || [])[currentStep];
+    if (st) speak(`第${currentStep + 1}步，${st.title || ''}。${st.instruction}${st.tip ? '。小撇步：' + st.tip : ''}`);
+  }, [cookMode, currentStep, readAloud, replay]);
+
+  // 做菜模式・語音控制：說「下一步 / 上一步 / 再說一次」（手沾滿麵粉也能翻頁）
+  useEffect(() => {
+    if (!cookMode || !voiceCtl) return undefined;
+    let active = true;
+    let rec = null;
+    const n = (cookMode.steps || []).length;
+    const listen = () => {
+      rec = createRecognizer({
+        continuous: true,
+        onResult: (t) => {
+          if (/下一步|下一個|好了|然後呢/.test(t)) setCurrentStep(x => Math.min(n - 1, x + 1));
+          else if (/上一步|上一個|回去/.test(t)) setCurrentStep(x => Math.max(0, x - 1));
+          else if (/重複|再說|再唸|再念/.test(t)) setReplay(x => x + 1);
+        },
+        onEnd: () => { if (active) setTimeout(listen, 300); },  // 瀏覽器會自動斷線，持續重啟
+      });
+      rec?.start();
     };
+    listen();
+    return () => { active = false; rec?.stop(); };
+  }, [cookMode, voiceCtl]);
+
+  if (gate === 'needed') return <AccessGate onPass={() => setGate('ok')} />;
+  if (gate === 'checking') return <div className="min-h-dvh bg-slate-950" aria-busy="true" />;
+
+  if (cookMode) {
     return (
-      <div className="min-h-screen bg-ink-950 flex flex-col">
-        <div className="flex items-center justify-between p-4 border-b border-slate-800">
-          <button onClick={() => setCookMode(null)} className="text-slate-400 hover:text-white text-sm">← 返回</button>
-          <h1 className="text-lg font-bold text-slate-100">{cookMode.title}</h1>
-          <span className="text-xs text-slate-500">{currentStep + 1}/{steps.length}</span>
-        </div>
-        <div className="flex-1 flex flex-col items-center justify-center p-8 gap-8">
-          <div className="text-center">
-            {isPrepPhase && (
-              <div className="mb-2 inline-block text-xs font-bold px-2.5 py-1 rounded-full bg-sky-500/10 text-sky-400 border border-sky-500/30">🧺 备菜阶段</div>
-            )}
-            <div className="text-5xl font-black text-emerald-400 mb-3">{step.title}</div>
-            <p className="text-3xl text-slate-100 leading-relaxed max-w-2xl">{step.instruction}</p>
-            {step.tip && <p className="mt-4 text-xl text-amber-300/80">💡 {step.tip}</p>}
-            {step.timer_seconds > 0 && (
-              <StepTimer initialSeconds={step.timer_seconds} />
-            )}
-          </div>
-          {/* 查刀工/预处理：按当前菜的食材搜知识库 */}
-          <KnowledgePanel recipe={cookMode} />
-          <div className="flex gap-4">
-            <button
-              onClick={() => setCurrentStep(Math.max(0, currentStep - 1))}
-              disabled={currentStep === 0}
-              className="px-8 py-4 bg-slate-800 disabled:opacity-30 text-slate-200 text-xl font-bold rounded-2xl"
-            >上一步</button>
-            <button
-              onClick={handleNextStep}
-              className="px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xl font-bold rounded-2xl"
-            >
-              {isLastStep ? '完成 🎉' : '下一步 →'}
-            </button>
-          </div>
-        </div>
-      </div>
+      <>
+        <CookMode
+          recipe={cookMode}
+          step={currentStep}
+          onStep={setCurrentStep}
+          onExit={() => setCookMode(null)}
+          onFinish={handleFinishCook}
+          readAloud={readAloud}
+          onToggleReadAloud={() => setReadAloud(v => !v)}
+          voiceCtl={voiceCtl}
+          onToggleVoice={() => setVoiceCtl(v => !v)}
+          ttsSupported={ttsSupported}
+          speechSupported={speechSupported}
+        />
+        <Toasts toasts={toasts} dismiss={dismissToast} />
+      </>
     );
   }
 
   const selectedCount = Object.values(selectedIds).filter(Boolean).length;
+  const isChat = mode === 'chat';
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 relative overflow-hidden">
-      {/* 背景渐变漫反射光源（美化1.0）*/}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-500/10 blur-[140px] rounded-full pointer-events-none" />
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[500px] h-[250px] bg-teal-500/5 blur-[120px] rounded-full pointer-events-none" />
-      <div className="min-h-screen max-w-2xl mx-auto px-4 py-8 relative z-10">
-      {/* 顶部 */}
-      <header className="text-center mb-6">
-        <h1 className="text-3xl font-black text-slate-100 tracking-tight">
-          🍳 <span className="text-emerald-400">智能烹饪管家</span>
-        </h1>
-        <p className="text-sm text-slate-500 mt-2">消库存推荐 · 指定点菜 · 买菜不浪费</p>
+    <div className={`${isChat ? 'h-dvh flex flex-col' : 'min-h-dvh'} bg-slate-950 text-slate-100 relative`}>
+      {/* 背景：極淡的漫射光，不動（避免大面積移動的背景） */}
+      <div aria-hidden="true" className="fixed top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-500/10 blur-[140px] rounded-full pointer-events-none" />
+
+      {/* 頂部導覽：半透明材質，內容在下面捲動 */}
+      <header className="sticky top-0 z-30 shrink-0 material-chrome">
+        <div className="max-w-2xl mx-auto px-4 pt-[max(0.5rem,env(safe-area-inset-top))]">
+          <div className="h-12 flex items-center justify-between gap-3">
+            <h1 className="flex items-center gap-2 whitespace-nowrap">
+              <ChefHat className="size-5 text-emerald-400" strokeWidth={1.75} aria-hidden="true" />
+              <span className="text-[19px] font-bold tracking-wide text-slate-100">冰箱清庫存</span>
+              <span className="hidden sm:inline text-xs font-normal text-slate-400">冰箱料理對話助理</span>
+            </h1>
+            <div className="flex items-center gap-2 min-w-0">
+              <EnvBar />
+              <button
+                onClick={(e) => { setTasteAnchor(e.currentTarget.getBoundingClientRect()); setTasteOpen(true); }}
+                aria-haspopup="dialog" title="我喜歡／不喜歡吃"
+                className="shrink-0 h-8 px-3 rounded-full bg-slate-800/80 hover:bg-slate-700 text-xs font-semibold text-slate-200 inline-flex items-center gap-1.5"
+              ><Heart className="size-3.5 text-emerald-400" strokeWidth={2} />口味</button>
+            </div>
+          </div>
+          <div className="pb-3">
+            <SegmentedTabs label="功能" value={mode} onChange={setMode} tabs={[
+              { value: 'chat', icon: MessageCircle, label: '對話助手' },
+              { value: 'stock', icon: Refrigerator, label: '冰箱消庫存' },
+              { value: 'specify', icon: Target, label: '指定點菜' },
+            ]} />
+          </div>
+        </div>
       </header>
 
-      {/* 前台环境信息栏：时间/位置/天气 */}
-      <EnvBar />
-
-      {/* 模式切换 Tab */}
-      <div className="flex space-x-3 border-b border-slate-800 pb-3 mb-5">
-        <button
-          onClick={() => setMode('stock')}
-          className={`px-4 py-2 text-sm font-bold rounded-t-xl transition ${mode === 'stock'
-            ? 'border-b-2 border-emerald-500 text-emerald-400 bg-emerald-500/10'
-            : 'text-slate-400 hover:text-slate-200'}`}
-        >🧊 冰箱消库存</button>
-        <button
-          onClick={() => setMode('specify')}
-          className={`px-4 py-2 text-sm font-bold rounded-t-xl transition ${mode === 'specify'
-            ? 'border-b-2 border-emerald-500 text-emerald-400 bg-emerald-500/10'
-            : 'text-slate-400 hover:text-slate-200'}`}
-        >🎯 指定点菜</button>
-      </div>
-
-      {/* 指定点菜模式 */}
-      {mode === 'specify' ? (
+      <main className={`relative max-w-2xl w-full mx-auto px-4 ${isChat ? 'flex-1 min-h-0 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]' : 'pt-4 pb-28'}`}>
+      {isChat ? (
+        <ChatPanel
+          onCookStart={startCook}
+          onFridgeChange={loadFridge}
+          onOpenShoppingList={(list) => { setShoppingList(list); setDrawerOpen(true); }}
+          toast={toast}
+        />
+      ) : mode === 'specify' ? (
         <>
-          <section className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 mb-5">
-            <h2 className="text-sm font-bold text-slate-300 mb-3">🎯 想吃什么？查缺补漏</h2>
+          <section className="material rounded-3xl p-5 mb-5">
+            <h2 className="text-base font-semibold text-slate-100 mb-1">想吃什麼？</h2>
+            <p className="text-xs text-slate-400 mb-4">對照冰箱庫存，標出還缺哪些食材</p>
             <div className="flex gap-2">
               <input
                 ref={specifyRef}
                 value={specifyInput}
                 onChange={e => setSpecifyInput(e.target.value)}
-                onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); handleSpecify(); } }}
-                placeholder="例：番茄炒蛋 / 红烧肉 / 鱼香肉丝"
-                className="flex-1 bg-slate-950/60 border border-slate-800 rounded-xl px-3 py-3 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500/50"
+                onKeyDown={(e) => { if (e.key === 'Enter' && !e.nativeEvent.isComposing) { e.preventDefault(); handleSpecify(); } }}
+                placeholder="例：番茄炒蛋、紅燒肉"
+                className="flex-1 min-w-0 h-12 bg-slate-950/60 rounded-2xl px-4 text-[15px] text-slate-100 placeholder-slate-500 border border-transparent focus:outline-none focus:border-emerald-500/60"
               />
               <button
                 onClick={handleSpecify}
                 disabled={specifyLoading}
-                className="px-5 py-3 bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 font-bold rounded-xl transition"
+                className="h-12 px-5 bg-emerald-500 hover:brightness-110 disabled:opacity-50 text-on-accent font-semibold rounded-2xl whitespace-nowrap"
               >
-                {specifyLoading ? '⏳' : '查缺补漏'}
+                {specifyLoading ? '查詢中…' : '查缺補漏'}
               </button>
             </div>
-            <p className="text-xs text-slate-600 mt-2">自动对照冰箱库存，标出还缺哪些食材，一键补齐</p>
           </section>
 
-          {/* 缺失汇总 */}
           {specifyMissing.length > 0 && (
-            <div className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-4 mb-4">
-              <p className="text-sm text-amber-300 font-semibold mb-2">🛒 还缺这些，买齐就能做：</p>
+            <div className="rise-in rounded-3xl bg-amber-500/10 p-5 mb-4">
+              <p className="text-sm text-amber-300 font-semibold mb-3">還缺這些，買齊就能做</p>
               <div className="flex flex-wrap gap-2">
                 {specifyMissing.map((m, i) => (
-                  <span key={i} className="text-xs bg-slate-900/70 text-slate-300 px-2.5 py-1 rounded-lg border border-slate-700">
+                  <span key={i} className="text-xs bg-slate-900/70 text-slate-300 px-3 py-1.5 rounded-full">
                     {m.name} {m.amount}{m.unit}
                   </span>
                 ))}
@@ -321,66 +388,76 @@ export default function App() {
           )}
 
           {specifyMsg && !specifyMissing.length && (
-            <p className="mt-4 text-center text-sm text-amber-300/80">{specifyMsg}</p>
+            <p className="mt-4 text-center text-sm text-amber-300">{specifyMsg}</p>
           )}
         </>
       ) : (
         <>
-          {/* 冰箱库存（美化1.0：玻璃拟态 + 发光边框）*/}
-          <section className="bg-slate-900/70 backdrop-blur-xl border border-slate-800 rounded-2xl p-5 mb-5 shadow-2xl transition-all hover:border-slate-700/80">
+          <section className="material rounded-3xl p-5 mb-4">
             <div className="flex items-center justify-between mb-3">
-              <div className="flex items-center gap-2">
-                <span className="text-lg">🧊</span>
-                <h2 className="text-sm font-bold text-slate-200">我的冰箱库存</h2>
-                <span className="text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-400 font-mono">{fridge.length} 种食材</span>
+              <div className="flex items-baseline gap-2">
+                <h2 className="text-base font-semibold text-slate-100">我的冰箱</h2>
+                <span className="text-xs text-slate-500 font-mono">{fridge.length} 種</span>
               </div>
-              <button
-                onClick={() => setVisionOpen(true)}
-                className="px-3 py-1.5 bg-slate-800/80 hover:bg-slate-700 text-xs text-slate-300 rounded-xl border border-slate-700/60 transition flex items-center gap-1 shadow-sm"
-              >📷 拍照识食材</button>
+              <div className="flex items-center gap-2">
+                <button
+                  onClick={(e) => { setBarcodeAnchor(e.currentTarget.getBoundingClientRect()); setBarcodeOpen(true); }}
+                  className="h-9 px-3.5 bg-slate-800/80 hover:bg-slate-700 text-xs font-semibold text-slate-200 rounded-full inline-flex items-center gap-1.5"
+                ><ScanBarcode className="size-4" strokeWidth={1.75} />掃條碼</button>
+                <button
+                  onClick={(e) => { setVisionAnchor(e.currentTarget.getBoundingClientRect()); setVisionOpen(true); }}
+                  className="h-9 px-3.5 bg-slate-800/80 hover:bg-slate-700 text-xs font-semibold text-slate-200 rounded-full inline-flex items-center gap-1.5"
+                ><Camera className="size-4" strokeWidth={1.75} />拍照辨識</button>
+              </div>
             </div>
             <FridgeChips
               items={fridge}
               onRemove={async (name) => { await removeFridgeItem(name); loadFridge(); toast(`已移除 ${name}`); }}
-              onClear={async () => { if (confirm('确定清空冰箱？')) { await clearFridge(); loadFridge(); toast('冰箱已清空'); } }}
+              onClear={async () => {
+                // 可以撤銷的動作不跳確認框，改給「撤銷」
+                await clearFridge(); loadFridge();
+                toast('冰箱已清空', { label: '撤銷', onClick: async () => { const u = await undo(); loadFridge(); toast(u.message || '已撤銷'); } });
+              }}
             />
           </section>
 
-          {/* 输入与推荐主卡片（美化1.0：玻璃拟态 + 渐变发光按钮）*/}
-          <section className="bg-slate-900/70 backdrop-blur-xl border border-slate-800 rounded-2xl p-5 shadow-2xl space-y-4">
+          <section className="material rounded-3xl p-5 space-y-3">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-sm text-slate-400">這一餐</span>
+              <MealPicker value={meal} onChange={(k) => { setMeal(k); track('meal_pick', { meal: k, from: 'stock' }); }} />
+            </div>
             <textarea
               ref={inputRef}
               value={inputText}
               onChange={e => setInputText(e.target.value)}
               rows={3}
-              placeholder="例：想在20分钟内搞定晚餐，不要太辣。若不打字，点击按钮将直接分析冰箱所有食材～"
-              className="w-full bg-slate-950/90 border border-slate-800/90 rounded-xl p-3.5 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500/50 transition resize-none shadow-inner"
-              onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleRecommend(); } }}
+              placeholder="例：20 分鐘內搞定晚餐，不要太辣。不打字就直接用冰箱裡的食材推薦"
+              className="w-full bg-slate-950/60 rounded-2xl p-4 text-[15px] leading-relaxed text-slate-100 placeholder-slate-500 border border-transparent focus:outline-none focus:border-emerald-500/60 resize-none"
+              onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); handleRecommend(); } }}
             />
             <button
               onClick={handleRecommend}
               disabled={loading}
-              className="w-full py-3.5 bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 active:scale-[0.99] disabled:opacity-50 text-slate-950 font-black rounded-xl transition shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2 text-sm"
+              className="w-full h-12 bg-emerald-500 hover:brightness-110 disabled:opacity-50 text-on-accent font-semibold rounded-2xl flex items-center justify-center gap-2"
             >
-              <span>🔍</span>
-              <span>{loading ? '正在翻菜谱库…' : '一键智能生成推荐菜谱'}</span>
+              {loading ? '正在翻食譜…' : `推薦${mealLabel(meal)}`}
             </button>
-            <p className="text-center text-[11px] text-slate-500">
-              💡 {inputText.trim()
-                ? '按当前输入与需求匹配菜谱'
+            <p className="text-center text-xs text-slate-500">
+              {inputText.trim()
+                ? '依照你的描述找食譜'
                 : fridge.length > 0
-                  ? `已自动结合冰箱 ${fridge.length} 种食材量化规则匹配`
-                  : '输入食材或拍照后，为你推荐最省心的菜'}
+                  ? `會用冰箱裡剩下的 ${fridge.length} 種食材配一份${mealLabel(meal)}`
+                  : '輸入食材或拍照後，推薦最省事的菜'}
             </p>
           </section>
         </>
       )}
 
-      {/* 骨架屏 */}
-      {(loading || specifyLoading) && (
-        <div className="mt-5 space-y-4">
+      {/* 載入中：骨架屏顯示進行中的狀態 */}
+      {!isChat && (loading || specifyLoading) && (
+        <div className="mt-5 space-y-4" aria-busy="true" aria-label="載入中">
           {[0, 1, 2].map(i => (
-            <div key={i} className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5">
+            <div key={i} className="material rounded-3xl p-5">
               <div className="skeleton h-5 w-1/3 mb-3" />
               <div className="skeleton h-4 w-full mb-2" />
               <div className="skeleton h-4 w-2/3 mb-4" />
@@ -392,13 +469,11 @@ export default function App() {
         </div>
       )}
 
-      {/* 推荐结果 */}
-      {!loading && !specifyLoading && recipes.length > 0 && (
-        <div ref={resultsRef} className="mt-5">
+      {!isChat && !loading && !specifyLoading && recipes.length > 0 && (
+        <div ref={resultsRef} className="mt-6 rise-in">
           <p className="text-sm text-emerald-400 font-semibold mb-3">{summary}</p>
-          {/* 智能提示：临期/反思/口感/季节 */}
           <InsightPanel meta={recMeta} />
-          <div className="grid gap-4">
+          <div className="grid gap-4 mt-4">
             {recipes.map(recipe => (
               <RecipeCard
                 key={recipe.id}
@@ -409,30 +484,24 @@ export default function App() {
               />
             ))}
           </div>
-          {/* 备菜流水线（勾选 2 道以上出现）*/}
           {selectedCount >= 2 && <PrepPanel recipes={recipes.filter(r => selectedIds[r.id])} />}
-          {/* 伙食账本（勾选 ≥1 道出现）*/}
-          {selectedCount >= 1 && <CostPanel recipes={recipes.filter(r => selectedIds[r.id])} />}
-          {/* 翻车救场（常驻）*/}
           <RescueTool />
         </div>
       )}
+      </main>
 
-      {!loading && !specifyLoading && recipes.length === 0 && mode === 'stock' && (
-        <p className="mt-5 text-center text-sm text-slate-600">输入食材后，为你推荐最省心的菜</p>
-      )}
-
-      {/* 底部选择栏 */}
-      {selectedCount > 0 && (
-        <div className="fixed bottom-4 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-3xl bg-emerald-600 text-slate-950 rounded-2xl px-5 py-3 shadow-2xl flex items-center justify-between">
-          <span className="font-bold text-sm">已选 {selectedCount} 道菜</span>
-          <button onClick={openShoppingList} className="bg-slate-950 text-emerald-400 hover:bg-slate-800 px-4 py-2 rounded-xl text-sm font-bold transition">
-            🛒 生成购物清单
-          </button>
+      {/* 底部選擇欄：選了菜才浮出來，控制放在它影響的東西旁邊 */}
+      {!isChat && selectedCount > 0 && (
+        <div className="fixed z-30 bottom-[max(1rem,env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-2xl">
+          <div className="rise-in material-thick rounded-full pl-5 pr-1.5 py-1.5 flex items-center justify-between">
+            <span className="font-semibold text-sm text-slate-100">已選 {selectedCount} 道菜</span>
+            <button onClick={openShoppingList} className="h-10 px-4 bg-emerald-500 hover:brightness-110 text-on-accent rounded-full text-sm font-semibold inline-flex items-center gap-1.5">
+              <ShoppingCart className="size-4" strokeWidth={2} />產生購物清單
+            </button>
+          </div>
         </div>
       )}
 
-      {/* 购物清单抽屉 */}
       {shoppingList && (
         <ShoppingListDrawer
           isOpen={drawerOpen}
@@ -441,73 +510,101 @@ export default function App() {
         />
       )}
 
-      {/* 拍照识别弹窗 */}
-      {visionOpen && (
-        <div className="fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4" onClick={() => setVisionOpen(false)}>
-          <div className="bg-slate-900 border border-slate-700 rounded-2xl p-5 w-full max-w-md" onClick={e => e.stopPropagation()}>
-            <h3 className="text-lg font-bold text-slate-100 mb-3">📷 拍照/上传识别食材</h3>
-            <input
-              ref={fileRef}
-              type="file"
-              accept="image/*"
-              capture="environment"
-              className="hidden"
-              onChange={e => { const f = e.target.files?.[0]; if (f) handleVisionFile(f); e.target.value = ''; }}
-            />
-            <button
-              onClick={() => fileRef.current?.click()}
-              disabled={visionLoading}
-              className="w-full py-3 bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 font-bold rounded-xl transition"
-            >
-              {visionLoading ? '⏳ 识别中…' : '选择照片 / 拍摄'}
-            </button>
-            <p className="text-xs text-slate-500 mt-2">拍冰箱内部或一堆食材，自动识别种类和数量</p>
-            {visionMsg && <p className="text-xs text-slate-400 mt-2">{visionMsg}</p>}
-            {visionItems.length > 0 && (
-              <div className="mt-3 space-y-2 max-h-60 overflow-y-auto">
-                {visionItems.map((it, i) => (
-                  <div key={i} className="flex items-center gap-2 bg-slate-950/50 border border-slate-800 rounded-xl px-3 py-2">
-                    <span className="flex-1 text-sm text-slate-200">{it.name}</span>
-                    <input
-                      value={it.amount}
-                      onChange={e => { const arr = [...visionItems]; arr[i] = { ...it, amount: e.target.value }; setVisionItems(arr); }}
-                      className="w-16 bg-slate-800 border border-slate-700 rounded-lg px-2 py-1 text-sm text-slate-200 text-center"
-                    />
-                    <input
-                      value={it.unit}
-                      onChange={e => { const arr = [...visionItems]; arr[i] = { ...it, unit: e.target.value }; setVisionItems(arr); }}
-                      className="w-12 bg-slate-800 border border-slate-700 rounded-lg px-2 py-1 text-sm text-slate-200 text-center"
-                    />
-                    <button onClick={() => setVisionItems(arr => arr.filter((_, j) => j !== i))} className="text-slate-500 hover:text-red-400">✕</button>
-                  </div>
-                ))}
-              </div>
-            )}
-            {visionItems.length > 0 && (
-              <div className="flex gap-2 mt-4">
-                <button onClick={() => setVisionOpen(false)} className="flex-1 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold rounded-xl text-sm">取消</button>
-                <button onClick={confirmVision} className="flex-1 py-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold rounded-xl text-sm">✅ 确认入库</button>
-              </div>
-            )}
-          </div>
-        </div>
-      )}
+      <VisionDialog
+        open={visionOpen}
+        anchor={visionAnchor}
+        onClose={() => setVisionOpen(false)}
+        fileRef={fileRef}
+        loading={visionLoading}
+        message={visionMsg}
+        items={visionItems}
+        batch={visionBatch}
+        onFile={handleVisionFile}
+        onConfirm={confirmVision}
+      />
 
-      {/* Toast */}
-      <div className="fixed top-4 right-4 z-[60] space-y-2">
-        {toasts.map(t => (
-          <div key={t.id} className="toast-item bg-slate-800 border border-slate-700 text-slate-200 text-sm px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-3">
-            <span>{t.msg}</span>
-            {t.action && (
-              <button
-                onClick={() => { t.action.onClick(); setToasts(prev => prev.filter(x => x.id !== t.id)); }}
-                className="px-2.5 py-1 bg-emerald-600 text-slate-950 text-xs font-bold rounded-lg hover:bg-emerald-500 whitespace-nowrap"
-              >{t.action.label}</button>
-            )}
+      <BarcodeDialog open={barcodeOpen} anchor={barcodeAnchor} onClose={closeBarcode} onConfirm={confirmBarcode} />
+
+      <TasteDialog open={tasteOpen} anchor={tasteAnchor} onClose={closeTaste} toast={toast} />
+
+      <Toasts toasts={toasts} dismiss={dismissToast} />
+    </div>
+  );
+}
+
+// 拍照辨識：從「拍照辨識」按鈕長出來的彈窗（模態任務 → 變暗遮罩）
+function VisionDialog({ open, anchor, onClose, fileRef, loading, message, items, batch, onFile, onConfirm }) {
+  const [mounted, state] = usePresence(open);
+  const panelRef = useRef(null);
+  useOriginFrom(panelRef, anchor, mounted);
+  useEffect(() => {
+    if (!open) return undefined;
+    const onKey = (e) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open, onClose]);
+  if (!mounted) return null;
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+      <div className="absolute inset-0 scrim scrim-fade" data-state={state} onClick={onClose} />
+      <div ref={panelRef} role="dialog" aria-modal="true" aria-label="拍照辨識食材" data-state={state}
+        className="materialize relative w-full max-w-md material-thick bg-slate-900 rounded-3xl p-5">
+        <div className="flex items-start justify-between mb-4">
+          <div>
+            <h3 className="text-lg font-semibold text-slate-100">拍照辨識食材</h3>
+            <p className="text-xs text-slate-400 mt-0.5">拍冰箱內部或一堆食材，辨識後可以先修改名稱、數量和到期日，再放進冰箱</p>
           </div>
-        ))}
+          <button onClick={onClose} aria-label="關閉" className="w-9 h-9 -mr-1 rounded-full grid place-items-center bg-slate-800/70 hover:bg-slate-700 text-slate-300"><X className="size-4" /></button>
+        </div>
+        <input
+          ref={fileRef}
+          type="file"
+          accept="image/*"
+          capture="environment"
+          className="hidden"
+          onChange={e => { const f = e.target.files?.[0]; if (f) onFile(f); e.target.value = ''; }}
+        />
+        <button
+          onClick={() => fileRef.current?.click()}
+          disabled={loading}
+          className="w-full h-12 bg-emerald-500 hover:brightness-110 disabled:opacity-50 text-on-accent font-semibold rounded-2xl"
+        >
+          {loading ? '辨識中…' : items.length ? '重新拍一張' : '選擇照片／拍攝'}
+        </button>
+        {message && <p className="text-xs text-slate-400 mt-3" role="status">{message}</p>}
+        {items.length > 0 && (
+          <div className="mt-4 max-h-[50vh] overflow-y-auto scroll-edges -mx-1 px-1 py-1">
+            <VisionItemsEditor key={batch} items={items} onConfirm={onConfirm} confirmLabel="放進冰箱並推薦" />
+          </div>
+        )}
       </div>
-      </div>
+    </div>
+  );
+}
+
+// Toast：從上方滑入、往上方離開（同一條路徑）；帶操作的（例如撤銷）停留較久
+function Toasts({ toasts, dismiss }) {
+  return (
+    <div className="fixed z-[60] top-[max(0.75rem,env(safe-area-inset-top))] left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-sm flex flex-col items-center gap-2 pointer-events-none"
+      role="status" aria-live="polite">
+      {toasts.map(t => <ToastItem key={t.id} toast={t} dismiss={dismiss} />)}
+    </div>
+  );
+}
+
+function ToastItem({ toast, dismiss }) {
+  const [, state] = usePresence(!toast.leaving);
+  return (
+    <div data-state={state}
+      className="toast pointer-events-auto material-thick rounded-full pl-4 pr-1.5 py-1.5 min-h-11 text-sm text-slate-100 flex items-center gap-3 max-w-full">
+      <span className="py-1 pr-2.5">{toast.msg}</span>
+      {toast.action && (
+        <button
+          onClick={() => { toast.action.onClick(); dismiss(toast.id); }}
+          className="h-8 px-3 bg-emerald-500 hover:brightness-110 text-on-accent text-xs font-semibold rounded-full whitespace-nowrap"
+        >{toast.action.label}</button>
+      )}
     </div>
   );
 }

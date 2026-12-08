@@ -40,13 +40,13 @@
       "optional": false
     },
     {
-      "name": "龙牌酱油",
+      "name": "酱油",
       "amount": "100",
       "unit": "g",
       "optional": false
     },
     {
-      "name": "辣妹子酱",
+      "name": "辣椒酱",
       "amount": "100.0",
       "unit": "g",
       "optional": false
@@ -167,7 +167,7 @@
     {
       "step_number": 4,
       "title": "煮制",
-      "instruction": "倒入炸好的寸骨，调入料酒、味精、龙牌酱油、辣妹子酱、盐，加入适量水，改小火煮半小时。",
+      "instruction": "倒入炸好的寸骨，调入料酒、味精、酱油、辣椒酱、盐，加入适量水，改小火煮半小时。",
       "timer_seconds": 1800,
       "tip": "小火慢煮，让香料味渗入肉中。"
     },

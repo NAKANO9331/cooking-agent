@@ -1,0 +1,52 @@
+<svg viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg" role="img" data-kami-chart="bar" data-kami-spec="{&quot;categories&quot;:[&quot;易學&quot;,&quot;速度&quot;,&quot;合適度&quot;,&quot;便利&quot;,&quot;介面&quot;,&quot;再使用&quot;],&quot;decimals&quot;:1,&quot;series&quot;:[{&quot;name&quot;:&quot;第一輪 V1.0&quot;,&quot;values&quot;:[3.1,2.4,3.4,2.2,2.6,3.0]},{&quot;name&quot;:&quot;第二輪 V2.0&quot;,&quot;values&quot;:[4.2,3.3,4.0,4.6,4.1,4.0]}],&quot;type&quot;:&quot;bar&quot;,&quot;unit&quot;:&quot;平均分數（1–5）&quot;}">
+  <rect width="100%" height="100%" fill="#f5f4ed"/>
+  <line x1="38.2" y1="224" x2="676" y2="224" stroke="#e8e7e1" stroke-width="0.8"/>
+  <text x="30.2" y="228" fill="#6b6a64" font-size="11" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">0</text>
+  <line x1="38.2" y1="184" x2="676" y2="184" stroke="#e8e7e1" stroke-width="0.8"/>
+  <text x="30.2" y="188" fill="#6b6a64" font-size="11" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">1</text>
+  <line x1="38.2" y1="144" x2="676" y2="144" stroke="#e8e7e1" stroke-width="0.8"/>
+  <text x="30.2" y="148" fill="#6b6a64" font-size="11" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">2</text>
+  <line x1="38.2" y1="104" x2="676" y2="104" stroke="#e8e7e1" stroke-width="0.8"/>
+  <text x="30.2" y="108" fill="#6b6a64" font-size="11" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">3</text>
+  <line x1="38.2" y1="64" x2="676" y2="64" stroke="#e8e7e1" stroke-width="0.8"/>
+  <text x="30.2" y="68" fill="#6b6a64" font-size="11" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">4</text>
+  <line x1="38.2" y1="24" x2="676" y2="24" stroke="#e8e7e1" stroke-width="0.8"/>
+  <text x="30.2" y="28" fill="#6b6a64" font-size="11" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">5</text>
+  <text x="8" y="124" fill="#6b6a64" font-size="11" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle" transform="rotate(-90 8 124)">平均分數（1–5）</text>
+  <line x1="38.16" y1="224" x2="676" y2="224" stroke="#141413" stroke-width="0.8"/>
+  <rect x="55.3" y="100" width="32" height="124" fill="#1B365D" rx="2"/>
+  <text x="71.3" y="96" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle" font-weight="500">3.1</text>
+  <rect x="95.3" y="56" width="32" height="168" fill="#504e49" rx="2"/>
+  <text x="111.3" y="52" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">4.2</text>
+  <text x="91.3" y="246" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">易學</text>
+  <rect x="161.6" y="128" width="32" height="96" fill="#1B365D" rx="2"/>
+  <text x="177.6" y="124" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle" font-weight="500">2.4</text>
+  <rect x="201.6" y="92" width="32" height="132" fill="#504e49" rx="2"/>
+  <text x="217.6" y="88" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">3.3</text>
+  <text x="197.6" y="246" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">速度</text>
+  <rect x="267.9" y="88" width="32" height="136" fill="#1B365D" rx="2"/>
+  <text x="283.9" y="84" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle" font-weight="500">3.4</text>
+  <rect x="307.9" y="64" width="32" height="160" fill="#504e49" rx="2"/>
+  <text x="323.9" y="60" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">4.0</text>
+  <text x="303.9" y="246" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">合適度</text>
+  <rect x="374.2" y="136" width="32" height="88" fill="#1B365D" rx="2"/>
+  <text x="390.2" y="132" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle" font-weight="500">2.2</text>
+  <rect x="414.2" y="40" width="32" height="184" fill="#504e49" rx="2"/>
+  <text x="430.2" y="36" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">4.6</text>
+  <text x="410.2" y="246" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">便利</text>
+  <rect x="480.5" y="120" width="32" height="104" fill="#1B365D" rx="2"/>
+  <text x="496.5" y="116" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle" font-weight="500">2.6</text>
+  <rect x="520.5" y="60" width="32" height="164" fill="#504e49" rx="2"/>
+  <text x="536.5" y="56" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">4.1</text>
+  <text x="516.5" y="246" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">介面</text>
+  <rect x="586.8" y="104" width="32" height="120" fill="#1B365D" rx="2"/>
+  <text x="602.8" y="100" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle" font-weight="500">3.0</text>
+  <rect x="626.8" y="64" width="32" height="160" fill="#504e49" rx="2"/>
+  <text x="642.8" y="60" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">4.0</text>
+  <text x="622.8" y="246" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="middle">再使用</text>
+  <line x1="38.2" y1="268" x2="676" y2="268" stroke="#e8e7e1" stroke-width="0.8"/>
+  <rect x="38.2" y="281" width="12" height="12" fill="#1B365D" rx="2"/>
+  <text x="56.2" y="292" fill="#504e49" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif">第一輪 V1.0</text>
+  <rect x="157.8" y="281" width="12" height="12" fill="#504e49" rx="2"/>
+  <text x="175.8" y="292" fill="#504e49" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif">第二輪 V2.0</text>
+</svg>

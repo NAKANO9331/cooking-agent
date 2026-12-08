@@ -33,7 +33,7 @@
       "optional": false
     },
     {
-      "name": "60°三花米酒",
+      "name": "60°米酒",
       "amount": "170.0",
       "unit": "g",
       "optional": false
@@ -56,7 +56,7 @@
     {
       "step_number": 2,
       "title": "腌制",
-      "instruction": "加矿泉水800克、白醋250克、60°三花米酒170克、盐60克，装入泡菜坛密封腌制。",
+      "instruction": "加矿泉水800克、白醋250克、60°米酒170克、盐60克，装入泡菜坛密封腌制。",
       "timer_seconds": 0,
       "tip": "腌制一周以上风味更佳。"
     }

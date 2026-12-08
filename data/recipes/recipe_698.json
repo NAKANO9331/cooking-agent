@@ -52,7 +52,7 @@
       "optional": false
     },
     {
-      "name": "美极鲜味汁",
+      "name": "鲜味汁",
       "amount": "20.0",
       "unit": "g",
       "optional": false
@@ -64,7 +64,7 @@
       "optional": false
     },
     {
-      "name": "东古一品鲜酱油",
+      "name": "一品鲜酱油",
       "amount": "10.0",
       "unit": "g",
       "optional": false
@@ -92,7 +92,7 @@
     {
       "step_number": 1,
       "title": "调制味汁",
-      "instruction": "取高汤100克、美极鲜味汁20克、老抽10克、东古一品鲜酱油10克、糖5克、鸡精3克、味精2克调成自制味汁备用。",
+      "instruction": "取高汤100克、鲜味汁20克、老抽10克、一品鲜酱油10克、糖5克、鸡精3克、味精2克调成自制味汁备用。",
       "timer_seconds": 0,
       "tip": "味汁可提前调好，方便使用。"
     },

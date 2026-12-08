@@ -89,7 +89,7 @@
       "optional": false
     },
     {
-      "name": "保宁醋",
+      "name": "醋",
       "amount": "2.0",
       "unit": "g",
       "optional": false
@@ -99,7 +99,7 @@
     {
       "step_number": 1,
       "title": "调底料",
-      "instruction": "将窝油、芽菜末各6克，猪油、红油各4克，芝麻酱3克，保宁醋2克放入碗中，加鲜汤20克调匀。",
+      "instruction": "将窝油、芽菜末各6克，猪油、红油各4克，芝麻酱3克，醋2克放入碗中，加鲜汤20克调匀。",
       "timer_seconds": 0,
       "tip": "底料需充分搅拌，使调料融合。"
     },

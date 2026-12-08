@@ -46,7 +46,7 @@
       "optional": false
     },
     {
-      "name": "李锦记香辣酱",
+      "name": "香辣酱",
       "amount": "30.0",
       "unit": "g",
       "optional": false
@@ -105,7 +105,7 @@
     {
       "step_number": 2,
       "title": "炒底料",
-      "instruction": "锅入底油烧至四成热，下入李锦记香辣酱、豆瓣、豆豉等调料拌匀炒香。",
+      "instruction": "锅入底油烧至四成热，下入香辣酱、豆瓣、豆豉等调料拌匀炒香。",
       "timer_seconds": 0,
       "tip": "小火炒香，避免炒糊。"
     },

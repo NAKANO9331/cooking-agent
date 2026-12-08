@@ -113,7 +113,7 @@
       "optional": false
     },
     {
-      "name": "东古一品鲜",
+      "name": "一品鲜酱油",
       "amount": "1.0",
       "unit": "瓶",
       "optional": false
@@ -137,7 +137,7 @@
       "optional": false
     },
     {
-      "name": "味达美",
+      "name": "味极鲜酱油",
       "amount": "80.0",
       "unit": "g",
       "optional": false
@@ -180,7 +180,7 @@
     {
       "step_number": 4,
       "title": "调制汤汁",
-      "instruction": "将水、料酒、糖、味粉、东古一品鲜、葱油、老抽、米醋、味达美、香油、鸡粉混合均匀，倒入汤桶中。",
+      "instruction": "将水、料酒、糖、味粉、一品鲜酱油、葱油、老抽、米醋、味极鲜酱油、香油、鸡粉混合均匀，倒入汤桶中。",
       "timer_seconds": 0,
       "tip": "汤汁需没过鱼身。"
     },

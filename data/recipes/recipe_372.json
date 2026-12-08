@@ -58,7 +58,7 @@
       "optional": false
     },
     {
-      "name": "美极鲜",
+      "name": "鲜味汁",
       "amount": "5.0",
       "unit": "g",
       "optional": false
@@ -86,7 +86,7 @@
     {
       "step_number": 1,
       "title": "腌制牛柳",
-      "instruction": "把牛柳切条，放入调料（黑胡椒碎、味精、白糖、黑胡椒粉、美极鲜、生粉、盐、植物油）腌制，备用。",
+      "instruction": "把牛柳切条，放入调料（黑胡椒碎、味精、白糖、黑胡椒粉、鲜味汁、生粉、盐、植物油）腌制，备用。",
       "timer_seconds": 600,
       "tip": "腌制时间越长越入味。"
     },

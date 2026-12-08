@@ -113,7 +113,7 @@
   ],
   "seasonings": [
     {
-      "name": "六必居干黄酱",
+      "name": "干黄酱",
       "amount": "250.0",
       "unit": "g",
       "optional": false
@@ -174,7 +174,7 @@
     {
       "step_number": 4,
       "title": "调制酱料",
-      "instruction": "将六必居干黄酱250克加入清水75克稀释，再加入葱伴侣甜面酱100克充分调匀备用。",
+      "instruction": "将干黄酱250克加入清水75克稀释，再加入葱伴侣甜面酱100克充分调匀备用。",
       "timer_seconds": 0,
       "tip": "黄酱要澥开，稀稠适中。"
     },

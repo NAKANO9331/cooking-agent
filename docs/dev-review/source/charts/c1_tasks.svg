@@ -1,0 +1,23 @@
+<svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg" role="img" data-kami-chart="hbar" data-kami-spec="{&quot;focus&quot;:5,&quot;items&quot;:[{&quot;label&quot;:&quot;T1 食材推薦&quot;,&quot;value&quot;:9},{&quot;label&quot;:&quot;T2 指定點菜&quot;,&quot;value&quot;:7},{&quot;label&quot;:&quot;T5 購物清單&quot;,&quot;value&quot;:7},{&quot;label&quot;:&quot;T4 做菜模式完成&quot;,&quot;value&quot;:6},{&quot;label&quot;:&quot;T3 拍照入庫&quot;,&quot;value&quot;:5},{&quot;label&quot;:&quot;T6 追問/換一道&quot;,&quot;value&quot;:4}],&quot;type&quot;:&quot;hbar&quot;,&quot;unit&quot;:&quot;完成人數（共 10 人）&quot;}">
+  <rect width="100%" height="100%" fill="#f5f4ed"/>
+  <text x="106.2" y="20" fill="#6b6a64" font-size="11" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif">完成人數（共 10 人）</text>
+  <text x="92.2" y="48" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">T1 食材推薦</text>
+  <rect x="106.2" y="35" width="537.1" height="18" fill="#b8b7b0" rx="2"/>
+  <text x="651.3" y="48" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif">9</text>
+  <text x="92.2" y="78" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">T2 指定點菜</text>
+  <rect x="106.2" y="65" width="417.8" height="18" fill="#b8b7b0" rx="2"/>
+  <text x="531.9" y="78" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif">7</text>
+  <text x="92.2" y="108" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">T5 購物清單</text>
+  <rect x="106.2" y="95" width="417.8" height="18" fill="#b8b7b0" rx="2"/>
+  <text x="531.9" y="108" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif">7</text>
+  <text x="92.2" y="138" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">T4 做菜模式完成</text>
+  <rect x="106.2" y="125" width="358.1" height="18" fill="#b8b7b0" rx="2"/>
+  <text x="472.2" y="138" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif">6</text>
+  <text x="92.2" y="168" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">T3 拍照入庫</text>
+  <rect x="106.2" y="155" width="298.4" height="18" fill="#b8b7b0" rx="2"/>
+  <text x="412.6" y="168" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif">5</text>
+  <text x="92.2" y="198" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" text-anchor="end">T6 追問/換一道</text>
+  <rect x="106.2" y="185" width="238.7" height="18" fill="#1B365D" rx="2"/>
+  <text x="352.9" y="198" fill="#141413" font-size="12" font-family="'TsangerJinKai02', 'Source Han Serif SC', 'Source Han Serif CN', 'Noto Serif CJK SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Charter, Georgia, serif" font-weight="500">4</text>
+  <line x1="106.2" y1="31" x2="106.2" y2="207" stroke="#141413" stroke-width="0.8"/>
+</svg>

@@ -185,13 +185,13 @@
       "optional": false
     },
     {
-      "name": "龙牌酱油",
+      "name": "酱油",
       "amount": "100",
       "unit": "g",
       "optional": false
     },
     {
-      "name": "美极鲜味汁",
+      "name": "鲜味汁",
       "amount": "300.0",
       "unit": "g",
       "optional": false
@@ -302,7 +302,7 @@
     {
       "step_number": 6,
       "title": "调味煮制",
-      "instruction": "调入龙牌酱油400克、美极鲜味汁300克、盐200克、白糖150克、老抽100克、蚝油50克，保持小火继续煮90分钟。",
+      "instruction": "调入酱油400克、鲜味汁300克、盐200克、白糖150克、老抽100克、蚝油50克，保持小火继续煮90分钟。",
       "timer_seconds": 5400,
       "tip": "保持小火，让香料充分释放。"
     },

@@ -1,5 +1,6 @@
-// 🚨 翻车救场小工具：咸了/酸了/太辣 → 紧急补救公式
+// 翻車救場小工具：鹹了/酸了/太辣 → 緊急補救公式
 import { useState } from 'react';
+import { Check, ChevronDown } from 'lucide-react';
 import { api } from '../api';
 
 export default function RescueTool() {
@@ -8,7 +9,7 @@ export default function RescueTool() {
   const [results, setResults] = useState([]);
   const [loading, setLoading] = useState(false);
 
-  const quick = ['咸了', '太辣', '酸了', '糊了', '汤太稀', '肉太老'];
+  const quick = ['鹹了', '太辣', '酸了', '糊了', '湯太稀', '肉太老'];
 
   const search = async (p) => {
     const q = p || problem;
@@ -18,20 +19,20 @@ export default function RescueTool() {
       const r = await api('/api/rescue?problem=' + encodeURIComponent(q), null, 'GET');
       setResults(r.results || []);
     } catch (e) {
-      setResults([{ problem: '出错', fixes: [e.message] }]);
+      setResults([{ problem: '出錯', fixes: [e.message] }]);
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <div className="mt-4 bg-slate-900/60 border border-slate-800 rounded-2xl overflow-hidden">
+    <div className="mt-4 material rounded-3xl overflow-hidden">
       <button
         onClick={() => setOpen(o => !o)}
         className="w-full flex items-center justify-between px-5 py-3 text-sm text-slate-300 hover:text-white"
       >
-        <span>🚨 翻车救场</span>
-        <span>{open ? '收起 ▲' : '展开 ▼'}</span>
+        <span>翻車救場</span>
+        <ChevronDown className={`size-4 transition-transform duration-200 ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
       </button>
       {open && (
         <div className="px-5 pb-5">
@@ -40,14 +41,14 @@ export default function RescueTool() {
               value={problem}
               onChange={e => setProblem(e.target.value)}
               onKeyDown={e => { if (e.key === 'Enter') search(); }}
-              placeholder="例：菜做咸了 / 太辣了 / 汤太稀"
+              placeholder="例：菜做鹹了 / 太辣了 / 湯太稀"
               className="flex-1 bg-slate-950/60 border border-slate-800 rounded-xl px-3 py-2.5 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500/50"
             />
             <button
               onClick={() => search()}
               disabled={loading}
-              className="px-4 py-2.5 bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 font-bold rounded-xl text-sm"
-            >救场</button>
+              className="px-4 py-2.5 bg-emerald-500 hover:brightness-110 disabled:opacity-50 text-on-accent font-bold rounded-xl text-sm"
+            >救場</button>
           </div>
           <div className="flex flex-wrap gap-1.5 mt-2.5">
             {quick.map(q => (
@@ -61,11 +62,11 @@ export default function RescueTool() {
             <div className="mt-3 space-y-2">
               {results.map((r, i) => (
                 <div key={i} className="bg-amber-500/10 border border-amber-500/30 rounded-xl p-3">
-                  <div className="text-sm font-bold text-amber-300 mb-1.5">🔥 {r.problem}</div>
+                  <div className="text-sm font-bold text-amber-300 mb-1.5">{r.problem}</div>
                   <div className="space-y-1">
                     {r.fixes.map((f, j) => (
                       <div key={j} className="text-sm text-slate-300 flex items-start gap-2">
-                        <span className="text-emerald-400 mt-0.5">✔</span>{f}
+                        <Check className="size-4 mt-0.5 shrink-0 text-emerald-400" strokeWidth={2} aria-hidden="true" />{f}
                       </div>
                     ))}
                   </div>

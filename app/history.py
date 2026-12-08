@@ -32,13 +32,14 @@ def log_operation(user_id: int, action: str, detail: str,
     with _lock, _connect() as conn:
         cur = conn.execute(
             "INSERT INTO operation_log (user_id, action, detail, snapshot_before, snapshot_after, created_at) "
-            "VALUES (?,?,?,?,?,?)",
+            "VALUES (?,?,?,?,?,?) RETURNING id",
             (user_id, action, detail,
              json.dumps(snapshot_before, ensure_ascii=False),
              json.dumps(snapshot_after, ensure_ascii=False),
              int(time.time())))
+        log_id = cur.fetchone()[0]
         conn.commit()
-        return cur.lastrowid
+        return log_id
 
 
 def get_history(user_id: int, limit: int = 10) -> list[dict]:

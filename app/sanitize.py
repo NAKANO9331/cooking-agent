@@ -40,8 +40,10 @@ def sanitize_ingredient(name: str, amount: object = "", unit: str = "") -> tuple
         clean_unit = "g"
     elif "ml" in clean_unit or "毫升" in clean_unit:
         clean_unit = "ml"
-    elif "个" in clean_unit or "只" in clean_unit:
+    elif "个" in clean_unit or "只" in clean_unit or "個" in clean_unit:
         clean_unit = "个"
+    elif clean_unit in ("颗", "顆"):
+        clean_unit = "颗"
     elif "斤" in clean_unit:
         clean_unit = "斤"
     elif "根" in clean_unit:
@@ -84,6 +86,7 @@ def sanitize_parsed(parsed: dict) -> dict:
         cleaned.append({"name": name, "amount": amount, "unit": unit})
     out["available"] = cleaned
     out["seasonings"] = [str(s).strip() for s in (parsed or {}).get("seasonings", []) if str(s).strip()]
-    out["appliances"] = [str(a).strip() for a in (parsed or {}).get("appliances", []) if str(a).strip()]
+    from app.locale_tw import normalize_appliance
+    out["appliances"] = [normalize_appliance(str(a)) for a in (parsed or {}).get("appliances", []) if str(a).strip()]
     out["restrictions"] = [str(r).strip() for r in (parsed or {}).get("restrictions", []) if str(r).strip()]
     return out

@@ -1,7 +1,7 @@
 {
   "id": "recipe_882",
   "title": "焖芸豆面",
-  "description": "手擀面与芸豆丝焖制，搭配槐茂酱油和醋，风味独特",
+  "description": "手擀面与芸豆丝焖制，搭配酱油和醋，风味独特",
   "cuisine": "家常菜",
   "prep_time_minutes": 15,
   "cook_time_minutes": 10,
@@ -47,7 +47,7 @@
   ],
   "seasonings": [
     {
-      "name": "槐茂酱油",
+      "name": "酱油（拌面上色）",
       "amount": "15.0",
       "unit": "g",
       "optional": false
@@ -65,7 +65,7 @@
       "optional": false
     },
     {
-      "name": "槐茂醋",
+      "name": "醋",
       "amount": "5.0",
       "unit": "g",
       "optional": false
@@ -81,7 +81,7 @@
     {
       "step_number": 1,
       "title": "煮面条",
-      "instruction": "将手擀面350克放入开水锅中煮至八成熟，捞出沥干，拌入槐茂酱油15克，备用",
+      "instruction": "将手擀面350克放入开水锅中煮至八成熟，捞出沥干，拌入酱油15克，备用",
       "timer_seconds": 180,
       "tip": "面条不要煮太熟，后续还要焖制"
     },
@@ -102,9 +102,9 @@
     {
       "step_number": 4,
       "title": "调味出锅",
-      "instruction": "待水分蒸发、面条熟透，撒上生蒜末10克，烹入槐茂醋5克，淋少许香油，拌匀即可",
+      "instruction": "待水分蒸发、面条熟透，撒上生蒜末10克，烹入醋5克，淋少许香油，拌匀即可",
       "timer_seconds": 30,
-      "tip": "槐茂酱油为保定特产，风味独特"
+      "tip": "用保定当地的酱油，风味更道地"
     }
   ],
   "nutrition_highlights": {

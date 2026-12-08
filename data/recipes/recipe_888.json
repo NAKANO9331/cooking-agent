@@ -65,7 +65,7 @@
       "optional": false
     },
     {
-      "name": "保宁醋",
+      "name": "醋",
       "amount": "4.0",
       "unit": "g",
       "optional": false
@@ -105,7 +105,7 @@
     {
       "step_number": 1,
       "title": "调底料",
-      "instruction": "将面条鲜酱油5克、保宁醋4克、盐3克、糖2克、味精1克放入碗中，加洗净的豌豆尖30克。",
+      "instruction": "将面条鲜酱油5克、醋4克、盐3克、糖2克、味精1克放入碗中，加洗净的豌豆尖30克。",
       "timer_seconds": 0,
       "tip": "豌豆尖最后烫熟，保持脆嫩。"
     },

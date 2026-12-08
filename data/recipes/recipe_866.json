@@ -34,7 +34,7 @@
   ],
   "seasonings": [
     {
-      "name": "龙牌酱油",
+      "name": "酱油",
       "amount": "100.0",
       "unit": "g",
       "optional": false
@@ -93,7 +93,7 @@
     {
       "step_number": 2,
       "title": "腌制",
-      "instruction": "将猪血片放入盆中，加龙牌酱油3克、盐2克、味精1克抓匀入味。",
+      "instruction": "将猪血片放入盆中，加酱油3克、盐2克、味精1克抓匀入味。",
       "timer_seconds": 300,
       "tip": "腌制5分钟，让底味渗入。"
     },
