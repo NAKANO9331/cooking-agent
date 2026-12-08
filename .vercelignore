@@ -1,0 +1,18 @@
+# Vercel 部署時不上傳（.env 的金鑰改用 Vercel 環境變數設定）
+.env
+.venv/
+.git/
+**/__pycache__/
+.pytest_cache/
+frontend-app/node_modules/
+data/app.db*
+data/chat_memory.db*
+data/chroma_db/
+data/models/
+data/share-logs/
+data/source_extracted/
+eval/results/
+eval/candidates*.jsonl
+docs/
+tests/
+scripts/

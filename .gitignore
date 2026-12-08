@@ -10,3 +10,17 @@ data/chroma_db/
 
 data/source_extracted/
 
+data/chat_memory.db*
+.pytest_cache/
+eval/results/
+frontend-app/dist/
+frontend-app/node_modules/
+eval/candidates*.jsonl
+data/share-logs/
+
+# Vercel 部署用的模型（平的資料夾，約 91MB）要進 git，GitHub 自動部署才拿得到
+
+.vercel/
+.vercel
+.env*
+.firebase/
