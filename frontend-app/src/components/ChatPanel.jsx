@@ -4,10 +4,11 @@
 // 每則回覆可以評「有幫助／沒幫助」（沒幫助可選原因與留言）；隱私設定決定收集多少使用數據（見 ../analytics.js）
 import { Fragment, useEffect, useRef, useState } from 'react';
 import {
-  ArrowLeftRight, ArrowUp, AudioLines, BookOpen, Camera, ChefHat, ChevronRight, Copy, History, LifeBuoy, Lock, Mic,
+  ArrowLeftRight, ArrowUp, AudioLines, BookOpen, Camera, ChevronRight, Copy, History, LifeBuoy, Lock, Mic,
   Pencil, Plus, Refrigerator, RefreshCw, RotateCcw, ShoppingCart, Square, ThumbsDown, ThumbsUp, Trash2, TriangleAlert, Trophy, Undo2,
   Volume2, X,
 } from 'lucide-react';
+import { CatLogo } from './Doodles';
 import { CONSENT_LEVELS, getConsent, hasChosenConsent, setConsent, track } from '../analytics';
 import {
   addFridgeItem, api, deleteThread, getGreeting, listThreads, renameThread, rewindChat, streamChat,
@@ -837,10 +838,10 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
       <div className="flex-1 min-h-0 overflow-y-auto px-4 py-4 space-y-5 scroll-edges">
         {messages.length === 0 && (
           <div className="text-center pt-8 rise-in">
-            <div className="mx-auto mb-4 size-16 rounded-full bg-emerald-500/10 text-emerald-400 grid place-items-center">
-              <ChefHat className="size-8" strokeWidth={1.5} />
+            <div className="mx-auto mb-3 text-[var(--line)] grid place-items-center">
+              <CatLogo className="size-16" title="大廚貓" />
             </div>
-            <p className="text-lg font-semibold text-slate-100">今天想煮什麼？</p>
+            <p className="text-xl title-hand text-slate-100 pl-[0.18em]">今天想煮什麼？</p>
             <p className="text-sm text-slate-400 mt-1.5 max-w-sm mx-auto">
               {greeting?.text || '說說冰箱有什麼、想吃什麼，或直接拍一張冰箱照片給我'}
             </p>

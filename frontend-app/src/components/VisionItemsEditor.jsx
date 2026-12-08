@@ -40,12 +40,14 @@ const fieldCls = 'min-w-0 bg-slate-950/60 rounded-xl px-2.5 text-slate-100 place
 const inputCls = `h-9 text-sm ${fieldCls}`;
 const dateCls = `h-8 text-xs ${fieldCls}`;
 
-export default function VisionItemsEditor({ items, onConfirm, confirmLabel = '放進冰箱' }) {
+export default function VisionItemsEditor({ items, onConfirm, confirmLabel = '放進冰箱', startBlank = false }) {
   const initial = useMemo(() => {
     const list = items || [];
     const unnamedScans = list.filter(it => !(it.name || '').trim() && it.codes?.length);   // mergeItems 會丟掉沒名稱的
-    return [...mergeItems(list), ...unnamedScans].map(toRow);
-  }, [items]);
+    const rows = [...mergeItems(list), ...unnamedScans].map(toRow);
+    // 手動輸入：一開始就給一行空白讓人直接填
+    return rows.length || !startBlank ? rows : [{ id: nextId(), name: '', amount: '1', unit: '個', expire: '' }];
+  }, [items, startBlank]);
   const [rows, setRows] = useState(initial);
   const seen = useRef((items || []).length);
   useEffect(() => {

@@ -1,6 +1,6 @@
 // 主介面：輸入 → 推薦（骨架屏）→ 選菜 → 購物清單抽屜 + Toast
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Camera, ChefHat, Heart, MessageCircle, Refrigerator, ScanBarcode, ShoppingCart, Target, X } from 'lucide-react';
+import { Heart, House, MessageCircle, Plus, Refrigerator, ShoppingCart, UtensilsCrossed, X } from 'lucide-react';
 import { addFridgeItem, api, clearFridge, consume, generateShoppingList, getFridge, recommend, removeFridgeItem, specify, undo } from './api';
 import RecipeCard from './components/RecipeCard';
 import ShoppingListDrawer from './components/ShoppingListDrawer';
@@ -8,7 +8,9 @@ import FridgeChips from './components/FridgeChips';
 import PrepPanel from './components/PrepPanel';
 import RescueTool from './components/RescueTool';
 import CookMode from './components/CookMode';
-import SegmentedTabs from './components/SegmentedTabs';
+import HomePanel from './components/HomePanel';
+import AddFoodDialog from './components/AddFoodDialog';
+import { CatLogo } from './components/Doodles';
 import EnvBar from './components/EnvBar';
 import InsightPanel from './components/InsightPanel';
 import ChatPanel from './components/ChatPanel';
@@ -34,7 +36,7 @@ export default function App() {
   const [toasts, setToasts] = useState([]);
   const [cookMode, setCookMode] = useState(null);
   const [currentStep, setCurrentStep] = useState(0);
-  const [mode, setMode] = useState('chat');       // 'chat' 對話助手 | 'stock' 消庫存 | 'specify' 指定點菜
+  const [mode, setMode] = useState('home');       // 'home' 首頁 | 'chat' 對話助手 | 'stock' 我的冰箱 | 'specify' 指定點菜
   const [readAloud, setReadAloud] = useState(ttsSupported);
   const [voiceCtl, setVoiceCtl] = useState(false);
   const [replay, setReplay] = useState(0);
@@ -51,6 +53,8 @@ export default function App() {
   const [visionBatch, setVisionBatch] = useState(0);   // 每拍一張新照片，清單重新開始
   const [barcodeOpen, setBarcodeOpen] = useState(false);
   const [barcodeAnchor, setBarcodeAnchor] = useState(null);
+  const [addOpen, setAddOpen] = useState(false);       // 食材錄入視窗
+  const [addAnchor, setAddAnchor] = useState(null);
   const [tasteOpen, setTasteOpen] = useState(false);
   const [tasteAnchor, setTasteAnchor] = useState(null);
   const [gate, setGate] = useState('checking');   // 邀請碼：checking | needed | ok
@@ -209,6 +213,20 @@ export default function App() {
     loadFridge();
   };
   const closeBarcode = useCallback(() => setBarcodeOpen(false), []);
+  const closeAdd = useCallback(() => setAddOpen(false), []);
+  const openAdd = (e) => { setAddAnchor(e.currentTarget.getBoundingClientRect()); setAddOpen(true); };
+
+  // 手動輸入：放進冰箱就好（不自動推薦）
+  const confirmManual = async (items) => {
+    let ok = 0;
+    for (const it of items) {
+      try { await addFridgeItem(it); ok += 1; } catch (e) { /* 單項失敗略過 */ }
+    }
+    track('manual_to_fridge', { count: ok });
+    setAddOpen(false);
+    toast(`已放進冰箱 ${ok} 種食材`);
+    loadFridge();
+  };
 
   const openShoppingList = async () => {
     const picked = recipes.filter(r => selectedIds[r.id]);
@@ -308,21 +326,17 @@ export default function App() {
 
   const selectedCount = Object.values(selectedIds).filter(Boolean).length;
   const isChat = mode === 'chat';
+  const goto = (m) => { setMode(m); window.scrollTo({ top: 0 }); };
 
   return (
     <div className={`${isChat ? 'h-dvh flex flex-col' : 'min-h-dvh'} bg-slate-950 text-slate-100 relative`}>
-      {/* 背景：極淡的漫射光，不動（避免大面積移動的背景） */}
-      <div aria-hidden="true" className="fixed top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-500/10 blur-[140px] rounded-full pointer-events-none" />
-
-      {/* 頂部導覽：半透明材質，內容在下面捲動 */}
+      {/* 頂部：左上角 Logo（戴廚師帽的貓頭，點了回首頁），右邊是環境資訊與口味 */}
       <header className="sticky top-0 z-30 shrink-0 material-chrome">
-        <div className="max-w-2xl mx-auto px-4 pt-[max(0.5rem,env(safe-area-inset-top))]">
+        <div className="max-w-2xl mx-auto px-4 pt-[max(0.5rem,env(safe-area-inset-top))] pb-1">
           <div className="h-12 flex items-center justify-between gap-3">
-            <h1 className="flex items-center gap-2 whitespace-nowrap">
-              <ChefHat className="size-5 text-emerald-400" strokeWidth={1.75} aria-hidden="true" />
-              <span className="text-[19px] font-bold tracking-wide text-slate-100">冰箱清庫存</span>
-              <span className="hidden sm:inline text-xs font-normal text-slate-400">冰箱料理對話助理</span>
-            </h1>
+            <button type="button" onClick={() => goto('home')} className="-ml-1 p-1 rounded-full text-[var(--line)] hover:bg-slate-800/70">
+              <CatLogo className="size-10" />
+            </button>
             <div className="flex items-center gap-2 min-w-0">
               <EnvBar />
               <button
@@ -332,18 +346,13 @@ export default function App() {
               ><Heart className="size-3.5 text-emerald-400" strokeWidth={2} />口味</button>
             </div>
           </div>
-          <div className="pb-3">
-            <SegmentedTabs label="功能" value={mode} onChange={setMode} tabs={[
-              { value: 'chat', icon: MessageCircle, label: '對話助手' },
-              { value: 'stock', icon: Refrigerator, label: '冰箱消庫存' },
-              { value: 'specify', icon: Target, label: '指定點菜' },
-            ]} />
-          </div>
         </div>
       </header>
 
-      <main className={`relative max-w-2xl w-full mx-auto px-4 ${isChat ? 'flex-1 min-h-0 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]' : 'pt-4 pb-28'}`}>
-      {isChat ? (
+      <main className={`relative max-w-2xl w-full mx-auto px-4 ${isChat ? 'flex-1 min-h-0 pt-3 pb-[calc(4.75rem+env(safe-area-inset-bottom))]' : 'pt-2 pb-36'}`}>
+      {mode === 'home' ? (
+        <HomePanel meal={meal} fridge={fridge} onOpenFridge={() => goto('stock')} onAddFood={openAdd} onOpenChat={() => goto('chat')} />
+      ) : isChat ? (
         <ChatPanel
           onCookStart={startCook}
           onFridgeChange={loadFridge}
@@ -396,19 +405,12 @@ export default function App() {
           <section className="material rounded-3xl p-5 mb-4">
             <div className="flex items-center justify-between mb-3">
               <div className="flex items-baseline gap-2">
-                <h2 className="text-base font-semibold text-slate-100">我的冰箱</h2>
+                <h2 className="text-lg title-hand text-slate-100">我的冰箱</h2>
                 <span className="text-xs text-slate-500 font-mono">{fridge.length} 種</span>
               </div>
-              <div className="flex items-center gap-2">
-                <button
-                  onClick={(e) => { setBarcodeAnchor(e.currentTarget.getBoundingClientRect()); setBarcodeOpen(true); }}
-                  className="h-9 px-3.5 bg-slate-800/80 hover:bg-slate-700 text-xs font-semibold text-slate-200 rounded-full inline-flex items-center gap-1.5"
-                ><ScanBarcode className="size-4" strokeWidth={1.75} />掃條碼</button>
-                <button
-                  onClick={(e) => { setVisionAnchor(e.currentTarget.getBoundingClientRect()); setVisionOpen(true); }}
-                  className="h-9 px-3.5 bg-slate-800/80 hover:bg-slate-700 text-xs font-semibold text-slate-200 rounded-full inline-flex items-center gap-1.5"
-                ><Camera className="size-4" strokeWidth={1.75} />拍照辨識</button>
-              </div>
+              <button onClick={openAdd}
+                className="h-9 px-3.5 bg-slate-800/80 hover:bg-slate-700 text-xs font-semibold text-slate-200 rounded-full inline-flex items-center gap-1.5"
+              ><Plus className="size-4" strokeWidth={2} />食材錄入</button>
             </div>
             <FridgeChips
               items={fridge}
@@ -454,7 +456,7 @@ export default function App() {
       )}
 
       {/* 載入中：骨架屏顯示進行中的狀態 */}
-      {!isChat && (loading || specifyLoading) && (
+      {mode !== 'home' && !isChat && (loading || specifyLoading) && (
         <div className="mt-5 space-y-4" aria-busy="true" aria-label="載入中">
           {[0, 1, 2].map(i => (
             <div key={i} className="material rounded-3xl p-5">
@@ -469,7 +471,7 @@ export default function App() {
         </div>
       )}
 
-      {!isChat && !loading && !specifyLoading && recipes.length > 0 && (
+      {mode !== 'home' && !isChat && !loading && !specifyLoading && recipes.length > 0 && (
         <div ref={resultsRef} className="mt-6 rise-in">
           <p className="text-sm text-emerald-400 font-semibold mb-3">{summary}</p>
           <InsightPanel meta={recMeta} />
@@ -491,8 +493,8 @@ export default function App() {
       </main>
 
       {/* 底部選擇欄：選了菜才浮出來，控制放在它影響的東西旁邊 */}
-      {!isChat && selectedCount > 0 && (
-        <div className="fixed z-30 bottom-[max(1rem,env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-2xl">
+      {mode !== 'home' && !isChat && selectedCount > 0 && (
+        <div className="fixed z-30 bottom-[calc(5rem+env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-2xl">
           <div className="rise-in material-thick rounded-full pl-5 pr-1.5 py-1.5 flex items-center justify-between">
             <span className="font-semibold text-sm text-slate-100">已選 {selectedCount} 道菜</span>
             <button onClick={openShoppingList} className="h-10 px-4 bg-emerald-500 hover:brightness-110 text-on-accent rounded-full text-sm font-semibold inline-flex items-center gap-1.5">
@@ -523,12 +525,46 @@ export default function App() {
         onConfirm={confirmVision}
       />
 
+      <AddFoodDialog open={addOpen} anchor={addAnchor} onClose={closeAdd}
+        onPhoto={(rect) => { setVisionAnchor(rect); setVisionOpen(true); }}
+        onBarcode={(rect) => { setBarcodeAnchor(rect); setBarcodeOpen(true); }}
+        onManual={confirmManual} />
+
       <BarcodeDialog open={barcodeOpen} anchor={barcodeAnchor} onClose={closeBarcode} onConfirm={confirmBarcode} />
 
       <TasteDialog open={tasteOpen} anchor={tasteAnchor} onClose={closeTaste} toast={toast} />
 
+      <TabBar value={mode} onChange={goto} />
+
       <Toasts toasts={toasts} dismiss={dismissToast} />
     </div>
+  );
+}
+
+// 底部分頁列（像手機 App）：首頁／對話／冰箱／點菜
+const TABS = [
+  { value: 'home', Icon: House, label: '首頁' },
+  { value: 'chat', Icon: MessageCircle, label: '對話' },
+  { value: 'stock', Icon: Refrigerator, label: '冰箱' },
+  { value: 'specify', Icon: UtensilsCrossed, label: '點菜' },
+];
+
+function TabBar({ value, onChange }) {
+  return (
+    <nav aria-label="功能" className="fixed z-40 bottom-0 inset-x-0 bg-slate-900 border-t-[1.5px] border-[var(--line)]/15 pb-[env(safe-area-inset-bottom)]">
+      <div className="max-w-2xl mx-auto grid grid-cols-4">
+        {TABS.map(({ value: v, Icon, label }) => {
+          const on = v === value;
+          return (
+            <button key={v} type="button" onClick={() => onChange(v)} aria-current={on ? 'page' : undefined}
+              className={`h-16 flex flex-col items-center justify-center gap-0.5 text-xs ${on ? 'text-slate-100 font-bold' : 'text-slate-500 hover:text-slate-300'}`}>
+              <Icon className="size-6" strokeWidth={on ? 2.1 : 1.6} fill={on ? 'currentColor' : 'none'} fillOpacity={on ? 0.15 : 0} />
+              {label}
+            </button>
+          );
+        })}
+      </div>
+    </nav>
   );
 }
 

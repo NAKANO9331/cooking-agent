@@ -1,6 +1,6 @@
 // 邀請碼畫面：公開分享做使用者測試時，沒有透過分享連結（?code=）進來的人在這裡輸入
 import { useState } from 'react';
-import { ChefHat } from 'lucide-react';
+import { CatLogo } from './Doodles';
 import { setAccessCode } from '../access';
 
 export default function AccessGate({ onPass }) {
@@ -35,10 +35,10 @@ export default function AccessGate({ onPass }) {
   return (
     <div className="min-h-dvh bg-slate-950 grid place-items-center p-4">
       <form onSubmit={submit} className="rise-in material rounded-3xl w-full max-w-sm p-6 text-center">
-        <div className="mx-auto mb-4 size-14 rounded-full bg-emerald-500/10 text-emerald-400 grid place-items-center">
-          <ChefHat className="size-7" strokeWidth={1.5} />
+        <div className="mx-auto mb-3 text-[var(--line)] grid place-items-center">
+          <CatLogo className="size-20" title="戴廚師帽的貓" />
         </div>
-        <h1 className="text-xl font-bold text-slate-100">冰箱清庫存 使用者測試</h1>
+        <h1 className="text-xl title-hand text-slate-100 pl-[0.18em]">歡迎光臨</h1>
         <p className="text-sm text-slate-400 mt-1.5">請輸入測試人員提供的邀請碼</p>
         <input
           value={code}
@@ -50,7 +50,7 @@ export default function AccessGate({ onPass }) {
           aria-label="邀請碼"
           aria-invalid={!!error}
           aria-describedby="gate-error"
-          placeholder="例：P01-K7M2Q"
+          placeholder="邀請碼"
           className="mt-5 w-full h-12 bg-slate-950/60 rounded-2xl px-4 text-center text-lg tracking-[0.3em] font-mono uppercase text-slate-100 placeholder-slate-500 placeholder:tracking-normal border border-slate-700/60 focus:outline-none focus:border-emerald-500/60"
         />
         <p id="gate-error" role="alert" className="min-h-5 mt-2 text-xs text-red-400">{error}</p>

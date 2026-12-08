@@ -2,65 +2,66 @@
 
 /* 設計原則見專案根目錄 SKILL.md（Apple 介面設計：回饋、材質、字體、無障礙） */
 @theme {
-  --color-brand-50: #ecfdf5;
-  --color-brand-100: #d1fae5;
-  --color-brand-400: #34d399;
-  --color-brand-500: #10b981;
-  --color-brand-600: #059669;
-  --color-brand-700: #047857;
-  --color-ink-800: #1e293b;
-  --color-ink-900: #0f172a;
-  --color-ink-950: #020617;
-  --color-on-accent: #03160e;   /* 綠色按鈕上的文字：深淺模式都用深色，確保對比 */
-  --font-sans: -apple-system, BlinkMacSystemFont, system-ui, "PingFang TC", "Microsoft JhengHei",
-    "Noto Sans TC", "Segoe UI", sans-serif;
-  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --color-brand-50: #fbf3e4;
+  --color-brand-100: #f3e4c8;
+  --color-brand-400: #7b4520;
+  --color-brand-500: #5c3418;
+  --color-brand-600: #4a2912;
+  --color-brand-700: #3b200d;
+  --color-ink-800: #efe2c9;
+  --color-ink-900: #fff8eb;
+  --color-ink-950: #f7edda;
+  --color-on-accent: #fff4e2;   /* 咖啡色按鈕上的字：奶油色 */
+  /* 手繪風：中文用霞鶩文楷（手寫感、繁體字完整），英文裝飾字用 Chewy／Gochi Hand */
+  --font-sans: "LXGW WenKai TC", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", system-ui, sans-serif;
+  --font-hand: "Gochi Hand", "LXGW WenKai TC", cursive;
+  --font-display: "Chewy", "LXGW WenKai TC", cursive;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "LXGW WenKai TC", monospace;
 }
 
+/* ---------- 配色：奶油底＋咖啡色線條（手繪烘焙風），不分深淺模式 ----------
+   元件沿用 slate-950（底）→ slate-100（字）的語意名稱，這裡把整組換成暖色；
+   原本的綠色強調色（emerald）改成咖啡色 */
 :root {
-  --mat-highlight: rgb(255 255 255 / 0.06);
-  --mat-shadow: 0 16px 48px rgb(0 0 0 / 0.45), 0 1px 2px rgb(0 0 0 / 0.3);
-  color-scheme: dark;
-}
-
-/* ---------- 淺色模式：跟隨系統，在介面層把色票反轉 ----------
-   元件用的是 slate-950（底）→ slate-100（字）這組深色系語意；淺色時同一組名稱對應到淺色值，
-   強調色的「文字用」淺色階（300/400）改成深色階，維持 4.5:1 以上的對比 */
-@media (prefers-color-scheme: light) {
-  :root {
-    --color-slate-50: #000000;
-    --color-slate-100: #1d1d1f;
-    --color-slate-200: #1d1d1f;
-    --color-slate-300: #3a3a3c;
-    --color-slate-400: #545458;
-    --color-slate-500: #6e6e73;
-    --color-slate-600: #86868b;
-    --color-slate-700: #d2d2d7;
-    --color-slate-800: #e5e5ea;
-    --color-slate-900: #ffffff;
-    --color-slate-950: #f5f5f7;
-    --color-ink-800: #e5e5ea;
-    --color-ink-900: #ffffff;
-    --color-ink-950: #f5f5f7;
-    --color-emerald-200: #065f46;
-    --color-emerald-300: #065f46;
-    --color-emerald-400: #047857;
-    --color-emerald-950: #ecfdf5;
-    --color-amber-300: #92400e;
-    --color-amber-400: #b45309;
-    --color-red-200: #991b1b;
-    --color-red-300: #b91c1c;
-    --color-red-400: #dc2626;
-    --color-sky-300: #075985;
-    --color-sky-400: #0369a1;
-    --color-teal-300: #115e59;
-    --color-teal-400: #0f766e;
-    --color-lime-400: #4d7c0f;
-    --color-orange-300: #9a3412;
-    --mat-highlight: rgb(255 255 255 / 0.7);
-    --mat-shadow: 0 8px 32px rgb(0 0 0 / 0.08), 0 1px 2px rgb(0 0 0 / 0.06);
-    color-scheme: light;
-  }
+  --color-slate-50: #2e1a0b;
+  --color-slate-100: #3b220f;
+  --color-slate-200: #4a2c15;
+  --color-slate-300: #5e3b20;
+  --color-slate-400: #7a5536;
+  --color-slate-500: #8f6c4b;
+  --color-slate-600: #ad8f6e;
+  --color-slate-700: #e3d2b4;
+  --color-slate-800: #efe2c9;
+  --color-slate-900: #fff8eb;
+  --color-slate-950: #f7edda;
+  --color-emerald-200: #5c3418;
+  --color-emerald-300: #6a3a1a;
+  --color-emerald-400: #7b4520;
+  --color-emerald-500: #5c3418;
+  --color-emerald-600: #4a2912;
+  --color-emerald-950: #f3e4c8;
+  --color-amber-300: #9a4f0e;
+  --color-amber-400: #b5600f;
+  --color-amber-500: #e08a2e;
+  --color-orange-300: #9a4a12;
+  --color-orange-500: #e08a2e;
+  --color-red-200: #8e2a1e;
+  --color-red-300: #a3301f;
+  --color-red-400: #b8361f;
+  --color-red-500: #c0442c;
+  --color-sky-300: #3f5f6b;
+  --color-sky-400: #4f6d7a;
+  --color-sky-500: #6f8f99;
+  --color-teal-300: #3e6650;
+  --color-teal-500: #6b9a7f;
+  --color-lime-400: #66782a;
+  --line: #4a2c15;               /* 手繪線條色 */
+  --cat: #f0a964;                /* 橘貓 */
+  --cat-dark: #d9823f;
+  --cream: #fdf3e1;
+  --mat-highlight: rgb(255 255 255 / 0.6);
+  --mat-shadow: 0 6px 18px rgb(92 52 24 / 0.08), 0 1px 2px rgb(92 52 24 / 0.08);
+  color-scheme: light;
 }
 
 @layer base {
@@ -118,6 +119,7 @@
     backdrop-filter: blur(24px) saturate(180%);
     -webkit-backdrop-filter: blur(24px) saturate(180%);
     box-shadow: inset 0 1px 0 var(--mat-highlight), var(--mat-shadow);
+    border: 1.5px solid rgb(74 44 21 / 0.14);
   }
   /* 浮在內容上的元件（toast、底部選擇欄）：更厚的模糊與更深的陰影；
      抽屜、彈窗面積大又疊在其他材質上，另外加 bg-slate-900 改成不透明，確保可讀 */
@@ -125,17 +127,15 @@
     background: color-mix(in oklab, var(--color-slate-900) 95%, transparent);
     backdrop-filter: blur(40px) saturate(180%);
     -webkit-backdrop-filter: blur(40px) saturate(180%);
-    box-shadow: inset 0 1px 0 var(--mat-highlight), 0 24px 80px rgb(0 0 0 / 0.35);
+    box-shadow: inset 0 1px 0 var(--mat-highlight), 0 20px 60px rgb(59 34 15 / 0.22);
+    border: 1.5px solid rgb(74 44 21 / 0.16);
   }
   /* 分段控制：凹槽＋浮起的選中塊（淺色時是白色卡片感） */
   .seg-track { background: color-mix(in oklab, var(--color-slate-800) 75%, transparent); }
-  .seg-indicator { background: var(--color-slate-700); box-shadow: 0 1px 2px rgb(0 0 0 / 0.3); }
-  @media (prefers-color-scheme: light) {
-    .seg-indicator { background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / 0.12), 0 0 0 0.5px rgb(0 0 0 / 0.04); }
-  }
+  .seg-indicator { background: var(--color-slate-900); box-shadow: 0 1px 3px rgb(92 52 24 / 0.15), 0 0 0 1px rgb(92 52 24 / 0.12); }
 
   /* 模態任務的遮罩：變暗以聚焦 */
-  .scrim { background: rgb(0 0 0 / 0.45); }
+  .scrim { background: rgb(59 34 15 / 0.35); }
 
   /* 捲動區上下緣淡出，取代貼在浮動元件下的 1px 線 */
   .scroll-edges {
@@ -227,4 +227,54 @@
     outline: 1px solid var(--color-slate-500);
   }
   .scroll-edges { mask-image: none; }
+}
+
+/* ---------- 手繪風元件 ---------- */
+@layer components {
+  .font-hand { font-family: var(--font-hand); }
+  .font-display { font-family: var(--font-display); letter-spacing: 0.02em; }
+  /* 標題：字距拉開，像手寫招牌 */
+  .title-hand { font-weight: 700; letter-spacing: 0.18em; }
+  /* 手繪框：不規則圓角 */
+  .sketch {
+    border: 2px solid var(--line);
+    border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px;
+  }
+}
+
+/* ---------- 橘貓待機動畫（只動 transform／opacity） ---------- */
+.cat-part { transform-box: fill-box; }
+.cat-breathe { transform-origin: 50% 100%; animation: cat-breathe 3.6s ease-in-out infinite; }
+@keyframes cat-breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.012, 1.022); } }
+
+.cat-head { transform-origin: 50% 85%; animation: cat-head 7s ease-in-out infinite; }
+@keyframes cat-head { 0%, 100% { transform: rotate(-3deg); } 45%, 55% { transform: rotate(3deg); } }
+
+.cat-blink { transform-origin: 50% 50%; animation: cat-blink 5s infinite; }
+@keyframes cat-blink { 0%, 90%, 96%, 100% { transform: scaleY(1); } 93% { transform: scaleY(0.08); } }
+
+.cat-tail { transform-origin: 0% 100%; animation: cat-tail 2.8s ease-in-out infinite; }
+@keyframes cat-tail { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(8deg); } }
+
+.cat-ear { transform-origin: 30% 100%; animation: cat-ear 6.5s infinite; }
+@keyframes cat-ear { 0%, 84%, 100% { transform: rotate(0); } 86% { transform: rotate(-12deg); } 88% { transform: rotate(0); } 90% { transform: rotate(-9deg); } 92% { transform: rotate(0); } }
+
+.cat-hat { transform-origin: 50% 100%; animation: cat-hat 3.6s ease-in-out infinite; }
+@keyframes cat-hat { 0%, 100% { transform: rotate(8deg); } 50% { transform: rotate(5deg) translateY(-1.5px); } }
+
+.doodle-float { animation: doodle-float 4s ease-in-out infinite; }
+@keyframes doodle-float { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-5px) rotate(-2deg); } }
+
+.steam { animation: steam 2.4s ease-in-out infinite; }
+@keyframes steam { 0% { opacity: 0; transform: translateY(4px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(-6px); } }
+
+/* 點一下貓：跳一下 */
+.cat-hop { animation: cat-hop 520ms cubic-bezier(0.3, 1.6, 0.5, 1); }
+@keyframes cat-hop { 0% { transform: translateY(0); } 35% { transform: translateY(-14px) scale(1.02, 0.98); } 70% { transform: translateY(0) scale(1.03, 0.96); } 100% { transform: none; } }
+
+.bubble-pop { animation: bubble-pop 260ms cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+@keyframes bubble-pop { from { opacity: 0; transform: translateY(6px) scale(0.9); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .cat-breathe, .cat-head, .cat-blink, .cat-tail, .cat-ear, .cat-hat, .doodle-float, .steam, .cat-hop { animation: none; }
 }
