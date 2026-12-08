@@ -4,21 +4,20 @@
 // 每則回覆可以評「有幫助／沒幫助」（沒幫助可選原因與留言）；隱私設定決定收集多少使用數據（見 ../analytics.js）
 import { Fragment, useEffect, useRef, useState } from 'react';
 import {
-  ArrowLeftRight, ArrowUp, AudioLines, BookOpen, Camera, ChevronRight, Copy, History, LifeBuoy, Lock, Mic,
-  Pencil, Plus, Refrigerator, RefreshCw, RotateCcw, ShoppingCart, Square, ThumbsDown, ThumbsUp, Trash2, TriangleAlert, Trophy, Undo2,
+  ArrowLeftRight, ArrowUp, AudioLines, BookOpen, Camera, ChevronDown, ChevronRight, Copy, History, LifeBuoy, Mic,
+  Pencil, Refrigerator, SquarePen, RefreshCw, RotateCcw, ShoppingCart, Square, ThumbsDown, ThumbsUp, TriangleAlert, Trophy, Undo2,
   Volume2, X,
 } from 'lucide-react';
 import { CatLogo } from './Doodles';
-import { CONSENT_LEVELS, getConsent, hasChosenConsent, setConsent, track } from '../analytics';
+import { hasChosenConsent, setConsent, track } from '../analytics';
 import {
   addFridgeItem, api, deleteThread, getGreeting, listThreads, renameThread, rewindChat, streamChat,
 } from '../api';
-import { useOriginFrom, usePresence } from '../hooks';
 import { prefersReducedMotion } from '../motion';
 import { compressImage, createRecognizer, speak, speechSupported, stopSpeaking, ttsSupported } from '../media';
 import RecipeCard from './RecipeCard';
 import ThreadsPanel from './ThreadsPanel';
-import MealPicker, { mealLabel, mealNow } from './MealPicker';
+import { MEALS, mealNow } from './MealPicker';
 import VisionItemsEditor from './VisionItemsEditor';
 import { mergeItems } from '../visionItems';
 import { loadTaste } from '../taste';
@@ -173,62 +172,6 @@ function FeedbackBar({ turnId, toast }) {
         </div>
       )}
     </>
-  );
-}
-
-const CONSENT_OPTIONS = {
-  none: ['不收集', '只保存你主動送出的「有幫助／沒幫助」回饋'],
-  basic: ['匿名使用統計', '回應速度、用了哪些功能、哪些菜找不到；不含對話內容'],
-  full: ['匿名統計＋對話內容', '另外保存對話原文，協助我們重現問題、改進回答'],
-};
-
-// 隱私設定：從「隱私」按鈕長出來的彈出視窗；不擋住對話，所以不加變暗遮罩，點外面或按 Esc 關閉
-function PrivacyPanel({ open, consent, onChange, onDelete, onClose, anchorRef }) {
-  const [mounted, state] = usePresence(open, 260);
-  const panelRef = useRef(null);
-  const [anchor, setAnchor] = useState(null);
-  const [label, setLabel] = useState(null);   // 個人邀請碼的受測者編號（使用者測試時用來確認拿對碼）
-  useEffect(() => {
-    if (!open) return;
-    setAnchor(anchorRef.current?.getBoundingClientRect() || null);
-    api('/api/access', null, 'GET').then(r => setLabel(r.label || null)).catch(() => {});
-  }, [open, anchorRef]);
-  useOriginFrom(panelRef, anchor, mounted);
-  useEffect(() => {
-    if (!open) return undefined;
-    const onKey = (e) => { if (e.key === 'Escape') onClose(); };
-    const onDown = (e) => {
-      if (!panelRef.current?.contains(e.target) && !anchorRef.current?.contains(e.target)) onClose();
-    };
-    window.addEventListener('keydown', onKey);
-    window.addEventListener('pointerdown', onDown);
-    return () => { window.removeEventListener('keydown', onKey); window.removeEventListener('pointerdown', onDown); };
-  }, [open, onClose, anchorRef]);
-  if (!mounted) return null;
-  return (
-    <div ref={panelRef} role="dialog" aria-label="使用數據與隱私" data-state={state}
-      className="materialize absolute z-20 right-3 top-14 w-[min(22rem,calc(100%-1.5rem))] material-thick bg-slate-900 rounded-3xl p-4 space-y-3 text-sm">
-      <div>
-        <div className="font-semibold text-slate-100">使用數據與隱私</div>
-        <p className="text-xs text-slate-400 mt-1">用來改進推薦與回答品質，不用於廣告、不提供給第三方；資料會定期刪除，也可以隨時刪除。</p>
-      </div>
-      <div className="rounded-2xl bg-slate-950/50 divide-y divide-slate-800/70">
-        {CONSENT_LEVELS.map(level => (
-          <label key={level} className="flex gap-3 px-3.5 py-3 cursor-pointer">
-            <input type="radio" name="analytics-consent" checked={consent === level} onChange={() => onChange(level)}
-              className="accent-emerald-500 mt-1 w-4 h-4 shrink-0" />
-            <span>
-              <span className="text-slate-100">{CONSENT_OPTIONS[level][0]}</span>
-              <span className="block text-xs text-slate-400 mt-0.5">{CONSENT_OPTIONS[level][1]}</span>
-            </span>
-          </label>
-        ))}
-      </div>
-      <div className="flex items-center justify-between gap-2">
-        <button onClick={onDelete} className="h-9 px-3 -ml-1 rounded-full text-xs text-red-400 hover:bg-red-500/10 inline-flex items-center gap-1.5"><Trash2 className="size-3.5" strokeWidth={1.75} />刪除我已被收集的資料</button>
-        {label && <span className="text-xs text-slate-500">受測者編號 <b className="font-mono text-slate-300">{label}</b></span>}
-      </div>
-    </div>
   );
 }
 
@@ -425,7 +368,8 @@ function SuggestionChips({ items, onPick, className = '' }) {
 }
 
 // pendingPrompt：從首頁／冰箱頁帶過來要直接送出的一句話（對話紀錄載入後才送，送出後呼叫 onPromptUsed）
-export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingList, toast, pendingPrompt, onPromptUsed }) {
+// autoSpeak／voiceMode 在左上角選單的「設定」裡切換；onOpenSettings 打開那個選單
+export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingList, toast, pendingPrompt, onPromptUsed, autoSpeak = false, voiceMode = false, onOpenSettings }) {
   const [threadId, setThreadId] = useState(loadThreadId);
   const [messages, setMessages] = useState([]);
   const [historyReady, setHistoryReady] = useState(false);
@@ -434,16 +378,12 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
   const [image, setImage] = useState(null);       // { b64, preview }
   const [sending, setSending] = useState(false);
   const [listening, setListening] = useState(false);
-  const [autoSpeak, setAutoSpeak] = useState(false);
-  const [consent, setConsentState] = useState(getConsent);
   const [showNotice, setShowNotice] = useState(() => !hasChosenConsent());
-  const [privacyOpen, setPrivacyOpen] = useState(false);
   const [threadsOpen, setThreadsOpen] = useState(false);
   const [threads, setThreads] = useState([]);
   const [threadsLoading, setThreadsLoading] = useState(false);
   const [greeting, setGreeting] = useState(null);  // { text, suggestions }
   const [editText, setEditText] = useState(null);  // 編輯最後一則訊息中（null = 沒在編輯）
-  const privacyBtnRef = useRef(null);
   const threadsBtnRef = useRef(null);
   const fileRef = useRef(null);
   const endRef = useRef(null);
@@ -632,7 +572,6 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
     stopSpeaking();
     recRef.current?.stop();
     setThreadsOpen(false);
-    setPrivacyOpen(false);
     if (sending) setVoice('thinking'); else listen();
   };
 
@@ -775,55 +714,43 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
   const toggleThreads = () => {
     const next = !threadsOpen;
     setThreadsOpen(next);
-    if (next) { setPrivacyOpen(false); loadThreads(); }
+    if (next) loadThreads();
   };
 
   const chooseConsent = (level) => {
     setConsent(level);
-    setConsentState(level);
     setShowNotice(false);
   };
-
-  const deleteMyData = async () => {
-    if (!confirm('確定刪除我們收集到的你的使用數據與回饋嗎？（對話紀錄本身不受影響）')) return;
-    try {
-      const r = await api('/api/analytics/me', null, 'DELETE');
-      const n = Object.values(r.deleted || {}).reduce((a, b) => a + b, 0);
-      toast?.(`已刪除 ${n} 筆資料`);
-    } catch (e) {
-      toast?.('刪除失敗：' + e.message);
-    }
-  };
-
-  const headerBtn = (active) => `h-8 px-3 rounded-full inline-flex items-center gap-1.5 ${active ? 'bg-slate-800 text-slate-100' : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-200'}`;
+  // 在設定選單裡選過了，這裡的提示也收起來
+  useEffect(() => {
+    const onChange = () => setShowNotice(false);
+    window.addEventListener('consent-changed', onChange);
+    return () => window.removeEventListener('consent-changed', onChange);
+  }, []);
 
   return (
-    <section className="material rounded-3xl flex flex-col h-full min-h-[420px] relative">
-      <div className="flex items-center justify-between gap-2 pl-5 pr-3 h-14 shrink-0">
-        <h2 className="text-[15px] font-semibold text-slate-100 truncate">跟料理助理聊聊</h2>
-        <div className="flex items-center gap-1 text-xs whitespace-nowrap">
-          {ttsSupported && (
-            <button onClick={() => { setAutoSpeak(v => !v); if (autoSpeak) stopSpeaking(); }} aria-pressed={autoSpeak}
-              aria-label="自動朗讀回覆" title="自動朗讀回覆"
-              className={`h-8 px-3 rounded-full inline-flex items-center gap-1.5 ${autoSpeak ? 'bg-emerald-500/15 text-emerald-300' : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-200'}`}>
-              <Volume2 className="size-4" strokeWidth={1.75} /><span className="hidden sm:inline">自動朗讀</span>
-            </button>
-          )}
-          {speechSupported && ttsSupported && (
-            <button onClick={toggleVoiceChat} aria-pressed={!!voice} title="語音對話：說完自動回答、唸給你聽，再接著聽"
-              aria-label={voice ? '結束語音對話' : '開始語音對話'}
-              className={`h-8 px-3 rounded-full inline-flex items-center gap-1.5 ${voice ? 'bg-emerald-500/15 text-emerald-300' : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-200'}`}>
-              <AudioLines className="size-4" strokeWidth={1.75} /><span className="hidden sm:inline">語音對話</span>
-            </button>
-          )}
-          <button ref={threadsBtnRef} onClick={toggleThreads} aria-expanded={threadsOpen} title="對話紀錄"
-            aria-label="對話紀錄" className={headerBtn(threadsOpen)}>
-            <History className="size-4" strokeWidth={1.75} /><span className="hidden sm:inline">紀錄</span>
+    <section className="flex flex-col h-full min-h-0 relative">
+      {/* 頂部只留：標題、這一餐、紀錄、新對話（朗讀、語音、隱私在左上角選單的「設定」） */}
+      <div className="flex items-center justify-between gap-2 pl-5 pr-3 h-12 shrink-0">
+        <div className="flex items-center gap-2 min-w-0">
+          <h2 className="text-lg title-hand text-slate-100 whitespace-nowrap">問問大廚</h2>
+          <label className="relative inline-flex items-center">
+            <span className="sr-only">這一餐</span>
+            <select value={meal} onChange={(e) => { setMeal(e.target.value); track('meal_pick', { meal: e.target.value }); }}
+              className="appearance-none h-7 pl-3 pr-7 rounded-full bg-slate-800/80 text-xs text-slate-200 border-0 focus:outline-none cursor-pointer">
+              {MEALS.map(m => <option key={m.key} value={m.key}>{m.label}</option>)}
+            </select>
+            <ChevronDown aria-hidden="true" className="pointer-events-none absolute right-2 size-3.5 text-slate-400" strokeWidth={2} />
+          </label>
+        </div>
+        <div className="flex items-center gap-0.5">
+          <button ref={threadsBtnRef} onClick={toggleThreads} aria-expanded={threadsOpen} title="對話紀錄" aria-label="對話紀錄"
+            className={`size-9 rounded-full grid place-items-center ${threadsOpen ? 'bg-slate-800 text-slate-100' : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-200'}`}>
+            <History className="size-[18px]" strokeWidth={1.75} />
           </button>
-          <button ref={privacyBtnRef} onClick={() => { setPrivacyOpen(o => !o); setThreadsOpen(false); }} aria-expanded={privacyOpen} title="使用數據與隱私"
-            aria-label="隱私設定" className={headerBtn(privacyOpen)}><Lock className="size-3.5" strokeWidth={1.75} /><span className="hidden sm:inline">隱私</span></button>
-          <button onClick={newChat} aria-label="開新對話" title="開新對話" className={headerBtn(false)}>
-            <Plus className="size-4" strokeWidth={1.75} /><span className="hidden sm:inline">新對話</span>
+          <button onClick={newChat} aria-label="開新對話" title="開新對話"
+            className="size-9 rounded-full grid place-items-center text-slate-400 hover:bg-slate-800/70 hover:text-slate-200">
+            <SquarePen className="size-[18px]" strokeWidth={1.75} />
           </button>
         </div>
       </div>
@@ -832,17 +759,11 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
         onSelect={switchThread} onNew={newChat} onRename={rename} onDelete={removeThread}
         onClose={() => setThreadsOpen(false)} anchorRef={threadsBtnRef} />
 
-      <PrivacyPanel open={privacyOpen} consent={consent} onChange={chooseConsent} onDelete={deleteMyData}
-        anchorRef={privacyBtnRef}
-        onClose={() => { setPrivacyOpen(false); if (!hasChosenConsent()) chooseConsent(consent); }} />
-
-      {showNotice && !privacyOpen && (
-        <div className="rise-in mx-3 mb-1 flex flex-wrap items-center gap-x-3 gap-y-1 bg-slate-800/60 rounded-2xl pl-4 pr-2 py-2 text-xs text-slate-300">
-          <span className="flex-1 min-w-[12rem]">為了改進服務，我們會收集匿名使用統計（不含對話內容）。可隨時在「隱私」調整或刪除。</span>
-          <span className="flex gap-1">
-            <button onClick={() => setPrivacyOpen(true)} className="h-8 px-3 rounded-full text-slate-400 hover:text-slate-100">設定</button>
-            <button onClick={() => chooseConsent('basic')} className="h-8 px-3.5 rounded-full bg-emerald-500 text-on-accent font-semibold">好</button>
-          </span>
+      {showNotice && (
+        <div className="rise-in mx-3 mb-1 flex items-center gap-2 bg-slate-800/60 rounded-2xl pl-4 pr-1.5 py-1.5 text-xs text-slate-300">
+          <span className="flex-1 min-w-0">會收集匿名使用統計（不含對話內容），可在選單的「設定」調整。</span>
+          <button onClick={() => onOpenSettings?.()} className="h-8 px-2.5 rounded-full text-slate-400 hover:text-slate-100 whitespace-nowrap">設定</button>
+          <button onClick={() => chooseConsent('basic')} className="h-8 px-3.5 rounded-full bg-emerald-500 text-on-accent font-semibold">好</button>
         </div>
       )}
 
@@ -967,32 +888,30 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
             <button onClick={() => setImage(null)} className="h-8 px-3 rounded-full text-xs text-slate-400 hover:text-red-400 inline-flex items-center gap-1"><X className="size-3.5" />移除</button>
           </div>
         )}
-        <div className="flex flex-wrap items-center gap-2 mb-2">
-          <MealPicker value={meal} onChange={(k) => { setMeal(k); track('meal_pick', { meal: k }); }} size="sm" />
-          <button type="button" disabled={sending}
-            onClick={() => { track('meal_quick', { meal }); send(`用冰箱裡剩下的食材做一份${mealLabel(meal)}`, null); }}
-            className="h-8 px-3 rounded-full text-xs font-medium text-emerald-400 border border-emerald-500/40 hover:bg-emerald-500/10 disabled:opacity-40">
-            用剩下的食材做{mealLabel(meal)}
-          </button>
-        </div>
         <div className="flex items-end gap-2">
           <input ref={fileRef} type="file" accept="image/*" capture="environment" className="hidden"
             onChange={e => { pickImage(e.target.files?.[0]); e.target.value = ''; }} />
-          <button onClick={() => fileRef.current?.click()} title="拍照／上傳照片" aria-label="拍照或上傳照片"
-            className="shrink-0 w-11 h-11 rounded-full bg-slate-800/80 hover:bg-slate-700 text-slate-300 grid place-items-center"><Camera className="size-5" strokeWidth={1.75} /></button>
-          {speechSupported && (
-            <button onClick={toggleVoice} disabled={!!voice} title="語音輸入" aria-label={listening ? '停止語音輸入' : '語音輸入'} aria-pressed={listening}
-              className={`shrink-0 w-11 h-11 rounded-full grid place-items-center disabled:opacity-30 ${listening && !voice ? 'bg-red-500/20 text-red-300 ring-2 ring-red-500/50 animate-pulse' : 'bg-slate-800/80 hover:bg-slate-700 text-slate-300'}`}><Mic className="size-5" strokeWidth={1.75} /></button>
-          )}
-          <textarea
-            value={input}
-            onChange={e => setInput(e.target.value)}
-            onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); send(); } }}
-            rows={1}
-            aria-label="訊息"
-            placeholder={listening ? '聆聽中…' : voice ? '也可以直接打字' : '想吃什麼菜、冰箱有什麼都可以說'}
-            className="flex-1 min-w-0 resize-none max-h-32 bg-slate-950/60 rounded-[22px] px-4 py-2.5 text-[15px] leading-6 text-slate-100 placeholder-slate-500 border border-slate-700/60 focus:outline-none focus:border-emerald-500/60"
-          />
+          <div className="flex-1 min-w-0 flex items-end bg-slate-950/60 rounded-[22px] border border-slate-700/60 focus-within:border-emerald-500/60">
+            <button onClick={() => fileRef.current?.click()} title="拍照／上傳照片" aria-label="拍照或上傳照片"
+              className="shrink-0 size-11 rounded-full grid place-items-center text-slate-400 hover:text-slate-200"><Camera className="size-5" strokeWidth={1.75} /></button>
+            <textarea
+              value={input}
+              onChange={e => setInput(e.target.value)}
+              onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); send(); } }}
+              rows={1}
+              aria-label="訊息"
+              placeholder={listening ? '聆聽中…' : voice ? '也可以直接打字' : '想吃什麼、冰箱有什麼都可以說'}
+              className="flex-1 min-w-0 resize-none max-h-32 bg-transparent py-2.5 text-[15px] leading-6 text-slate-100 placeholder-slate-500 focus:outline-none"
+            />
+            {speechSupported && (
+              <button onClick={voiceMode && ttsSupported ? toggleVoiceChat : toggleVoice} disabled={!voiceMode && !!voice}
+                title={voiceMode ? '語音對話' : '語音輸入'} aria-label={voiceMode ? (voice ? '結束語音對話' : '開始語音對話') : (listening ? '停止語音輸入' : '語音輸入')}
+                aria-pressed={voiceMode ? !!voice : listening}
+                className={`shrink-0 size-11 rounded-full grid place-items-center disabled:opacity-30 ${(listening && !voice) || voice ? 'text-red-400 animate-pulse' : 'text-slate-400 hover:text-slate-200'}`}>
+                {voiceMode ? <AudioLines className="size-5" strokeWidth={1.75} /> : <Mic className="size-5" strokeWidth={1.75} />}
+              </button>
+            )}
+          </div>
           {sending ? (
             <button onClick={stop} aria-label="停止回覆" title="停止回覆"
               className="shrink-0 w-11 h-11 rounded-full bg-slate-200 hover:bg-white text-slate-900 grid place-items-center"><Square className="size-4" fill="currentColor" strokeWidth={0} /></button>

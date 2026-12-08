@@ -269,6 +269,13 @@
 .cat-dash { animation: cat-dash 1.2s ease-in-out infinite; }
 @keyframes cat-dash { 0%, 100% { opacity: 1; transform: none; } 50% { opacity: 0.35; transform: translateX(-10px); } }
 
+.swipe-hint { animation: swipe-hint 1.6s ease-in-out infinite; }
+@keyframes swipe-hint { 0%, 100% { transform: translateY(1px); } 50% { transform: translateY(-3px); } }
+
+/* 對話面板：從底部往上滑出 */
+.sheet { transition: transform 380ms cubic-bezier(0.2, 0.9, 0.25, 1); }
+.sheet[data-dragging="true"] { transition: none; }
+
 .doodle-float { animation: doodle-float 4s ease-in-out infinite; }
 @keyframes doodle-float { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-5px) rotate(-2deg); } }
 
@@ -283,5 +290,43 @@
 @keyframes bubble-pop { from { opacity: 0; transform: translateY(6px) scale(0.9); } to { opacity: 1; transform: none; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .cat-breathe, .cat-head, .cat-blink, .cat-alert, .cat-dash, .cat-tail, .cat-ear, .cat-hat, .doodle-float, .steam, .cat-hop { animation: none; }
+  .cat-breathe, .cat-head, .cat-blink, .cat-alert, .cat-dash, .cat-tail, .cat-ear, .cat-hat, .doodle-float, .steam, .cat-hop, .swipe-hint { animation: none; }
+  .sheet { transition-duration: 1ms; }
+}
+
+/* ---------- 點貓的三個動作（.act-hop / .act-wiggle / .act-hat） ---------- */
+.body-act, .hat-act { transform-box: fill-box; }
+.eyes-happy { opacity: 0; }
+.act-wiggle .eyes-dot, .act-hat .eyes-dot { opacity: 0; }
+.act-wiggle .eyes-happy, .act-hat .eyes-happy { opacity: 1; }
+
+/* 1. 跳一下：身體壓扁 → 彈起 → 落地，帽子飛得比較高 */
+.act-hop .body-act { transform-origin: 50% 100%; animation: act-hop 760ms cubic-bezier(0.3, 1.4, 0.5, 1); }
+@keyframes act-hop { 0% { transform: none; } 18% { transform: scale(1.06, 0.9); } 45% { transform: translateY(-70px) scale(0.97, 1.05); } 75% { transform: scale(1.05, 0.93); } 100% { transform: none; } }
+.act-hop .hat-act { transform-origin: 50% 100%; animation: act-hat-pop 760ms ease-out; }
+@keyframes act-hat-pop { 0%, 20% { transform: none; } 50% { transform: translateY(-70px) rotate(-8deg); } 80% { transform: translateY(6px); } 100% { transform: none; } }
+
+/* 2. 開心扭一扭：眼睛瞇成 ^^、尾巴猛搖 */
+.act-wiggle .body-act { transform-origin: 50% 100%; animation: act-wiggle 900ms ease-in-out; }
+@keyframes act-wiggle { 0%, 100% { transform: none; } 15% { transform: rotate(-4deg); } 35% { transform: rotate(4deg); } 55% { transform: rotate(-3deg); } 75% { transform: rotate(2deg); } }
+.act-wiggle .cat-tail { animation-duration: 0.3s; }
+
+/* 3. 帽子轉一圈：帽子飛起來翻一圈再戴回去，驚嘆號跳得特別大 */
+.act-hat .hat-act { transform-origin: 50% 50%; animation: act-hat-flip 1000ms cubic-bezier(0.4, 0, 0.3, 1); }
+@keyframes act-hat-flip { 0% { transform: none; } 40% { transform: translateY(-120px) rotate(200deg); } 70% { transform: translateY(-40px) rotate(360deg); } 85% { transform: translateY(8px) rotate(360deg); } 100% { transform: rotate(360deg); } }
+.act-hat .cat-alert { animation: act-alert 1000ms ease-out; }
+@keyframes act-alert { 0% { transform: none; } 25% { transform: translateY(-30px) scale(1.25) rotate(-8deg); } 50% { transform: none; } 70% { transform: translateY(-12px) rotate(4deg); } 100% { transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .act-hop .body-act, .act-hop .hat-act, .act-wiggle .body-act, .act-hat .hat-act, .act-hat .cat-alert { animation: none; }
+}
+
+/* 對話面板：從下往上滑出；左上選單：從左邊滑出 */
+.sheet { transition: transform 340ms cubic-bezier(0.2, 0.9, 0.25, 1); }
+.sheet[data-state="closed"] { transform: translateY(100%); }
+.side-menu { transition: transform 300ms cubic-bezier(0.2, 0.9, 0.25, 1); }
+.side-menu[data-state="closed"] { transform: translateX(-100%); }
+@media (prefers-reduced-motion: reduce) {
+  .sheet, .side-menu { transition: opacity 180ms ease; }
+  .sheet[data-state="closed"], .side-menu[data-state="closed"] { transform: none; opacity: 0; }
 }

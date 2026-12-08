@@ -1,6 +1,7 @@
-// 主介面：首頁（橘貓）→ 我的冰箱／食材錄入／問問大廚貓（對話）。點菜、選餐別都在對話裡做
+// 主介面：首頁（塗鴉貓）→ 我的冰箱／食材錄入；底部上滑打開「問問大廚」（對話，點菜、選餐別都在裡面）。
+// 左上角 Logo 打開選單：頁面、飲食習慣、設定
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ChevronLeft, Heart, MessageCircle, Plus, X } from 'lucide-react';
+import { ChevronLeft, MessageCircle, Plus, X } from 'lucide-react';
 import { addFridgeItem, api, clearFridge, consume, getFridge, removeFridgeItem, undo } from './api';
 import ShoppingListDrawer from './components/ShoppingListDrawer';
 import FridgeChips from './components/FridgeChips';
@@ -13,6 +14,8 @@ import BarcodeDialog from './components/BarcodeDialog';
 import TasteDialog from './components/TasteDialog';
 import HomePanel from './components/HomePanel';
 import AddFoodDialog from './components/AddFoodDialog';
+import ChatSheet from './components/ChatSheet';
+import SideMenu from './components/SideMenu';
 import { CatLogo } from './components/Doodles';
 import { mealLabel, mealNow } from './components/MealPicker';
 import { loadTaste } from './taste';
@@ -27,7 +30,10 @@ export default function App() {
   const [toasts, setToasts] = useState([]);
   const [cookMode, setCookMode] = useState(null);
   const [currentStep, setCurrentStep] = useState(0);
-  const [mode, setMode] = useState('home');       // 'home' 首頁 | 'chat' 對話（問問大廚貓） | 'fridge' 我的冰箱
+  const [mode, setMode] = useState('home');       // 'home' 首頁 | 'fridge' 我的冰箱
+  const [chatOpen, setChatOpen] = useState(false);   // 問問大廚（從底部滑出）
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [settings, setSettings] = useState(loadSettings);
   const [chatPrompt, setChatPrompt] = useState(null);   // 帶進對話直接送出的一句話
   const [readAloud, setReadAloud] = useState(ttsSupported);
   const [voiceCtl, setVoiceCtl] = useState(false);
@@ -81,8 +87,17 @@ export default function App() {
   useEffect(() => { if (gate === 'ok') { loadFridge(); loadTaste(); } }, [loadFridge, gate]);
   const closeTaste = useCallback(() => setTasteOpen(false), []);
   const promptUsed = useCallback(() => setChatPrompt(null), []);
+  const closeChat = useCallback(() => setChatOpen(false), []);
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
+  const updateSettings = (patch) => setSettings(s => { const next = { ...s, ...patch }; saveSettings(next); return next; });
 
-  const goto = (m, prompt = null) => { setMode(m); setChatPrompt(prompt); window.scrollTo({ top: 0 }); };
+  // 'chat' 是從底部滑出的面板，其他是頁面
+  const goto = (m, prompt = null) => {
+    if (m === 'chat') { setChatPrompt(prompt); setChatOpen(true); return; }
+    setChatOpen(false);
+    setMode(m);
+    window.scrollTo({ top: 0 });
+  };
 
   const handleVisionFile = async (file) => {
     if (!file) return;
@@ -212,44 +227,34 @@ export default function App() {
     );
   }
 
-  const isChat = mode === 'chat';
   const isHome = mode === 'home';
 
   return (
-    <div className={`${isHome || isChat ? 'h-dvh flex flex-col overflow-hidden' : 'min-h-dvh'} bg-slate-950 text-slate-100 relative`}>
+    <div className={`${isHome ? 'h-dvh flex flex-col overflow-hidden' : 'min-h-dvh'} bg-slate-950 text-slate-100 relative`}>
       {/* 頂部：左上角 Logo（戴廚師帽的貓，點了回首頁），右邊是環境資訊與口味 */}
       <header className="sticky top-0 z-30 shrink-0 material-chrome">
         <div className="max-w-2xl mx-auto px-4 pt-[max(0.5rem,env(safe-area-inset-top))] pb-1">
           <div className="h-12 flex items-center justify-between gap-3">
-            <button type="button" onClick={() => goto('home')} aria-label="回首頁"
-              className="-ml-1 pl-1 pr-2 h-11 rounded-full text-[var(--line)] hover:bg-slate-800/70 inline-flex items-center">
-              {!isHome && <ChevronLeft className="size-5 -mr-0.5" strokeWidth={2} aria-hidden="true" />}
-              <CatLogo className="size-10" />
-            </button>
-            <div className="flex items-center gap-2 min-w-0">
-              <EnvBar />
-              <button
-                onClick={(e) => { setTasteAnchor(e.currentTarget.getBoundingClientRect()); setTasteOpen(true); }}
-                aria-haspopup="dialog" title="我喜歡／不喜歡吃"
-                className="shrink-0 h-8 px-3 rounded-full bg-slate-800/80 hover:bg-slate-700 text-xs font-semibold text-slate-200 inline-flex items-center gap-1.5"
-              ><Heart className="size-3.5 text-emerald-400" strokeWidth={2} />口味</button>
+            <div className="flex items-center -ml-1">
+              {!isHome && (
+                <button type="button" onClick={() => goto('home')} aria-label="回首頁"
+                  className="size-10 rounded-full grid place-items-center text-slate-300 hover:bg-slate-800/70">
+                  <ChevronLeft className="size-5" strokeWidth={2} />
+                </button>
+              )}
+              <button type="button" onClick={() => setMenuOpen(true)} aria-label="打開選單" aria-haspopup="dialog"
+                className="p-1 rounded-full text-[var(--line)] hover:bg-slate-800/70">
+                <CatLogo className="size-10" title="選單" />
+              </button>
             </div>
+            <EnvBar />
           </div>
         </div>
       </header>
 
-      <main className={`relative max-w-2xl w-full mx-auto px-4 ${isHome || isChat ? 'flex-1 min-h-0 pt-1 pb-[max(1rem,env(safe-area-inset-bottom))]' : 'pt-3 pb-16'}`}>
+      <main className={`relative max-w-2xl w-full mx-auto px-4 ${isHome ? 'flex-1 min-h-0 pt-1' : 'pt-3 pb-16'}`}>
       {isHome ? (
         <HomePanel meal={meal} fridge={fridge} onOpenFridge={() => goto('fridge')} onAddFood={openAdd} onOpenChat={() => goto('chat')} />
-      ) : isChat ? (
-        <ChatPanel
-          onCookStart={startCook}
-          onFridgeChange={loadFridge}
-          onOpenShoppingList={(list) => { setShoppingList(list); setDrawerOpen(true); }}
-          toast={toast}
-          pendingPrompt={chatPrompt}
-          onPromptUsed={promptUsed}
-        />
       ) : (
         <section className="rise-in material rounded-3xl p-5">
           <div className="flex items-center justify-between mb-3">
@@ -279,6 +284,25 @@ export default function App() {
         </section>
       )}
       </main>
+
+      <ChatSheet open={chatOpen} onClose={closeChat}>
+        <ChatPanel
+          onCookStart={(r) => { setChatOpen(false); startCook(r); }}
+          onFridgeChange={loadFridge}
+          onOpenShoppingList={(list) => { setShoppingList(list); setDrawerOpen(true); }}
+          toast={toast}
+          pendingPrompt={chatPrompt}
+          onPromptUsed={promptUsed}
+          autoSpeak={settings.autoSpeak}
+          voiceMode={settings.voiceMode}
+          onOpenSettings={() => setMenuOpen(true)}
+        />
+      </ChatSheet>
+
+      <SideMenu open={menuOpen} onClose={closeMenu} mode={chatOpen ? 'chat' : mode} onNavigate={goto}
+        onOpenTaste={(rect) => { setTasteAnchor(rect); setTasteOpen(true); }}
+        settings={settings} onSettings={updateSettings} toast={toast}
+        ttsSupported={ttsSupported} speechSupported={speechSupported} />
 
       {shoppingList && (
         <ShoppingListDrawer
@@ -390,4 +414,13 @@ function ToastItem({ toast, dismiss }) {
       )}
     </div>
   );
+}
+
+// 設定（自動朗讀、語音對話）存在這台裝置上
+const SETTINGS_KEY = 'app-settings';
+function loadSettings() {
+  try { return { autoSpeak: false, voiceMode: false, ...JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}') }; } catch { return { autoSpeak: false, voiceMode: false }; }
+}
+function saveSettings(v) {
+  try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(v)); } catch { /* 無痕模式等：只在這次有效 */ }
 }

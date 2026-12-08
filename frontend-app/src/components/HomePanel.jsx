@@ -1,6 +1,7 @@
-// 首頁（手繪風）：依時段的招呼 → 橘貓主插圖 → 左「我的冰箱」｜右「食材錄入」→ 咖啡色橫幅「問問大廚貓」
-import { useId, useState } from 'react';
-import { BasketDoodle, CatScene, ChefHatDoodle, FridgeDoodle } from './Doodles';
+// 首頁（手繪風）：依時段的招呼 → 塗鴉貓（點了隨機做一個動作）→ 左「我的冰箱」｜右「食材錄入」→ 底部上滑開「問問大廚」
+import { useId, useRef, useState } from 'react';
+import { ChevronUp } from 'lucide-react';
+import { BasketDoodle, CatScene, FridgeDoodle } from './Doodles';
 import { mealLabel } from './MealPicker';
 
 const GREETING = {
@@ -10,33 +11,24 @@ const GREETING = {
   late_night: 'MIDNIGHT SNACK',
 };
 
+const ACTIONS = ['hop', 'wiggle', 'hat'];
 const daysLeft = (it) => (it.expire_at ? Math.ceil((it.expire_at - Date.now() / 1000) / 86400) : null);
-
-// 依冰箱與時段，點貓時說的話
-function catLines(fridge, meal) {
-  const label = mealLabel(meal);
-  const urgent = fridge.filter(it => { const d = daysLeft(it); return d !== null && d <= 3; });
-  const lines = ['喵～今天想吃什麼？', `${label}交給我吧！`];
-  if (!fridge.length) lines.push('冰箱空空的，先把食材放進來喵');
-  else lines.push(`冰箱裡還有 ${fridge.length} 樣食材喔`);
-  if (urgent.length) lines.push(`${urgent[0].name}快過期了，先吃掉它！`);
-  if (meal === 'late_night') lines.push('宵夜吃清淡一點，好睡喵～');
-  return lines;
-}
 
 export default function HomePanel({ meal, fridge, onOpenFridge, onAddFood, onOpenChat }) {
   const arcId = `arc-${useId().replace(/:/g, '')}`;
-  const [hop, setHop] = useState(false);
-  const [line, setLine] = useState(null);
+  const [act, setAct] = useState({ name: null, key: 0 });
+  const timer = useRef(null);
+  const last = useRef(null);
   const urgent = fridge.filter(it => { const d = daysLeft(it); return d !== null && d <= 3; }).length;
 
+  // 點貓：隨機一個動作（不和上一次相同），播完回到待機
   const poke = () => {
-    const lines = catLines(fridge, meal);
-    setLine(prev => {
-      const choices = lines.filter(l => l !== prev);
-      return choices[Math.floor(Math.random() * choices.length)] || lines[0];
-    });
-    setHop(true);
+    const choices = ACTIONS.filter(a => a !== last.current);
+    const name = choices[Math.floor(Math.random() * choices.length)];
+    last.current = name;
+    setAct(a => ({ name, key: a.key + 1 }));
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setAct(a => ({ ...a, name: null })), 1100);
   };
 
   return (
@@ -54,17 +46,10 @@ export default function HomePanel({ meal, fridge, onOpenFridge, onAddFood, onOpe
         </span>
       </div>
 
-      {/* 橘貓：點一下會跳、說話 */}
+      {/* 塗鴉貓：點一下隨機做一個動作 */}
       <div className="relative flex-1 min-h-[140px]">
-        {line && (
-          <div key={line} className="bubble-pop absolute left-1/2 top-0 z-10 px-3.5 py-1.5 rounded-2xl bg-slate-900 border-2 border-[var(--line)] text-sm text-slate-100 whitespace-nowrap shadow-sm"
-            role="status">
-            {line}
-            <span aria-hidden="true" className="absolute left-5 -bottom-[7px] size-3 rotate-45 bg-slate-900 border-r-2 border-b-2 border-[var(--line)]" />
-          </div>
-        )}
         <button type="button" onClick={poke} aria-label="摸摸貓咪" className="block w-full h-full active:scale-100 cursor-pointer">
-          <CatScene className="w-full h-full" hop={hop} onAnimationEnd={() => setHop(false)} />
+          <CatScene className="w-full h-full" action={act.name} actionKey={act.key} />
         </button>
       </div>
 
@@ -78,17 +63,47 @@ export default function HomePanel({ meal, fridge, onOpenFridge, onAddFood, onOpe
         <EntryButton onClick={onAddFood} icon={<BasketDoodle className="size-14" />} title="食材錄入" en="Add Food" note="拍照・條碼・手動" />
       </div>
 
-      {/* 咖啡色橫幅：對話 */}
-      <button type="button" onClick={onOpenChat}
-        className="shrink-0 mt-3 w-full text-left rounded-[28px_28px_28px_8px] bg-[var(--line)] text-[#fdf3e1] px-6 py-3.5 flex items-center justify-between gap-3 hover:brightness-110">
-        <span>
-          <span className="block text-xl title-hand">問問大廚貓</span>
-          <span className="block font-hand text-2xl -mt-0.5">Ask the Chef</span>
-          <span className="block text-xs mt-1 tracking-wider opacity-90">&lt;點菜、配{mealLabel(meal)}，都問我&gt;</span>
-        </span>
-        <ChefHatDoodle className="size-14 shrink-0" />
-      </button>
+      <ChefPeek onOpen={onOpenChat} />
     </div>
+  );
+}
+
+// 底部的「問問大廚」：往上滑（或點一下）打開對話
+function ChefPeek({ onOpen }) {
+  const start = useRef(null);
+  const moved = useRef(false);
+  const [lift, setLift] = useState(0);
+  const onDown = (e) => { start.current = e.clientY; moved.current = false; e.currentTarget.setPointerCapture?.(e.pointerId); };
+  const onMove = (e) => {
+    if (start.current === null) return;
+    const d = Math.max(0, Math.min(60, start.current - e.clientY));
+    if (d > 4) moved.current = true;
+    setLift(d);
+  };
+  const onUp = () => {
+    if (start.current === null) return;
+    const opened = lift > 30;
+    start.current = null;
+    setLift(0);
+    if (opened) onOpen();
+  };
+  return (
+    <button type="button" onClick={() => { if (!moved.current) onOpen(); }}
+      onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}
+      aria-label="問問大廚：往上滑或點一下開始對話"
+      style={{ transform: `translateY(${-lift}px)`, touchAction: 'none' }}
+      className="shrink-0 mt-3 -mx-4 w-[calc(100%+2rem)] rounded-t-[28px] bg-[var(--line)] text-[#fdf3e1] pt-2 pb-[max(0.9rem,env(safe-area-inset-bottom))] px-6 transition-transform duration-150 active:scale-100">
+      <span aria-hidden="true" className="block mx-auto w-10 h-1.5 rounded-full bg-[#fdf3e1]/40" />
+      <span className="mt-2 flex items-center justify-between gap-3">
+        <span className="text-left">
+          <span className="block text-xl title-hand">問問大廚</span>
+          <span className="block font-hand text-xl leading-none">Ask the Chef</span>
+        </span>
+        <span className="flex flex-col items-center text-xs opacity-80">
+          <ChevronUp className="size-5 animate-bounce" strokeWidth={2} />上滑開始
+        </span>
+      </span>
+    </button>
   );
 }
 

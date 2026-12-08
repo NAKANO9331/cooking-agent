@@ -23,9 +23,9 @@ export function CatLogo({ className = 'size-9', title = '回首頁' }) {
     <svg viewBox="0 0 48 48" className={className} fill="none" stroke="currentColor" strokeWidth="2.4"
       strokeLinecap="round" strokeLinejoin="round" role="img" aria-label={title}>
       {/* 頭（含兩隻耳朵） */}
-      <path d="M18.5 20 L7 6.5 L8.6 22.5 C 5.5 33, 12 43, 24 43 C 36 43, 42.5 33, 39.4 22.5 L 41 6.5 L 29.5 20" />
+      <path d="M18.5 20 C 15 16.5, 11.5 11.5, 9.2 8.6 C 8 7.2, 6.6 7.8, 6.8 9.6 C 7.2 14, 7.6 18.6, 8.4 22.6 C 5.6 33, 12 43, 24 43 C 36 43, 42.4 33, 39.6 22.6 C 40.4 18.6, 40.8 14, 41.2 9.6 C 41.4 7.8, 40 7.2, 38.8 8.6 C 36.5 11.5, 33 16.5, 29.5 20" />
       {/* 高帽子 */}
-      <path d="M18.5 21 L18.5 12.5 C 14 12, 14 5.8, 19 6.2 C 20 3, 24 2.6, 25 5 C 26.5 2.6, 30.6 3, 30 6.2 C 35 5.8, 35 12, 29.5 12.5 L 29.5 21 Z" />
+      <path d="M18.5 20.5 C 18.5 17, 18.4 15, 18.4 12.8 C 13.8 12.4, 13.6 5.6, 18.8 6 C 19.6 2.8, 23.8 2.2, 24.8 4.8 C 26.4 2.2, 30.8 2.8, 30.2 6 C 35.2 5.6, 35 12.4, 29.6 12.8 C 29.6 15, 29.5 17, 29.5 20.5 C 26 21.4, 22 21.4, 18.5 20.5 Z" />
     </svg>
   );
 }
@@ -120,6 +120,7 @@ function SketchCat() {
         <path d="M370 352 a 12 14 0 1 1 1 0" fill={CREAM} />
       </g>
 
+      <g className="cat-part body-act">
       <g className="cat-part cat-breathe">
         {/* 尾巴 */}
         <g className="cat-part cat-tail">
@@ -128,7 +129,7 @@ function SketchCat() {
           <path d="M1112 300 l 26 10 M1130 262 l 24 8" stroke={CAT_DARK} strokeWidth="10" />
         </g>
         {/* 身體底色（線條故意斷開，露出底色邊緣） */}
-        <path d="M468 330 L492 278 L522 325 L560 325 L775 312 L782 302 L822 266 L842 325 L890 340 C1010 345 1080 410 1100 470 C1112 530 1082 568 1055 578 L880 525 L826 520 C826 532 822 540 815 548 C800 560 780 552 782 528 L745 536 L535 548 C498 545 492 520 500 495 L470 470 C440 450 440 415 462 398 Z" fill={CAT} stroke="none" />
+        <path d="M468 330 L492 278 L522 325 L560 325 L775 312 L782 302 L822 266 L842 325 L890 340 C1010 345 1080 410 1100 470 C1112 530 1082 568 1055 578 L880 525 L826 520 C826 532 822 540 815 548 C800 560 780 552 782 528 L745 536 L540 548 C500 553 452 556 444 538 C436 518 470 500 505 492 L470 470 C440 450 440 415 462 398 Z" fill={CAT} stroke="none" />
         {/* 背上的虎斑 */}
         <path d="M915 372 q 12 18 2 36 M965 388 q 12 18 2 36 M1015 414 q 10 16 2 32" stroke={CAT_DARK} strokeWidth="12" />
         {/* 輪廓 */}
@@ -137,7 +138,8 @@ function SketchCat() {
         <path d="M890 340 C1010 345 1080 410 1100 470 C1112 530 1082 568 1055 578" />
         <path d="M880 525 C950 530 1010 545 1052 556" />
         <path d="M540 548 C600 540 680 538 745 536" />
-        <path d="M500 495 C492 520 498 545 530 548" />
+        <path d="M505 492 C470 500 436 518 444 538 C452 556 500 553 538 548" />
+        <path d="M462 548 l 5 -12 M478 551 l 4 -12" strokeWidth="8" />
         <path d="M782 528 C780 552 800 560 815 548 C822 540 826 532 826 520" />
         <path d="M462 398 C440 415 440 450 470 470" />
         {/* 右耳（偶爾抖一下） */}
@@ -145,14 +147,18 @@ function SketchCat() {
         {/* 臉：腮紅、眼睛（會眨眼）、ω 嘴、鬍鬚 */}
         <ellipse cx="520" cy="430" rx="24" ry="12" fill="#f2a0a0" opacity="0.45" stroke="none" />
         <ellipse cx="775" cy="420" rx="24" ry="12" fill="#f2a0a0" opacity="0.45" stroke="none" />
-        <g className="cat-part cat-blink">
-          <circle cx="545" cy="380" r="11" fill={LINE} stroke="none" />
-          <circle cx="750" cy="370" r="11" fill={LINE} stroke="none" />
+        <g className="eyes-dot">
+          <g className="cat-part cat-blink">
+            <circle cx="545" cy="380" r="11" fill={LINE} stroke="none" />
+            <circle cx="750" cy="370" r="11" fill={LINE} stroke="none" />
+          </g>
         </g>
+        <path className="eyes-happy" d="M526 388 q 19 -26 38 0 M731 378 q 19 -26 38 0" strokeWidth="10" />
         <path d="M598 416 C592 442 618 448 638 426 C648 446 682 442 682 414" />
         <path d="M380 410 l 30 2 M385 442 l 28 2 M818 386 l 55 0 M814 426 l 50 3" strokeWidth="11" />
 
         {/* 高帽子（輕輕晃） */}
+        <g className="cat-part hat-act">
         <g className="cat-part cat-hat">
           <path d="M575 120 C538 92 560 44 700 40 C802 40 832 92 790 126 L760 160 L758 300 L585 305 Z" fill={CREAM} stroke="none" />
           <path d="M558 108 C530 64 640 38 720 40 C792 42 820 70 812 100 C802 126 772 133 736 136" />
@@ -163,13 +169,16 @@ function SketchCat() {
           <path d="M605 300 L620 262 M625 300 L642 262 M645 300 L662 262 M665 300 L682 262 M685 300 L702 262 M705 300 L722 262 M725 302 L738 270" strokeWidth="9" />
           <path d="M660 110 l 2 10 M680 112 l 2 10 M700 114 l 3 10 M618 185 l 2 22 M658 182 l 2 22 M700 180 l -4 22" strokeWidth="9" />
         </g>
+        </g>
+      </g>
       </g>
     </g>
   );
 }
 
 // 首頁主插圖：塗鴉貓 + 四周的食材小圖
-export function CatScene({ className = '', hop = false, onAnimationEnd }) {
+// action：點貓時隨機的動作 hop（跳一下、帽子飛起）／wiggle（開心扭一扭、尾巴猛搖）／hat（帽子轉一圈、驚嘆號跳）
+export function CatScene({ className = '', action = null, actionKey = 0 }) {
   const fid = `wobble-${useId().replace(/:/g, '')}`;
   return (
     <svg viewBox="40 20 1340 650" className={className} role="img" aria-label="戴高帽子的貓趴著，旁邊有雞蛋、番茄、米飯、魚和紅蘿蔔">
@@ -184,7 +193,7 @@ export function CatScene({ className = '', hop = false, onAnimationEnd }) {
           </g>
         ))}
         <ellipse cx="800" cy="600" rx="300" ry="16" fill={LINE} opacity="0.08" stroke="none" />
-        <g className={hop ? 'cat-hop' : ''} style={{ transformBox: 'fill-box', transformOrigin: '50% 100%' }} onAnimationEnd={onAnimationEnd}>
+        <g key={actionKey} className={action ? `act-${action}` : ''}>
           <SketchCat />
         </g>
       </g>
