@@ -1,10 +1,10 @@
-// 手繪風插圖：Logo（戴廚師帽的貓頭，純線條）、主角橘貓（長毛、耳尖簇毛，有待機動畫）、食材小圖、入口圖示
-// 線條一律用 --line（咖啡色），帶一點抖動濾鏡做出手繪感；動畫樣式在 index.css（.cat-*）
+// 手繪風插圖：Logo（戴廚師帽的貓，只有外輪廓）、主角貓（麥克筆塗鴉風、有待機動畫）、食材小圖、入口圖示
+// 線條用 --line（咖啡色，不用黑色），筆畫刻意斷開、底色稍微錯位，做出手繪感；動畫樣式在 index.css（.cat-*）
 import { useId } from 'react';
 
 const LINE = 'var(--line)';
-const CAT = 'var(--cat)';
-const CAT_DARK = 'var(--cat-dark)';
+const CAT = 'var(--cat-light)';
+const CAT_DARK = 'var(--cat)';
 const CREAM = '#fffaf0';
 
 // 手繪抖動：讓直線、圓弧有一點不規則
@@ -17,43 +17,32 @@ function Wobble({ id, scale = 2.2 }) {
   );
 }
 
-// ---------- Logo：戴廚師帽的貓頭（純線條，跟著文字顏色） ----------
+// ---------- Logo：戴廚師帽的貓頭，只畫外輪廓（不畫臉） ----------
 export function CatLogo({ className = 'size-9', title = '回首頁' }) {
   return (
-    <svg viewBox="0 0 48 48" className={className} fill="none" stroke="currentColor" strokeWidth="2.2"
+    <svg viewBox="0 0 48 48" className={className} fill="none" stroke="currentColor" strokeWidth="2.4"
       strokeLinecap="round" strokeLinejoin="round" role="img" aria-label={title}>
-      {/* 耳朵 */}
-      <path d="M12.5 24 L11 13.5 L18.5 19" />
-      <path d="M35.5 24 L37 13.5 L29.5 19" />
-      {/* 臉（兩頰有一點毛） */}
-      <path d="M11.5 27 C 11 21, 16.5 18.5, 24 18.5 C 31.5 18.5, 37 21, 36.5 27 l 2.5 1.6 l -2.6 .9 l 1.6 2.2 l -2.9 .1 C 33 37.5, 15 37.5, 13.9 31.8 l -2.9 -.1 l 1.6 -2.2 l -2.6 -.9 Z" />
-      {/* 廚師帽 */}
-      <path d="M17.5 18.6 L17.5 14 C 13.4 13.6, 13 7.6, 17.6 7.4 C 18.2 3.2, 23.6 2.4, 25.2 5.6 C 27.8 2.6, 33.6 4.4, 32 8.8 C 35.8 9.6, 35 14.2, 30.5 14 L 30.5 18.6" />
-      <path d="M17.5 14.2 L30.5 14.2" />
-      {/* 眼睛、鼻子、嘴 */}
-      <path d="M18 26.2 q 1.6 -1.8 3.2 0" />
-      <path d="M26.8 26.2 q 1.6 -1.8 3.2 0" />
-      <path d="M22.8 29.6 L25.2 29.6 L24 31 Z" />
-      <path d="M24 31 q -1.3 1.8 -2.8 .9 M24 31 q 1.3 1.8 2.8 .9" />
-      {/* 鬍鬚 */}
-      <path d="M6.5 28.8 L12 29.6 M7 32.6 L12.4 31.8 M41.5 28.8 L36 29.6 M41 32.6 L35.6 31.8" strokeWidth="1.6" />
+      {/* 頭（含兩隻耳朵） */}
+      <path d="M18.5 20 L7 6.5 L8.6 22.5 C 5.5 33, 12 43, 24 43 C 36 43, 42.5 33, 39.4 22.5 L 41 6.5 L 29.5 20" />
+      {/* 高帽子 */}
+      <path d="M18.5 21 L18.5 12.5 C 14 12, 14 5.8, 19 6.2 C 20 3, 24 2.6, 25 5 C 26.5 2.6, 30.6 3, 30 6.2 C 35 5.8, 35 12, 29.5 12.5 L 29.5 21 Z" />
     </svg>
   );
 }
 
-// ---------- 食材小圖 ----------
+// ---------- 食材小圖（麥克筆線條、底色錯位） ----------
 const label = { fontFamily: 'var(--font-hand)', fontSize: 12, fill: LINE, stroke: 'none', letterSpacing: 1 };
-
-function Squiggle({ d }) {
-  return <path d={d} strokeWidth="1.6" fill="none" />;
-}
+const off = 'translate(2.5 2.5)';   // 底色和線條稍微錯開，像手工上色
 
 function Egg() {
   return (
     <g>
-      <path d="M-20 0 C-22 -14 -6 -20 4 -16 C16 -21 25 -8 20 2 C24 14 6 20 -4 16 C-16 20 -23 10 -20 0 Z" fill={CREAM} />
-      <circle cx="0" cy="0" r="8" fill="#f6c453" />
-      <path d="M-3 -4 q 2 -2 4 -1" strokeWidth="1.6" />
+      <path transform={off} d="M-20 0 C-22 -14 -6 -20 4 -16 C16 -21 25 -8 20 2 C24 14 6 20 -4 16 C-16 20 -23 10 -20 0 Z" fill="#fff6e0" stroke="none" />
+      <circle transform={off} cx="0" cy="0" r="8" fill="#f6c453" stroke="none" />
+      <path d="M-20 2 C-23 -12 -8 -20 4 -16 C14 -20 25 -9 20 2" />
+      <path d="M18 8 C12 17 -2 19 -10 16" />
+      <path d="M-7 -3 A8 8 0 1 1 -5 5" />
+      <path d="M-3 -4 q 2 -2 4 -1" strokeWidth="2" />
     </g>
   );
 }
@@ -61,13 +50,14 @@ function Egg() {
 function RiceBowl() {
   return (
     <g>
-      <path className="steam" style={{ animationDelay: '0s' }} d="M-7 -20 q -4 -5 0 -10 q 4 -5 0 -10" strokeWidth="2" fill="none" />
-      <path className="steam" style={{ animationDelay: '0.8s' }} d="M3 -20 q -4 -5 0 -10 q 4 -5 0 -10" strokeWidth="2" fill="none" />
-      <path d="M6 -10 L26 -28 M10 -8 L30 -24" strokeWidth="2.4" />
-      <path d="M-20 -3 C-16 -13 16 -13 20 -3 Z" fill={CREAM} />
-      <path d="M-23 -3 L23 -3 C21 13 11 19 0 19 C-11 19 -21 13 -23 -3 Z" fill="#fdf6ea" />
-      <path d="M-17 7 L17 7" strokeWidth="1.6" />
-      <path d="M-7 19 L-6 23 L6 23 L7 19" />
+      <path className="steam" style={{ animationDelay: '0s' }} d="M-7 -16 q -4 -5 0 -10 q 4 -5 0 -10" strokeWidth="2.4" />
+      <path className="steam" style={{ animationDelay: '0.8s' }} d="M3 -16 q -4 -5 0 -10 q 4 -5 0 -10" strokeWidth="2.4" />
+      <path transform={off} d="M-23 -3 L23 -3 C21 13 11 19 0 19 C-11 19 -21 13 -23 -3 Z" fill="#fdf0dc" stroke="none" />
+      <path d="M4 -10 L24 -28 M9 -8 L28 -24" />
+      <path d="M-18 -4 q 4 -7 8 -2 q 4 -7 8 -2 q 4 -7 8 -2 q 4 -7 8 -2" strokeWidth="2.4" />
+      <path d="M-24 -3 L22 -3" />
+      <path d="M-22 1 C-20 13 -10 19 0 19 C10 19 19 13 21 2" />
+      <path d="M-6 20 l 1 4 l 10 0 l 1 -4" />
     </g>
   );
 }
@@ -75,10 +65,11 @@ function RiceBowl() {
 function Tomato() {
   return (
     <g>
-      <path d="M0 -14 C14 -15 19 -3 17 6 C15 15 7 19 0 19 C-7 19 -15 15 -17 6 C-19 -3 -14 -15 0 -14 Z" fill="#e8806a" />
-      <path d="M0 -14 L-7 -19 L-3 -12 L-10 -10 L-1 -10 L0 -4 L2 -10 L10 -10 L4 -13 L7 -19 Z" fill="#9bb070" strokeWidth="2" />
-      <path d="M0 -14 L1 -21" strokeWidth="2.2" />
-      <path d="M-10 2 q 0 -6 5 -9" strokeWidth="1.8" stroke={CREAM} />
+      <path transform={off} d="M0 -14 C14 -15 19 -3 17 6 C15 15 7 19 0 19 C-7 19 -15 15 -17 6 C-19 -3 -14 -15 0 -14 Z" fill="#f1a08c" stroke="none" />
+      <path d="M-13 -7 C-20 5 -12 19 0 19 C12 19 19 8 16 -4 C14 -10 10 -13 6 -14" />
+      <path d="M-9 -12 L-2 -9 L0 -16 L3 -9 L9 -12" strokeWidth="2.6" />
+      <path d="M0 -16 L1 -22" />
+      <path d="M-9 4 q -1 -5 3 -8" strokeWidth="2.2" stroke={CREAM} />
     </g>
   );
 }
@@ -86,23 +77,11 @@ function Tomato() {
 function Fish() {
   return (
     <g>
-      <path d="M-24 0 C-14 -14 10 -14 17 0 C10 14 -14 14 -24 0 Z" fill="#b9cfd3" />
-      <path d="M16 0 L29 -10 L27 0 L29 10 Z" fill="#b9cfd3" />
+      <path transform={off} d="M-24 0 C-14 -14 10 -14 17 0 C10 14 -14 14 -24 0 Z M16 0 L28 -10 L26 9 Z" fill="#c9dcdf" stroke="none" />
+      <path d="M-24 0 C-14 -13 6 -14 16 -2 L28 -10 L26 9 L16 3" />
+      <path d="M-21 4 C-12 12 4 13 12 6" />
       <circle cx="-14" cy="-2" r="2.2" fill={LINE} stroke="none" />
-      <path d="M-8 -7 q 4 7 0 14" strokeWidth="1.8" />
-      <path d="M-1 -3 l3 3 l-3 3 M5 -3 l3 3 l-3 3" strokeWidth="1.5" />
-    </g>
-  );
-}
-
-function Mushroom() {
-  return (
-    <g>
-      <path d="M-7 1 L-6 17 L6 17 L7 1" fill={CREAM} />
-      <path d="M-20 2 C-20 -18 20 -18 20 2 Z" fill="#c98b5f" />
-      <circle cx="-8" cy="-6" r="2.6" fill={CREAM} strokeWidth="1.4" />
-      <circle cx="5" cy="-9" r="2" fill={CREAM} strokeWidth="1.4" />
-      <circle cx="11" cy="-2" r="1.6" fill={CREAM} strokeWidth="1.4" />
+      <path d="M-4 -4 l 3 3 l -3 3 M3 -4 l 3 3 l -3 3" strokeWidth="2" />
     </g>
   );
 }
@@ -110,115 +89,103 @@ function Mushroom() {
 function Carrot() {
   return (
     <g>
-      <path d="M-4 -12 C-10 -22 -14 -18 -12 -24 M0 -12 C0 -24 4 -26 2 -30 M4 -12 C10 -22 16 -20 14 -26" strokeWidth="2.2" stroke="#6f8a45" />
-      <path d="M-8 -12 L8 -12 C8 4 3 16 0 22 C-3 16 -8 4 -8 -12 Z" fill="#f0a05a" />
-      <path d="M-6 -3 l5 0 M2 5 l4 0 M-4 12 l3 0" strokeWidth="1.6" />
+      <path transform={off} d="M-8 -12 L8 -12 C8 4 3 16 0 22 C-3 16 -8 4 -8 -12 Z" fill="#f6b77a" stroke="none" />
+      <path d="M-3 -13 C-8 -22 -12 -20 -11 -26 M1 -13 C1 -24 4 -26 2 -30 M4 -13 C10 -21 15 -19 13 -25" stroke="#7d9a52" />
+      <path d="M-9 -12 L9 -12" />
+      <path d="M-8 -11 C-7 4 -3 14 0 21" />
+      <path d="M8 -11 C7 2 4 11 2 16" />
+      <path d="M-5 -3 l 5 0 M2 5 l 4 0" strokeWidth="2" />
     </g>
   );
 }
 
+// 座標是 1400×700 的畫面；食物畫在 ±30 的小格子裡再放大
 const FOODS = [
-  { C: Egg, x: 58, y: 70, text: 'EGG', lx: 20, ly: -24, sq: 'M18 -18 q 4 -6 10 -4', delay: '0s' },
-  { C: RiceBowl, x: 304, y: 74, text: 'RICE', lx: -16, ly: 42, sq: 'M-2 26 q -4 4 0 6', delay: '0.6s' },
-  { C: Tomato, x: 40, y: 186, text: 'TOMATO', lx: -18, ly: 36, sq: 'M-2 22 q -4 6 0 8', delay: '1.2s' },
-  { C: Fish, x: 318, y: 178, text: 'FISH', lx: -10, ly: -22, sq: 'M2 -12 q 4 -4 2 -6', delay: '1.8s' },
-  { C: Mushroom, x: 50, y: 290, text: 'MUSHROOM', lx: -30, ly: -24, sq: 'M-6 -14 q -2 -4 2 -6', delay: '0.9s' },
-  { C: Carrot, x: 330, y: 288, text: 'CARROT', lx: -62, ly: 28, sq: 'M-8 20 q -6 4 -10 2', delay: '1.5s' },
+  { C: Egg, x: 150, y: 150, text: 'EGG', lx: -14, ly: 34, delay: '0s' },
+  { C: Tomato, x: 150, y: 470, text: 'TOMATO', lx: -24, ly: 38, delay: '1.2s' },
+  { C: RiceBowl, x: 960, y: 140, text: 'RICE', lx: 30, ly: 10, delay: '0.6s' },
+  { C: Fish, x: 1262, y: 300, text: 'FISH', lx: -12, ly: -18, delay: '1.8s' },
+  { C: Carrot, x: 1290, y: 540, text: 'CARROT', lx: -24, ly: 38, delay: '1.5s' },
 ];
 
-// ---------- 主角：橘貓（長毛、耳尖簇毛、白圍兜、戴小廚師帽） ----------
-function OrangeCat() {
+// ---------- 主角貓：趴著的麥克筆塗鴉貓，戴高帽子，旁邊有驚嘆號和速度線 ----------
+function SketchCat() {
   return (
-    <g className="cat-part cat-breathe">
-      {/* 尾巴（在身體後面） */}
-      <g className="cat-part cat-tail">
-        <path d="M228 292 C262 296 292 280 296 248 C299 226 290 210 280 206 C272 204 267 212 273 220 C282 232 276 262 250 270 C240 273 230 276 226 280 Z" fill={CAT} />
-        <path d="M282 222 q 8 2 10 -4 M286 244 q 8 4 9 -2 M274 266 q 6 6 10 2" stroke={CAT_DARK} strokeWidth="3" fill="none" />
-        <path d="M280 206 l -2 -6 M286 210 l 3 -5" strokeWidth="2" />
+    <g>
+      {/* 速度線（一閃一閃） */}
+      <path className="cat-part cat-dash" d="M360 585 L410 562 M365 605 L432 578 M370 625 L450 592 M378 642 L480 600" strokeWidth="11" />
+      {/* 驚嘆號（偶爾跳一下） */}
+      <g className="cat-part cat-alert">
+        <path d="M335 180 C320 210 330 290 365 320 C385 300 382 230 360 180 C352 165 340 168 335 180 Z" fill={CREAM} />
+        <path d="M370 352 a 12 14 0 1 1 1 0" fill={CREAM} />
       </g>
 
-      {/* 身體 */}
-      <path d="M128 297 C114 262 117 222 140 198 L220 198 C243 222 246 262 232 297 Z" fill={CAT} />
-      <path d="M121 244 l -7 6 l 8 2 M118 262 l -6 5 l 7 2 M239 244 l 7 6 l -8 2 M242 262 l 6 5 l -7 2" strokeWidth="2.2" fill="none" />
-      <path d="M134 236 q 9 5 16 0 M131 258 q 9 5 16 0 M226 236 q -9 5 -16 0 M229 258 q -9 5 -16 0" stroke={CAT_DARK} strokeWidth="3" fill="none" />
-      {/* 後腿 */}
-      <path d="M138 288 q 4 -28 28 -32 M222 288 q -4 -28 -28 -32" strokeWidth="2.4" fill="none" />
-      {/* 白圍兜（長毛的胸口） */}
-      <path d="M142 198 Q180 189 218 198 L212 226 q -5.5 10 -11 0 q -5.5 10 -11 0 q -5.5 10 -11 0 q -5.5 10 -11 0 q -5.5 10 -11 0 q -5.5 10 -11 0 Z" fill={CREAM} />
-      <path d="M180 236 L180 290" strokeWidth="2.4" />
-      {/* 前腳 */}
-      <ellipse cx="161" cy="294" rx="17" ry="10" fill={CREAM} />
-      <ellipse cx="199" cy="294" rx="17" ry="10" fill={CREAM} />
-      <path d="M156 289 l0 6 M166 289 l0 6 M194 289 l0 6 M204 289 l0 6" strokeWidth="1.8" />
-
-      {/* 頭（會輕輕歪頭） */}
-      <g transform="translate(0 18)">
-      <g className="cat-part cat-head">
-        {/* 左耳 */}
-        <path d="M124 114 L117 57 L162 90 Z" fill={CAT} />
-        <path d="M129 105 L124 71 L151 91 Z" fill="#f2b8a6" strokeWidth="2" />
-        <path d="M117 57 l -4 -10 M117 57 l 3 -9" strokeWidth="2" />
+      <g className="cat-part cat-breathe">
+        {/* 尾巴 */}
+        <g className="cat-part cat-tail">
+          <path d="M1050 400 C1078 330 1100 265 1125 228 C1145 205 1182 215 1172 245 C1158 300 1122 360 1092 412 Z" fill={CAT} stroke="none" />
+          <path d="M1055 395 C1080 330 1100 265 1125 228 C1145 205 1182 215 1172 245 C1158 300 1122 360 1090 410" />
+          <path d="M1112 300 l 26 10 M1130 262 l 24 8" stroke={CAT_DARK} strokeWidth="10" />
+        </g>
+        {/* 身體底色（線條故意斷開，露出底色邊緣） */}
+        <path d="M468 330 L492 278 L522 325 L560 325 L775 312 L782 302 L822 266 L842 325 L890 340 C1010 345 1080 410 1100 470 C1112 530 1082 568 1055 578 L880 525 L826 520 C826 532 822 540 815 548 C800 560 780 552 782 528 L745 536 L535 548 C498 545 492 520 500 495 L470 470 C440 450 440 415 462 398 Z" fill={CAT} stroke="none" />
+        {/* 背上的虎斑 */}
+        <path d="M915 372 q 12 18 2 36 M965 388 q 12 18 2 36 M1015 414 q 10 16 2 32" stroke={CAT_DARK} strokeWidth="12" />
+        {/* 輪廓 */}
+        <path d="M468 330 L492 278 L522 325" />
+        <path d="M555 325 L775 311" />
+        <path d="M890 340 C1010 345 1080 410 1100 470 C1112 530 1082 568 1055 578" />
+        <path d="M880 525 C950 530 1010 545 1052 556" />
+        <path d="M540 548 C600 540 680 538 745 536" />
+        <path d="M500 495 C492 520 498 545 530 548" />
+        <path d="M782 528 C780 552 800 560 815 548 C822 540 826 532 826 520" />
+        <path d="M462 398 C440 415 440 450 470 470" />
         {/* 右耳（偶爾抖一下） */}
-        <g className="cat-part cat-ear">
-          <path d="M236 114 L243 57 L198 90 Z" fill={CAT} />
-          <path d="M231 105 L236 71 L209 91 Z" fill="#f2b8a6" strokeWidth="2" />
-          <path d="M243 57 l 4 -10 M243 57 l -3 -9" strokeWidth="2" />
+        <path className="cat-part cat-ear" d="M782 302 L822 266 L842 325" />
+        {/* 臉：腮紅、眼睛（會眨眼）、ω 嘴、鬍鬚 */}
+        <ellipse cx="520" cy="430" rx="24" ry="12" fill="#f2a0a0" opacity="0.45" stroke="none" />
+        <ellipse cx="775" cy="420" rx="24" ry="12" fill="#f2a0a0" opacity="0.45" stroke="none" />
+        <g className="cat-part cat-blink">
+          <circle cx="545" cy="380" r="11" fill={LINE} stroke="none" />
+          <circle cx="750" cy="370" r="11" fill={LINE} stroke="none" />
         </g>
-        {/* 臉：兩頰長毛 */}
-        <path d="M116 140 C112 102 140 82 180 82 C220 82 248 102 244 140 l 10 6 l -10 3 l 7 8 l -12 0 C226 178 134 178 125 157 l -12 0 l 7 -8 l -10 -3 Z" fill={CAT} />
-        {/* 額頭 M 字虎斑、臉頰條紋 */}
-        <path d="M170 97 l 2 12 M180 95 l 0 14 M190 97 l -2 12" stroke={CAT_DARK} strokeWidth="3.2" />
-        <path d="M120 128 l 14 2 M121 138 l 13 -1 M240 128 l -14 2 M239 138 l -13 -1" stroke={CAT_DARK} strokeWidth="3" />
-        {/* 嘴邊白毛 */}
-        <ellipse cx="180" cy="151" rx="25" ry="15" fill={CREAM} stroke="none" />
-        <path d="M172 171 l 4 4 l 4 -3 l 4 3 l 4 -4" strokeWidth="2" fill="none" />
-        {/* 腮紅 */}
-        <ellipse cx="139" cy="151" rx="9" ry="5" fill="#f2a0a0" opacity="0.45" stroke="none" />
-        <ellipse cx="221" cy="151" rx="9" ry="5" fill="#f2a0a0" opacity="0.45" stroke="none" />
-        {/* 眼睛（會眨眼） */}
-        {[155, 205].map(cx => (
-          <g key={cx} className="cat-part cat-blink">
-            <circle cx={cx} cy="127" r="13" fill="#c9b458" />
-            <circle cx={cx} cy="128" r="9" fill="#2b1a0c" stroke="none" />
-            <circle cx={cx - 4} cy="122" r="3.6" fill="#fff" stroke="none" />
-            <circle cx={cx + 4} cy="132" r="1.6" fill="#fff" stroke="none" />
-          </g>
-        ))}
-        {/* 鼻子、嘴、鬍鬚 */}
-        <path d="M175 144 L185 144 L180 150 Z" fill="#e99a98" strokeWidth="2" />
-        <path d="M180 150 q -5 7 -11 2 M180 150 q 5 7 11 2" strokeWidth="2.2" fill="none" />
-        <path d="M157 150 L121 146 M157 155 L123 161 M203 150 L239 146 M203 155 L237 161" strokeWidth="1.8" />
-        {/* 小廚師帽 */}
+        <path d="M598 416 C592 442 618 448 638 426 C648 446 682 442 682 414" />
+        <path d="M380 410 l 30 2 M385 442 l 28 2 M818 386 l 55 0 M814 426 l 50 3" strokeWidth="11" />
+
+        {/* 高帽子（輕輕晃） */}
         <g className="cat-part cat-hat">
-          <path d="M160 76 C147 74 146 55 160 53 C160 39 179 35 185 46 C191 35 212 39 209 54 C222 56 220 75 206 76 Z" fill={CREAM} />
-          <path d="M159 74 L207 74 L206 89 L160 89 Z" fill={CREAM} />
-          <path d="M174 74 L176 59 M191 74 L190 57" strokeWidth="2" />
+          <path d="M575 120 C538 92 560 44 700 40 C802 40 832 92 790 126 L760 160 L758 300 L585 305 Z" fill={CREAM} stroke="none" />
+          <path d="M558 108 C530 64 640 38 720 40 C792 42 820 70 812 100 C802 126 772 133 736 136" />
+          <path d="M790 80 q 9 10 1 22" strokeWidth="10" />
+          <path d="M576 118 C579 180 581 240 586 302" />
+          <path d="M760 160 C760 210 758 250 758 290" />
+          <path d="M600 246 L742 246" />
+          <path d="M605 300 L620 262 M625 300 L642 262 M645 300 L662 262 M665 300 L682 262 M685 300 L702 262 M705 300 L722 262 M725 302 L738 270" strokeWidth="9" />
+          <path d="M660 110 l 2 10 M680 112 l 2 10 M700 114 l 3 10 M618 185 l 2 22 M658 182 l 2 22 M700 180 l -4 22" strokeWidth="9" />
         </g>
-      </g>
       </g>
     </g>
   );
 }
 
-// 首頁主插圖：橘貓 + 四周的食材小圖
+// 首頁主插圖：塗鴉貓 + 四周的食材小圖
 export function CatScene({ className = '', hop = false, onAnimationEnd }) {
   const fid = `wobble-${useId().replace(/:/g, '')}`;
   return (
-    <svg viewBox="0 0 360 330" className={className} role="img" aria-label="戴廚師帽的橘貓，旁邊有雞蛋、米飯、番茄、魚、香菇和紅蘿蔔">
-      <defs><Wobble id={fid} /></defs>
-      <g filter={`url(#${fid})`} stroke={LINE} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-        {FOODS.map(({ C, x, y, text, lx, ly, sq, delay }) => (
-          <g key={text} transform={`translate(${x} ${y})`}>
+    <svg viewBox="40 20 1340 650" className={className} role="img" aria-label="戴高帽子的貓趴著，旁邊有雞蛋、番茄、米飯、魚和紅蘿蔔">
+      <defs><Wobble id={fid} scale={6} /></defs>
+      <g filter={`url(#${fid})`} stroke={LINE} strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" fill="none">
+        {FOODS.map(({ C, x, y, text, lx, ly, delay }) => (
+          <g key={text} transform={`translate(${x} ${y}) scale(3.6)`} strokeWidth="3.4">
             <g className="cat-part doodle-float" style={{ animationDelay: delay, transformOrigin: 'center' }}>
               <C />
-              <Squiggle d={sq} />
               <text x={lx} y={ly} style={label}>{text}</text>
             </g>
           </g>
         ))}
-        <ellipse cx="180" cy="303" rx="96" ry="8" fill={LINE} opacity="0.1" stroke="none" />
+        <ellipse cx="800" cy="600" rx="300" ry="16" fill={LINE} opacity="0.08" stroke="none" />
         <g className={hop ? 'cat-hop' : ''} style={{ transformBox: 'fill-box', transformOrigin: '50% 100%' }} onAnimationEnd={onAnimationEnd}>
-          <OrangeCat />
+          <SketchCat />
         </g>
       </g>
     </svg>

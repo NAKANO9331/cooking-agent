@@ -424,9 +424,11 @@ function SuggestionChips({ items, onPick, className = '' }) {
   );
 }
 
-export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingList, toast }) {
+// pendingPrompt：從首頁／冰箱頁帶過來要直接送出的一句話（對話紀錄載入後才送，送出後呼叫 onPromptUsed）
+export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingList, toast, pendingPrompt, onPromptUsed }) {
   const [threadId, setThreadId] = useState(loadThreadId);
   const [messages, setMessages] = useState([]);
+  const [historyReady, setHistoryReady] = useState(false);
   const [input, setInput] = useState('');
   const [meal, setMeal] = useState(mealNow);   // 這一餐（時段）：預設依現在時間，推薦時後端照餐別調整
   const [image, setImage] = useState(null);       // { b64, preview }
@@ -461,9 +463,11 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
 
   useEffect(() => {
     let cancelled = false;
+    setHistoryReady(false);
     api(`/api/chat/${threadId}`, null, 'GET')
       .then(r => { if (!cancelled) setMessages(r.messages || []); })
-      .catch(() => { /* 新對話或後端未啟動 */ });
+      .catch(() => { /* 新對話或後端未啟動 */ })
+      .finally(() => { if (!cancelled) setHistoryReady(true); });
     getGreeting()
       .then(g => { if (!cancelled) setGreeting(g); })
       .catch(() => { /* 退回固定的建議問題 */ });
@@ -473,6 +477,13 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'end' });
   }, [messages, sending]);
+
+  // 帶過來的一句話：等對話紀錄載入完再送（不然會被載入的紀錄蓋掉）
+  useEffect(() => {
+    if (!pendingPrompt || !historyReady || sending) return;
+    onPromptUsed?.();
+    sendRef.current?.(pendingPrompt, null);
+  }, [pendingPrompt, historyReady, sending, onPromptUsed]);
 
   const loadThreads = async () => {
     setThreadsLoading(true);
@@ -979,7 +990,7 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
             onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); send(); } }}
             rows={1}
             aria-label="訊息"
-            placeholder={listening ? '聆聽中…' : voice ? '也可以直接打字' : '想煮什麼？'}
+            placeholder={listening ? '聆聽中…' : voice ? '也可以直接打字' : '想吃什麼菜、冰箱有什麼都可以說'}
             className="flex-1 min-w-0 resize-none max-h-32 bg-slate-950/60 rounded-[22px] px-4 py-2.5 text-[15px] leading-6 text-slate-100 placeholder-slate-500 border border-slate-700/60 focus:outline-none focus:border-emerald-500/60"
           />
           {sending ? (

@@ -56,7 +56,8 @@
   --color-teal-500: #6b9a7f;
   --color-lime-400: #66782a;
   --line: #4a2c15;               /* 手繪線條色 */
-  --cat: #f0a964;                /* 橘貓 */
+  --cat: #f0a964;                /* 橘貓（虎斑） */
+  --cat-light: #f8cf9c;          /* 橘貓底色（淡） */
   --cat-dark: #d9823f;
   --cream: #fdf3e1;
   --mat-highlight: rgb(255 255 255 / 0.6);
@@ -260,7 +261,13 @@
 @keyframes cat-ear { 0%, 84%, 100% { transform: rotate(0); } 86% { transform: rotate(-12deg); } 88% { transform: rotate(0); } 90% { transform: rotate(-9deg); } 92% { transform: rotate(0); } }
 
 .cat-hat { transform-origin: 50% 100%; animation: cat-hat 3.6s ease-in-out infinite; }
-@keyframes cat-hat { 0%, 100% { transform: rotate(8deg); } 50% { transform: rotate(5deg) translateY(-1.5px); } }
+@keyframes cat-hat { 0%, 100% { transform: rotate(-1.5deg); } 50% { transform: rotate(2deg) translateY(-6px); } }
+
+.cat-alert { transform-origin: 50% 100%; animation: cat-alert 4.2s ease-in-out infinite; }
+@keyframes cat-alert { 0%, 70%, 100% { transform: none; } 76% { transform: translateY(-14px) rotate(-6deg) scale(1.08); } 82% { transform: none; } 86% { transform: translateY(-6px) rotate(3deg); } 90% { transform: none; } }
+
+.cat-dash { animation: cat-dash 1.2s ease-in-out infinite; }
+@keyframes cat-dash { 0%, 100% { opacity: 1; transform: none; } 50% { opacity: 0.35; transform: translateX(-10px); } }
 
 .doodle-float { animation: doodle-float 4s ease-in-out infinite; }
 @keyframes doodle-float { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-5px) rotate(-2deg); } }
@@ -276,5 +283,5 @@
 @keyframes bubble-pop { from { opacity: 0; transform: translateY(6px) scale(0.9); } to { opacity: 1; transform: none; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .cat-breathe, .cat-head, .cat-blink, .cat-tail, .cat-ear, .cat-hat, .doodle-float, .steam, .cat-hop { animation: none; }
+  .cat-breathe, .cat-head, .cat-blink, .cat-alert, .cat-dash, .cat-tail, .cat-ear, .cat-hat, .doodle-float, .steam, .cat-hop { animation: none; }
 }
