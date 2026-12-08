@@ -20,7 +20,7 @@ function Wobble({ id, scale = 2.2 }) {
 
 // ---------- Logo：戴廚師帽的貓臉（手繪稿描的線條，跟著文字顏色） ----------
 // weight：小尺寸顯示時把線加粗，才不會糊掉
-export function CatLogo({ className = 'size-9', title = '選單', weight = 1.9 }) {
+export function CatLogo({ className = 'size-9', title = '選單', weight = 1.5 }) {
   return (
     <svg viewBox={LOGO_VIEWBOX} className={className} fill="none" stroke="currentColor"
       strokeLinecap="round" strokeLinejoin="round" role="img" aria-label={title}>
