@@ -1,6 +1,6 @@
 {
-  "name": "問問大廚",
-  "short_name": "問問大廚",
+  "name": "Chef Neko",
+  "short_name": "Chef Neko",
   "description": "說說冰箱有什麼，幫你決定今天煮什麼、缺什麼、怎麼做。",
   "lang": "zh-Hant-TW",
   "start_url": "/",
