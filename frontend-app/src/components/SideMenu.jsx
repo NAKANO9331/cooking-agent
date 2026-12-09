@@ -6,11 +6,7 @@ import { api } from '../api';
 import { CONSENT_LEVELS, getConsent, setConsent } from '../analytics';
 import { CatLogo } from './Doodles';
 
-const CONSENT_OPTIONS = {
-  none: ['不收集', '只保存你主動送出的「有幫助／沒幫助」回饋'],
-  basic: ['匿名使用統計', '回應速度、用了哪些功能、哪些菜找不到；不含對話內容'],
-  full: ['匿名統計＋對話內容', '另外保存對話原文，協助我們重現問題、改進回答'],
-};
+const CONSENT_OPTIONS = { none: '不收集', basic: '匿名使用統計', full: '匿名統計＋對話內容' };
 
 export default function SideMenu({ open, onClose, mode, onNavigate, onOpenTaste, settings, onSettings, toast, ttsSupported, speechSupported }) {
   const [mounted, state] = usePresence(open, 280);
@@ -59,11 +55,11 @@ export default function SideMenu({ open, onClose, mode, onNavigate, onOpenTaste,
           <button onClick={onClose} aria-label="關閉選單" className="size-9 rounded-full grid place-items-center text-slate-400 hover:bg-slate-800/70"><X className="size-5" /></button>
         </div>
 
-        <div className="flex-1 min-h-0 overflow-y-auto px-3 pb-4 space-y-5">
-          <nav className="space-y-0.5 pt-2">
+        <div className="flex-1 min-h-0 overflow-y-auto px-3 pb-2 space-y-3.5">
+          <nav className="space-y-0.5 pt-1">
             {nav.map(({ key, Icon, label: text }) => (
               <button key={key} onClick={() => { onNavigate(key); onClose(); }} aria-current={mode === key ? 'page' : undefined}
-                className={`w-full h-11 px-3 rounded-2xl flex items-center gap-3 text-[15px] ${mode === key ? 'bg-slate-800/80 text-slate-100 font-bold' : 'text-slate-300 hover:bg-slate-800/50'}`}>
+                className={`w-full h-10 px-3 rounded-2xl flex items-center gap-3 text-[15px] ${mode === key ? 'bg-slate-800/80 text-slate-100 font-bold' : 'text-slate-300 hover:bg-slate-800/50'}`}>
                 <Icon className="size-5" strokeWidth={1.75} />{text}
               </button>
             ))}
@@ -71,40 +67,33 @@ export default function SideMenu({ open, onClose, mode, onNavigate, onOpenTaste,
 
           <Section title="飲食習慣">
             <button onClick={(e) => { onOpenTaste(e.currentTarget.getBoundingClientRect()); onClose(); }}
-              className="w-full h-12 px-3 flex items-center gap-3 text-left hover:bg-slate-800/40">
+              className="w-full h-11 px-3 flex items-center gap-3 text-left hover:bg-slate-800/40">
               <Heart className="size-5 text-emerald-400" strokeWidth={1.75} />
-              <span className="flex-1">
-                <span className="block text-sm text-slate-100">喜歡／不喜歡吃</span>
-                <span className="block text-[11px] text-slate-500">忌口、口味，推薦時會照著挑</span>
-              </span>
+              <span className="flex-1 text-sm text-slate-100">喜歡／不喜歡吃</span>
               <ChevronRight className="size-4 text-slate-500" />
             </button>
           </Section>
 
           <Section title="設定">
             {ttsSupported && (
-              <Toggle label="自動朗讀回覆" hint="大廚回答完會唸給你聽" checked={settings.autoSpeak}
+              <Toggle label="自動朗讀回覆" checked={settings.autoSpeak}
                 onChange={(v) => onSettings({ autoSpeak: v })} />
             )}
             {speechSupported && ttsSupported && (
-              <Toggle label="語音對話" hint="麥克風改成連續對話：說完自動回答、唸出來，再接著聽" checked={settings.voiceMode}
+              <Toggle label="語音對話" checked={settings.voiceMode}
                 onChange={(v) => onSettings({ voiceMode: v })} />
             )}
           </Section>
 
           <Section title="使用數據與隱私">
-            <p className="px-3 pt-2.5 text-[11px] text-slate-500">用來改進推薦與回答，不用於廣告、不提供給第三方，會定期刪除。</p>
             {CONSENT_LEVELS.map(level => (
-              <label key={level} className="flex gap-3 px-3 py-2.5 cursor-pointer">
+              <label key={level} className="flex items-center gap-3 px-3 h-11 cursor-pointer">
                 <input type="radio" name="analytics-consent" checked={consent === level} onChange={() => chooseConsent(level)}
-                  className="accent-emerald-500 mt-1 size-4 shrink-0" />
-                <span>
-                  <span className="text-sm text-slate-100">{CONSENT_OPTIONS[level][0]}</span>
-                  <span className="block text-[11px] text-slate-500 mt-0.5">{CONSENT_OPTIONS[level][1]}</span>
-                </span>
+                  className="accent-emerald-500 size-4 shrink-0" />
+                <span className="text-sm text-slate-100">{CONSENT_OPTIONS[level]}</span>
               </label>
             ))}
-            <div className="flex items-center justify-between gap-2 px-1.5 py-1.5">
+            <div className="flex items-center justify-between gap-2 px-1.5 py-1">
               <button onClick={deleteMyData} className="h-9 px-2.5 rounded-full text-xs text-red-400 hover:bg-red-500/10 inline-flex items-center gap-1.5">
                 <Trash2 className="size-3.5" strokeWidth={1.75} />刪除已收集的資料
               </button>
@@ -120,19 +109,16 @@ export default function SideMenu({ open, onClose, mode, onNavigate, onOpenTaste,
 function Section({ title, children }) {
   return (
     <section>
-      <h3 className="px-3 mb-1.5 text-xs tracking-widest text-slate-500">{title}</h3>
+      <h3 className="px-3 mb-1 text-xs tracking-widest text-slate-500">{title}</h3>
       <div className="rounded-2xl bg-slate-900 border border-[var(--line)]/10 overflow-hidden divide-y divide-[var(--line)]/10">{children}</div>
     </section>
   );
 }
 
-function Toggle({ label, hint, checked, onChange }) {
+function Toggle({ label, checked, onChange }) {
   return (
-    <label className="flex items-center gap-3 px-3 py-2.5 cursor-pointer">
-      <span className="flex-1">
-        <span className="block text-sm text-slate-100">{label}</span>
-        <span className="block text-[11px] text-slate-500">{hint}</span>
-      </span>
+    <label className="flex items-center gap-3 px-3 h-11 cursor-pointer">
+      <span className="flex-1 text-sm text-slate-100">{label}</span>
       <input type="checkbox" role="switch" checked={checked} onChange={e => onChange(e.target.checked)} className="sr-only peer" />
       <span aria-hidden="true" className="relative w-11 h-6 shrink-0 rounded-full bg-slate-700 peer-checked:bg-emerald-500 transition-colors after:absolute after:top-0.5 after:left-0.5 after:size-5 after:rounded-full after:bg-white after:shadow after:transition-transform peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-emerald-500" />
     </label>
