@@ -22,14 +22,6 @@ import VisionItemsEditor from './VisionItemsEditor';
 import { mergeItems } from '../visionItems';
 import { loadTaste } from '../taste';
 
-const SUGGESTIONS = [
-  '冰箱裡的東西可以煮什麼？',
-  '20 分鐘內的晚餐，不要辣',
-  '苦瓜怎麼處理才不苦？',
-  '湯煮太鹹了怎麼辦',
-  '我想做三杯雞，還缺什麼？',
-];
-
 const THREAD_KEY = 'cooking-chat-thread';
 
 function newThreadId() {
@@ -777,9 +769,6 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
             <p className="text-sm text-slate-400 mt-1.5 max-w-sm mx-auto">
               {greeting?.text || '說說冰箱有什麼、想吃什麼，或直接拍一張冰箱照片給我'}
             </p>
-            <SuggestionChips className="justify-center mt-6 max-w-md mx-auto"
-              items={greeting?.suggestions?.length ? greeting.suggestions : SUGGESTIONS}
-              onPick={(s, idx) => { track(greeting ? 'greeting_click' : 'suggestion_click', { index: idx }); send(s, null); }} />
           </div>
         )}
 
