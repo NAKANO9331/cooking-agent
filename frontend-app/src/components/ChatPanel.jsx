@@ -345,20 +345,6 @@ function ActionButton({ icon: Icon, label, onClick, text }) {
 }
 
 // 快捷回覆／建議問題：點一下就送出
-function SuggestionChips({ items, onPick, className = '' }) {
-  if (!items?.length) return null;
-  return (
-    <div className={`flex flex-wrap gap-2 ${className}`}>
-      {items.map((s, k) => (
-        <button key={s} onClick={() => onPick(s, k)}
-          className="text-sm px-4 h-9 rounded-full bg-slate-800/70 text-slate-300 hover:bg-slate-700/80 hover:text-slate-100 border border-slate-700/40">
-          {s}
-        </button>
-      ))}
-    </div>
-  );
-}
-
 // pendingPrompt：從首頁／冰箱頁帶過來要直接送出的一句話（對話紀錄載入後才送，送出後呼叫 onPromptUsed）
 // autoSpeak／voiceMode 在左上角選單的「設定」裡切換；onOpenSettings 打開那個選單
 export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingList, toast, pendingPrompt, onPromptUsed, autoSpeak = false, voiceMode = false, onOpenSettings }) {
@@ -761,7 +747,7 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
 
       <div className="flex-1 min-h-0 overflow-y-auto px-4 py-4 space-y-5 scroll-edges">
         {messages.length === 0 && (
-          <div className="text-center pt-8 rise-in">
+          <div className="h-full flex flex-col items-center justify-center text-center pb-10 rise-in">
             <div className="mx-auto mb-3 text-[var(--line)] grid place-items-center">
               <CatLogo className="size-16" title="大廚貓" />
             </div>
@@ -842,10 +828,6 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
                 )}
               </div>
               {(m.cards || []).map((c, j) => <ToolCard key={j} card={c} ctx={ctx} active={isLast && !sending} />)}
-              {isLast && !sending && (
-                <SuggestionChips items={m.suggestions}
-                  onPick={(s, k) => { track('followup_click', { index: k }); send(s, null); }} />
-              )}
             </div>
           );
         })}
