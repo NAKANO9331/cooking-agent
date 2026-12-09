@@ -11,7 +11,7 @@ import {
 import { CatLogo } from './Doodles';
 import { hasChosenConsent, setConsent, track } from '../analytics';
 import {
-  addFridgeItem, api, deleteThread, getGreeting, listThreads, renameThread, rewindChat, streamChat,
+  addFridgeItem, api, deleteThread, listThreads, renameThread, rewindChat, streamChat,
 } from '../api';
 import { prefersReducedMotion } from '../motion';
 import { compressImage, createRecognizer, speak, speechSupported, stopSpeaking, ttsSupported } from '../media';
@@ -360,7 +360,6 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
   const [threadsOpen, setThreadsOpen] = useState(false);
   const [threads, setThreads] = useState([]);
   const [threadsLoading, setThreadsLoading] = useState(false);
-  const [greeting, setGreeting] = useState(null);  // { text, suggestions }
   const [editText, setEditText] = useState(null);  // 編輯最後一則訊息中（null = 沒在編輯）
   const threadsBtnRef = useRef(null);
   const fileRef = useRef(null);
@@ -386,9 +385,6 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
       .then(r => { if (!cancelled) setMessages(r.messages || []); })
       .catch(() => { /* 新對話或後端未啟動 */ })
       .finally(() => { if (!cancelled) setHistoryReady(true); });
-    getGreeting()
-      .then(g => { if (!cancelled) setGreeting(g); })
-      .catch(() => { /* 退回固定的建議問題 */ });
     return () => { cancelled = true; };
   }, [threadId]);
 
@@ -752,9 +748,6 @@ export default function ChatPanel({ onCookStart, onFridgeChange, onOpenShoppingL
               <CatLogo className="size-16" title="大廚貓" />
             </div>
             <p className="text-xl title-hand text-slate-100 pl-[0.18em]">今天想煮什麼？</p>
-            <p className="text-sm text-slate-400 mt-1.5 max-w-sm mx-auto">
-              {greeting?.text || '說說冰箱有什麼、想吃什麼，或直接拍一張冰箱照片給我'}
-            </p>
           </div>
         )}
 
