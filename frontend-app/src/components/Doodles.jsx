@@ -99,13 +99,46 @@ function Carrot() {
   );
 }
 
-// 座標是 1400×700 的畫面；食物畫在 ±30 的小格子裡再放大
+function Mushroom() {
+  return (
+    <g>
+      <path transform={off} d="M-20 2 C-20 -18 20 -18 20 2 Z" fill="#d9a07a" stroke="none" />
+      <path transform={off} d="M-7 4 L-5 18 L6 18 L7 4 Z" fill="#fff6e0" stroke="none" />
+      <path d="M-20 2 C-21 -16 14 -20 19 -2" />
+      <path d="M-17 3 L18 3" />
+      <path d="M-7 5 C-8 10 -7 15 -5 18 L6 18 C7 14 7 9 6 5" />
+      <circle cx="-8" cy="-6" r="2.4" strokeWidth="2" />
+      <circle cx="5" cy="-9" r="1.8" strokeWidth="2" />
+    </g>
+  );
+}
+
+function Broccoli() {
+  return (
+    <g>
+      <path transform={off} d="M-17 2 C-25 0 -23 -15 -12 -12 C-12 -23 5 -25 7 -14 C15 -21 25 -10 17 -1 C19 6 -15 8 -17 2 Z" fill="#a9c27e" stroke="none" />
+      <path transform={off} d="M-6 3 L-4 19 L5 19 L7 3 Z" fill="#fff6e0" stroke="none" />
+      <path d="M-17 2 C-25 0 -23 -15 -12 -12 C-12 -23 5 -25 7 -14 C15 -21 25 -10 16 -1" />
+      <path d="M-6 3 C-5 9 -5 14 -4 19 L5 19 C5 14 6 9 7 3" />
+      <path d="M-8 -5 q 3 -3 6 0 M3 -8 q 3 -3 6 0" strokeWidth="2" />
+    </g>
+  );
+}
+
+// 食材圍成一圈（上下兩段圓弧）繞著貓：以貓為中心的橢圓，角度避開左右兩側的貓身
+const RING = { cx: 745, cy: 400, rx: 640, ryTop: 560, ryBottom: 470 };
+const at = (deg) => {
+  const r = (deg * Math.PI) / 180;
+  return { x: Math.round(RING.cx + RING.rx * Math.cos(r)), y: Math.round(RING.cy + (deg > 180 ? RING.ryTop : RING.ryBottom) * Math.sin(r)) };
+};
 const FOODS = [
-  { C: Egg, x: 150, y: 150, text: 'EGG', lx: -14, ly: 34, delay: '0s' },
-  { C: Tomato, x: 150, y: 470, text: 'TOMATO', lx: -24, ly: 38, delay: '1.2s' },
-  { C: RiceBowl, x: 960, y: 140, text: 'RICE', lx: 30, ly: 10, delay: '0.6s' },
-  { C: Fish, x: 1262, y: 300, text: 'FISH', lx: -12, ly: -18, delay: '1.8s' },
-  { C: Carrot, x: 1290, y: 540, text: 'CARROT', lx: -24, ly: 38, delay: '1.5s' },
+  { C: Egg, ...at(200), text: 'EGG', delay: '0s' },
+  { C: RiceBowl, ...at(238), text: 'RICE', delay: '0.6s' },
+  { C: Fish, ...at(302), text: 'FISH', delay: '1.8s' },
+  { C: Tomato, ...at(340), text: 'TOMATO', delay: '1.2s' },
+  { C: Carrot, ...at(48), text: 'CARROT', delay: '1.5s' },
+  { C: Mushroom, ...at(90), text: 'MUSHROOM', delay: '0.3s' },
+  { C: Broccoli, ...at(132), text: 'BROCCOLI', delay: '0.9s' },
 ];
 
 // ---------- 主角貓：趴著的麥克筆塗鴉貓，戴高帽子，旁邊有驚嘆號和速度線 ----------
@@ -181,14 +214,14 @@ function SketchCat() {
 export function CatScene({ className = '', action = null, actionKey = 0 }) {
   const fid = `wobble-${useId().replace(/:/g, '')}`;
   return (
-    <svg viewBox="40 20 1340 650" className={className} role="img" aria-label="戴高帽子的貓趴著，旁邊有雞蛋、番茄、米飯、魚和紅蘿蔔">
+    <svg viewBox="50 -230 1390 1290" className={className} role="img" aria-label="戴高帽子的貓趴著，周圍一圈有雞蛋、米飯、魚、番茄、紅蘿蔔、香菇和花椰菜">
       <defs><Wobble id={fid} scale={6} /></defs>
       <g filter={`url(#${fid})`} stroke={LINE} strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" fill="none">
-        {FOODS.map(({ C, x, y, text, lx, ly, delay }) => (
-          <g key={text} transform={`translate(${x} ${y}) scale(3.6)`} strokeWidth="3.4">
+        {FOODS.map(({ C, x, y, text, delay }) => (
+          <g key={text} transform={`translate(${x} ${y}) scale(3.9)`} strokeWidth="3.2">
             <g className="cat-part doodle-float" style={{ animationDelay: delay, transformOrigin: 'center' }}>
               <C />
-              <text x={lx} y={ly} style={label}>{text}</text>
+              <text x="0" y="36" textAnchor="middle" style={label}>{text}</text>
             </g>
           </g>
         ))}

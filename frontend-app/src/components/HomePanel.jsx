@@ -34,14 +34,14 @@ export default function HomePanel({ meal, fridge, onOpenFridge, onAddFood, onOpe
   return (
     <div className="rise-in max-w-md mx-auto h-full flex flex-col">
       {/* 依時段的手寫招呼（弧形字） */}
-      <svg viewBox="0 0 360 96" className="shrink-0 w-[78%] max-h-20 mx-auto -mb-3 block" role="img" aria-label={GREETING[meal] || 'HELLO'}>
-        <defs><path id={arcId} d="M28 86 Q180 6 332 86" /></defs>
-        <text className="font-display" fill="var(--line)" fontSize="44" textAnchor="middle">
+      <svg viewBox="0 0 360 100" className="shrink-0 w-[96%] max-h-32 mx-auto -mb-2 block" role="img" aria-label={GREETING[meal] || 'HELLO'}>
+        <defs><path id={arcId} d="M16 92 Q180 4 344 92" /></defs>
+        <text className="font-display" fill="var(--line)" fontSize="52" textAnchor="middle">
           <textPath href={`#${arcId}`} startOffset="50%">{GREETING[meal] || 'HELLO'}</textPath>
         </text>
       </svg>
       <div className="shrink-0 flex justify-center">
-        <span className="px-4 py-0.5 rounded-[50%] border-[1.5px] border-[var(--line)]/60 text-xs tracking-[0.25em] text-slate-300">
+        <span className="px-5 py-0.5 rounded-[50%] border-[1.5px] border-[var(--line)]/60 text-sm tracking-[0.25em] text-slate-300">
           {mealLabel(meal)}時間
         </span>
       </div>
