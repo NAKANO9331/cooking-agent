@@ -1,16 +1,18 @@
-# React + Vite
+# 前端
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React 19 + Vite + Tailwind CSS，建置為可安裝的手機 PWA。
 
-Currently, two official plugins are available:
+```bash
+npm ci
+npm run dev       # 開發伺服器
+npm run lint      # oxlint
+npm run build     # 輸出至 dist/，由後端或 CDN 提供
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+| 路徑 | 內容 |
+|---|---|
+| `src/App.jsx` | 頁面組合與冰箱狀態 |
+| `src/api.js` | 後端 API 與 SSE 串流 |
+| `src/components/` | 對話、冰箱、條碼、做菜模式等元件 |
+| `src/barcode.js`、`src/media.js` | 條碼解碼、圖片壓縮 |
+| `public/` | 圖示與 manifest |

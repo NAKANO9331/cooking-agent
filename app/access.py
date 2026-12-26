@@ -1,7 +1,7 @@
 """公開分享（用户测试）时的存取控制：邀请码 + 流量限制 + 身分
 
 AccessMiddleware 在所有中介层的最外层：
-- 邀请码：有「个人邀请码」（invites 表，scripts/invites.py 管理）或设定了共用的 ACCESS_CODE 时，
+- 邀请码：有「个人邀请码」（invites 表，scripts/ops/invites.py 管理）或设定了共用的 ACCESS_CODE 时，
   /api/*（/api/health、/api/access 除外）都要带 X-Access-Code；同一个 IP 猜错太多次会被暂时挡下
 - 身分：带个人邀请码 → 该受测者的帐号（换手机、换浏览器都是同一个，冰箱跟着走）；
   带共用码或没设邀请码 → 依装置的 X-Client-Id 给访客帐号

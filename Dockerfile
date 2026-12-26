@@ -21,6 +21,7 @@ COPY data/recipes/ ./data/recipes/
 COPY data/kitchen_knowledge/ ./data/kitchen_knowledge/
 COPY data/nutrition/ ./data/nutrition/
 COPY data/models/ ./data/models/
+COPY data/agent_policy/ ./data/agent_policy/
 COPY data/shelf_life.json data/substitutions.json ./data/
 COPY --from=frontend /build/frontend-app/dist/ ./frontend-app/dist/
 RUN python -c "from app.rag import build_index; print(build_index())"

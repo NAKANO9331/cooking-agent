@@ -27,7 +27,12 @@ def _ensure_table() -> None:
 
 def log_operation(user_id: int, action: str, detail: str,
                   snapshot_before: list, snapshot_after: list) -> int:
-    """记录操作日志，返回日志 id"""
+    """记录操作日志，返回日志 id；库存没有变化时不记录（返回 0），否则撤销会还原到「没变化」的那一步
+    例外：consume 同时是「最近做过的菜」的纪录，一律保留"""
+    def state(items):
+        return sorted((i.get("name"), str(i.get("amount")), i.get("unit")) for i in items)
+    if action != "consume" and state(snapshot_before) == state(snapshot_after):
+        return 0
     _ensure_table()
     with _lock, _connect() as conn:
         cur = conn.execute(

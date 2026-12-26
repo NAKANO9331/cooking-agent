@@ -65,6 +65,8 @@ FEEDBACK_TAGS = frozenset({
     "other",
 })
 
+USER_TABLES = ("chat_turns", "feedback", "events", "agent_traces")   # 刪除本人資料與過期清理的範圍
+
 MAX_TEXT = 2000
 MAX_COMMENT = 500
 _ID_RE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
@@ -166,6 +168,21 @@ def _ensure_tables() -> None:
             created_at REAL NOT NULL
         )""")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_events_created ON events(created_at)")
+        # agent 迴圈的運作指標（獨立一張表，不必變更既有的 chat_turns）
+        conn.execute("""CREATE TABLE IF NOT EXISTS agent_traces (
+            turn_id TEXT PRIMARY KEY,
+            user_id INTEGER NOT NULL,
+            client_hash TEXT,
+            llm_calls INTEGER NOT NULL DEFAULT 0,
+            tool_calls INTEGER NOT NULL DEFAULT 0,
+            input_tokens INTEGER NOT NULL DEFAULT 0,
+            output_tokens INTEGER NOT NULL DEFAULT 0,
+            revisions INTEGER NOT NULL DEFAULT 0,
+            blocked_json TEXT NOT NULL DEFAULT '[]',
+            issues_json TEXT NOT NULL DEFAULT '[]',
+            policy_version INTEGER NOT NULL DEFAULT 0,
+            created_at REAL NOT NULL
+        )""")
     _ready = True
 
 
@@ -192,7 +209,14 @@ def turn_signals(turn_msgs: list) -> dict:
         query = _miss_query(call, m.content if isinstance(m.content, str) else "")
         if query:
             misses.append({"tool": call["name"], "query": query[:100]})
-    return {"tool_calls": calls, "tool_errors": errors, "misses": misses, "card_types": cards}
+    replies = [m for m in turn_msgs if isinstance(m, AIMessage)]
+    usage = [m.usage_metadata or {} for m in replies]
+    agent = {"llm_calls": len(replies), "tool_calls": len(calls),
+             "input_tokens": sum(u.get("input_tokens", 0) for u in usage),
+             "output_tokens": sum(u.get("output_tokens", 0) for u in usage),
+             "blocked": [m.additional_kwargs["guard"] for m in turn_msgs
+                         if isinstance(m, ToolMessage) and m.additional_kwargs.get("guard")]}
+    return {"tool_calls": calls, "tool_errors": errors, "misses": misses, "card_types": cards, "agent": agent}
 
 
 def _miss_query(call: dict, content: str) -> str | None:
@@ -248,6 +272,16 @@ def record_turn(turn_id: str, user_id: int, client_id: str | None, thread_id: st
              (message or "")[:MAX_TEXT] if full else None,
              (reply or "")[:MAX_TEXT] if full else None,
              time.time()))
+        a = s.get("agent")
+        if a:
+            conn.execute(
+                "INSERT INTO agent_traces (turn_id, user_id, client_hash, llm_calls, tool_calls, input_tokens,"
+                " output_tokens, revisions, blocked_json, issues_json, policy_version, created_at)"
+                " VALUES (?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(turn_id) DO NOTHING",
+                (turn_id, user_id, client_hash(client_id), a.get("llm_calls", 0) + a.get("revisions", 0),
+                 a.get("tool_calls", 0), a.get("input_tokens", 0), a.get("output_tokens", 0), a.get("revisions", 0),
+                 json.dumps(a.get("blocked", [])), json.dumps(a.get("issues", [])),
+                 a.get("policy_version", 0), time.time()))
     return True
 
 
@@ -310,10 +344,10 @@ def delete_my_data(user_id: int, client_id: str | None) -> dict:
     elif ch:
         where, args = "user_id = 0 AND client_hash = ?", (ch,)
     else:
-        return {"chat_turns": 0, "feedback": 0, "events": 0}
+        return {t: 0 for t in USER_TABLES}
     counts = {}
     with _lock, _connect() as conn:
-        for table in ("chat_turns", "feedback", "events"):
+        for table in USER_TABLES:
             counts[table] = conn.execute(f"DELETE FROM {table} WHERE {where}", args).rowcount
     return counts
 
@@ -323,7 +357,7 @@ def purge_expired() -> int:
     cutoff = time.time() - retention_days() * 86400
     with _lock, _connect() as conn:
         return sum(conn.execute(f"DELETE FROM {t} WHERE created_at < ?", (cutoff,)).rowcount
-                   for t in ("chat_turns", "feedback", "events"))
+                   for t in USER_TABLES)
 
 
 # ---------- 讀取（後台 / 報表） ----------
@@ -391,6 +425,7 @@ def summary(days: int = 30) -> dict:
                  for f in sorted(fb, key=lambda f: -f["created_at"]) if f["rating"] < 0][:20]
     latencies = [t["latency_ms"] for t in ok]
     return {
+        "agent": _agent_summary(_rows("SELECT * FROM agent_traces WHERE created_at >= ?", (since,))),
         "participants": _participants(turns, fb, since),
         "days": days,
         "turns": {
@@ -414,6 +449,22 @@ def summary(days: int = 30) -> dict:
         "events": {e["name"]: e["n"] for e in events},
         "recent_negative": negatives,
     }
+
+
+def _agent_summary(traces: list[dict]) -> dict:
+    """agent 迴圈的健康度：平均步數、token、守門攔截與回覆修正的次數"""
+    n = len(traces)
+
+    def avg(key):
+        return round(sum(t[key] for t in traces) / n, 2) if n else None
+    blocked, issues = Counter(), Counter()
+    for t in traces:
+        blocked.update(json.loads(t["blocked_json"]))
+        issues.update(json.loads(t["issues_json"]))
+    return {"turns": n, "avg_llm_calls": avg("llm_calls"), "avg_tool_calls": avg("tool_calls"),
+            "avg_input_tokens": avg("input_tokens"), "avg_output_tokens": avg("output_tokens"),
+            "revised_turns": sum(t["revisions"] > 0 for t in traces),
+            "blocked": dict(blocked), "issues": dict(issues)}
 
 
 def _participants(turns: list[dict], fb: list[dict], since: float) -> list[dict]:
@@ -461,9 +512,10 @@ def _participants(turns: list[dict], fb: list[dict], since: float) -> list[dict]
 
 def export(kind: str, days: int = 30) -> list[dict]:
     """原始資料匯出（JSON 欄位會展開）；client_hash 已是雜湊，不含可識別資訊"""
-    table = {"turns": "chat_turns", "feedback": "feedback", "events": "events"}.get(kind)
+    table = {"turns": "chat_turns", "feedback": "feedback", "events": "events",
+             "agent": "agent_traces"}.get(kind)
     if table is None:
-        raise ValueError("kind 只能是 turns / feedback / events")
+        raise ValueError("kind 只能是 turns / feedback / events / agent")
     rows = _rows(f"SELECT * FROM {table} WHERE created_at >= ? ORDER BY created_at", (time.time() - days * 86400,))
     from app.invites import labels_by_user
     labels = labels_by_user()

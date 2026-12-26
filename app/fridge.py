@@ -201,6 +201,29 @@ def merge_available(user_id: int, available: list[dict]) -> list[dict]:
     return get_fridge(user_id)
 
 
+def note_available(user_id: int, available: list[dict]) -> list[str]:
+    """使用者说「我有…」：这是在描述现况，不是又买了一批，所以不累加
+
+    冰箱没有的才新增；已有且单位相同时取较大值。同一句话被重复处理也不会让库存变多。回传有变动的食材名
+    """
+    current = {i["name"]: i for i in get_fridge(user_id)}
+    changed = []
+    for a in available:
+        name = (a.get("name") or "").strip()
+        if not name:
+            continue
+        have = current.get(name)
+        if have is None:
+            add_item(user_id, name, a.get("amount") or 1, str(a.get("unit") or "g"))
+            changed.append(name)
+            continue
+        extra = _to_float(a.get("amount") or 0) - _to_float(have["amount"])
+        if a.get("amount") and str(a.get("unit") or "g") == have["unit"] and extra > 0.05:
+            add_item(user_id, name, extra, have["unit"])
+            changed.append(name)
+    return changed
+
+
 def consume(user_id: int, recipe: dict) -> dict:
     """按菜谱消耗主食材：扣减冰箱库存，扣完自动删除。
 

@@ -866,12 +866,11 @@ def api_nutrition(name: str):
 
 @app.get("/")
 def index():
-    """前端：优先 React 构建产物 dist，回退旧版原生页面"""
-    base = Path(__file__).resolve().parent.parent
-    dist_index = base / "frontend-app" / "dist" / "index.html"
+    """前端：React 建置產物；尚未建置時提示做法"""
+    dist_index = Path(__file__).resolve().parent.parent / "frontend-app" / "dist" / "index.html"
     if dist_index.exists():
         return FileResponse(dist_index)
-    return FileResponse(base / "frontend" / "index.html")
+    raise HTTPException(status_code=503, detail="前端尚未建置，請執行：cd frontend-app && npm ci && npm run build")
 
 
 # React 静态资源（dist/assets 等）

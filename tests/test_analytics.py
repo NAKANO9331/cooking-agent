@@ -132,7 +132,7 @@ def test_delete_my_data_only_removes_mine(client, echo_llm):
         client.post("/api/feedback", json={"turn_id": t, "rating": 1}, headers=_h(cid))
         client.post("/api/events", json={"name": "new_chat"}, headers=_h(cid))
     r = client.request("DELETE", "/api/analytics/me", headers=_h(mine)).json()
-    assert r["deleted"] == {"chat_turns": 1, "feedback": 1, "events": 1}
+    assert r["deleted"] == {"chat_turns": 1, "feedback": 1, "events": 1, "agent_traces": 1}
     from app.analytics import _rows, client_hash
     assert _rows("SELECT id FROM chat_turns WHERE client_hash = ?", (client_hash(other),))
 

@@ -5,7 +5,7 @@
     外部 Agent：MCP (stdio) → 工具
 
 启动：python -m app.mcp_server
-用戶端設定范例见 README「MCP Server」一节。
+用戶端設定範例見 docs/agent.md「MCP Server」一節。
 冰箱/偏好等个人数据以 MCP_USER_ID（默认 0，即访客）对应的使用者为准。
 """
 import os

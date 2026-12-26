@@ -1,26 +1,33 @@
-﻿.env
+.env
+.env.*
+!.env.example
+
+# Python
 .venv/
 __pycache__/
 *.pyc
-data/app.db*
-
-data/models/
-data/chroma_db/
-
-
-data/source_extracted/
-
-data/chat_memory.db*
 .pytest_cache/
-eval/results/
+
+# 前端
 frontend-app/dist/
 frontend-app/node_modules/
-eval/candidates*.jsonl
+
+# 執行期資料與中間產物（data/models_flat 是部署用模型，要進版控）
+data/app.db*
+data/chat_memory.db*
+data/chroma_db/
+data/models/
 data/share-logs/
+data/source_raw/
+data/source_extracted/
 
-# Vercel 部署用的模型（平的資料夾，約 91MB）要進 git，GitHub 自動部署才拿得到
+# 評測輸出
+eval/results/
+eval/candidates*.jsonl
 
+# 部署工具
 .vercel/
-.vercel
-.env*
 .firebase/
+
+# 本機報告（不屬於程式碼）
+docs/dev-review/

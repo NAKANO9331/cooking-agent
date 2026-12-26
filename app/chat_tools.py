@@ -61,6 +61,19 @@ def _load_annotated(recipe_ids: list[str], user_id: int) -> list[dict]:
     return out
 
 
+def _uses(recipe: dict, names: list[str]) -> list[str]:
+    """這道菜用到了使用者說的哪些食材（與 match_recipes 相同的比對規則）"""
+    from app.recipes import _family, _name_match, _norm, is_pantry
+    needs = [_norm(i["name"]) for i in recipe.get("ingredients_used", []) if not is_pantry(i["name"])]
+
+    def same(have: str, need: str) -> bool:
+        return _name_match(have, need) or bool(_family(need)) and _family(have) == _family(need)
+    return [n for n in names if any(same(_norm(n), need) for need in needs)]
+
+
+RELAXED_MINUTES = 240   # 放寬「依時段自動套用的時間上限」時使用
+
+
 # ---------- 推荐与查询 ----------
 
 @tool(response_format="content_and_artifact", parse_docstring=True)
@@ -102,34 +115,57 @@ def recommend_recipes(
         "seasonings": [], "appliances": profile.get("appliances", []),
         "restrictions": _norm_list(restrictions) + profile.get("restrictions", []),
     })
-    parsed["time_limit_minutes"] = time_limit_minutes
     if not parsed["available"] and not use_fridge:
         return "沒有可用食材：請使用者說說手邊有什麼，或允許使用冰箱庫存。", None
 
     # 使用者说「我有…」的食材记进冰箱（与 /api/recommend 行为一致），之后列清单/扣库存才对得上；可撤销
     saved = []
     if parsed["available"]:
-        from app.fridge import get_fridge, merge_available
+        from app.fridge import get_fridge, note_available
         from app.history import log_operation
         before = get_fridge(uid)
-        merge_available(uid, parsed["available"])
-        saved = [a["name"] for a in parsed["available"]]
-        log_operation(uid, "chat_save", "對話記錄食材：" + "、".join(saved), before, get_fridge(uid))
+        saved = note_available(uid, parsed["available"])
+        if saved:
+            log_operation(uid, "chat_save", "對話記錄食材：" + "、".join(saved), before, get_fridge(uid))
 
     from app.meals import meal_label, normalize_meal
     conf = (config or {}).get("configurable", {})
     meal_key = normalize_meal(meal) or normalize_meal(conf.get("meal"))
-    out = recommend_structured(
-        parsed, user_id=uid, top_n=max(1, min(int(top_n or 3), 5)), query=to_internal(request_text),
-        use_fridge=use_fridge, save_to_fridge=False,
-        exclude_titles=_norm_list(exclude_titles), no_spicy=no_spicy or profile.get("no_spicy", False),
-        location=conf.get("location"), meal=meal_key)
+    wanted = max(1, min(int(top_n or 3), 5))
+    stated = [a["name"] for a in parsed["available"]]
+
+    def search_recipes(limit: int | None) -> dict:
+        return recommend_structured(
+            {**parsed, "time_limit_minutes": limit}, user_id=uid, top_n=wanted, query=to_internal(request_text),
+            use_fridge=use_fridge, save_to_fridge=False,
+            exclude_titles=_norm_list(exclude_titles), no_spicy=no_spicy or profile.get("no_spicy", False),
+            location=conf.get("location"), meal=meal_key)
+
+    def used(result: dict) -> set[str]:
+        return {n for r in result.get("matched_recipes", []) for n in _uses(r, stated)}
+
+    out = search_recipes(time_limit_minutes)
+    relaxed = False
+    # 使用者沒提時間時，流程會依時段（平日中午、深夜）自動限 20 分鐘；因此用不到使用者的食材就放寬再找一次
+    if not time_limit_minutes and not meal_key and (not out.get("matched_recipes") or set(stated) - used(out)):
+        wider = search_recipes(RELAXED_MINUTES)
+        if wider.get("matched_recipes") and (not out.get("matched_recipes") or len(used(wider)) > len(used(out))):
+            out, relaxed = wider, True
     recipes = out.get("matched_recipes", [])
     meta = out.get("_meta", {})
     if not recipes:
-        return "菜譜庫找不到符合條件的菜。可以建議使用者補充食材、放寬時間或忌口條件。", None
+        return ("菜譜庫找不到符合條件的菜。這是完整搜尋的結果，換參數重查不會不同；"
+                "請直接告訴使用者，並建議補充食材、放寬時間或忌口條件。"), None
+    unused = [n for n in stated if n not in used(out)]
+    notes = []
+    if relaxed:
+        notes.append("為了用上使用者的食材，已放寬時間，請提醒需要的分鐘數。")
+    if unused or len(recipes) < wanted:
+        notes.append("這已經是菜譜庫最接近的結果，換參數重查不會更好；沒用到的食材請直接告訴使用者。")
     content = {
-        "recipes": [_brief_recipe(r) for r in recipes],
+        "recipes": [{**_brief_recipe(r), **({"uses": _uses(r, stated)} if stated else {})} for r in recipes],
+        **({"unused_ingredients": unused} if unused else {}),
+        **({"note": "".join(notes)} if notes else {}),
         "auto_adjustments": meta.get("reflections", []),
         "fridge_used": meta.get("fridge_used", []),
         "saved_to_fridge": saved,
