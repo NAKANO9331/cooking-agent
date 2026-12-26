@@ -278,7 +278,8 @@ def _verify_node(state: ChatState) -> dict:
     messages = state["messages"]
     issues = verifier.find_issues(messages)
     if not issues:
-        return {"critique": ""}
+        short = verifier.shorten_last(messages)
+        return {"critique": "", **({"messages": [AIMessage(short, id=messages[-1].id)]} if short else {})}
     last, seen = messages[-1], [*(state.get("issues") or []), *issues]
     if (state.get("revisions") or 0) < verifier.MAX_REVISIONS:
         return {"messages": [RemoveMessage(id=last.id)], "critique": verifier.critique(issues),

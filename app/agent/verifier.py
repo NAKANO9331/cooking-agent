@@ -5,6 +5,7 @@
 - action    ：宣稱改了冰箱／扣了庫存／記了偏好／撤銷了，但這段對話沒有對應的成功工具結果
 - citation  ：引用了不存在的來源編號
 - price     ：報了價格（系統沒有價格資料）
+另外，推薦菜色的回覆過長時由 shorten 刪去次要句子（卡片已有細節），不呼叫模型。
 """
 import json
 import re
@@ -107,3 +108,56 @@ def correct(reply: str, issues: list[str]) -> str:
         reply = _CITATION.sub("", reply)
     notes = [CORRECTIONS[i] for i in issues if i in CORRECTIONS]
     return reply + ("\n\n" + "\n".join(notes) if notes else "")
+
+
+MAX_RECOMMEND_CHARS = 210
+_KEEP = re.compile(r"過敏|过敏|忌口|不吃|避開|避开|記下|记下|記住|记住|記進|记进|到期|過期|过期|撤銷|撤销|更正|沒用到|没用到|用不到|找不到|放寬|放宽")
+
+
+def _recommended_titles(messages: list) -> list[str]:
+    """這一輪推薦的菜名；另外查了步驟時回空清單（步驟本來就需要較長的文字）"""
+    turn = current_turn(messages)
+    if any(isinstance(m, ToolMessage) and m.name == "get_recipe_steps" for m in turn):
+        return []
+    titles = []
+    for m in turn:
+        if isinstance(m, ToolMessage) and m.name == "recommend_recipes":
+            try:
+                titles += [r["title"] for r in json.loads(m.content)["recipes"]]
+            except (TypeError, ValueError, KeyError):
+                continue
+    return titles
+
+
+def shorten(reply: str, titles: list[str], limit: int = MAX_RECOMMEND_CHARS) -> str:
+    """從後面往前刪句子直到不超過 limit。含菜名的行保留第一句；忌口、到期、撤銷等提醒最後才刪"""
+    if not titles or len(reply) <= limit:
+        return reply
+    lines = [_SENTENCE.findall(x) for x in reply.split("\n")]
+
+    def text() -> str:
+        return re.sub(r"\n{3,}", "\n\n", "\n".join("".join(x) for x in lines)).strip()
+
+    for keep_notes in (True, False):
+        for i in range(len(lines) - 1, -1, -1):
+            has_title = any(t in "".join(lines[i]) for t in titles)
+            for j in range(len(lines[i]) - 1, -1, -1):
+                if len(text()) <= limit:
+                    return text()
+                if (has_title and j == 0) or any(t in lines[i][j] for t in titles):
+                    continue
+                if keep_notes and _KEEP.search(lines[i][j]):
+                    continue
+                if lines[i][j].rstrip().endswith(("：", ":")):     # 清單的開頭語
+                    continue
+                del lines[i][j]
+    return text()
+
+
+def shorten_last(messages: list) -> str | None:
+    """最後一則回覆需要縮短時，回傳縮短後的文字"""
+    if not messages or not isinstance(messages[-1], AIMessage) or messages[-1].tool_calls:
+        return None
+    reply = messages[-1].content if isinstance(messages[-1].content, str) else ""
+    out = shorten(reply, _recommended_titles(messages))
+    return out if out != reply else None

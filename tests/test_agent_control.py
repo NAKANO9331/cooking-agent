@@ -383,3 +383,35 @@ def test_cards_follow_reply_order():
         return [r["id"] for r in align_cards(reply, [card])[0]["data"]["matched_recipes"]]
     assert ids(f"1. {b}，2. {a}") == ["2", "1"]
     assert ids(f"先做{b}") == ["1", "2"]          # 沒有全部提到就不動
+
+
+# ---------- 推薦回覆過長 ----------
+
+LONG_TAIL = "這道很適合天氣冷的晚上慢慢吃，熱熱的很舒服。" * 12
+
+
+def _long_reply(messages):
+    tool = next((m for m in messages if isinstance(m, ToolMessage)), None)
+    if tool is None:
+        return _call("recommend_recipes", {"ingredients": [{"name": "番茄"}, {"name": "雞蛋"}]})
+    titles = [r["title"] for r in json.loads(tool.content)["recipes"]]
+    return "食材已經記進冰箱，可以撤銷。\n" + "\n".join(f"- {t}：很快。" for t in titles) + "\n" + LONG_TAIL
+
+
+def test_long_recommendation_is_shortened_without_extra_call(client, scripted_llm):
+    scripted_llm(_long_reply)
+    r = _chat(client, "推薦一下")
+    assert len(r["reply"]) <= 220 and "撤銷" in r["reply"]
+    assert all(m["title"] in r["reply"] for m in r["cards"][0]["data"]["matched_recipes"])
+
+
+def test_shorten_leaves_other_replies_alone():
+    from app.agent.verifier import shorten
+    assert shorten(LONG_TAIL, []) == LONG_TAIL                 # 不是推薦（步驟、知識問答）不動
+    assert shorten("推薦蒸蛋。", ["蒸蛋"]) == "推薦蒸蛋。"
+
+
+def test_shorten_keeps_titles_and_notes():
+    from app.agent.verifier import shorten
+    out = shorten("花生過敏已經避開。\n- 蒸蛋：很嫩。" + LONG_TAIL + "\n雞胸肉明天到期。\n" + LONG_TAIL, ["蒸蛋"])
+    assert len(out) <= 210 and all(x in out for x in ("過敏", "蒸蛋", "明天到期"))

@@ -167,7 +167,7 @@ def api_access_verify(req: AccessRequest, request: Request):
 
 @app.get("/api/health")
 def health():
-    return {"status": "ok", "chat_ready": bool(os.getenv("CHAT_API_KEY")),
+    return {"status": "ok", "version": os.getenv("VERCEL_GIT_COMMIT_SHA", "")[:7] or "dev", "chat_ready": bool(os.getenv("CHAT_API_KEY")),
             "vision_ready": bool(os.getenv("VISION_API_KEY"))}
 
 
