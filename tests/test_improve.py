@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "eval"))
+sys.path.insert(0, str(Path(__file__).resolve().parent / "eval"))
 import improve as imp  # noqa: E402
 
 from app.agent import policy  # noqa: E402
@@ -113,7 +113,7 @@ def test_save_and_rollback(policy_dir):
 
 
 def test_eval_cases_are_well_formed():
-    path = Path(__file__).resolve().parent.parent / "eval" / "cases.jsonl"
+    path = Path(__file__).resolve().parent / "eval" / "cases.jsonl"
     rows = [json.loads(x) for x in path.read_text(encoding="utf-8").splitlines() if x.strip()]
     assert len({r["id"] for r in rows}) == len(rows)
     assert {r["split"] for r in rows} == {"train", "holdout"}

@@ -1,12 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "cd frontend-app && npm ci",
-  "buildCommand": "cd frontend-app && npm run build",
-  "outputDirectory": "frontend-app/dist",
+  "installCommand": "cd frontend && npm ci",
+  "buildCommand": "cd frontend && npm run build",
+  "outputDirectory": "frontend/dist",
   "functions": {
     "api/index.py": {
       "maxDuration": 300,
-      "excludeFiles": "{tests/**,eval/**,scripts/**,docs/**,frontend-app/node_modules/**,frontend-app/src/**,frontend-app/public/**,data/models/**,data/chroma_db/**,data/*.db,data/*.db-*,data/share-logs/**,data/source_extracted/**,**/__pycache__/**}"
+      "excludeFiles": "{tests/**,scripts/**,docs/**,frontend/node_modules/**,frontend/src/**,frontend/public/**,data/models/**,data/chroma_db/**,data/*.db,data/*.db-*,data/share-logs/**,data/source_extracted/**,**/__pycache__/**}"
     }
   },
   "regions": [

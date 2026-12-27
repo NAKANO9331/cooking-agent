@@ -119,7 +119,7 @@ def test_deduct_consent(before, said, ok):
 
 
 def test_stock_untouched_without_consent(client, scripted_llm):
-    from app.recipes import load_recipes
+    from app.recommend.recipes import load_recipes
     rec = next(r for r in load_recipes() if any(i["name"] == "鸡蛋" for i in r["ingredients"]))
 
     def policy_fn(messages):
@@ -241,7 +241,7 @@ def test_double_clear_can_still_be_undone(client):
 
 
 def test_compact_cards():
-    from app.chat import compact_cards
+    from app.agent.chat import compact_cards
     rec = {"type": "recipes", "data": {"matched_recipes": [{"id": "a"}, {"id": "b"}]}}
     other = {"type": "recipes", "data": {"matched_recipes": [{"id": "c"}]}}
     f1, f2 = {"type": "fridge", "data": {"items": [1], "undo": True}}, {"type": "fridge", "data": {"items": [2]}}
@@ -306,7 +306,7 @@ def test_shipped_policy_is_valid():
 # ---------- 運作指標 ----------
 
 def test_agent_metrics_are_recorded(client, scripted_llm):
-    from app.analytics import _rows, client_hash, summary
+    from app.core.analytics import _rows, client_hash, summary
     scripted_llm(lambda m: "已經幫你把雞蛋放進冰箱了。")
     cid = "c" + uuid.uuid4().hex
     _chat(client, "我買了雞蛋", headers={"X-Client-Id": cid})
@@ -317,7 +317,7 @@ def test_agent_metrics_are_recorded(client, scripted_llm):
 
 
 def test_no_metrics_without_consent(client, scripted_llm):
-    from app.analytics import _rows, client_hash
+    from app.core.analytics import _rows, client_hash
     scripted_llm(lambda m: "嗨")
     cid = "c" + uuid.uuid4().hex
     _chat(client, "嗨", headers={"X-Client-Id": cid, "X-Analytics-Consent": "none"})
@@ -327,13 +327,13 @@ def test_no_metrics_without_consent(client, scripted_llm):
 # ---------- 推薦工具：讓模型知道結果已經到底 ----------
 
 def _recommend(user_id, **args):
-    from app.chat_tools import recommend_recipes
+    from app.agent.chat_tools import recommend_recipes
     return recommend_recipes.invoke({"type": "tool_call", "id": "x", "name": "recommend_recipes", "args": args},
                                     {"configurable": {"user_id": user_id}}).content
 
 
 def _at_midnight(monkeypatch):
-    import app.graph as g
+    import app.recommend.graph as g
     monkeypatch.setattr(g, "env_context_node", lambda s: {"env_context": {
         "time": {"month": 12}, "is_quick_meal_recommended": True, "quick_hint": "快手菜"}})
 
@@ -374,9 +374,9 @@ def test_no_choice_buttons_after_recommend(client, scripted_llm):
 
 
 def test_cards_follow_reply_order():
-    from app.chat import align_cards
+    from app.agent.chat import align_cards
     card = {"type": "recipes", "data": {"matched_recipes": [{"id": "1", "title": "西红柿炒蛋"}, {"id": "2", "title": "蒸蛋"}]}}
-    from app.locale_tw import to_display
+    from app.core.locale_tw import to_display
     a, b = to_display("西红柿炒蛋"), to_display("蒸蛋")
 
     def ids(reply):

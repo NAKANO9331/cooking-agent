@@ -3,10 +3,10 @@
 - 滿意度（👍/👎）、各工具好評率與錯誤數、延遲 p50/p95、錯誤率
 - 最常「找不到」的菜名/知識/代換 → 該補哪些菜譜或知識
 - 👎 原因標籤統計、最近的負評與留言
-- --export-eval：把負評對話（使用者同意分享原文者）轉成 eval/cases.jsonl 格式的候選案例，
+- --export-eval：把負評對話（使用者同意分享原文者）轉成 tests/eval/cases.jsonl 格式的候選案例，
   人工補上 expect 後即可併入評測集
 
-用法：python scripts/ops/analytics_report.py [--days 30] [--json] [--export-eval eval/candidates.jsonl]
+用法：python scripts/ops/analytics_report.py [--days 30] [--json] [--export-eval tests/eval/candidates.jsonl]
 """
 import argparse
 import json
@@ -21,7 +21,7 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv(ROOT / ".env")
 
-from app.analytics import negative_cases, summary  # noqa: E402
+from app.core.analytics import negative_cases, summary  # noqa: E402
 
 TAG_LABELS = {
     "bad_recommendation": "推薦不合適", "wrong_info": "步驟或資訊有誤", "dish_missing": "找不到想要的菜",
@@ -114,7 +114,7 @@ def main() -> None:
         with out.open("w", encoding="utf-8") as f:
             for c in cases:
                 f.write(json.dumps(c, ensure_ascii=False) + "\n")
-        print(f"\n已匯出 {len(cases)} 個候選案例 → {out}（補上 expect 後再併入 eval/cases.jsonl）", file=sys.stderr)
+        print(f"\n已匯出 {len(cases)} 個候選案例 → {out}（補上 expect 後再併入 tests/eval/cases.jsonl）", file=sys.stderr)
 
 
 if __name__ == "__main__":

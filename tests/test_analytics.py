@@ -33,7 +33,7 @@ def echo_llm(scripted_llm):
 
 
 def _turn(turn_id):
-    from app.analytics import _rows
+    from app.core.analytics import _rows
     rows = _rows("SELECT * FROM chat_turns WHERE id = ?", (turn_id,))
     return rows[0] if rows else None
 
@@ -81,12 +81,12 @@ def test_tool_calls_and_misses_are_recorded(client, scripted_llm):
 
 
 def test_chat_error_is_recorded(client, monkeypatch):
-    from app import chat as chat_mod
+    from app.agent import chat as chat_mod
     chat_mod.set_chat_llm(None)
     monkeypatch.delenv("CHAT_API_KEY", raising=False)
     cid = _cid()
     assert client.post("/api/chat", json={"message": "嗨", "thread_id": _tid()}, headers=_h(cid)).status_code == 503
-    from app.analytics import _rows, client_hash
+    from app.core.analytics import _rows, client_hash
     rows = _rows("SELECT status, error_type FROM chat_turns WHERE client_hash = ?", (client_hash(cid),))
     assert rows == [{"status": "error", "error_type": "RuntimeError"}]
 
@@ -110,7 +110,7 @@ def test_feedback_comment_keeps_original_text(client, echo_llm):
     cid = _cid()
     turn = client.post("/api/chat", json={"message": "嗨", "thread_id": _tid()}, headers=_h(cid)).json()["turn_id"]
     client.post("/api/feedback", json={"turn_id": turn, "rating": -1, "comment": "馬鈴薯沒煮熟"}, headers=_h(cid))
-    from app.analytics import _rows
+    from app.core.analytics import _rows
     assert _rows("SELECT comment FROM feedback WHERE turn_id = ?", (turn,))[0]["comment"] == "馬鈴薯沒煮熟"
 
 
@@ -120,7 +120,7 @@ def test_events_whitelist_and_consent(client):
                        headers=_h(cid)).json()["status"] == "ok"
     assert client.post("/api/events", json={"name": "cook_start"}, headers=_h(cid, "none")).json()["status"] == "skipped"
     assert client.post("/api/events", json={"name": "hack"}, headers=_h(cid)).status_code == 400
-    from app.analytics import _rows, client_hash
+    from app.core.analytics import _rows, client_hash
     rows = _rows("SELECT props_json FROM events WHERE client_hash = ?", (client_hash(cid),))
     assert rows == [{"props_json": '{"recipe_id": "r1"}'}]                  # 非純量屬性被丟掉
 
@@ -133,7 +133,7 @@ def test_delete_my_data_only_removes_mine(client, echo_llm):
         client.post("/api/events", json={"name": "new_chat"}, headers=_h(cid))
     r = client.request("DELETE", "/api/analytics/me", headers=_h(mine)).json()
     assert r["deleted"] == {"chat_turns": 1, "feedback": 1, "events": 1, "agent_traces": 1}
-    from app.analytics import _rows, client_hash
+    from app.core.analytics import _rows, client_hash
     assert _rows("SELECT id FROM chat_turns WHERE client_hash = ?", (client_hash(other),))
 
 
@@ -165,7 +165,7 @@ def test_negative_cases_rebuild_conversation(client, echo_llm, monkeypatch):
     turn = client.post("/api/chat", json={"message": "第二道怎麼做", "thread_id": tid},
                        headers=_h(cid, "full")).json()["turn_id"]
     client.post("/api/feedback", json={"turn_id": turn, "rating": -1, "tags": ["misunderstood"]}, headers=_h(cid))
-    from app.analytics import negative_cases
+    from app.core.analytics import negative_cases
     case = next(c for c in negative_cases(1) if c["id"] == f"fb-{turn[:8]}")
     assert case["turns"] == ["我有雞腿", "第二道怎麼做"] and case["_feedback"]["tags"] == ["misunderstood"]
 

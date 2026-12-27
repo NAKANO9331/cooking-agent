@@ -20,8 +20,8 @@ def _h():
 # ---------- 保存期限 ----------
 
 def test_vision_predicts_shelf_days_with_fallback(monkeypatch):
-    import app.vision as vision
-    from app.fridge import default_shelf_days
+    import app.intake.vision as vision
+    from app.kitchen.fridge import default_shelf_days
     monkeypatch.setattr(vision, "_call_vision", lambda b64, prompt=None: json.dumps({"detected_ingredients": [
         {"name": "牛奶", "amount": 1, "unit": "瓶", "shelf_days": 6},
         {"name": "鸡蛋", "amount": 3, "unit": "个"},                       # 模型沒給 → 依食材類型
@@ -39,8 +39,8 @@ def test_vision_predicts_shelf_days_with_fallback(monkeypatch):
 def test_vision_prompt_has_today():
     from datetime import datetime
 
-    from app.envtools import TZ
-    from app.vision import build_prompt
+    from app.core.envtools import TZ
+    from app.intake.vision import build_prompt
     assert datetime.now(TZ).strftime("%Y-%m-%d") in build_prompt()
 
 
@@ -59,7 +59,7 @@ def test_fridge_add_uses_confirmed_shelf_days(client):
 def test_fridge_shelf_days_zero_means_end_of_today(client):
     from datetime import datetime
 
-    from app.envtools import TZ
+    from app.core.envtools import TZ
     h = _h()
     client.post("/api/fridge/items", json={"name": "吐司", "amount": "1", "unit": "袋", "shelf_days": 0}, headers=h)
     items = client.get("/api/fridge", headers=h).json()["items"]
@@ -69,7 +69,7 @@ def test_fridge_shelf_days_zero_means_end_of_today(client):
 
 
 def test_photo_card_carries_shelf_days(client, scripted_llm, monkeypatch):
-    import app.vision as vision
+    import app.intake.vision as vision
     monkeypatch.setattr(vision, "_call_vision", lambda b64, prompt=None: json.dumps({"detected_ingredients": [
         {"name": "西红柿", "amount": 2, "unit": "个", "shelf_days": 4}]}, ensure_ascii=False))
     scripted_llm(lambda messages: "請確認清單")
@@ -80,7 +80,7 @@ def test_photo_card_carries_shelf_days(client, scripted_llm, monkeypatch):
 # ---------- 我喜歡／不喜歡吃 ----------
 
 def test_likes_boost_and_dislikes_exclude():
-    from app.recipes import match_recipes
+    from app.recommend.recipes import match_recipes
     base = match_recipes(TOMATO_EGG_TOFU, top_n=5)
     liked = match_recipes(TOMATO_EGG_TOFU, top_n=5, likes=["豆腐"])
     assert liked[0]["liked"] == ["豆腐"]
@@ -92,7 +92,7 @@ def test_likes_boost_and_dislikes_exclude():
 
 
 def test_taste_groups_match_category_words():
-    from app.recipes import taste_score
+    from app.recommend.recipes import taste_score
     shrimp = {"title": "虾仁滑蛋", "ingredients": [{"name": "虾仁"}, {"name": "鸡蛋"}], "seasonings": []}
     assert taste_score(shrimp, ["海鲜"], [])[1] == ["海鲜"]
     assert taste_score(shrimp, [], ["海鲜"])[0] is None
@@ -113,7 +113,7 @@ def test_profile_tastes_roundtrip_and_exclusive(client):
 
 
 def test_recommend_api_applies_profile_tastes(client, monkeypatch):
-    import app.engine as engine
+    import app.recommend.engine as engine
     monkeypatch.setattr(engine, "_parse_input", lambda text: {
         "is_cooking_related": True, "refusal_reason": "", "available": TOMATO_EGG_TOFU,
         "seasonings": [], "appliances": [], "restrictions": [], "time_limit_minutes": None})
@@ -161,7 +161,7 @@ def test_cooking_reply_not_masked(client, scripted_llm):
 
 
 def test_service_errors_are_generic(client, scripted_llm, monkeypatch):
-    import app.vision as vision
+    import app.intake.vision as vision
 
     def boom(*a, **k):
         raise RuntimeError("HTTP 401 open.bigmodel.cn glm-4.6v invalid key")
@@ -182,14 +182,14 @@ def test_service_errors_are_generic(client, scripted_llm, monkeypatch):
         def invoke(self, *a, **k):
             raise RuntimeError("deepseek api.deepseek.com 402 Insufficient Balance")
 
-    from app import chat as chat_mod
+    from app.agent import chat as chat_mod
     chat_mod.set_chat_llm(Broken())
     r = client.post("/api/chat", json={"message": "嗨", "thread_id": _tid()})
     assert r.status_code == 503 and "deepseek" not in r.text.lower()
 
 
 def test_recommend_parse_error_is_generic(client, monkeypatch):
-    import app.engine as engine
+    import app.recommend.engine as engine
 
     def boom(text):
         raise RuntimeError("Error code: 401 - api.deepseek.com")
@@ -210,7 +210,7 @@ def _has_tomato(recipe):
 
 
 def test_restriction_covers_synonyms_and_phrasing():
-    from app.recipes import is_restricted, load_recipes
+    from app.recommend.recipes import is_restricted, load_recipes
     tomato_dishes = [r for r in load_recipes() if _has_tomato(r)]
     assert tomato_dishes
     for r in (["番茄"], ["西红柿"], ["不吃番茄"], ["番茄过敏"]):
@@ -218,7 +218,7 @@ def test_restriction_covers_synonyms_and_phrasing():
 
 
 def test_restriction_category_and_exceptions():
-    from app.recipes import is_restricted
+    from app.recommend.recipes import is_restricted
     shrimp = {"title": "炒饭", "ingredients": [{"name": "虾仁"}], "seasonings": []}
     soy = {"title": "清蒸豆腐", "ingredients": [{"name": "豆腐"}], "seasonings": [{"name": "蒸鱼豉油"}]}
     assert is_restricted(shrimp, ["海鲜"])
@@ -229,7 +229,7 @@ def test_restriction_category_and_exceptions():
 
 def test_stock_mode_respects_typed_restriction(client, monkeypatch):
     """冰箱消庫存：輸入「我不吃番茄」，冰箱裡有番茄也不會推薦番茄菜；解析誤把番茄當成「有」也不會存進冰箱"""
-    import app.engine as engine
+    import app.recommend.engine as engine
     h = {"X-Client-Id": "c" + uuid.uuid4().hex}
     client.post("/api/fridge/items", json={"name": "番茄", "amount": "3", "unit": "顆"}, headers=h)
     client.post("/api/fridge/items", json={"name": "雞蛋", "amount": "6", "unit": "顆"}, headers=h)
@@ -247,7 +247,7 @@ def test_stock_mode_respects_typed_restriction(client, monkeypatch):
 
 
 def test_parse_drops_restricted_from_available(monkeypatch):
-    import app.engine as engine
+    import app.recommend.engine as engine
 
     class FakeLLM:
         def invoke(self, messages):

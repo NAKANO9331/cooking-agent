@@ -24,7 +24,7 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv(ROOT / ".env")
 
-from app import invites  # noqa: E402
+from app.core import invites  # noqa: E402
 
 SHARE_URL = ROOT / "data" / "share-logs" / "share-url.txt"
 CSV_PATH = ROOT / "data" / "share-logs" / "invite-links.csv"

@@ -18,10 +18,10 @@ mkdir -p "$LOG_DIR"
 
 [ -f .env ] || { echo "找不到 .env，請先 cp .env.example .env 並填入 API Key"; exit 1; }
 [ -x "$CLOUDFLARED" ] || { echo "找不到 cloudflared，請先安裝：https://github.com/cloudflare/cloudflared/releases"; exit 1; }
-[ -f frontend-app/dist/index.html ] || { echo "前端還沒建置，請先執行：cd frontend-app && npm run build"; exit 1; }
+[ -f frontend/dist/index.html ] || { echo "前端還沒建置，請先執行：cd frontend && npm run build"; exit 1; }
 
 CODE="$(grep -E '^ACCESS_CODE=' .env | head -1 | sed -E 's/^ACCESS_CODE=//; s/[[:space:]]*#.*$//; s/[[:space:]]+$//')"
-INVITES="$(.venv/bin/python -c "import sys; sys.path.insert(0, '.'); from app import invites; print(len(invites.list_all()))" 2>/dev/null || echo 0)"
+INVITES="$(.venv/bin/python -c "import sys; sys.path.insert(0, '.'); from app.core import invites; print(len(invites.list_all()))" 2>/dev/null || echo 0)"
 if [ -z "$CODE" ] && [ "$INVITES" = "0" ]; then
   echo "注意：沒有個人邀請碼、.env 也沒有 ACCESS_CODE，任何拿到網址的人都能使用"
 fi

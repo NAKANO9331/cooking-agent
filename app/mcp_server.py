@@ -1,6 +1,6 @@
 """MCP Server：把烹饪工具以 Model Context Protocol 提供给外部 Agent（任何支援 MCP 的用戶端）
 
-与内建对话机器人共用 app/chat_tools.py 的同一套工具，只是换一个协议出口：
+与内建对话机器人共用 app/agent/chat_tools.py 的同一套工具，只是换一个协议出口：
     内建对话：FastAPI /api/chat → LangGraph → 工具
     外部 Agent：MCP (stdio) → 工具
 
@@ -12,8 +12,8 @@ import os
 
 from mcp.server.mcpserver import MCPServer
 
-from app.auth import init_db
-from app.chat_tools import (
+from app.core.auth import init_db
+from app.agent.chat_tools import (
     find_recipe, find_substitute, get_recipe_steps, recommend_recipes, rescue_dish,
     search_cooking_knowledge, update_fridge, view_fridge,
 )

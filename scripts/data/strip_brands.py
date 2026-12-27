@@ -5,7 +5,7 @@
 
 规则按顺序套用（长的在前）。地理名称不算品牌，保留：郫县豆瓣、镇江香醋、永川豆豉、普宁豆酱…
 「味极鲜」「一品鲜」「面条鲜」是多家都在用的酱油类别名，也保留。
-改完要重建 RAG 索引（python -m app.rag）并重启服务（菜谱有内存缓存）。
+改完要重建 RAG 索引（python -m app.retrieval.rag）并重启服务（菜谱有内存缓存）。
 """
 import json
 import sys
@@ -107,8 +107,8 @@ def main(check: bool) -> int:
     if left:
         print("残留：", left)
     if not check and changed:
-        from app.auth import _connect, _lock, init_db
-        from app import recipes
+        from app.core.auth import _connect, _lock, init_db
+        from app.recommend import recipes
         init_db()
         with _lock, _connect() as conn:
             conn.executemany("DELETE FROM recipes WHERE id = ?", [(r["id"],) for r in changed])

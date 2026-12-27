@@ -48,7 +48,7 @@ class ScriptedLLM(BaseChatModel):
 
 @pytest.fixture
 def scripted_llm():
-    from app import chat as chat_mod
+    from app.agent import chat as chat_mod
 
     def install(policy):
         llm = ScriptedLLM(policy=policy, calls=[], bound=[])
@@ -71,5 +71,5 @@ def client():
 
 @pytest.fixture(autouse=True)
 def _no_weather(monkeypatch):
-    import app.envtools as env
+    import app.core.envtools as env
     monkeypatch.setattr(env, "get_weather", lambda *a, **k: None)

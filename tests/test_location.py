@@ -6,7 +6,7 @@ KAOHSIUNG = "22.63,120.30"
 
 
 def _fake_weather(monkeypatch, calls=None):
-    import app.envtools as env
+    import app.core.envtools as env
 
     def fake(city=None, lat=None, lon=None):
         if calls is not None:
@@ -18,7 +18,7 @@ def _fake_weather(monkeypatch, calls=None):
 
 
 def test_nearest_city_and_whitelist():
-    from app.envtools import nearest_city, normalize_city
+    from app.core.envtools import nearest_city, normalize_city
     assert nearest_city(22.63, 120.30) == "高雄"
     assert nearest_city(24.80, 120.99) == "新竹"
     assert nearest_city(35.68, 139.69) is None                  # 東京：不在台灣
@@ -62,7 +62,7 @@ def test_bad_location_headers_ignored(client, scripted_llm, monkeypatch):
 
 
 def test_recommend_passes_location(client, monkeypatch):
-    import app.graph as graph
+    import app.recommend.graph as graph
     got = {}
     monkeypatch.setattr(graph, "run_graph", lambda *a, **k: got.update(k) or {"status": "success", "matched_recipes": []})
     client.post("/api/recommend", json={"text": "番茄"}, headers={"X-User-Location": KAOHSIUNG})
@@ -70,7 +70,7 @@ def test_recommend_passes_location(client, monkeypatch):
 
 
 def test_weather_cached_per_place(monkeypatch):
-    import app.envtools as env
+    import app.core.envtools as env
     monkeypatch.undo()   # 用真的 get_weather（只換掉網路請求）
     env._weather_cache.clear()
     fetched = []

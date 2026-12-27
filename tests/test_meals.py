@@ -1,6 +1,6 @@
 """餐别（时段）：早餐／午餐／晚餐／宵夜 的推荐规则"""
-from app.graph import recommend_structured
-from app.meals import MEALS, apply_meal, meal_from_period, normalize_meal
+from app.recommend.graph import recommend_structured
+from app.recommend.meals import MEALS, apply_meal, meal_from_period, normalize_meal
 
 
 def _parsed(*names, **kw):
@@ -68,13 +68,13 @@ def test_apply_meal_puts_unsuitable_last():
 
 def test_chat_tool_uses_meal_from_interface():
     """对话工具没填 meal 时，沿用介面上选的时段（config 里的 meal）"""
-    from app.chat_tools import recommend_recipes
+    from app.agent.chat_tools import recommend_recipes
     content, artifact = recommend_recipes.func(
         config={"configurable": {"user_id": 0, "meal": "late_night"}},
         ingredients=None, use_fridge=False, request_text="")
     # 没有食材也不用冰箱：工具会请使用者补充食材（不会报错）
     assert "沒有可用食材" in content and artifact is None
-    from app.chat_tools import IngredientIn
+    from app.agent.chat_tools import IngredientIn
     content, artifact = recommend_recipes.func(
         config={"configurable": {"user_id": 0, "meal": "late_night"}},
         ingredients=[IngredientIn(name=n) for n in ("雞蛋", "番茄", "豆腐")], use_fridge=False)

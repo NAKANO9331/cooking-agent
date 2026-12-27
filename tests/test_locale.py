@@ -1,7 +1,7 @@
 """台湾在地化：用语转换与 API 边界转换"""
 import pytest
 
-from app.locale_tw import normalize_appliance, to_display, to_internal
+from app.core.locale_tw import normalize_appliance, to_display, to_internal
 
 
 @pytest.mark.parametrize("internal, display", [
@@ -36,7 +36,7 @@ def test_taiwan_input_terms():
 
 
 def test_aliases_cover_taiwan_terms():
-    from app.nutrition import ALIASES
+    from app.recommend.nutrition import ALIASES
     assert ALIASES["高丽菜"] == "卷心菜"
     assert ALIASES["绞肉"] == "肉末"
     assert ALIASES["奶油"] == "黄油"

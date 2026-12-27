@@ -1,8 +1,8 @@
 """扫条码进冰箱：条码校验、商品名 → 食材、查询顺序（自己确认过的 → 快取 → Open Food Facts）"""
 import pytest
 
-from app import barcode
-from app.auth import init_db
+from app.intake import barcode
+from app.core.auth import init_db
 
 MILK = {"product_name_zh": "光泉 鮮乳", "brands": "光泉", "quantity": "936 ml",
         "categories_tags": ["en:dairies", "en:milks"]}

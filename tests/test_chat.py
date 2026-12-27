@@ -129,7 +129,7 @@ def test_profile_restrictions_filter_recommendations(client, scripted_llm):
 
 
 def test_photo_is_merged_into_message(client, scripted_llm, monkeypatch):
-    import app.vision as vision
+    import app.intake.vision as vision
     monkeypatch.setattr(vision, "parse_fridge_image",
                         lambda b64: [{"name": "西红柿", "amount": 2, "unit": "个"}])
     got = {}
@@ -157,7 +157,7 @@ def test_tool_error_does_not_crash(client, scripted_llm):
 
 
 def test_chat_without_api_key_returns_503(client, monkeypatch):
-    from app import chat as chat_mod
+    from app.agent import chat as chat_mod
     chat_mod.set_chat_llm(None)
     monkeypatch.delenv("CHAT_API_KEY", raising=False)
     r = client.post("/api/chat", json={"message": "嗨", "thread_id": _tid()})
@@ -195,7 +195,7 @@ def test_shopping_list_after_recommend_excludes_owned_and_staples(client, script
 
 
 def test_photo_items_with_same_name_are_merged(client, scripted_llm, monkeypatch):
-    import app.vision as vision
+    import app.intake.vision as vision
     monkeypatch.setattr(vision, "_call_vision", lambda b64, prompt=None: json.dumps({"detected_ingredients": [
         {"name": "香蕉", "amount": 1, "unit": "根"}, {"name": "鸡蛋", "amount": 3, "unit": "个"},
         {"name": "香蕉", "amount": 1, "unit": "根"}, {"name": "番茄", "amount": 1, "unit": "个"},
@@ -215,7 +215,7 @@ def test_photo_items_with_same_name_are_merged(client, scripted_llm, monkeypatch
 
 def test_photo_turn_confirms_first_then_recommends_from_fridge(client, scripted_llm, monkeypatch):
     """照片 → 先確認清單（這一輪沒有推薦工具）→ 放進冰箱 → 才推薦"""
-    import app.vision as vision
+    import app.intake.vision as vision
     monkeypatch.setattr(vision, "parse_fridge_image", lambda b64: [{"name": "西红柿", "amount": 2, "unit": "个"}])
 
     def policy(messages):

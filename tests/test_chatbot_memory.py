@@ -44,7 +44,7 @@ def test_offer_choices_card(client, scripted_llm):
 
 
 def test_offer_choices_needs_two_options():
-    from app.chat_tools import offer_choices
+    from app.agent.chat_tools import offer_choices
     msg = offer_choices.invoke({"type": "tool_call", "id": "x", "name": "offer_choices",
                                 "args": {"question": "要嗎？", "options": ["好"]}})
     assert msg.artifact is None and "直接用文字" in msg.content
@@ -54,7 +54,7 @@ def test_offer_choices_needs_two_options():
 
 
 def test_system_prompt_covers_small_talk_and_clarifying():
-    from app.chat import SYSTEM_PROMPT
+    from app.agent.chat import SYSTEM_PROMPT
     assert "【閒聊】" in SYSTEM_PROMPT and "好累" in SYSTEM_PROMPT
     assert "【先問清楚】" in SYSTEM_PROMPT and "offer_choices" in SYSTEM_PROMPT
     assert "【記得之前的事】" in SYSTEM_PROMPT
@@ -63,7 +63,7 @@ def test_system_prompt_covers_small_talk_and_clarifying():
 # ---------- 对话摘要 ----------
 
 def test_long_thread_is_summarized(client, scripted_llm, monkeypatch):
-    from app import chat_memory
+    from app.agent import chat_memory
     monkeypatch.setattr(chat_memory, "SUMMARY_TRIGGER", 6)
     monkeypatch.setattr(chat_memory, "KEEP_RECENT", 4)
     summary_inputs, seen = [], []
@@ -103,7 +103,7 @@ def test_long_thread_is_summarized(client, scripted_llm, monkeypatch):
 
 
 def test_summary_failure_does_not_break_chat(client, scripted_llm, monkeypatch):
-    from app import chat_memory
+    from app.agent import chat_memory
     monkeypatch.setattr(chat_memory, "SUMMARY_TRIGGER", 2)
     monkeypatch.setattr(chat_memory, "KEEP_RECENT", 2)
 
@@ -120,7 +120,7 @@ def test_summary_failure_does_not_break_chat(client, scripted_llm, monkeypatch):
 
 
 def test_unsummarized_ignores_stale_summary():
-    from app import chat_memory
+    from app.agent import chat_memory
     key = "u0:" + _tid()
     msgs = [HumanMessage("a"), AIMessage("b")]
     chat_memory.save_summary(key, "舊摘要", 10)          # 纪录被撤回，比摘要范围还短
@@ -131,7 +131,7 @@ def test_unsummarized_ignores_stale_summary():
 
 
 def test_summary_transcript_keeps_tool_names():
-    from app.chat_memory import _render
+    from app.agent.chat_memory import _render
     call = _call("recommend_recipes", {})
     text = _render([HumanMessage("番茄"), call,
                     ToolMessage("x" * 500, tool_call_id=call.tool_calls[0]["id"], name="recommend_recipes"),

@@ -10,7 +10,7 @@ def _cid():
 
 @pytest.fixture(autouse=True)
 def _reset_limits(monkeypatch):
-    from app.access import limiter
+    from app.core.access import limiter
     limiter.reset()
     monkeypatch.setenv("ACCESS_CODE", "")   # 設成空字串而不是刪掉：刪掉的話延遲 import 時 load_dotenv 會把 .env 的值讀回來
     yield
@@ -32,9 +32,9 @@ def test_same_device_keeps_its_account(client):
 
 
 def test_invalid_client_id_falls_back_to_shared_guest(client):
-    from app.auth import ANONYMOUS_USER
+    from app.core.auth import ANONYMOUS_USER
     from app.main import require_user
-    from app.access import current_client_id
+    from app.core.access import current_client_id
     token = current_client_id.set(None)
     try:
         assert require_user(None) == ANONYMOUS_USER
@@ -46,7 +46,7 @@ def test_invalid_client_id_falls_back_to_shared_guest(client):
 def test_guest_accounts_cannot_log_in(client):
     h = {"X-Client-Id": _cid()}
     client.get("/api/fridge", headers=h)
-    from app.auth import _connect
+    from app.core.auth import _connect
     with _connect() as conn:
         name = conn.execute("SELECT username FROM users WHERE username LIKE 'guest-%' ORDER BY id DESC").fetchone()[0]
     assert client.post("/api/auth/login", json={"username": name, "password": "!"}).json()["ok"] is False
@@ -101,7 +101,7 @@ def test_daily_and_global_limits(client, scripted_llm, monkeypatch):
 
 
 def test_cloudflare_ip_trusted_only_from_loopback():
-    from app.access import client_ip
+    from app.core.access import client_ip
     cf = [(b"cf-connecting-ip", b"203.0.113.9")]
     assert client_ip({"client": ("127.0.0.1", 5000), "headers": cf}) == "203.0.113.9"
     assert client_ip({"client": ("198.51.100.7", 5000), "headers": cf}) == "198.51.100.7"   # 外部偽造的不採信
@@ -111,13 +111,13 @@ def test_cloudflare_ip_trusted_only_from_loopback():
 
 @pytest.fixture
 def invites():
-    from app import invites as inv
-    from app.auth import _connect
+    from app.core import invites as inv
+    from app.core.auth import _connect
     yield inv
     with _connect() as conn:
         conn.execute("DELETE FROM invites")
         conn.execute("DELETE FROM users WHERE username LIKE 'invite-%'")   # 下個測試重建 P01 時是全新的帳號
-    from app.access import invalidate_invite_cache
+    from app.core.access import invalidate_invite_cache
     invalidate_invite_cache()
 
 
@@ -175,7 +175,7 @@ def test_report_groups_by_participant(client, invites, scripted_llm):
     turn = client.post("/api/chat", json={"message": "嗨", "thread_id": "t1"}, headers=h1).json()["turn_id"]
     client.post("/api/feedback", json={"turn_id": turn, "rating": -1, "tags": ["too_slow"], "comment": "有點慢"}, headers=h1)
     client.post("/api/events", json={"name": "cook_start"}, headers=h1)
-    from app.analytics import export, summary
+    from app.core.analytics import export, summary
     parts = {p["label"]: p for p in summary(1)["participants"]}
     assert parts[p1["label"]]["turns"] == 1 and parts[p1["label"]]["down"] == 1
     assert parts[p1["label"]]["down_tags"] == {"too_slow": 1} and parts[p1["label"]]["comments"] == ["有點慢"]

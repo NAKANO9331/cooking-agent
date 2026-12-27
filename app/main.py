@@ -7,16 +7,16 @@
 - GET  /api/chats          对话列表；PATCH /api/chats/{thread} 改名
 - GET  /api/greeting       打开对话时的主动问候（时段、天气、快过期食材）+ 建议问题
 - GET/PUT /api/profile     长期偏好（忌口/不吃辣/人数/厨具/喜欢吃/不喜欢吃）
-- POST /api/feedback / /api/events、DELETE /api/analytics/me  使用者回馈与使用数据（app/analytics.py）
+- POST /api/feedback / /api/events、DELETE /api/analytics/me  使用者回馈与使用数据（app/core/analytics.py）
 - GET  /api/analytics/summary|export  后台统计（需 ANALYTICS_ADMIN_TOKEN）
-- GET/POST /api/access    邀请码检查（公开分享做用户测试时，见 app/access.py）
+- GET/POST /api/access    邀请码检查（公开分享做用户测试时，见 app/core/access.py）
 - POST /api/recommend      单轮消库存推荐（LangGraph 推荐流水线）{text, top_n?}
 - POST /api/specify        指定点菜查缺补漏
 - /api/fridge* /api/undo   冰箱 CRUD / 扣减 / 撤销
-- POST /api/barcode/lookup|remember  扫条码进冰箱（Open Food Facts + 使用者确认过的对应，见 app/barcode.py）
+- POST /api/barcode/lookup|remember  扫条码进冰箱（Open Food Facts + 使用者确认过的对应，见 app/intake/barcode.py）
 - 其余：备菜流水线、伙食账本、翻车救场、知识库、营养、价格…（见各路由）
 
-台湾在地化：TaiwanLocaleMiddleware 在边界做「台湾繁体 ⇄ 内部简体标准名」转换（app/locale_tw.py）
+台湾在地化：TaiwanLocaleMiddleware 在边界做「台湾繁体 ⇄ 内部简体标准名」转换（app/core/locale_tw.py）
 
 对外错误讯息一律用通用说法：不把例外内容（含模型服务商、端点、设定名）带到介面上，细节只写进 log
 """
@@ -31,12 +31,12 @@ from fastapi.responses import FileResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from app.access import AccessMiddleware, check_code, client_ip, current_client_id, current_invite_user, limiter
-from app.auth import AUTH_DISABLED, ANONYMOUS_USER, get_or_create_guest, get_user_by_token, init_db, login, register
-from app.engine import recommend
-from app.nutrition import lookup
-from app.locale_tw import TaiwanLocaleMiddleware
-from app.recipes import load_recipes
+from app.core.access import AccessMiddleware, check_code, client_ip, current_client_id, current_invite_user, limiter
+from app.core.auth import AUTH_DISABLED, ANONYMOUS_USER, get_or_create_guest, get_user_by_token, init_db, login, register
+from app.recommend.engine import recommend
+from app.recommend.nutrition import lookup
+from app.core.locale_tw import TaiwanLocaleMiddleware
+from app.recommend.recipes import load_recipes
 
 def _ensure_rag_index() -> None:
     """向量索引不存在时在背景建立（首次启动会下载 bge-small-zh 模型），不阻塞启动"""
@@ -44,7 +44,7 @@ def _ensure_rag_index() -> None:
 
     def _build():
         try:
-            from app.rag import build_index, is_index_current
+            from app.retrieval.rag import build_index, is_index_current
             if not is_index_current():
                 logging.getLogger("uvicorn").info("RAG 索引为空或来源资料已更新，背景建立中… %s", build_index())
         except Exception as e:  # noqa: BLE001
@@ -58,15 +58,15 @@ def _ensure_rag_index() -> None:
 async def lifespan(_app):
     _ensure_rag_index()
     try:
-        from app.analytics import purge_expired
+        from app.core.analytics import purge_expired
         purge_expired()
     except Exception as e:  # noqa: BLE001 — 清理失败不影响启动
         logging.getLogger("uvicorn").warning("清除过期使用数据失败：%s", e)
     try:
         yield
     finally:
-        from app.auth import close_database_pool
-        from app.chat import close_checkpointer
+        from app.core.auth import close_database_pool
+        from app.agent.chat import close_checkpointer
         close_checkpointer()
         close_database_pool()
 
@@ -109,7 +109,7 @@ def user_location(x_user_city: str | None = Header(default=None),
     X-User-City 手动选的县市（URL 编码，白名单检查）优先；否则 X-User-Location「纬度,经度」（浏览器定位）"""
     from urllib.parse import unquote
 
-    from app.envtools import normalize_city
+    from app.core.envtools import normalize_city
     city = normalize_city(unquote(x_user_city)) if x_user_city else None
     if city:
         return {"city": city}
@@ -146,7 +146,7 @@ class AccessRequest(BaseModel):
 @app.get("/api/access")
 def api_access_status(x_access_code: str | None = Header(default=None)):
     """前端启动时检查：是否需要邀请码、目前带的邀请码是否正确"""
-    from app.access import access_required, lookup_invite
+    from app.core.access import access_required, lookup_invite
     invite = lookup_invite(x_access_code) if x_access_code else None
     return {"required": access_required(), "ok": check_code(x_access_code), "label": invite["label"] if invite else None}
 
@@ -157,7 +157,7 @@ def api_access_verify(req: AccessRequest, request: Request):
     ip = client_ip(request.scope)
     if limiter.code_blocked(ip):
         raise HTTPException(status_code=429, detail="嘗試太多次，請 10 分鐘後再試")
-    from app.access import lookup_invite
+    from app.core.access import lookup_invite
     ok = check_code(req.code)
     if not ok:
         limiter.code_failed(ip)
@@ -191,8 +191,8 @@ def _check_thread_id(thread_id: str) -> str:
 
 
 def _chat_recorder(turn_id: str, user: dict, thread_id: str, req: "ChatRequest", x_client_id, x_analytics_consent):
-    """依使用者同意等级记录本轮指标（app/analytics.py）；失败不影响对话"""
-    from app import analytics
+    """依使用者同意等级记录本轮指标（app/core/analytics.py）；失败不影响对话"""
+    from app.core import analytics
     started = time.monotonic()
 
     def _record(status: str, error_type: str | None = None, result: dict | None = None) -> None:
@@ -226,11 +226,11 @@ def api_chat(req: ChatRequest, authorization: str | None = Header(default=None),
     """
     user = require_user(authorization)
     thread_id = _validate_chat(req)
-    from app import analytics
-    from app.chat import chat
+    from app.core import analytics
+    from app.agent.chat import chat
     turn_id = analytics.new_turn_id()
     _record = _chat_recorder(turn_id, user, thread_id, req, x_client_id, x_analytics_consent)
-    from app.chat import ThreadBusy
+    from app.agent.chat import ThreadBusy
     try:
         result = chat(user["id"], thread_id, req.message, req.image_base64, location=location, meal=req.meal)
     except ValueError as e:
@@ -248,7 +248,7 @@ def api_chat(req: ChatRequest, authorization: str | None = Header(default=None),
 
 def _sse(event: str, data: dict) -> str:
     import json
-    from app.locale_tw import convert, to_display
+    from app.core.locale_tw import convert, to_display
     return f"event: {event}\ndata: {json.dumps(convert(data, to_display), ensure_ascii=False)}\n\n"
 
 
@@ -267,8 +267,8 @@ async def api_chat_stream(req: ChatRequest, authorization: str | None = Header(d
     from starlette.concurrency import run_in_threadpool
     user = await run_in_threadpool(require_user, authorization)   # 匿名访客要查/建资料库，别卡住事件循环
     thread_id = _validate_chat(req)
-    from app import analytics
-    from app.chat import _DONE, ThreadBusy, start_stream
+    from app.core import analytics
+    from app.agent.chat import _DONE, ThreadBusy, start_stream
     turn_id = analytics.new_turn_id()
     _record = _chat_recorder(turn_id, user, thread_id, req, x_client_id, x_analytics_consent)
     loop = asyncio.get_running_loop()
@@ -311,8 +311,8 @@ async def api_chat_stream(req: ChatRequest, authorization: str | None = Header(d
 @app.get("/api/chat/{thread_id}")
 def api_chat_history(thread_id: str, authorization: str | None = Header(default=None)):
     user = require_user(authorization)
-    from app.chat import get_history
-    from app.chat_threads import ensure_thread
+    from app.agent.chat import get_history
+    from app.agent.chat_threads import ensure_thread
     tid = _check_thread_id(thread_id)
     messages = get_history(user["id"], tid)
     first_user = next((m["content"] for m in messages if m["role"] == "user"), None)
@@ -324,7 +324,7 @@ def api_chat_history(thread_id: str, authorization: str | None = Header(default=
 @app.delete("/api/chat/{thread_id}")
 def api_chat_reset(thread_id: str, authorization: str | None = Header(default=None)):
     user = require_user(authorization)
-    from app.chat import reset_thread
+    from app.agent.chat import reset_thread
     reset_thread(user["id"], _check_thread_id(thread_id))
     return {"status": "ok"}
 
@@ -338,7 +338,7 @@ def api_chat_rewind(thread_id: str, req: RewindRequest | None = None,
                     authorization: str | None = Header(default=None)):
     """撤回最后一轮（使用者讯息与回覆），回传那则讯息；前端接着用原文（重新产生）或改过的文字（编辑）再送一次"""
     user = require_user(authorization)
-    from app.chat import RewindMismatch, ThreadBusy, rewind_last_turn
+    from app.agent.chat import RewindMismatch, ThreadBusy, rewind_last_turn
     try:
         text = rewind_last_turn(user["id"], _check_thread_id(thread_id), (req.expect if req else None))
     except RewindMismatch:
@@ -357,14 +357,14 @@ class ThreadRenameRequest(BaseModel):
 @app.get("/api/chats")
 def api_chat_list(authorization: str | None = Header(default=None)):
     user = require_user(authorization)
-    from app.chat_threads import list_threads
+    from app.agent.chat_threads import list_threads
     return {"threads": list_threads(user["id"])}
 
 
 @app.patch("/api/chats/{thread_id}")
 def api_chat_rename(thread_id: str, req: ThreadRenameRequest, authorization: str | None = Header(default=None)):
     user = require_user(authorization)
-    from app.chat_threads import rename_thread
+    from app.agent.chat_threads import rename_thread
     try:
         ok = rename_thread(user["id"], _check_thread_id(thread_id), req.title)
     except ValueError as e:
@@ -378,7 +378,7 @@ def api_chat_rename(thread_id: str, req: ThreadRenameRequest, authorization: str
 def api_greeting(authorization: str | None = Header(default=None), location: dict = Depends(user_location)):
     """打开对话时的主动问候：依时段、天气、快过期的食材给开场白与建议问题（规则式，不呼叫模型）"""
     user = require_user(authorization)
-    from app.chat_extras import greeting
+    from app.agent.chat_extras import greeting
     return greeting(user["id"], location)
 
 
@@ -396,7 +396,7 @@ def api_feedback(req: FeedbackRequest, authorization: str | None = Header(defaul
                  x_client_id: str | None = Header(default=None)):
     """使用者对某则回覆的评分（使用者主动送出，不受同意等级限制）"""
     user = require_user(authorization)
-    from app import analytics
+    from app.core import analytics
     if not analytics.enabled():
         return {"status": "disabled"}
     try:
@@ -419,7 +419,7 @@ def api_event(req: EventRequest, authorization: str | None = Header(default=None
               x_analytics_consent: str | None = Header(default=None)):
     """功能使用事件（白名单）"""
     user = require_user(authorization)
-    from app import analytics
+    from app.core import analytics
     try:
         recorded = analytics.record_event(user["id"], x_client_id, x_analytics_consent, req.name, req.props)
     except ValueError as e:
@@ -432,12 +432,12 @@ def api_analytics_delete_me(authorization: str | None = Header(default=None),
                             x_client_id: str | None = Header(default=None)):
     """删除本人所有被收集的资料（个资法：当事人请求删除）"""
     user = require_user(authorization)
-    from app.analytics import delete_my_data
+    from app.core.analytics import delete_my_data
     return {"status": "ok", "deleted": delete_my_data(user["id"], x_client_id)}
 
 
 def require_admin(x_admin_token: str | None = Header(default=None)) -> None:
-    from app.analytics import check_admin
+    from app.core.analytics import check_admin
     if not check_admin(x_admin_token):
         raise HTTPException(status_code=403, detail="需要管理員權杖（ANALYTICS_ADMIN_TOKEN）")
 
@@ -445,14 +445,14 @@ def require_admin(x_admin_token: str | None = Header(default=None)) -> None:
 @app.get("/api/analytics/summary", dependencies=[Depends(require_admin)])
 def api_analytics_summary(days: int = 30):
     """后台统计：满意度、各工具好评率、延迟、错误率、找不到的菜…"""
-    from app.analytics import summary
+    from app.core.analytics import summary
     return summary(max(1, min(days, 365)))
 
 
 @app.get("/api/analytics/export", dependencies=[Depends(require_admin)])
 def api_analytics_export(kind: str = "turns", days: int = 30):
     """原始资料汇出（turns / feedback / events）"""
-    from app.analytics import export
+    from app.core.analytics import export
     try:
         return {"kind": kind, "rows": export(kind, max(1, min(days, 365)))}
     except ValueError as e:
@@ -470,7 +470,7 @@ class ProfileRequest(BaseModel):
 
 @app.get("/api/profile")
 def api_profile(authorization: str | None = Header(default=None)):
-    from app.profile import get_profile
+    from app.kitchen.profile import get_profile
     return get_profile(require_user(authorization)["id"])
 
 
@@ -478,8 +478,8 @@ def api_profile(authorization: str | None = Header(default=None)):
 def api_profile_update(req: ProfileRequest, authorization: str | None = Header(default=None)):
     """前端设定页：restrictions / likes / dislikes 传完整清单（覆盖）"""
     user = require_user(authorization)
-    from app.locale_tw import normalize_appliance
-    from app.profile import get_profile, update_profile
+    from app.core.locale_tw import normalize_appliance
+    from app.kitchen.profile import get_profile, update_profile
     current = get_profile(user["id"])["restrictions"]
     add = remove = None
     if req.restrictions is not None:
@@ -518,7 +518,7 @@ def api_recommend(req: RecommendRequest, authorization: str | None = Header(defa
     user = require_user(authorization)
     try:
         # 第二阶段：LangGraph 状态机（Guardrail→环境→RAG→规则→反思→输出）
-        from app.graph import run_graph
+        from app.recommend.graph import run_graph
         return run_graph(req.text, user_id=user["id"], top_n=req.top_n,
                          mode="fridge", thread_id=f"r{user['id']}", save_to_fridge=req.save_to_fridge,
                          use_fridge=req.use_fridge,
@@ -527,7 +527,7 @@ def api_recommend(req: RecommendRequest, authorization: str | None = Header(defa
         raise HTTPException(status_code=400, detail=str(e))
     except Exception as e:  # noqa: BLE001
         # 状态机异常时回退旧引擎（可靠性兜底）
-        from app.engine import recommend
+        from app.recommend.engine import recommend
         try:
             return recommend(req.text, top_n=req.top_n, user_id=user["id"],
                              use_fridge=req.use_fridge, save_to_fridge=req.save_to_fridge)
@@ -547,7 +547,7 @@ class SpecifyRequest(BaseModel):
 def api_specify(req: SpecifyRequest, authorization: str | None = Header(default=None)):
     """指定点菜（查缺补漏）：点菜 → 对照冰箱算差额"""
     user = require_user(authorization)
-    from app.engine import specify
+    from app.recommend.engine import specify
     try:
         return specify(req.dish, user_id=user["id"], use_fridge=req.use_fridge)
     except ValueError as e:
@@ -561,7 +561,7 @@ class PrepRequest(BaseModel):
 @app.post("/api/prep-checklist")
 def api_prep_checklist(req: PrepRequest):
     """备菜流水线：选中菜谱 → 洗切/腌制/调汁/开火 时间线 + Master Timeline"""
-    from app.prep import build_master_timeline, build_prep_checklist
+    from app.recommend.prep import build_master_timeline, build_prep_checklist
     checklist = build_prep_checklist(req.recipes)
     timeline = build_master_timeline(req.recipes)
     return {"checklist": checklist, "master_timeline": timeline}
@@ -571,7 +571,7 @@ def api_prep_checklist(req: PrepRequest):
 def api_env_context(lat: float | None = None, lon: float | None = None, city: str | None = None,
                     location: dict = Depends(user_location)):
     """环境上下文（时间/天气/位置，前台展示用）：query 参数优先，否则用请求标头里的使用者位置"""
-    from app.envtools import build_env_context
+    from app.core.envtools import build_env_context
     if city or (lat is not None and lon is not None):
         location = {"city": city, "lat": lat, "lon": lon}
     return build_env_context(**location)
@@ -580,7 +580,7 @@ def api_env_context(lat: float | None = None, lon: float | None = None, city: st
 @app.get("/api/rag/search")
 def api_rag_search(q: str = "", k: int = 5):
     """RAG 语义检索（菜谱/代换/知识）"""
-    from app.rag import search
+    from app.retrieval.rag import search
     if not q.strip():
         return {"results": []}
     return {"results": search(q.strip(), k=min(k, 10))}
@@ -589,7 +589,7 @@ def api_rag_search(q: str = "", k: int = 5):
 @app.get("/api/substitutions")
 def api_substitutions(name: str):
     """查食材代换方案"""
-    from app.rag import get_substitution, search
+    from app.retrieval.rag import get_substitution, search
     sub = get_substitution(name)
     if sub:
         return {"name": name, **sub}
@@ -609,7 +609,7 @@ def api_vision_ingredients(req: VisionRequest):
     if len(req.image_base64) < 100:
         raise HTTPException(status_code=400, detail="图片数据无效")
     try:
-        from app.vision import parse_fridge_image
+        from app.intake.vision import parse_fridge_image
         items = parse_fridge_image(req.image_base64)
         if not items:
             return {"items": [], "message": "没有辨识到食材，试试拍清楚一点、光线好一点"}
@@ -638,7 +638,7 @@ class BarcodeRememberRequest(BaseModel):
 def api_barcode_lookup(req: BarcodeRequest, authorization: str | None = Header(default=None)):
     """扫条码 → 食材名/数量/保存天数（自己确认过的 → 快取 → Open Food Facts）"""
     user = require_user(authorization)
-    from app.barcode import lookup
+    from app.intake.barcode import lookup
     try:
         return lookup(user["id"], req.code)
     except ValueError as e:
@@ -649,7 +649,7 @@ def api_barcode_lookup(req: BarcodeRequest, authorization: str | None = Header(d
 def api_barcode_remember(req: BarcodeRememberRequest, authorization: str | None = Header(default=None)):
     """放进冰箱时记住「条码 → 食材」，下次扫同一个商品直接认得"""
     user = require_user(authorization)
-    from app.barcode import remember
+    from app.intake.barcode import remember
     saved = sum(remember(user["id"], m.code, m.name, m.amount, m.unit) for m in req.items)
     return {"saved": saved}
 
@@ -659,7 +659,7 @@ def api_barcode_remember(req: BarcodeRememberRequest, authorization: str | None 
 @app.get("/api/rescue")
 def api_rescue(problem: str = ""):
     """翻车救场：咸了/酸了/太辣... → 紧急补救公式"""
-    from app.optimize import rescue_suggestion
+    from app.recommend.optimize import rescue_suggestion
     return {"results": rescue_suggestion(problem)}
 
 
@@ -670,21 +670,21 @@ class RecipesRequest(BaseModel):
 @app.post("/api/diet-score")
 def api_diet_score(req: RecipesRequest):
     """膳食平衡分（1-100）"""
-    from app.optimize import diet_score
+    from app.recommend.optimize import diet_score
     return {"scores": [{"title": r.get("title", ""), **diet_score(r)} for r in req.recipes]}
 
 
 @app.post("/api/texture-balance")
 def api_texture_balance(req: RecipesRequest):
     """菜单口感平衡（有干有湿有汤有菜）"""
-    from app.optimize import texture_balance
+    from app.recommend.optimize import texture_balance
     return texture_balance(req.recipes)
 
 
 @app.post("/api/seasonal")
 def api_seasonal(req: RecipesRequest):
     """季节价格平替建议"""
-    from app.optimize import seasonal_suggestion
+    from app.recommend.optimize import seasonal_suggestion
     all_ings = []
     for r in req.recipes:
         all_ings.extend(r.get("ingredients_used") or r.get("ingredients", []))
@@ -698,8 +698,8 @@ class RecipeIdRequest(BaseModel):
 @app.post("/api/cook-report")
 def api_cook_report(req: RecipeIdRequest):
     """烹饪成就战报（做完菜后）"""
-    from app.optimize import cook_report
-    from app.recipes import get_recipe
+    from app.recommend.optimize import cook_report
+    from app.recommend.recipes import get_recipe
     recipe = get_recipe(req.recipe_id)
     if recipe is None:
         raise HTTPException(status_code=404, detail=f"未找到菜谱: {req.recipe_id}")
@@ -710,7 +710,7 @@ def api_cook_report(req: RecipeIdRequest):
 def api_fridge_get(authorization: str | None = Header(default=None)):
     """我的冰箱库存"""
     user = require_user(authorization)
-    from app.fridge import get_fridge
+    from app.kitchen.fridge import get_fridge
     return {"items": get_fridge(user["id"])}
 
 
@@ -718,7 +718,7 @@ def api_fridge_get(authorization: str | None = Header(default=None)):
 def api_fridge_add(req: FridgeItemRequest, authorization: str | None = Header(default=None)):
     """添加/更新食材"""
     user = require_user(authorization)
-    from app.fridge import add_item
+    from app.kitchen.fridge import add_item
     try:
         items = add_item(user["id"], req.name, req.amount, req.unit, req.shelf_days)
     except ValueError as e:
@@ -730,7 +730,7 @@ def api_fridge_add(req: FridgeItemRequest, authorization: str | None = Header(de
 def api_fridge_remove(req: FridgeRemoveRequest, authorization: str | None = Header(default=None)):
     """删除食材"""
     user = require_user(authorization)
-    from app.fridge import remove_item
+    from app.kitchen.fridge import remove_item
     return {"items": remove_item(user["id"], req.name)}
 
 
@@ -738,8 +738,8 @@ def api_fridge_remove(req: FridgeRemoveRequest, authorization: str | None = Head
 def api_fridge_clear(authorization: str | None = Header(default=None)):
     """清空冰箱（HITL：前端确认 + 可撤销）"""
     user = require_user(authorization)
-    from app.fridge import clear, get_fridge
-    from app.history import log_operation
+    from app.kitchen.fridge import clear, get_fridge
+    from app.kitchen.history import log_operation
     before = get_fridge(user["id"])
     clear(user["id"])
     log_operation(user["id"], "clear", f"清空冰箱（{len(before)} 种食材）", before, [])
@@ -754,9 +754,9 @@ class ConsumeRequest(BaseModel):
 def api_fridge_consume(req: ConsumeRequest, authorization: str | None = Header(default=None)):
     """做完菜扣减库存：按菜谱消耗主食材，扣完自动删除（HITL 确认 + 可撤销）"""
     user = require_user(authorization)
-    from app.fridge import consume, get_fridge
-    from app.history import log_operation
-    from app.recipes import get_recipe
+    from app.kitchen.fridge import consume, get_fridge
+    from app.kitchen.history import log_operation
+    from app.recommend.recipes import get_recipe
     recipe = get_recipe(req.recipe_id)
     if recipe is None:
         raise HTTPException(status_code=404, detail=f"未找到菜谱: {req.recipe_id}")
@@ -776,7 +776,7 @@ class UndoRequest(BaseModel):
 def api_undo(req: UndoRequest, authorization: str | None = Header(default=None)):
     """一键撤销上一步操作（恢复库存快照）"""
     user = require_user(authorization)
-    from app.history import undo
+    from app.kitchen.history import undo
     result = undo(user["id"], req.log_id)
     if result is None:
         return {"status": "empty", "message": "没有可撤销的操作"}
@@ -789,7 +789,7 @@ def api_undo(req: UndoRequest, authorization: str | None = Header(default=None))
 def api_history(authorization: str | None = Header(default=None), limit: int = 10):
     """操作历史（支持指定撤销）"""
     user = require_user(authorization)
-    from app.history import get_history
+    from app.kitchen.history import get_history
     return {"history": get_history(user["id"], min(limit, 20))}
 
 class ShoppingListRequest(BaseModel):
@@ -803,9 +803,9 @@ def api_shopping_list(req: ShoppingListRequest, authorization: str | None = Head
     user = require_user(authorization)
     if not req.recipes:
         raise HTTPException(status_code=400, detail="请至少选择一道菜")
-    from app.shopping import generate_shopping_list
+    from app.kitchen.shopping import generate_shopping_list
     result = generate_shopping_list(req.recipes)
-    from app.shopping import save_history
+    from app.kitchen.shopping import save_history
     save_history(user["id"], req.recipes, result)
     return result
 
@@ -815,7 +815,7 @@ def api_shopping_history(authorization: str | None = Header(default=None), limit
     """购物清单历史（最近 limit 条）"""
     user = require_user(authorization)
     import json as _json
-    from app.auth import _connect, _lock
+    from app.core.auth import _connect, _lock
     with _lock, _connect() as conn:
         rows = conn.execute(
             "SELECT id, recipe_ids_json, merged_items_json, summary, created_at "
@@ -832,7 +832,7 @@ def api_shopping_history(authorization: str | None = Header(default=None), limit
 @app.get("/api/knowledge/search")
 def api_knowledge_search(q: str = "", limit: int = 5):
     """厨艺知识搜索：刀工/预处理/技巧（如 ?q=切丝 / 苦瓜）"""
-    from app.knowledge import search
+    from app.retrieval.knowledge import search
     if not q.strip():
         return {"results": []}
     return {"results": search(q.strip(), limit=limit)}
@@ -841,7 +841,7 @@ def api_knowledge_search(q: str = "", limit: int = 5):
 @app.get("/api/knowledge")
 def api_knowledge_list():
     """厨艺知识总数"""
-    from app.knowledge import load_knowledge
+    from app.retrieval.knowledge import load_knowledge
     items = load_knowledge()
     return {"total": len(items), "categories": sorted({i.get("category", "厨艺知识") for i in items})}
 
@@ -867,13 +867,13 @@ def api_nutrition(name: str):
 @app.get("/")
 def index():
     """前端：React 建置產物；尚未建置時提示做法"""
-    dist_index = Path(__file__).resolve().parent.parent / "frontend-app" / "dist" / "index.html"
+    dist_index = Path(__file__).resolve().parent.parent / "frontend" / "dist" / "index.html"
     if dist_index.exists():
         return FileResponse(dist_index)
-    raise HTTPException(status_code=503, detail="前端尚未建置，請執行：cd frontend-app && npm ci && npm run build")
+    raise HTTPException(status_code=503, detail="前端尚未建置，請執行：cd frontend && npm ci && npm run build")
 
 
 # React 静态资源（dist/assets 等）
-_dist_dir = Path(__file__).resolve().parent.parent / "frontend-app" / "dist"
+_dist_dir = Path(__file__).resolve().parent.parent / "frontend" / "dist"
 if _dist_dir.exists():
     app.mount("/assets", StaticFiles(directory=_dist_dir / "assets"), name="assets")

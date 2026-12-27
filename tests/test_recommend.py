@@ -1,5 +1,5 @@
 """推荐流水线（不经 LLM 的结构化入口）与核心规则"""
-from app.graph import _spice_level, recommend_structured
+from app.recommend.graph import _spice_level, recommend_structured
 
 
 def _parsed(*names, **kw):
@@ -49,7 +49,7 @@ def test_specify_matches_taiwan_title(client):
 
 
 def test_name_match_no_loose_substring():
-    from app.recipes import _name_match
+    from app.recommend.recipes import _name_match
     assert _name_match("鸡蛋", "鸡蛋液") and _name_match("牛肉片", "牛肉")
     assert not _name_match("鸡蛋", "鸡")        # 原本的子串匹配会误配
     assert not _name_match("豆腐皮", "豆腐")
@@ -57,7 +57,7 @@ def test_name_match_no_loose_substring():
 
 
 def test_taiwan_unit_ke():
-    from app.nutrition import grams_of
+    from app.recommend.nutrition import grams_of
     assert grams_of("鸡蛋", 3, "顆") == 150       # 一颗蛋 = 一个
     assert grams_of("番茄", 2, "颗") == grams_of("西红柿", 2, "个")
     assert grams_of("卷心菜", 1, "颗") >= 800
@@ -74,15 +74,15 @@ def test_tomato_egg_recommends_tomato_dish():
 
 
 def test_cabbage_synonyms_unified():
-    from app.recipes import _norm
+    from app.recommend.recipes import _norm
     assert _norm("包菜") == _norm("圆白菜") == _norm("高丽菜") == "卷心菜"
 
 
 def test_no_money_anywhere():
     """金額計算功能已移除：工具、戰報、季節平替都不再出現價格"""
-    from app.chat_tools import TOOLS
-    from app.optimize import cook_report, seasonal_suggestion
-    from app.recipes import find_by_title
+    from app.agent.chat_tools import TOOLS
+    from app.recommend.optimize import cook_report, seasonal_suggestion
+    from app.recommend.recipes import find_by_title
     assert "estimate_meal_cost" not in {t.name for t in TOOLS}
     rec = find_by_title("麻婆豆腐")[0]
     report = cook_report(rec, ["豆腐"], [])
@@ -94,7 +94,7 @@ def test_no_money_anywhere():
 
 
 def _fake_parse(monkeypatch):
-    import app.engine as engine
+    import app.recommend.engine as engine
     monkeypatch.setattr(engine, "_parse_input", lambda text: {
         "is_cooking_related": True, "available": [{"name": "西红柿", "amount": 2, "unit": "个"}],
         "seasonings": [], "appliances": [], "restrictions": [], "time_limit_minutes": None})
@@ -102,8 +102,8 @@ def _fake_parse(monkeypatch):
 
 def test_recommend_from_fridge_does_not_double_stock(monkeypatch):
     """「用冰箱的食材推薦」時，文字裡列的是冰箱原本就有的東西，不能再存回冰箱一次"""
-    from app.fridge import add_item, clear, get_fridge
-    from app.graph import run_graph
+    from app.kitchen.fridge import add_item, clear, get_fridge
+    from app.recommend.graph import run_graph
     _fake_parse(monkeypatch)
     uid = 90001
     clear(uid)
@@ -115,7 +115,7 @@ def test_recommend_from_fridge_does_not_double_stock(monkeypatch):
 
 
 def test_recommend_api_passes_save_flag(client, monkeypatch):
-    import app.graph as graph
+    import app.recommend.graph as graph
     got = {}
     monkeypatch.setattr(graph, "run_graph", lambda *a, **k: got.update(k) or {"status": "success", "matched_recipes": []})
     client.post("/api/recommend", json={"text": "用冰箱的食材", "save_to_fridge": False, "use_fridge": False})
@@ -127,8 +127,8 @@ def test_recommend_api_passes_save_flag(client, monkeypatch):
 
 
 def test_recipe_sync_updates_existing_row(monkeypatch):
-    from app import recipes
-    from app.auth import _connect, _lock, init_db
+    from app.recommend import recipes
+    from app.core.auth import _connect, _lock, init_db
 
     recipe = recipes._load_from_files()[0]
     original_title = recipe["title"]
@@ -148,7 +148,7 @@ def test_recipe_sync_updates_existing_row(monkeypatch):
 
 
 def test_rag_index_checks_source_digest(tmp_path, monkeypatch):
-    from app import rag
+    from app.retrieval import rag
 
     recipes_dir = tmp_path / "data" / "recipes"
     knowledge_dir = tmp_path / "data" / "kitchen_knowledge"
@@ -174,7 +174,7 @@ def test_rag_index_checks_source_digest(tmp_path, monkeypatch):
 
 
 def test_postgres_sql_translation():
-    from app.auth import _prepare_postgres_sql
+    from app.core.auth import _prepare_postgres_sql
 
     assert _prepare_postgres_sql("CREATE TABLE test (id INTEGER PRIMARY KEY AUTOINCREMENT)") == (
         "CREATE TABLE test (id BIGSERIAL PRIMARY KEY)")

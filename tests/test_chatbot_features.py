@@ -114,7 +114,7 @@ def test_thread_list_title_rename_delete(client, scripted_llm):
 
 
 def test_auto_title_rules():
-    from app.chat_threads import auto_title
+    from app.agent.chat_threads import auto_title
     assert auto_title("[照片辨識] 番茄2個、雞蛋3顆、高麗菜1顆、豆腐1盒\n這是照片") == "照片：番茄、雞蛋、高麗菜"
     assert auto_title("[照片辨識] 失敗，請稍後再試") == "照片辨識"
     assert auto_title("   ") == "新對話"
@@ -124,7 +124,7 @@ def test_auto_title_rules():
 
 def test_old_thread_backfilled_on_load(client, scripted_llm):
     """改版前的对话（只有记忆、没有目录）打开时补进对话列表"""
-    from app.chat import get_graph, _config
+    from app.agent.chat import get_graph, _config
     h, tid = _guest(client), _tid()
     uid = client.get("/api/auth/me", headers=h).json()["user_id"]
     get_graph().update_state(_config(uid, tid), {"messages": [HumanMessage("舊的對話"), AIMessage("好")]},
@@ -193,7 +193,7 @@ def test_rewind_keeps_other_users_thread(client, scripted_llm):
 # ---------- 停止后接续 ----------
 
 def test_dangling_tool_calls_repaired():
-    from app.chat import _repair_dangling_tool_calls
+    from app.agent.chat import _repair_dangling_tool_calls
     call = _call("view_fridge", {})
     msgs = [HumanMessage("看冰箱"), call, HumanMessage("算了")]
     out = _repair_dangling_tool_calls(msgs)
@@ -207,7 +207,7 @@ def _run_stream(user_id, tid, message, cancel, stop_on=None):
     """用 start_stream 跑一轮（跟串流端点一样在背景执行绪），回传事件；stop_on(event) 为真时模拟使用者按停止"""
     import threading
 
-    from app.chat import _DONE, start_stream
+    from app.agent.chat import _DONE, start_stream
     events, finished = [], threading.Event()
 
     def emit(event, data):
@@ -227,8 +227,8 @@ def test_stop_while_model_decides_skips_tools(client, scripted_llm):
     """模型决定呼叫工具的同时使用者按了停止：工具不执行（冰箱不会被改），之后还能继续聊"""
     import threading
 
-    from app import chat as chat_mod
-    from app.fridge import get_fridge
+    from app.agent import chat as chat_mod
+    from app.kitchen.fridge import get_fridge
     cancel = threading.Event()
 
     def policy(messages):
@@ -255,7 +255,7 @@ def test_stop_during_tools_skips_second_model_call(client, scripted_llm):
     """工具执行中按停止：工具照常跑完，但不再呼叫模型，回覆是「（已停止）」，卡片照样显示"""
     import threading
 
-    from app import chat as chat_mod
+    from app.agent import chat as chat_mod
     calls = []
 
     def policy(messages):
@@ -288,7 +288,7 @@ def test_turns_on_same_thread_are_serialized(client, scripted_llm):
     """同一段对话的两轮不会同时跑（停止后马上重来，要等上一轮收尾）"""
     import threading
 
-    from app import chat as chat_mod
+    from app.agent import chat as chat_mod
     active, peak = [0], [0]
     lock = threading.Lock()
 
@@ -315,7 +315,7 @@ def test_turns_on_same_thread_are_serialized(client, scripted_llm):
 # ---------- 快捷回覆 ----------
 
 def test_follow_ups_by_card_type():
-    from app.chat_extras import follow_ups
+    from app.agent.chat_extras import follow_ups
     have = {"name": "番茄", "is_existing": True}
     miss = {"name": "蔥", "is_existing": False}
     two = {"type": "recipes", "data": {"matched_recipes": [
@@ -349,7 +349,7 @@ def test_greeting_mentions_expiring_items(client):
 
 
 def test_greeting_weather(monkeypatch, client):
-    import app.envtools as env
+    import app.core.envtools as env
     monkeypatch.setattr(env, "get_weather", lambda *a, **k: {"city": "新竹", "temp_c": "33", "hint": ""})
     g = client.get("/api/greeting", headers={**_guest(client), "X-User-City": "%E6%96%B0%E7%AB%B9"}).json()
     assert "天氣好熱，想吃清爽一點的" in g["suggestions"]

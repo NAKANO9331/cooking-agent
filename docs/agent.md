@@ -8,7 +8,7 @@ START → agent ─有工具呼叫→ tools（守門）→ agent
                                   └─通過或已重寫→ END
 ```
 
-實作於 `app/chat.py`。工具次數用完後，最後一步不再提供工具，強制以既有結果作答。若模型在工具執行後中斷，回覆會說明已完成的部分。
+實作於 `app/agent/chat.py`。工具次數用完後，最後一步不再提供工具，強制以既有結果作答。若模型在工具執行後中斷，回覆會說明已完成的部分。
 
 ## 控制層
 
@@ -22,7 +22,7 @@ START → agent ─有工具呼叫→ tools（守門）→ agent
 
 ## 自我改進迴圈
 
-`eval/improve.py` 讓系統從失敗案例整理行為準則。這是受控的提示層改進：不修改程式、工具、模型權重或核心規則，也不會在正式環境自動執行。
+`tests/eval/improve.py` 讓系統從失敗案例整理行為準則。這是受控的提示層改進：不修改程式、工具、模型權重或核心規則，也不會在正式環境自動執行。
 
 ```text
 評測現行版本 → 整理 train 失敗 → 模型提案（至多 3 條）→ 靜態驗證
@@ -41,13 +41,13 @@ START → agent ─有工具呼叫→ tools（守門）→ agent
 提案模型看不到 holdout 案例。但多輪迭代時 holdout 會重複用於把關，長期應定期補充新案例，避免間接過擬合。
 
 ```bash
-python eval/improve.py                      # 產生候選與報告，不變更現行版本
-python eval/improve.py --rounds 3 --apply   # 採用通過門檻的版本
-python eval/improve.py --rollback 0         # 還原到指定版本
+python tests/eval/improve.py                      # 產生候選與報告，不變更現行版本
+python tests/eval/improve.py --rounds 3 --apply   # 採用通過門檻的版本
+python tests/eval/improve.py --rollback 0         # 還原到指定版本
 
 # 併入使用者負評
-python scripts/ops/analytics_report.py --export-eval eval/candidates.jsonl
-python eval/improve.py --feedback eval/candidates.jsonl
+python scripts/ops/analytics_report.py --export-eval tests/eval/candidates.jsonl
+python tests/eval/improve.py --feedback tests/eval/candidates.jsonl
 ```
 
 `active.json` 為現行版本，`history/` 保存歷次版本，兩者皆納入版控；上線仍須人工審閱、提交與部署。`AGENT_POLICY=0` 可停用全部準則。

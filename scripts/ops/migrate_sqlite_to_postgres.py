@@ -17,13 +17,13 @@ SEQUENCE_TABLES = ("users", "fridge_inventory", "shopping_lists", "events", "ope
 
 
 def _ensure_postgres_schema() -> None:
-    from app.auth import init_db
+    from app.core.auth import init_db
 
     init_db()
-    from app.analytics import _ensure_tables
-    from app.chat_memory import _ensure_table as ensure_summaries
-    from app.chat_threads import _ensure_table as ensure_threads
-    from app.history import _ensure_table as ensure_history
+    from app.core.analytics import _ensure_tables
+    from app.agent.chat_memory import _ensure_table as ensure_summaries
+    from app.agent.chat_threads import _ensure_table as ensure_threads
+    from app.kitchen.history import _ensure_table as ensure_history
 
     _ensure_tables()
     ensure_summaries()
@@ -32,8 +32,8 @@ def _ensure_postgres_schema() -> None:
 
 
 def _copy_app_tables(source_path: Path) -> dict[str, int]:
-    from app.auth import _connect, _lock
-    from app.recipes import load_recipes
+    from app.core.auth import _connect, _lock
+    from app.recommend.recipes import load_recipes
 
     source = sqlite3.connect(f"file:{source_path.resolve()}?mode=ro", uri=True)
     source.row_factory = sqlite3.Row
@@ -83,7 +83,7 @@ def _copy_app_tables(source_path: Path) -> dict[str, int]:
 def _copy_chat_checkpoints(source_path: Path) -> int:
     from langgraph.checkpoint.postgres import PostgresSaver
     from langgraph.checkpoint.sqlite import SqliteSaver
-    from app.auth import _postgres_conninfo
+    from app.core.auth import _postgres_conninfo
 
     with tempfile.NamedTemporaryFile(prefix="chat-memory-migration-", suffix=".db") as snapshot:
         with sqlite3.connect(f"file:{source_path.resolve()}?mode=ro", uri=True) as original:

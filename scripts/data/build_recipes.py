@@ -3,7 +3,7 @@
 用法：python scripts/data/build_recipes.py [--force]
 
 菜谱定义在 scripts/data/recipe_catalog.py（人工维护，本脚本保证数据质量）：
-- 营养值（calories/nutrition_highlights）由 app/nutrition.py 按成分表自动计算
+- 营养值（calories/nutrition_highlights）由 app/recommend/nutrition.py 按成分表自动计算
 - 自动校验：字段齐全 / 无"少许、适量"等模糊量词 / 营养可计算
 - 输出 data/recipes/recipe_XXX.json，verified=False（待人工抽查）
 """
@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
-from app.nutrition import estimate
+from app.recommend.nutrition import estimate
 
 FUZZY_WORDS = ["少许", "适量", "若干", "一点", "少量", "若干量", "酌情", "约"]
 

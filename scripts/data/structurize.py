@@ -23,8 +23,8 @@ if not acquire("structurize"):
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
-from app.nutrition import estimate
-from app.recipes import load_recipes
+from app.recommend.nutrition import estimate
+from app.recommend.recipes import load_recipes
 
 OUT_DIR = ROOT / "data" / "recipes"
 KNOWLEDGE_DIR = ROOT / "data" / "kitchen_knowledge"
