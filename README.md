@@ -6,15 +6,33 @@
 
 ## 目錄
 
+- [介面展示](#介面展示)
 - [功能](#功能)
+- [技術](#技術)
 - [系統架構](#系統架構)
 - [專案結構](#專案結構)
 - [快速開始](#快速開始)
 - [設定](#設定)
 - [測試與評測](#測試與評測)
 - [部署](#部署)
-- [文件](#文件)
 - [資料來源與授權](#資料來源與授權)
+
+## 介面展示
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/images/home.webp" width="240" alt="首頁畫面"><br><b>首頁</b><br><sub>時段主題、所在地天氣與庫存提醒</sub></td>
+    <td align="center" width="33%"><img src="docs/images/add.webp" width="240" alt="食材錄入畫面"><br><b>食材錄入</b><br><sub>拍照、條碼、手動；可一次新增多項</sub></td>
+    <td align="center" width="33%"><img src="docs/images/fridge.webp" width="240" alt="庫存管理畫面"><br><b>庫存管理</b><br><sub>標示剩餘天數，快到期的排在前面</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="docs/images/chat.webp" width="240" alt="對話推薦畫面"><br><b>對話推薦</b><br><sub>依庫存推薦並提醒即期食材</sub></td>
+    <td align="center" width="33%"><img src="docs/images/recipe.webp" width="240" alt="食譜卡片畫面"><br><b>食譜卡片</b><br><sub>標示已有與缺少的食材、熱量</sub></td>
+    <td align="center" width="33%"><img src="docs/images/cook.webp" width="240" alt="做菜模式畫面"><br><b>做菜模式</b><br><sub>分步驟引導，附計時與朗讀</sub></td>
+  </tr>
+</table>
+
+以上為系統實際執行畫面，冰箱內容為示範資料。
 
 ## 功能
 
@@ -26,21 +44,49 @@
 | 廚藝問答 | 檢索知識庫並標註來源；未收錄時明確說明 |
 | 做菜模式 | 分步驟引導、計時、朗讀；完成後經同意扣減庫存 |
 | 長期記憶 | 忌口、喜好、家庭人數、最近做過的菜 |
-| MCP Server | 以 Model Context Protocol 對外提供同一套工具 |
+| MCP Server | 以 Model Context Protocol 對外提供其中 8 個工具 |
+
+## 技術
+
+| 領域 | 採用技術 | 用途 |
+|---|---|---|
+| 前端 | React 19、Vite、Tailwind CSS | 手機優先的 PWA；以 Server-Sent Events 逐字顯示回覆 |
+| 後端 | Python、FastAPI | REST 與串流 API、邀請碼、流量限制 |
+| Agent | LangGraph、LangChain | 對話狀態圖、工具呼叫、跨請求的對話狀態保存 |
+| 語言模型 | DeepSeek（OpenAI 相容介面） | 意圖理解與回覆生成，可由環境變數更換 |
+| 檢索（RAG） | fastembed、bge-small-zh、NumPy | 菜譜與廚藝知識的語意檢索，本機運算向量 |
+| 視覺 | 智譜 GLM-4.6V | 從照片辨識食材、數量與建議保存天數 |
+| 條碼 | BarcodeDetector、zxing-wasm、Open Food Facts | 瀏覽器端解碼，後端查詢商品 |
+| 語音 | Web Speech API | 語音輸入與朗讀 |
+| 資料庫 | SQLite（本機）、PostgreSQL（正式環境） | 庫存、偏好、對話與匿名統計 |
+| 外部整合 | Model Context Protocol | 將工具提供給其他 Agent 用戶端 |
+| 品質 | pytest、oxlint、自建評測 | 單元測試、靜態檢查、真實模型行為評測 |
 
 ## 系統架構
 
-```text
-React PWA ──HTTP / SSE──▶ FastAPI ──▶ LangGraph 對話 Agent ──▶ 工具（13 個）
-                                        │                       │
-                                        ├─ 守門 guard            ├─ 推薦引擎（規則 + RAG）
-                                        ├─ 回覆檢查 verifier      ├─ 冰箱、偏好、購物清單
-                                        └─ 補充準則 policy        └─ 知識檢索、代換、救援
-                                                 ▲
-             評測 run_eval ──▶ 自我改進 improve ───┘（通過回歸測試才採用）
+```mermaid
+flowchart LR
+    UI[React PWA] -->|HTTP / SSE| API[FastAPI]
+    API --> AGENT[對話 Agent]
+    AGENT --> GUARD[工具守門]
+    GUARD --> TOOLS[13 個工具]
+    TOOLS --> AGENT
+    AGENT --> VERIFY[回覆檢查]
+    VERIFY -->|不符則重寫一次| AGENT
+    VERIFY --> API
+    TOOLS --> ENGINE[推薦引擎：規則 + RAG]
+    TOOLS --> DB[(SQLite / PostgreSQL)]
+    ENGINE --> DATA[(菜譜與知識庫)]
 ```
 
-模型負責理解與表達；食材比對、忌口排除、庫存增減由程式決定。細節見 [docs/architecture.md](docs/architecture.md) 與 [docs/agent.md](docs/agent.md)。
+設計原則：
+
+1. **模型不做決定性的事。** 模型負責理解與說明；食材比對、忌口排除、庫存增減由程式執行。
+2. **寫入可追溯。** 庫存變更可撤銷，扣庫存前須取得使用者同意。
+3. **限制由程式強制。** 工具次數、重複呼叫、未執行卻宣稱完成等情況由控制層處理，不只依賴提示詞。
+4. **改進須通過回歸測試。** 自我改進迴圈從失敗案例提出準則，訓練與保留案例皆達標才採用。
+
+推薦流程依序為：環境（時間、天氣）、語意檢索、規則比對與評分、搭配校驗。狀態圖、控制層、自我改進迴圈與 MCP Server 的設計見 [docs/agent.md](docs/agent.md)。
 
 ## 專案結構
 
@@ -56,7 +102,7 @@ React PWA ──HTTP / SSE──▶ FastAPI ──▶ LangGraph 對話 Agent ─
 │   ├── recipes.py        菜譜庫與食材比對
 │   └── …                 冰箱、偏好、檢索、視覺、條碼、數據
 ├── data/                 菜譜、知識、營養、保鮮期、向量索引、準則版本
-├── docs/                 設計與測試文件
+├── docs/                 Agent 設計、測試報告、介面截圖
 ├── eval/                 評測案例、評測程式、自我改進迴圈
 ├── frontend-app/         React + Vite 前端
 ├── scripts/
@@ -109,17 +155,8 @@ python eval/improve.py --rounds 3         # 自我改進迴圈，只產生候選
 
 ## 部署
 
-- **Vercel（正式環境）**：推送到 `master` 會自動建置前端並部署 `api/index.py`；資料庫為 Neon PostgreSQL，金鑰設於平台的環境變數。
+- **Vercel（正式環境）**：推送到 `master` 會自動建置前端並部署 `api/index.py`；資料庫為 Neon PostgreSQL，金鑰設於平台的環境變數。`/api/health` 回報目前部署的提交編號。
 - **Docker**：`docker build -t chef-neko . && docker run --env-file .env -p 8080:8080 chef-neko`。
-
-## 文件
-
-| 文件 | 內容 |
-|---|---|
-| [docs/architecture.md](docs/architecture.md) | 模組分工、資料流、資料表、部署架構 |
-| [docs/agent.md](docs/agent.md) | 對話狀態圖、控制層、自我改進迴圈、MCP Server |
-| [docs/testing.md](docs/testing.md) | 測試計畫與結果 |
-| [docs/fridge-intake.md](docs/fridge-intake.md) | 拍照與條碼錄入流程 |
 
 ## 資料來源與授權
 
