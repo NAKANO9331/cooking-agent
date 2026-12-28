@@ -188,6 +188,18 @@ def get_substitution(name: str) -> dict | None:
     return _load_substitutions().get(name)
 
 
+def substitution_hint(name: str) -> str | None:
+    """字典没有这个名字时，从索引找同一种食材的条目（柠檬 → 柠檬汁）。
+
+    向量检索一定会给出「最像」的一笔，即使毫不相干（九层塔 → 金针菇），所以名称要对得上才采用。
+    """
+    for hit in search(f"没有{name} 用什么代替", k=3, type_filter="substitution"):
+        title = hit["title"]
+        if min(len(title), len(name)) >= 2 and (title in name or name in title):
+            return hit["content"]
+    return None
+
+
 def suggest_substitutions(missing_names: list[str]) -> list[dict]:
     """给缺失食材批量找替代方案"""
     subs = _load_substitutions()
@@ -196,9 +208,8 @@ def suggest_substitutions(missing_names: list[str]) -> list[dict]:
         if n in subs:
             out.append({"name": n, **subs[n]})
         else:
-            hits = search(f"没有{n} 用什么代替", k=1, type_filter="substitution")
-            if hits:
-                out.append({"name": n, "hint": hits[0]["content"]})
+            if hint := substitution_hint(n):
+                out.append({"name": n, "hint": hint})
     return out
 
 

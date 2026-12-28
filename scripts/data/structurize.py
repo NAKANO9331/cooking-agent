@@ -89,18 +89,10 @@ def split_blocks(text: str) -> list[str]:
 
 
 def get_llm():
-    from langchain_openai import ChatOpenAI
-    import os
     from dotenv import load_dotenv
     load_dotenv(ROOT / ".env")
-    return ChatOpenAI(
-        model=os.getenv("CHAT_MODEL", "deepseek-chat"),
-        api_key=os.getenv("CHAT_API_KEY", ""),
-        base_url=os.getenv("CHAT_BASE_URL", "https://api.deepseek.com/v1"),
-        temperature=0.2,
-        max_tokens=8000,
-        timeout=120,
-    )
+    from app.core.models import make_chat
+    return make_chat(temperature=0.2, max_tokens=8000)
 
 
 def extract_json(text: str):
@@ -223,28 +215,14 @@ def main():
     # 并发 LLM 调用：线程池提交全部批次，主线程按顺序取结果写盘（ID 连续性）
     from concurrent.futures import ThreadPoolExecutor
 
-    def _make_llm():
-        from langchain_openai import ChatOpenAI
-        import os as _os
-        from dotenv import load_dotenv as _load
-        _load(ROOT / ".env")
-        return ChatOpenAI(
-            model=_os.getenv("CHAT_MODEL", "deepseek-chat"),
-            api_key=_os.getenv("CHAT_API_KEY", ""),
-            base_url=_os.getenv("CHAT_BASE_URL", "https://api.deepseek.com/v1"),
-            temperature=0.2,
-            max_tokens=8000,
-            timeout=180,
-        )
-
     def _call(batch_text: str):
         """LLM 调用 + 失败重试（每线程独立实例，避免并发共享问题）"""
-        llm_local = _make_llm()
+        llm_local = get_llm()
         human = f"【菜谱文本】\n{batch_text}"
         for attempt in range(2):
             try:
                 resp = llm.invoke([("system", STRUCT_PROMPT), ("human", human)])
-                content = resp.content if hasattr(resp, "content") else str(resp)
+                content = str(resp.text) if hasattr(resp, "text") else str(resp)
                 parsed = extract_json(content)
                 if parsed is not None:
                     return parsed

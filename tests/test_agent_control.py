@@ -415,3 +415,15 @@ def test_shorten_keeps_titles_and_notes():
     from app.agent.verifier import shorten
     out = shorten("花生過敏已經避開。\n- 蒸蛋：很嫩。" + LONG_TAIL + "\n雞胸肉明天到期。\n" + LONG_TAIL, ["蒸蛋"])
     assert len(out) <= 210 and all(x in out for x in ("過敏", "蒸蛋", "明天到期"))
+
+
+def test_model_is_told_the_order_the_user_sees():
+    """卡片依文字重排后，「第一道」要跟着画面走，不是工具原本的顺序"""
+    from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
+    from app.agent.chat import cards_on_screen
+    card = {"type": "recipes", "data": {"matched_recipes": [{"id": "r1", "title": "鲜味肉干"}, {"id": "r2", "title": "鸡丝凉皮"}]}}
+    first = [HumanMessage("推薦"), AIMessage("", tool_calls=[{"name": "recommend_recipes", "args": {}, "id": "1"}]),
+             ToolMessage("{}", tool_call_id="1", artifact=card), AIMessage("建議先做雞絲涼皮，另外有鮮味肉乾。")]
+    order = cards_on_screen([*first, HumanMessage("第一道不要")])
+    assert order.index("r2") < order.index("r1") and order.startswith("第 1 道：雞絲涼皮")
+    assert cards_on_screen(first) == ""                      # 同一回合还没有画面

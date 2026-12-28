@@ -33,7 +33,7 @@ _AFFIRM = re.compile(r"^\s*(?:好|可以|行|確定|确定|確認|确认|對|对
 
 
 def _text(message) -> str:
-    return message.content if message is not None and isinstance(message.content, str) else ""
+    return str(message.text) if message is not None else ""
 
 
 def current_turn(messages: list) -> list:

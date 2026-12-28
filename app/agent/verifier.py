@@ -74,7 +74,7 @@ def find_issues(messages: list) -> list[str]:
     """最後一則助理回覆的問題（沒有問題回空清單）"""
     if not messages or not isinstance(messages[-1], AIMessage) or messages[-1].tool_calls:
         return []
-    reply = messages[-1].content if isinstance(messages[-1].content, str) else ""
+    reply = str(messages[-1].text)
     if not reply.strip():
         return ["empty"]
     issues = []
@@ -158,6 +158,6 @@ def shorten_last(messages: list) -> str | None:
     """最後一則回覆需要縮短時，回傳縮短後的文字"""
     if not messages or not isinstance(messages[-1], AIMessage) or messages[-1].tool_calls:
         return None
-    reply = messages[-1].content if isinstance(messages[-1].content, str) else ""
+    reply = str(messages[-1].text)
     out = shorten(reply, _recommended_titles(messages))
     return out if out != reply else None

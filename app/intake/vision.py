@@ -39,14 +39,15 @@ def build_prompt() -> str:
 
 
 def _call_vision(image_b64: str, prompt: str | None = None) -> str:
-    """调用智谱视觉模型（OpenAI 兼容，默认 GLM-4.6V）
+    """调用视觉模型（OpenAI 兼容格式，默认智谱 GLM-4.6V；供应商由 VISION_MODEL 决定）
 
     GLM-4.6V 默认会先「思考」（慢 4–8 倍、辨识的食材反而较少），辨识食材用不到，默认关闭；
     旧模型（glm-4v-flash）收到 thinking 参数会忽略
     """
+    from app.core.models import vision_request
+    url, key, extra = vision_request()
     body = {
-        "model": os.getenv("VISION_MODEL", "glm-4.6v"),
-        "thinking": {"type": os.getenv("VISION_THINKING", "disabled")},
+        **extra,
         "messages": [{
             "role": "user",
             "content": [
@@ -54,13 +55,12 @@ def _call_vision(image_b64: str, prompt: str | None = None) -> str:
                 {"type": "text", "text": prompt or build_prompt()},
             ],
         }],
-        "temperature": 0.1,
     }
     req = urllib.request.Request(
-        os.getenv("VISION_BASE_URL", "https://open.bigmodel.cn/api/paas/v4") + "/chat/completions",
+        url + "/chat/completions",
         data=json.dumps(body).encode("utf-8"),
         headers={"Content-Type": "application/json",
-                 "Authorization": f"Bearer {os.getenv('VISION_API_KEY', '')}"},
+                 "Authorization": f"Bearer {key}"},
         method="POST")
     with urllib.request.urlopen(req, timeout=60) as resp:
         r = json.loads(resp.read().decode("utf-8"))

@@ -305,8 +305,9 @@ def main() -> int:
     args = ap.parse_args()
     from dotenv import load_dotenv
     load_dotenv(ROOT / ".env")
-    if not os.getenv("CHAT_API_KEY"):
-        print("請先在 .env 設定 CHAT_API_KEY")
+    from app.core.models import chat_ready
+    if not chat_ready():
+        print("請先在 .env 設定 CHAT_MODEL 與對應的金鑰")
         return 1
     summary = run(load_cases(args.split, args.only), args.repeat)
     out = ROOT / "tests" / "eval" / "results"
