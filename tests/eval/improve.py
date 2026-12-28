@@ -224,8 +224,9 @@ def main() -> int:
     from langchain_core.messages import HumanMessage
 
     from app.agent.chat import get_chat_llm
-    if not os.getenv("CHAT_API_KEY"):
-        print("請先在 .env 設定 CHAT_API_KEY")
+    from app.core.models import chat_ready
+    if not chat_ready():
+        print("請先在 .env 設定 CHAT_MODEL 與對應的金鑰")
         return 1
     cases = run_eval.load_cases()
 

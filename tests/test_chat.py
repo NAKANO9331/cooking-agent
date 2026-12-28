@@ -243,3 +243,13 @@ def test_photo_turn_confirms_first_then_recommends_from_fridge(client, scripted_
     assert r2["tools_used"] == ["recommend_recipes"] and "recommend_recipes" in llm.bound[-1]
     fridge = client.get("/api/fridge", headers=h).json()["items"]
     assert [(i["name"], float(i["amount"])) for i in fridge] == [("番茄", 2.0)]   # 沒有被重複加進冰箱
+
+
+def test_unrelated_substitution_is_not_offered(monkeypatch):
+    """向量检索总会回一笔，名称对不上就不能当成答案"""
+    from app.agent.chat_tools import find_substitute
+    from app.retrieval import rag
+    monkeypatch.setattr(rag, "search", lambda *a, **k: [{"title": "金针菇", "content": "代换：没有金针菇时，可以用香菇代替。"}])
+    assert "代換字典沒有" in find_substitute.invoke({"ingredient": "九層塔"})
+    monkeypatch.setattr(rag, "search", lambda *a, **k: [{"title": "柠檬汁", "content": "代换：没有柠檬汁时，可以用白醋代替。"}])
+    assert "白醋" in find_substitute.invoke({"ingredient": "檸檬"})

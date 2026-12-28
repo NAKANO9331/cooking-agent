@@ -284,18 +284,14 @@ def find_substitute(ingredient: str):
     Args:
         ingredient: 食材名，例如 米酒、蠔油、太白粉
     """
-    from app.retrieval.rag import get_substitution
+    from app.retrieval.rag import get_substitution, substitution_hint
     name = to_internal(ingredient)
     sub = get_substitution(name)
     if not sub:
-        try:
-            from app.retrieval.rag import search
-            hits = search(f"没有{name} 用什么代替", k=2, type_filter="substitution")
-        except Exception:  # noqa: BLE001
-            hits = []
-        if not hits:
-            return f"代換字典沒有「{ingredient}」的資料。", None
-        sub = {"hint": hits[0]["content"]}
+        hint = substitution_hint(name)
+        if not hint:
+            return f"代換字典沒有「{ingredient}」的資料。可以用常識簡短建議，並說明這不是字典裡的資料。", None
+        sub = {"hint": hint}
     data = {"name": name, **sub}
     return display_json(data), {"type": "substitute", "data": data}
 

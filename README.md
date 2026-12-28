@@ -36,7 +36,7 @@ flowchart LR
 |---|---|
 | 前端 | React、Vite、Tailwind CSS |
 | 後端 | FastAPI、LangGraph、PostgreSQL |
-| 模型 | DeepSeek（對話）、GLM-4.6V（視覺）、bge-small-zh（檢索） |
+| 模型 | 對話與視覺可切換 OpenAI、Google、DeepSeek 等；bge-small-zh（檢索） |
 | 整合 | Model Context Protocol、Open Food Facts |
 
 ## 專案結構
@@ -63,7 +63,7 @@ tests/      單元測試；eval/ 為真實模型評測
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env                       # 填入 CHAT_API_KEY
+cp .env.example .env                       # 填入 CHAT_MODEL 與對應的金鑰
 (cd frontend && npm ci && npm run build)
 uvicorn app.main:app --port 8000
 ```
@@ -78,7 +78,7 @@ python -m pytest -q tests                  # 單元測試
 python tests/eval/run_eval.py --repeat 3   # 真實模型評測
 ```
 
-58 個對話案例各執行 3 次，通過率 97.7%。測試計畫與限制見 [測試報告](docs/testing.md)。
+58 個對話案例以 gpt-6-luna 各執行 5 次，通過 289/290（99.7%）；5 種模型故障情境下沒有謊報或誤導。方法、結果與限制見 [測試報告](docs/testing.md)。
 
 ## 授權
 

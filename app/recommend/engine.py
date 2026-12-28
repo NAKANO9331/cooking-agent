@@ -21,18 +21,11 @@ _llm = None
 
 
 def get_llm():
-    """OpenAI 兼容对话模型（DeepSeek 默认，可配智谱 fallback）"""
+    """解析输入用的模型；供应商由 CHAT_MODEL 决定，见 app/core/models.py"""
     global _llm
     if _llm is None:
-        from langchain_openai import ChatOpenAI
-        _llm = ChatOpenAI(
-            model=os.getenv("CHAT_MODEL", "deepseek-chat"),
-            api_key=os.getenv("CHAT_API_KEY", ""),
-            base_url=os.getenv("CHAT_BASE_URL", "https://api.deepseek.com/v1"),
-            temperature=0.2,
-            max_tokens=2000,
-            timeout=60,
-        )
+        from app.core.models import make_chat
+        _llm = make_chat(temperature=0.2, max_tokens=2000)
     return _llm
 
 
@@ -45,7 +38,7 @@ def _parse_input(text: str) -> dict:
         ("system", INPUT_PARSE_PROMPT),
         ("human", f"【用户输入】\n{text}"),
     ])
-    content = resp.content if hasattr(resp, "content") else str(resp)
+    content = str(resp.text) if hasattr(resp, "text") else str(resp)
     parsed = _extract_json(content)
     if not parsed:
         parsed = {}

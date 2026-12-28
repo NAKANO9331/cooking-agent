@@ -167,8 +167,9 @@ def api_access_verify(req: AccessRequest, request: Request):
 
 @app.get("/api/health")
 def health():
-    return {"status": "ok", "version": os.getenv("VERCEL_GIT_COMMIT_SHA", "")[:7] or "dev", "chat_ready": bool(os.getenv("CHAT_API_KEY")),
-            "vision_ready": bool(os.getenv("VISION_API_KEY"))}
+    from app.core.models import chat_ready, vision_ready
+    return {"status": "ok", "version": os.getenv("VERCEL_GIT_COMMIT_SHA", "")[:7] or "dev", "chat_ready": chat_ready(),
+            "vision_ready": vision_ready()}
 
 
 # ---------- 对话机器人 ----------
@@ -230,10 +231,10 @@ def api_chat(req: ChatRequest, authorization: str | None = Header(default=None),
     from app.agent.chat import chat
     turn_id = analytics.new_turn_id()
     _record = _chat_recorder(turn_id, user, thread_id, req, x_client_id, x_analytics_consent)
-    from app.agent.chat import ThreadBusy
+    from app.agent.chat import ThreadBusy, UserInputError
     try:
         result = chat(user["id"], thread_id, req.message, req.image_base64, location=location, meal=req.meal)
-    except ValueError as e:
+    except UserInputError as e:
         raise HTTPException(status_code=400, detail=str(e))
     except ThreadBusy:
         raise HTTPException(status_code=409, detail="上一則回覆還在處理，請稍後再試")
@@ -268,7 +269,7 @@ async def api_chat_stream(req: ChatRequest, authorization: str | None = Header(d
     user = await run_in_threadpool(require_user, authorization)   # 匿名访客要查/建资料库，别卡住事件循环
     thread_id = _validate_chat(req)
     from app.core import analytics
-    from app.agent.chat import _DONE, ThreadBusy, start_stream
+    from app.agent.chat import _DONE, ThreadBusy, UserInputError, start_stream
     turn_id = analytics.new_turn_id()
     _record = _chat_recorder(turn_id, user, thread_id, req, x_client_id, x_analytics_consent)
     loop = asyncio.get_running_loop()
@@ -279,7 +280,7 @@ async def api_chat_stream(req: ChatRequest, authorization: str | None = Header(d
 
     def on_finish(status, result, error):
         if status == "error":
-            if not isinstance(error, (ValueError, ThreadBusy)):
+            if not isinstance(error, (UserInputError, ThreadBusy)):
                 logging.getLogger("uvicorn").error("chat stream failed", exc_info=error)
             _record("error", type(error).__name__)
         else:
@@ -294,7 +295,7 @@ async def api_chat_stream(req: ChatRequest, authorization: str | None = Header(d
                 if event is _DONE:
                     return
                 if event == "error":
-                    msg = str(data) if isinstance(data, ValueError) else (
+                    msg = str(data) if isinstance(data, UserInputError) else (
                         "上一則回覆還在處理，請稍後再試" if isinstance(data, ThreadBusy) else SERVICE_UNAVAILABLE)
                     yield _sse("error", {"message": msg})
                     continue

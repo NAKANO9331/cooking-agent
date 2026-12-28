@@ -81,7 +81,7 @@ def _render(messages: list) -> str:
     """讯息 → 给摘要模型看的逐字稿（工具结果截短，省 token）"""
     lines = []
     for m in messages:
-        text = m.content if isinstance(m.content, str) else ""
+        text = str(m.text)
         if isinstance(m, HumanMessage):
             lines.append(f"使用者：{text}")
         elif isinstance(m, AIMessage):
@@ -114,7 +114,7 @@ def maybe_summarize(thread_key: str, messages: list, get_llm) -> bool:
     except Exception:  # noqa: BLE001
         logging.getLogger("uvicorn").exception("chat summary failed")
         return False
-    text = (resp.content if isinstance(resp.content, str) else "").strip()
+    text = str(resp.text).strip()
     if not text:
         return False
     save_summary(thread_key, to_display(text)[:SUMMARY_MAX_CHARS], cut)
